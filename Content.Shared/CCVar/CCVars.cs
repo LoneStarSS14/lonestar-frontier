@@ -14,6 +14,12 @@ namespace Content.Shared.CCVar;
 [CVarDefs]
 public sealed partial class CCVars : CVars
 {
+    /// <summary>
+    /// Whether basic ambience hum is enabled.
+    /// </summary>
+    public static readonly CVarDef<bool> AmbienceBasicEnabled =
+        CVarDef.Create("ambience.basic_enabled", true, CVar.ARCHIVE | CVar.CLIENTONLY);
+
     // Only debug stuff lives here.
 
 #if DEBUG
