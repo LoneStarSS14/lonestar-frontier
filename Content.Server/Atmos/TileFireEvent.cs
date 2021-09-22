@@ -1,13 +1,14 @@
-﻿namespace Content.Server.Atmos
+﻿using Robust.Shared.GameObjects;
+
+namespace Content.Server.Atmos
 {
     /// <summary>
     ///     Event raised directed to an entity when it is standing on a tile that's on fire.
     /// </summary>
-    [ByRefEvent]
-    public readonly struct TileFireEvent
+    public class TileFireEvent : EntityEventArgs
     {
-        public readonly float Temperature;
-        public readonly float Volume;
+        public float Temperature { get; }
+        public float Volume { get; }
 
         public TileFireEvent(float temperature, float volume)
         {
