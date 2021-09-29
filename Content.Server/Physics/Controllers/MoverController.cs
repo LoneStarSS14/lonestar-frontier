@@ -561,7 +561,7 @@ public sealed class MoverController : SharedMoverController
                     PhysicsSystem.ApplyForce(shuttleUid, finalForce, body: body);
             }
 
-            if (MathHelper.CloseTo(angularInput, 0f))
+            if (MathHelper.CloseToPercent(angularInput, 0f))
             {
                 PhysicsSystem.SetSleepingAllowed(shuttleUid, body, true);
 
@@ -589,8 +589,8 @@ public sealed class MoverController : SharedMoverController
             }
 
             if (linearInput == Vector2.Zero &&
-                MathHelper.CloseTo(angularInput, 0f) &&
-                MathHelper.CloseTo(brakeInput, 0f) &&
+                MathHelper.CloseToPercent(angularInput, 0f) &&
+                MathHelper.CloseToPercent(brakeInput, 0f) &&
                 body.Awake &&
                 body.LinearVelocity.LengthSquared() <= IdleShuttleLinearVelocityEpsilon * IdleShuttleLinearVelocityEpsilon &&
                 MathF.Abs(body.AngularVelocity) <= IdleShuttleAngularVelocityEpsilon &&
