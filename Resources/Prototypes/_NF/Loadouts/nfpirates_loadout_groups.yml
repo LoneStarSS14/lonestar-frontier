@@ -8,11 +8,6 @@
   - NFPirateJumpskirt
   - NFPirateClothingUniformJumpsuitPirateSlops
   - NFPirateClothingUniformJumpsuitPirateLuffy
-  subgroups:
-  - MercenaryJumpsuit
-  - PilotJumpsuit
-  - ContractorJumpsuit
-  - CoyoteJumpsuit
   fallbacks:
   - NFPirateJumpsuit
   - NFPirateJumpskirt
@@ -20,14 +15,9 @@
 - type: loadoutGroup
   id: NFPiratePDA
   name: loadout-group-contractor-pda
-  hidden: false # No point in showing this, it gets auto-selected. # Coyote: But what if...
   loadouts:
   - NFPirateNFPiratePDA
   - NFPirateNFShantymanPDA
-  subgroups:
-  - MercenaryPDA
-  - PilotPDA
-  - ContractorPDA
   fallbacks:
   - NFPirateNFPiratePDA
 
@@ -39,9 +29,6 @@
   - ContractorClothingMaskBreath
   - ContractorClothingMaskBreathMedical
   - ContractorClothingMaskGas
-  subgroups:
-  - MercenaryFace
-  - PilotFace
   fallbacks:
   - ContractorClothingMaskBreath
 
@@ -56,15 +43,9 @@
 - type: loadoutGroup
   id: NFPirateShoes
   name: loadout-group-contractor-shoes
-  minLimit: 0 # Coyote
   loadouts:
   - NFPirateClothingShoesBootsLaceup
   - NFPirateClothingShoesBootsPirateLuffy
-  subgroups:
-  - MercenaryShoes
-  - ContractorShoes
-  - PilotShoes
-  - CoyoteShoes
   fallbacks:
   - NFPirateClothingShoesBootsLaceup
 
@@ -77,9 +58,6 @@
   - NFPirateClothingHeadBandBrown
   - NFPirateClothingHeadBandGrey
   - NFPirateClothingHeadBandRed
-  subgroups:
-  - PilotHead
-  - ContractorHead
   fallbacks:
   - NFPirateClothingHeadBandBlack
 
@@ -94,6 +72,7 @@
   - ContractorBackpackItems
 
 # Pirate Captain loadouts
+
 - type: loadoutGroup
   id: NFPirateCaptainHead
   name: loadout-group-contractor-head
@@ -127,14 +106,9 @@
 - type: loadoutGroup
   id: NFPirateCaptainPDA
   name: loadout-group-contractor-pda
-  hidden: false # No point in showing this, it gets auto-selected.
   loadouts:
   - NFPirateCaptainNFPirateCaptainPDA
-  # - NFPirateCaptainNFShantymanPDA # LoneStar
-  subgroups:
-  - MercenaryPDA
-  - PilotPDA
-  - ContractorPDA
+  - NFPirateCaptainNFShantymanPDA
   fallbacks:
   - NFPirateCaptainNFPirateCaptainPDA
 
@@ -199,13 +173,8 @@
   id: NFPirateFirstMatePDA
   abstract: true # LoneStar
   name: loadout-group-contractor-pda
-  hidden: false # No point in showing this, it gets auto-selected.
   loadouts:
   - NFPirateFirstMateNFPirateFirstMatePDA
-  # - NFPirateFirstMateNFShantymanPDA # LoneStar
-  subgroups:
-  - MercenaryPDA
-  - PilotPDA
-  - ContractorPDA
+  - NFPirateFirstMateNFShantymanPDA
   fallbacks:
   - NFPirateFirstMateNFPirateFirstMatePDA
