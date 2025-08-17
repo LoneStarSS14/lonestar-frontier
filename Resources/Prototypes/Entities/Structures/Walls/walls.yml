@@ -573,7 +573,7 @@
   id: WallPlastitaniumDiagonal
   name: plastitanium wall
   suffix: diagonal
-  description: Skub knows this wall is too hard to destroy. # Frontier
+  description: Keeps the air in and the greytide out. # Frontier: restore base value
   components:
   - type: Sprite
     drawdepth: Walls
