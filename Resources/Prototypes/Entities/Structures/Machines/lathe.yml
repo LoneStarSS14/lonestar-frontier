@@ -504,7 +504,7 @@
       runningState: icon
       staticPacks:
       - NfsdAmmoStatic # Frontier: SecurityAmmoStatic<NfsdAmmoStatic
-      - NFMercenaryMagazineStatic 
+      - NFMercenaryMagazineStatic
       - CSMagazineStatic # Coyote: Add .40 mags
     - type: MaterialStorage
       whitelist:
