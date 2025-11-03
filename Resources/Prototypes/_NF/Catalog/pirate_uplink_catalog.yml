@@ -493,6 +493,10 @@
       whitelist:
         tags:
           - PirateUplink
+    - !type:BuyerJobCondition # Coyote
+      whitelist:
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkRadioImplanterFreelance
