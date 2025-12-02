@@ -35,6 +35,7 @@
   loadouts:
   - PilotClothingOuterCoatBomber
   - PilotClothingOuterHardsuitPilot
+  - PilotClothingOuterHardsuitCap
   subgroups:
   - ContractorOuterClothing
 
