@@ -28,6 +28,8 @@
   - ClothingMaskGasSecurity
   - ClothingBeltBandolier
   - ClothingShoesToelessJackboots # LoneStar
+  - NFBaseClothingNeckHolsterThigh
+  - NFBaseClothingNeckSheathThigh
 
 - type: latheRecipePack
   id: NFMercenaryStorageStatic
