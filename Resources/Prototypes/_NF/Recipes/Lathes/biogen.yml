@@ -591,7 +591,6 @@
   completetime: 1
   materials:
     Biomass: 12
-
 # region Seeds
 
 - type: latheRecipe

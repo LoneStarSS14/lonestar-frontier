@@ -20,10 +20,10 @@
         reagent: Theobromine
         amount: 0.05
       - !type:AdjustReagent # Frontier
-        conditions: # Frontier
-        - !type:ReagentThreshold # Frontier
-          reagent: Caffeine # Frontier
-          max: 60 # Frontier
+        conditions:
+        - !type:ReagentThreshold
+          reagent: Caffeine
+          max: 60
         reagent: Caffeine # Frontier
         amount: 1 # Frontier
   metamorphicSprite:
