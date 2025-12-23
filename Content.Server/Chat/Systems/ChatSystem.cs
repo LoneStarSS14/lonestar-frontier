@@ -768,16 +768,22 @@ public sealed partial class ChatSystem : SharedChatSystem
                 ("message", FormattedMessage.RemoveMarkupOrThrow(action)),
                 ("chatColor", chatColor ?? Color.White.ToHex())); // Coyote: makes the your name color right
 
+        bool emoteEventInvoked = false; // Frontier: track emote event
         if (checkEmote &&
-            !TryEmoteChatInput(source, action))
+            !TryEmoteChatInput(source, action, out emoteEventInvoked)) // Frontier: track emote event
         {
-            var ev = new NFEntityEmotedEvent(source, action); // Frontier
-            RaiseLocalEvent(source, ev, true); // Frontier
             return;
         }
 
         var surveillanceEmoteEv = new SurveillanceCameraEmoteMessageEvent(source, action);
         RaiseLocalEvent(source, surveillanceEmoteEv, true);
+
+        // Frontier: send custom emotes through custom event
+        if (!emoteEventInvoked)
+        {
+            var ev = new NFEntityEmotedEvent(action);
+            RaiseLocalEvent(source, ev, true);
+        }
         // End Frontier
 
         SendInVoiceRange(ChatChannel.Emotes,
@@ -1397,23 +1403,6 @@ public sealed class EntitySpokeEvent : EntityEventArgs
         ObfuscatedMessage = obfuscatedMessage;
     }
 }
-
-// Frontier: emote event
-/// <summary>
-///     Raised on an entity when it sends a custom emote (one with a message but no sound).
-/// </summary>
-public sealed class NFEntityEmotedEvent : EntityEventArgs
-{
-    public readonly EntityUid Source;
-    public readonly string Emote;
-
-    public NFEntityEmotedEvent(EntityUid source, string emote)
-    {
-        Source = source;
-        Emote = emote;
-    }
-}
-// End Frontier
 
 /// <summary>
 ///     Raised on an entity when it sends a public emote message.

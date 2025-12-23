@@ -211,8 +211,14 @@ public partial class ChatSystem
     /// <param name="textInput"></param>
     /// <param name="actuallyEmote">If true, will invoke the emote event and play sounds. If false, will only check if the emote is valid.</param>
     /// <returns>True if the chat message should be displayed (because the emote was explicitly cancelled), false if it should not be.</returns>
-    public bool TryEmoteChatInput(EntityUid uid, string textInput, bool actuallyEmote = true) // Frontier: void<bool
+    public bool TryEmoteChatInput(EntityUid uid, string textInput, bool actuallyEmote = true)
     {
+        return TryEmoteChatInput(uid, textInput, out _, actuallyEmote);
+    }
+
+    private bool TryEmoteChatInput(EntityUid uid, string textInput, out bool eventInvoked, bool actuallyEmote = true)
+    {
+        eventInvoked = false; // Frontier: track whether event was invoked
         var actionTrimmedLower = TrimPunctuation(textInput.ToLower());
         if (!_wordEmoteDict.TryGetValue(actionTrimmedLower, out var emotes)) // DeltaV, renames to emotes
             return true;
@@ -225,6 +231,7 @@ public partial class ChatSystem
 
             if (!actuallyEmote || TryInvokeEmoteEvent(uid, emote))
             {
+                eventInvoked = true; // Frontier: track whether event was invoked
                 validEmote = true; // DeltaV
                 break; // Frontier: break on first emote (avoid playing multiple sounds at once)
             }
@@ -343,3 +350,19 @@ public sealed class EmoteEvent : HandledEntityEventArgs
         Handled = false;
     }
 }
+
+// Frontier: custom emote event
+/// <summary>
+///     Raised on an entity when it sends a custom emote (one with a message but no sound).
+///     Handled by holopads.
+/// </summary>
+public sealed class NFEntityEmotedEvent : EntityEventArgs
+{
+    public readonly string Emote;
+
+    public NFEntityEmotedEvent(string emote)
+    {
+        Emote = emote;
+    }
+}
+// End Frontier
