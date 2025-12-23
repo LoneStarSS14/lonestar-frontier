@@ -776,7 +776,7 @@ public sealed partial class ChatSystem : SharedChatSystem
 
             if (customEmote)
             {
-                var ev = new NFEntityEmotedEvent(source, action);
+                var ev = new NFEntityEmotedEvent(action);
                 RaiseLocalEvent(source, ev, true);
             }
         }
