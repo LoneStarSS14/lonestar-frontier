@@ -12,6 +12,7 @@
   - NFMetalShield
   - Signaller
   - ArmorPlateSteel # Mono
+  - PinpointerUniversalNF
 
 - type: latheRecipePack
   id: NFSalvageBoardsStatic
