@@ -34,6 +34,7 @@
     ClothingUniformJumpskirtMercenary: 3
     ClothingOuterVestWebMercenary: 3
     ClothingOuterEVASuitMercenary: 4
+    ClothingNeckBodyCameraOff: 3
     ClothingBeltMercenaryWebbing: 3
     ClothingShoesBootsMercenary: 3
     ClothingOuterBioArmoredMercenary: 3
@@ -128,6 +129,7 @@
     ClothingUniformJumpskirtMercenary: 4294967295
     ClothingOuterVestWebMercenary: 4294967295
     ClothingOuterEVASuitMercenary: 4294967295
+    ClothingNeckBodyCameraOff: 4294967295 # Infinite
     ClothingBeltMercenaryWebbing: 4294967295
     ClothingShoesBootsMercenary: 4294967295
     ClothingOuterBioArmoredMercenary: 4294967295

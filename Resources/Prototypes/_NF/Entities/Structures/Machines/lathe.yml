@@ -307,6 +307,7 @@
     - NfsdTargetsStatic
     - CSMagazineStatic
     - NfsdBoardsStatic
+    - NfsdReportingStatic
   - type: BlueprintReceiver
     whitelist:
       tags:

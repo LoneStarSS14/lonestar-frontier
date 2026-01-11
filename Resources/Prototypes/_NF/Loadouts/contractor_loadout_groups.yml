@@ -902,6 +902,7 @@
   - ContractorHypoMini
   - ContractorBible
   - ContractorBibleDruid # Coyote
+  - ContractorBodycam
   subgroups:
   - ChaplainBackpackItems # LoneStar
 
