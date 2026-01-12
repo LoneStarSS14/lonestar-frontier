@@ -47,6 +47,7 @@ guide-entry-shipyard-aegis = Aegis
 guide-entry-shipyard-akupara = Akupara
 guide-entry-shipyard-albatross = Albatross
 guide-entry-shipyard-ambition = Ambition
+guide-entry-shipyard-anchor = Anchor
 guide-entry-shipyard-apothecary = Apothecary
 guide-entry-shipyard-barge = Barge
 guide-entry-shipyard-baroness = Baroness
