@@ -110,7 +110,7 @@
     - state: idintern-service
 
 - type: entity
-  parent: [IDCardStandard, BaseC4ContrabandUnredeemable] # Frontier: BaseSecurityCommandContraband<BaseC2ContrabandUnredeemable
+  parent: [IDCardStandard] # Frontier: Removed BaseSecurityCommandContraband
   id: CaptainIDCard
   name: captain ID card
   components:
