@@ -619,11 +619,10 @@
     #     - Sheriff
 
 - type: listing
-  abstract: true # LoneStar, we're missing this.
-  id: UplinkSecurityMagazineSubMachineGunTopMounted35Overpressure
-  name:  uplink-security-wt550magazine-name
-  description: uplink-security-wt550magazine-desc
-  productEntity: NFBoxMagazineTopMountedSubMachineGun35Overpressure
+  id: UplinkSecurityMagazineSubMachineGun35Overpressure
+  name:  uplink-security-smgmagazine-name
+  description: uplink-security-smgmagazine-desc
+  productEntity: NFBoxMagazinePistolSubMachineGun35Overpressure
   icon: { sprite: _NF/Objects/Storage/boxes.rsi, state: icon-magazine }
   cost:
     FrontierUplinkCoin: 4 # LoneStar
@@ -638,7 +637,27 @@
     #   whitelist:
     #     - Sheriff
 
-- type: listing # Coyote, replaced from .35 to .40
+- type: listing
+  abstract: true # LoneStar, we're missing this.
+  id: UplinkSecurityMagazineSubMachineGunTopMounted35Overpressure
+  name:  uplink-security-wt550magazine-name
+  description: uplink-security-wt550magazine-desc
+  productEntity: NFBoxMagazineTopMountedSubMachineGun35Overpressure
+  icon: { sprite: _NF/Objects/Storage/boxes.rsi, state: icon-magazine }
+  cost:
+    FrontierUplinkCoin: 1
+  categories:
+    - UplinkSecurityAmmo
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink
+    # - !type:BuyerJobCondition # Coyote
+    #   whitelist:
+    #     - Sheriff
+
+- type: listing
   id: UplinkSecurityPistolMagazineRubber
   name:  uplink-security-magazinepistol-rubber-40-name
   description: uplink-security-magazinepistol-rubber-40-desc
@@ -695,6 +714,26 @@
     #       - Bailiff
     #       - SeniorOfficer
     #       - Sheriff
+
+- type: listing
+  id: UplinkSecurityMagazineSubMachineGunRubber
+  name:  uplink-security-smgmagazine-rubber-name
+  description: uplink-security-smgmagazine-rubber-desc
+  productEntity: NFBoxMagazinePistolSubMachineGun35Rubber
+  icon: { sprite: _NF/Objects/Storage/boxes.rsi, state: icon-magazine }
+  cost:
+    FrontierUplinkCoin: 1
+  categories:
+    - UplinkSecurityAmmo
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink
+    - !type:BuyerJobCondition
+      whitelist:
+        - Bailiff
+        - Sheriff
 
 - type: listing
   id: UplinkSecurityHypo
