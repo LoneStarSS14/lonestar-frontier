@@ -156,6 +156,7 @@
   loadouts:
   - MercenaryClothingMaskGasMercenary
   - MercenaryClothingMaskGasSecurity
+  - MercenaryClothingMaskBalaclavaBlack
   subgroups:
   - PilotFace
   - ContractorFace
