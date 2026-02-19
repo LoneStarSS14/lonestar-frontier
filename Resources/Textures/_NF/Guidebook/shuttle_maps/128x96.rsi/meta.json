@@ -10,7 +10,8 @@
     "barge, eagle, hauler, phoenix, placebo, skipper, sparrow by Mygnol (discord/github)",
     "izakaya by AmbitiousFailure (discord/github)",
     "nook by Chervjakys (discord/github)",
-    "anchor by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)"
+    "anchor by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "mccargo by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)"
   ],
   "metaAtlas": false,
   "size": {
@@ -113,6 +114,9 @@
     },
     {
       "name": "loader"
+    },
+    {
+      "name": "mccargo"
     },
     {
       "name": "nightlight"
