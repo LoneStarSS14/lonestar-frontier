@@ -39,6 +39,10 @@
             <OptionButton Name="Engines"
                           Prefix="{Loc 'shipyard-console-menu-engine-label'}"
                           HorizontalExpand="True"
+                          StyleClasses="OpenBoth" />
+            <OptionButton Name="SortBy"
+                          Prefix="{Loc 'shipyard-console-menu-sortby-label'}"
+                          HorizontalExpand="True"
                           StyleClasses="OpenLeft" />
         </BoxContainer>
 	<PanelContainer StyleClasses="LowDivider" Margin="0 2" />
