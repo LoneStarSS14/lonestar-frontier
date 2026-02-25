@@ -88,6 +88,8 @@
 - type: latheRecipePack
   id: NfsdReportingStatic
   recipes:
-    - CassetteTape
-    - TapeRecorder
-    - ClothingNeckBodyCameraNFSD
+  - CassetteTape
+  - TapeRecorder
+  - ClothingNeckBodyCameraNFSD
+  - Gavel
+  - GavelBlock
