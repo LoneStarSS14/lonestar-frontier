@@ -177,10 +177,10 @@
     #  baseOdds: 0.0145
     #  persists: false
     #  effect: !type:PlantMutateExudeGasses
-    - name: ChangeConsumeGasses
-      baseOdds: 0.0036
-      persists: false
-      effect: !type:PlantMutateConsumeGasses
+    # - name: ChangeConsumeGasses
+    #   baseOdds: 0.0036
+    #   persists: false
+    #   effect: !type:PlantMutateConsumeGasses
     - name: ChangeHarvest
       baseOdds: 0.036
       persists: false
