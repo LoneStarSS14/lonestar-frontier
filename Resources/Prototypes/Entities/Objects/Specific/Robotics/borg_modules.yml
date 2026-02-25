@@ -555,7 +555,6 @@
     - Shovel
     - MineralScannerUnpowered
     # - BorgOreBag # Frontier
-    - RadioHandheldNF # Frontier: RadioHandheld<RadioHandheldNF
   # Frontier: droppable borg items
   - type: DroppableBorgModule
     moduleId: Mining
@@ -585,7 +584,6 @@
     - Shovel
     - AdvancedMineralScannerUnpowered
     # - OreBagOfHolding # Frontier
-    - RadioHandheldNF # Frontier
   # Frontier: droppable items
   - type: DroppableBorgModule
     moduleId: AdvancedMining
