@@ -11,7 +11,8 @@
     "izakaya by AmbitiousFailure (discord/github)",
     "nook by Chervjakys (discord/github)",
     "anchor by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
-    "mccargo by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)"
+    "mccargo by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "hound by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)"
   ],
   "metaAtlas": false,
   "size": {
@@ -93,6 +94,9 @@
     },
     {
       "name": "honker"
+    },
+    {
+      "name": "hound"
     },
     {
       "name": "investigator"
