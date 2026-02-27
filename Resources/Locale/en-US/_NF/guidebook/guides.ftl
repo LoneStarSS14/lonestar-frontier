@@ -79,6 +79,7 @@ guide-entry-shipyard-hammer = Hammer
 guide-entry-shipyard-hauler = Hauler
 guide-entry-shipyard-harbormaster = Harbormaster
 guide-entry-shipyard-honker = Honker
+guide-entry-shipyard-hound = Hound
 guide-entry-shipyard-investigator = Investigator
 guide-entry-shipyard-legman = Legman
 guide-entry-shipyard-izakaya = Izakaya
