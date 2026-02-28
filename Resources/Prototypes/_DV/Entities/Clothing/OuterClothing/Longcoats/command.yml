@@ -20,7 +20,7 @@
   - type: Tag
     tags:
     - WhitelistChameleon
-    
+
 - type: entity
   parent: [ClothingOuterWinterCoat, BaseCommandContraband]
   id: ClothingLongcoatCMO
