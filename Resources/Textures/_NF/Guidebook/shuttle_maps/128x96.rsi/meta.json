@@ -12,7 +12,8 @@
     "nook by Chervjakys (discord/github)",
     "anchor by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
     "mccargo by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
-    "hound by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)"
+    "hound by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "baroness, bodkin, bookworm, ceres, hammer, lyrae, tyne by Arimah (discord/github)"
   ],
   "metaAtlas": false,
   "size": {
@@ -36,7 +37,16 @@
       "name": "barge"
     },
     {
+      "name": "baroness"
+    },
+    {
       "name": "bocadillo"
+    },
+    {
+      "name": "bodkin"
+    },
+    {
+      "name": "bookworm"
     },
     {
       "name": "brigand"
@@ -87,6 +97,9 @@
       "name": "gaslight"
     },
     {
+      "name": "hammer"
+    },
+    {
       "name": "harbormaster"
     },
     {
@@ -118,6 +131,9 @@
     },
     {
       "name": "loader"
+    },
+    {
+      "name": "lyrae"
     },
     {
       "name": "mccargo"
@@ -163,6 +179,9 @@
     },
     {
       "name": "tide"
+    },
+    {
+      "name": "tyne"
     },
     {
       "name": "vagabond"
