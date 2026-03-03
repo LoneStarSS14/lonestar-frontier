@@ -13,6 +13,7 @@
     "anchor by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
     "mccargo by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
     "hound by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "firefighter by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
     "baroness, bodkin, bookworm, ceres, hammer, lyrae, tyne by Arimah (discord/github)"
   ],
   "metaAtlas": false,
@@ -86,6 +87,9 @@
     },
     {
       "name": "eagle"
+    },
+    {
+      "name": "firefighter"
     },
     {
       "name": "garden"
