@@ -247,6 +247,9 @@ uplink-security-hristov-ammo-name = .60 Ammo Box
 uplink-security-hristov-ammo-desc = A box of .60 ammunition, for antimaterial rifles.
 
 # region Pirate
+uplink-pirate-EVA-name = Pirate EVA Suit
+uplink-pirate-EVA-desc = A heavy space suit that provides some basic protection from the cold harsh realities of deep space.
+
 uplink-pirate-hardsuit-name = Pirate EVA suit
 uplink-pirate-hardsuit-desc = An EVA suit with a built in helmet commonly used by pirates.
 
