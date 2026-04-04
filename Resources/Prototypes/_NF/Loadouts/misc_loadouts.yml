@@ -2,3 +2,4 @@
   id: NFGreenhornLoadout
   encryptionKeys:
   - EncryptionKeyGreeting
+  # LoneStar: GreenhornPAI is retained but intentionally not issued through loadouts.
