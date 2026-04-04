@@ -1,7 +1,6 @@
-# Mantis Clothes Port from the Den
 
-- type: entity
-  parent: NFClothingBackpack
+- type: entity # The mantis backpacks are a bit smaller visually to show off their clothes
+  parent: [ClothingBackpack, BaseFoldable]
   id: ClothingBackpackMantis
   name: mantis backpack
   description: "A low-profile backpack for the mantis, signified by the Greek psi in electrum. Designed with clips that fit your uniform perfectly, allowing the strap to be removed as desired."
@@ -22,11 +21,10 @@
   - type: FoldableClothing
     foldedEquippedPrefix: flipped
 
-- type: entity
+- type: entity # So chameleon clothes can select the folded sprite
   parent: ClothingBackpackMantis
   id: ClothingBackpackMantisFlipped
-  categories: [HideSpawnMenu]
-  suffix: Folded
+  suffix: Flipped
   components:
   - type: Foldable
     folded: true
@@ -34,9 +32,8 @@
     equippedPrefix: flipped
 
 - type: entity
-  parent: [NFClothingDuffel, BaseFoldable]
+  parent: [ClothingBackpackDuffel, BaseFoldable]
   id: ClothingBackpackDuffelMantis
-  categories: [HideSpawnMenu]
   name: mantis duffel bag
   description: "A relatively low-profile duffel bag with a braided handle for the mantis. Designed with clips that fit your uniform perfectly, allowing the strap to be removed as desired."
   components:
@@ -56,10 +53,10 @@
   - type: FoldableClothing
     foldedEquippedPrefix: flipped
 
-- type: entity
+- type: entity # So chameleon clothes can select the folded sprite
   parent: ClothingBackpackDuffelMantis
   id: ClothingBackpackDuffelMantisFlipped
-  suffix: Folded
+  suffix: Flipped
   components:
   - type: Foldable
     folded: true
@@ -71,12 +68,12 @@
   id: ClothingBackpackSatchelMantis
   name: mantis satchel
   description: "A low-profile satchel for the mantis that hooks onto the back of your belt, bearing a Greek psi on the flap. Perhaps the only bag that won't get caught on the sleeves of your robes."
-  components:
-  - type: Sprite
+  components: # Intentionally only visible when facing north, since multiple mantis gloves have big detached sleeves
+  - type: Sprite # Backpacks layer over gloves when facing east or west, so this is the only option that will never do that
     sprite: _DEN/Clothing/Back/Satchels/mantis.rsi
 
 - type: entity
-  parent: ClothingBackpackSatchel
+  parent: [ClothingBackpackSatchel, BaseFoldable]
   id: ClothingBackpackSatchelMantisPurse
   name: mantis handbag
   description: "A low-profile handbag for the mantis with a polished clasp. It can be worn on either shoulder, and it's easily hidden beneath a cloak."
@@ -84,7 +81,7 @@
   - type: Sprite
     sprite: _DEN/Clothing/Back/Satchels/mantispurse.rsi
 
-- type: entity
+- type: entity # So chameleon clothes can select the folded sprite
   parent: ClothingBackpackSatchelMantisPurse
   id: ClothingBackpackSatchelMantisPurseFlipped
   suffix: Flipped
@@ -94,35 +91,157 @@
   - type: Clothing
     equippedPrefix: flipped
 
+#- type: entity
+#  parent: [ClothingBackpackMessengerBase, BaseFoldable]
+#  id: ClothingBackpackMessengerMantis
+#  name: mantis messenger bag
+#  description: "A low-profile messenger bag for the mantis, within an electrum shell shaped like a watchful eye. The strap can be flipped to the other side."
+#  components:
+#  - type: Sprite
+#    sprite: _DEN/Clothing/Back/Messenger/mantis.rsi
+#    layers:
+#    - state: icon
+#      map: ["unfoldedLayer"]
+#    - state: icon-flipped
+#      map: ["foldedLayer"]
+#      visible: false
+#  - type: Appearance
+#  - type: Foldable
+#    canFoldInsideContainer: true
+#    foldVerbText: fold-flip-verb
+#    unfoldVerbText: fold-flip-verb
+#  - type: FoldableClothing
+#    foldedEquippedPrefix: flipped
+
 - type: entity
-  parent: [NFClothingMessenger, BaseFoldable]
-  id: ClothingBackpackMessengerMantis
-  name: mantis messenger bag
-  description: "A low-profile messenger bag for the mantis, within an electrum shell shaped like a watchful eye. Designed with clips that fit your uniform perfectly, allowing the strap to be removed as desired."
+  parent: ClothingBackpack
+  id: ClothingBackpackNapsack
+  name: napsack
+  description: A large, padded sack with breathable mesh sides. Sold as a sleeping bag for felinids, so why does it have a carrying handle?
   components:
   - type: Sprite
-    sprite: _DEN/Clothing/Back/Messenger/mantis.rsi
-    layers:
-    - state: icon
-      map: ["unfoldedLayer"]
-    - state: icon-flipped
-      map: ["foldedLayer"]
-      visible: false
-  - type: Appearance
+    sprite: _DEN/Clothing/Back/napsack.rsi
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - back
+    - suitStorage
+  - type: Storage
+    grid:
+    - 0,0,5,4
+    whitelist:
+      tags:
+        - CanPilot # ONLY carries player characters, nothing else!
+
+#- type: entity # So chameleon clothes can select the folded sprite
+#  parent: ClothingBackpackMessengerMantis # Aurora: We don't HAVE THISSS
+#  id: ClothingBackpackMessengerMantisFlipped
+#  suffix: Flipped
+#  components:
+#  - type: Foldable
+#    folded: true
+#  - type: Clothing
+#    equippedPrefix: flipped
+
+- type: entity
+  parent: [ClothingBackpackNapsack, BaseFoldable] # A roleplay toy that can carry people
+  id: ClothingBackpackCoffinMantis
+  suffix: DO NOT MAP # Use the Basic version instead
+  name: sarcophagus
+  description: "An ornate coffin, heavy and gilded, its surface adorned with staring eyes and draped cloths. Used to haul psions away for study, therapy, or questioning. Includes a case of restraints for the stubborn ones. The straps can be stowed away, but it's so heavy you can only wear it over outerwear."
+  components:
   - type: Foldable
     canFoldInsideContainer: true
     foldVerbText: fold-straps-verb
     unfoldVerbText: unfold-straps-verb
   - type: FoldableClothing
     foldedEquippedPrefix: flipped
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/metal_slam2.ogg # Please imagine a mantis dragging this thing down a hallway pursuing someone like Pyramid Head
+      params:
+        volume: -6
+        variation: 0.05
+  - type: LandAtCursor
+  - type: DamageOtherOnHit
+    #staminaCost: 80 # You just threw a fucking coffin
+    #maxHitQuantity: 4 # This is really three hits for some reason
+    damage:
+      types:
+        Blunt: 30 # lol?
+  - type: EmbeddableProjectile
+    embedOnThrow: false # It'll fly through people
+  - type: ThrowingAngle
+    angle: -180
+    angularVelocity: true # Spins when thrown, it's not graceful
+  - type: MeleeWeapon # You can smash people with it, but it's not a good weapon, more just dramatic
+    wideAnimationRotation: 180
+    attackRate: 0.5 # Aurora: 2>0.5, our attack rates work the opposite here (attacks/second vs seconds/attack)
+    range: 1.5
+    angle: 120
+    damage:
+      types:
+        Blunt: 15 # 7.5 DPS (same as Crowbar)
+        Structural: 15 # 7.5 structural DPS (though you'll run out of stamina after two or three swings)
+    soundHit:
+      path: /Audio/Effects/metal_slam2.ogg
+      params:
+        volume: -6
+        variation: 0.05
+    soundSwing:
+      path: /Audio/_DEN/Weapons/Melee/bigswoosh.ogg
+      params:
+        volume: -3
+        variation: 0.05
+    soundNoDamage:
+      path: /Audio/Effects/metal_slam2.ogg
+      params:
+        volume: -6
+        variation: 0.05
+    #maxTargets: 5
+    #disableClick: true # You can't just smash someone with it directly, it's so big you have to swing the whole thing clumsily
+    #heavyStaminaCost: 20 # And every time costs you a chunk of stamina
+  - type: MeleeThrowOnHit # So heavy it knocks targets back a little
+    speed: 5
+    #lifetime: 0.05
+  - type: Wieldable
+  - type: MeleeRequiresWield # Not one-handed ever
+  - type: Sprite
+    sprite: _DEN/Clothing/Back/Misc/mantis-sarcophagus.rsi
+  - type: Item
+    sprite: _DEN/Clothing/Back/Misc/mantis-sarcophagus-inhands-64x.rsi
+  - type: Clothing
+    slots:
+    - suitStorage # Not really a backpack
+  - type: Storage
+    grid:
+    - 0,0,0,1 # A small storage space for its StorageFill contents below
+    - 1,0,2,1
+    - 0,2,20,7 # 1 wider than ClothingBackpackDuffelHolding, capable of fitting the StorableSpecies pseudoitem
+    whitelist:
+      tags:
+        - CanPilot # ONLY player characters have this
+        - MantisBoxRestraintsStorable # Only mantis restraints fit, besides player characters
+
 
 - type: entity
-  parent: ClothingBackpackMessengerMantis
-  id: ClothingBackpackMessengerMantisFlipped
-  categories: [HideSpawnMenu]
-  suffix: Folded
+  parent: ClothingBackpackCoffinMantis
+  id: ClothingBackpackCoffinMantisFilled
+  suffix: Filled, DO NOT MAP # Use the Basic version instead
+  name: sarcophagus
+  description: "An ornate coffin, heavy and gilded, its surface adorned with staring eyes and draped cloths. Used to haul psions away for study, therapy, or questioning. The straps can be stowed away, but it's so heavy you can only wear it over outerwear."
   components:
-  - type: Foldable
-    folded: true
-  - type: Clothing
-    equippedPrefix: flipped
+  - type: StorageFill
+    contents:
+    - id: MantisCaseRestraints
+
+- type: entity
+  parent: ClothingBackpackCoffinMantis
+  id: ClothingBackpackCoffinMantisBasic # A version of the sarcophagus without the space for the extra items, if you want to map it
+  suffix: Mappable
+  name: sarcophagus
+  description: "An ornate coffin, heavy and gilded, its surface adorned with staring eyes and draped cloths. Used to haul psions away for study, therapy, or questioning."
+  components:
+  - type: Storage
+    grid:
+      - 0,0,20,5 # 1 wider than ClothingBackpackDuffelHolding, capable of fitting the StorableSpecies pseudoitem

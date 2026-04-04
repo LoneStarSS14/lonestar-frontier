@@ -49,6 +49,13 @@ public sealed partial class ToggleableVisualsSystem : VisualizerSystem<Toggleabl
             SpriteSystem.LayerSetVisible((uid, args.Sprite), layer, enabled);
             if (modulateColor)
                 SpriteSystem.LayerSetColor((uid, args.Sprite), component.SpriteLayer, color);
+
+            // TheDen - If replace mode is on and there are any layers on the sprite, set the base layer to invisible
+            if (component.ReplaceMode && args.Sprite.AllLayers.Any())
+            {
+                SpriteSystem.LayerSetVisible((uid, args.Sprite), 0, !enabled);
+            }
+            // TheDen - end insert
         }
 
         // If there's a `ItemTogglePointLightComponent` that says to apply the color to attached lights, do so.
@@ -89,6 +96,20 @@ public sealed partial class ToggleableVisualsSystem : VisualizerSystem<Toggleabl
         if (layers == null && !component.ClothingVisuals.TryGetValue(args.Slot, out layers))
             return;
 
+        // TheDen - iterates decrementally through the sprite layers on the entity, searchign for any that match a base key and don't have "-toggle" in the name, then removing that layer if so.
+        if (component.ReplaceMode)
+        {
+            for (var layerIdx = args.Layers.Count - 1; layerIdx >= 0; layerIdx--)
+            {
+                var (layerKey, _) = args.Layers[layerIdx];
+                if (layerKey.StartsWith($"{args.Slot}-") && !layerKey.Contains("-toggle"))
+                {
+                    args.Layers.RemoveAt(layerIdx);
+                }
+            }
+        }
+        // TheDen - end insert
+
         var modulateColor = AppearanceSystem.TryGetData<Color>(uid, ToggleableVisuals.Color, out var color, appearance);
 
         var i = 0;
@@ -117,6 +138,21 @@ public sealed partial class ToggleableVisualsSystem : VisualizerSystem<Toggleabl
 
         if (!component.InhandVisuals.TryGetValue(args.Location, out var layers))
             return;
+
+        // TheDen - if replace mode is on, replace the basekey layer with the new toggle layer sprite instead of just rendering it in addition to the base sprite state.
+        if (component.ReplaceMode)
+        {
+            var baseKey = $"inhand-{args.Location.ToString().ToLowerInvariant()}";
+            for (var j = args.Layers.Count - 1; j >= 0; j--)
+            {
+                var (layerKey, _) = args.Layers[j];
+                if (layerKey.StartsWith(baseKey) && !layerKey.Contains("-toggle"))
+                {
+                    args.Layers.RemoveAt(j);
+                }
+            }
+        }
+        // TheDen - end insert
 
         var modulateColor = AppearanceSystem.TryGetData<Color>(uid, ToggleableVisuals.Color, out var color, appearance);
 

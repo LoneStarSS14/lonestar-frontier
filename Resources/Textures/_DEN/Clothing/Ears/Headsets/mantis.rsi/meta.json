@@ -11,7 +11,42 @@
       "name": "icon"
     },
     {
+      "name": "icon_alt"
+    },
+    {
       "name": "equipped-EARS",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS-feroxi",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS-reptilian",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS-rodentia",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS-shadowkin",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS-tajaran",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS-vox",
+      "directions": 4
+    },
+    {
+      "name": "alt-equipped-EARS-vulpkanin",
       "directions": 4
     }
   ]

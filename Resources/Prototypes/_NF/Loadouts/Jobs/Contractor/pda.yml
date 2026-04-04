@@ -46,6 +46,14 @@
   equipment:
     id: ServiceWorkerPDA
 
+# Aurora Song- Mantis drip merge start
+- type: loadout
+  id: ContractorMantisPDA
+  price: 250
+  equipment:
+    id: ASForensicMantisPDA
+# Aurora Song- Mantis drip merge end
+
 #T1
 - type: loadout
   id: ContractorBartenderPDA

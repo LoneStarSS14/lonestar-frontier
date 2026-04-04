@@ -1,11 +1,4 @@
-# SPDX-FileCopyrightText: 2025 Shaman
-# SPDX-FileCopyrightText: 2025 Steven Higginbotham
-#
-# SPDX-License-Identifier: AGPL-3.0-or-later
-
-# Mantis Clothes Port from the Den
-
-- type: entity
+﻿- type: entity
   parent: BaseItem
   id: HandcuffsMantis
   #suffix: DO NOT MAP # We don't want to give mantes the idea that selfsec is a part of their job's function...
@@ -35,10 +28,6 @@
   - type: Sprite
     sprite: _DEN/Objects/Misc/handcuffsmantis.rsi
     state: icon
-  # - type: Tag
-  #   tags:
-  #   - MantisBoxRestraintsStorable
-  #   - MantisBeltStorable
   - type: MeleeWeapon
     wideAnimationRotation: 90
     resetOnHandSelected: false
@@ -48,5 +37,3 @@
         Blunt: 0
   - type: UseDelay
     delay: 1
-  # - type: GuideHelp
-  #   guides: [ MantisGuide ] # Remind them this is really just for roleplay...

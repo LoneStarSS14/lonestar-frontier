@@ -12,6 +12,20 @@
     back:
     - ClothingMaskBreathMedical
 
+#Aurora Song- Mantis drip merge start
+- type: loadout
+  id: ContractorClothingMaskMantisVeil
+  price: 200
+  equipment:
+    mask: ClothingMaskMantisVeil
+
+- type: loadout
+  id: ContractorClothingMaskMantisRitual
+  price: 200
+  equipment:
+    mask: ClothingMaskMantisRitual
+#Aurora Song- Mantis drip merge end
+
 #T1
 - type: loadout
   id: ContractorClothingMaskSterile

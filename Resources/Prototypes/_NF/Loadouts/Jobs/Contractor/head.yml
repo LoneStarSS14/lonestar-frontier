@@ -120,13 +120,30 @@
   equipment:
     head: ClothingHeadBandBotany
 
+# Aurora Song - Mantis drip merge start
+- type: loadout
+  id: ContractorClothingMantisFezAiry
+  price: 250
+  equipment:
+    head: ClothingHeadHatFezMantisAiry
+
+- type: loadout
+  id: ContractorClothingMantisFezOrnate
+  price: 250
+  equipment:
+    head: ClothingHeadHatFezMantisOrnate
+
+- type: loadout
+  id: ContractorClothingMantisHoodDark
+  price: 250
+  equipment:
+    head: ClothingHeadHoodMantisDark
+# Aurora Song - Mantis drip merge end
+
 #T1
 - type: loadout
-  id: ContractorClothingHeadHatHoodBioScientist
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: ContractorT1
-  price: 0
+  id: ContractorClothingHeadHatHoodBioScientist # Time restrictions removed | Aurora Song
+  price: 650
   equipment:
     head: ClothingHeadHatHoodBioScientist
 

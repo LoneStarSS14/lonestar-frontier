@@ -11,19 +11,19 @@
       "name": "id_overlay"
     },
     {
+      "name": "equipped-BELT",
+      "directions": 4
+    },
+    {
+      "name": "equipped-IDCARD",
+      "directions": 4
+    },
+    {
       "name": "inhand-left",
       "directions": 4
     },
     {
       "name": "inhand-right",
-      "directions": 4
-    },
-    {
-      "name": "inhand-left-screen",
-      "directions": 4
-    },
-    {
-      "name": "inhand-right-screen",
       "directions": 4
     },
     {
@@ -34,6 +34,14 @@
     },
     {
       "name": "mantis-id_overlay"
+    },
+    {
+      "name": "mantis-equipped-BELT",
+      "directions": 4
+    },
+    {
+      "name": "mantis-equipped-IDCARD",
+      "directions": 4
     },
     {
       "name": "mantis-inhand-left",
@@ -50,7 +58,7 @@
       "name": "mantis-light_overlay"
     },
     {
-      "name": "pda",
+      "name": "pda-mantis",
       "delays": [
         [
           0.8,

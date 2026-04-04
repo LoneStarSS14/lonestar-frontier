@@ -1,4 +1,4 @@
-# Mantis Clothes Port from the Den
+# SPDX-License-Identifier: MIT
 
 - type: entity
   parent: ClothingUniformSkirtBase

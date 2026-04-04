@@ -24,16 +24,6 @@
     unfoldVerbText: unfold-verb
   - type: FoldableClothing
     foldedEquippedPrefix: folded
-  
-# These sleeves have a butcherable type to switch sides for the folding specifically.
-# But I figure it would get in the way of the consistency of expecting cloth from butchering clothes.
-
-#   - type: Butcherable
-#     butcherDelay: 0.5
-#     butcheringType: Knife
-#     spawned:
-#     - id: ClothingHandsGlovesMantisAiryTailored
-#       amount: 1
 
 # - type: entity
 #   parent: ClothingHandsGlovesMantisAiry
@@ -67,7 +57,7 @@
     fiberColor: fibers-black
 
 - type: entity
-  parent: [ClothingHandsBase, BaseFoldable]
+  parent: [ClothingHandsGlovesMantis, BaseFoldable]
   id: ClothingHandsGlovesMantisOrnate
   name: ornate mantis sleeve
   description: "A flowing sleeve large enough to conceal your hand, with electrum chains to decorate your other arm. Can be worn on either side, possibly to hide the chains under your mantle, if you so choose."
@@ -91,7 +81,7 @@
   - type: FoldableClothing
     foldedEquippedPrefix: flipped
 
-- type: entity
+- type: entity # So chameleon clothes can select the folded sprite
   parent: ClothingHandsGlovesMantisOrnate
   id: ClothingHandsGlovesMantisOrnateFlipped
   categories: [ HideSpawnMenu ]
@@ -103,7 +93,7 @@
     equippedPrefix: flipped
 
 - type: entity
-  parent: ClothingHandsBase
+  parent: ClothingHandsGlovesMantis
   id: ClothingHandsGlovesMantisChains
   name: mantis arm chains
   description: "Electrum chains to adorn your arms. Maybe you work out."

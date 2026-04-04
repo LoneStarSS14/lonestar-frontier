@@ -32,6 +32,43 @@
     - CigPackGreen
   groupBy: "smokeables"
 
+# Aurora Song- Mantis drip merge start
+- type: loadout
+  id: ContractorCaseMantisCandles
+  price: 500
+  storage:
+    back:
+    - MantisCaseCandles
+
+- type: loadout
+  id: ContractorCaseMantisTools
+  price: 500
+  storage:
+    back:
+    - MantisCaseTools
+
+- type: loadout
+  id: ContractorFlippoLighterMantis
+  price: 200
+  storage:
+    back:
+    - FlippoLighterMantis
+
+- type: loadout
+  id: ContractorSyringeMantis
+  price: 250
+  storage:
+    back:
+    - SyringeMantis
+
+- type: loadout
+  id: ContractorKnifeRavel
+  price: 650
+  storage:
+    back:
+    - MantisTailorsKnife
+# Aurora Song- Mantis drip merge end
+
 #T1
 - type: loadout
   id: ContractorCigarCase

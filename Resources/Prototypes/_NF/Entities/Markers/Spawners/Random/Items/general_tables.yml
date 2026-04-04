@@ -609,6 +609,7 @@
       - id: VendingMachineBountyVendPunk
       - id: VendingMachineSyndieContraband
       - id: VendingMachinePosterPrinterSyndicate
+      - id: VendingMachineSomberMantis # Aurora
 
 # region Flatpacks
 - type: entityTable

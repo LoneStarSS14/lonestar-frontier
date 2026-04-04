@@ -231,6 +231,10 @@
   - ContractorClothingUniformJumpskirtBlueTurtleneckDress
   - ContractorClothingUniformJumpskirtYellowTurtleneckDress
   - ContractorClothingUniformJumpskirtYellowOldDress
+  - ContractorClothingUniformMantisLoincloth # Den Mantis Stuff
+  - ContractorClothingUniformMantisDark # Den Mantis Stuff
+  - ContractorClothingUniformMantisOrnate # Den Mantis Stuff
+  - ContractorClothingUniformMantisAiry # Den Mantis Stuff
   fallbacks:
   - ContractorClothingUniformJumpsuitColorGrey
   - ContractorClothingUniformJumpskirtColorGrey
@@ -325,6 +329,10 @@
   - ContractorClothingBackpackSatchelMime
   - ContractorClothingBackpackMessengerMime
   - ClothingBackpackMessengerInvisible # LoneStar
+  - ContractorClothingBackpackMantis # Den Mantis Stuff
+  - ContractorClothingBackpackDuffelMantis # Den Mantis Stuff
+  - ContractorClothingBackpackSatchelMantis # Den Mantis Stuff
+  - ContractorClothingBackpackMantisPurse # Den Mantis Stuff
   fallbacks:
   - ContractorClothingBackpack
 
@@ -433,6 +441,9 @@
   - ContractorWetFloorSign
   - ContractorClothingOuterCoatExpensive
   - ContractorClothingOuterCoatSpaceAsshole
+  - ContractorClothingOuterCoatMantisAiry # Den Mantis stuff
+  - ContractorClothingOuterCoatMantisOrnate # Den Mantis stuff
+  - ContractorClothingWinterCoatMantisMu # Den Mantis stuff
 
 - type: loadoutGroup
   id: ContractorBelt
@@ -472,6 +483,9 @@
   - ContractorClothingBeltPunkRandomizedFilled # Punkish (Randomized visuals)
   - ContractorClothingBeltSheathFilledHilt
   - ContractorClothingBeltChampion
+  - ContractorClothingBeltMantisAiry # Den Mantis stuff
+  - ContractorClothingBeltMantisDark # Den Mantis stuff
+  - ContractorClothingBeltMantisOrnate # Den Mantis stuff
 
 - type: loadoutGroup
   id: ContractorShoes
@@ -533,6 +547,9 @@
   - ContractorClothingShoesSkates
   - ContractorClothingShoesClownLarge
   - ContractorClothingShoesBling
+  - ContractorClothingShoesMantisAiry # Den Mantis Stuff
+  - ContractorClothingShoesMantisDark # Den Mantis Stuff
+  - ContractorClothingShoesMantisOrnate # Den Mantis Stuff
   fallbacks:
   - ContractorClothingShoesColorBlack
   subgroups:
@@ -616,6 +633,9 @@
   - ContractorClothingHeadHatCone
   - ContractorClothingHeadBandGold
   - ContractorClothingHeadHatTophat
+  - ContractorClothingMantisFezAiry # Den Mantis stuff
+  - ContractorClothingMantisFezOrnate # Den Mantis stuff
+  - ContractorClothingMantisHoodDark # Den Mantis stuff
   subgroups:
   - DenParamedicHead # LoneStar
 
@@ -658,6 +678,8 @@
   - ContractorNFClothingWristsetServiceClownCommon
   - ContractorNFClothingWristsetServiceMimeCommon
   - ContractorNFClothingWristsetPunkCommon
+  - ContractorClothingHeadsetMantis # Den Mantis stuff
+  - ContractorClothingHeadsetAltMantis # Den Mantis stuff
   fallbacks:
   - ContractorClothingHeadsetGreyCommon
   subgroups:
@@ -689,6 +711,9 @@
   - ContractorClothingHandsGlovesBoxingYellow
   - ContractorClothingHandsGlovesCaptain
   - ContractorClothingHandsGlovesColorWhite
+  - ContractorClothingHandsGlovesMantisAiry # Den Mantis Stuff
+  - ContractorClothingHandsGlovesMantisDark # Den Mantis Stuff
+  - ContractorClothingHandsGlovesMantisOrnate # Den Mantis Stuff
 
 - type: loadoutGroup
   id: ContractorNeck
@@ -763,6 +788,9 @@
   # Everdream Collars
   - LoadoutClothingNeckChaplainCollar
   - LoadoutClothingNeckKeepsakeCollar
+  - ContractorClothingNeckCloakMantisDark # Den Mantis Stuff
+  - ContractorClothingNeckMantleMantisOrnate # Den Mantis Stuff
+  - ContractorClothingNeckMantisShackles # Den Mantis Stuff
 
 - type: loadoutGroup
   id: ContractorPDA
@@ -825,6 +853,9 @@
   - ContractorClothingEyesPunkInfoShades # Punkish (Randomized visuals)
   - ContractorClothingEyesEyepatchHudDiag
   - ContractorClothingEyesEyepatchHudMedical
+  - ContractorClothingEyesGlassesMantis # Den Mantis Stuff
+  - ContractorClothingEyesGlassesMantisTinted # Den Mantis Stuff
+  - ContractorClothingEyesGlassesMantisBlindfold # Den Mantis Stuff
 
 - type: loadoutGroup
   id: ContractorBackpackItems
@@ -927,6 +958,12 @@
     # Posters
   - ContractorNFPosterCorporate
   - ContractorNFPosterContraband
+    # Den - Mantis
+  - ContractorCaseMantisCandles # Den Mantis Stuff
+  - ContractorCaseMantisTools # Den Mantis Stuff
+  - ContractorFlippoLighterMantis # Den Mantis Stuff
+  - ContractorSyringeMantis # Den Mantis Stuff
+  - ContractorKnifeRavel # Den Mantis Stuff
   subgroups:
   - ChaplainBackpackItems # LoneStar
 
@@ -971,6 +1008,7 @@
   - ContractorHandheldTelevision # LoneStar
   - ContractorBibleDruid # Coyote
   - ContractorBodycam
+  - ContractorMantisMeleeCane # Den Mantis Stuff
   subgroups:
   - ChaplainBackpackItems # LoneStar
 
@@ -993,6 +1031,8 @@
   - ContractorClothingMaskSadMime
   - ContractorClothingMaskClown
   - ContractorClothingMaskClownBald
+  - ContractorClothingMaskMantisVeil # Den Mantis Stuff
+  - ContractorClothingMaskMantisRitual # Den Mantis Stuff
   subgroups:
   - DenMiscFace # LoneStar
   fallbacks:

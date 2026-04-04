@@ -1,4 +1,4 @@
-# Mantis Clothes Port from the Den
+# SPDX-License-Identifier: AGPL-3.0-or-later
 
 - type: entity
   parent: [ClothingNeckBase, BaseFoldable]
