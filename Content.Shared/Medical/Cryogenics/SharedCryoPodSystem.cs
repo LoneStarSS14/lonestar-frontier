@@ -187,7 +187,7 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
             return;
 
         var containedEntity = ent.Comp.BodyContainer.ContainedEntity;
-        if (containedEntity == args.User)
+        if (containedEntity == null || containedEntity == args.User || !HasComp<ActiveCryoPodComponent>(ent))
             args.Cancel();
     }
 

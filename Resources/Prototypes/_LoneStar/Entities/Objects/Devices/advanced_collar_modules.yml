@@ -47,6 +47,7 @@
       - DeviceLinkSink
     moduleDescription: Shocks wearer on wireless signal
   - type: ShockOnTrigger
+    targetContainer: true
     damage: 1
     duration: 2.5
     cooldown: 3.5

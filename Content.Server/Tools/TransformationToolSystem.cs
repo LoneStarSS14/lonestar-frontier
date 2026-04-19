@@ -60,7 +60,7 @@ public sealed class TransformationToolSystem : EntitySystem
         SubscribeLocalEvent<TransformationToolComponent, TransformationToolRevertAllMessage>(OnRevertAll);
         SubscribeLocalEvent<TransformationToolComponent, TransformationToolSetDurationMessage>(OnSetDuration);
 
-        SubscribeLocalEvent<PolymorphedEntityComponent, EntityTerminatingEvent>(OnPolymorphedEntityTerminating);
+        SubscribeLocalEvent<PolymorphedEntityComponent, PolymorphedEntityTerminatingEvent>(OnPolymorphedEntityTerminating);
     }
 
     private void OnAfterInteract(EntityUid uid, TransformationToolComponent component, AfterInteractEvent args)
@@ -224,7 +224,7 @@ public sealed class TransformationToolSystem : EntitySystem
         UpdateUI(uid, component);
     }
 
-    private void OnPolymorphedEntityTerminating(EntityUid uid, PolymorphedEntityComponent component, ref EntityTerminatingEvent args)
+    private void OnPolymorphedEntityTerminating(EntityUid uid, PolymorphedEntityComponent component, ref PolymorphedEntityTerminatingEvent args)
     {
         // When a polymorphed entity is being deleted, remove it from any transformation tools tracking it
         var query = EntityQueryEnumerator<TransformationToolComponent>();
