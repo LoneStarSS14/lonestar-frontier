@@ -88,6 +88,8 @@
         whitelist:
           components:
             - FitsInDispenser
+  - type: HealthAnalyzer
+    scanDelay: 0
   - type: UserInterface
     interfaces:
       enum.CryoPodUiKey.Key:
@@ -112,10 +114,10 @@
         maxVol: 50
   - type: CryoPod
   - type: CryoPodAir
+  - type: Climbable # so that ejected bodies don't get stuck
+    vaultable: false
   - type: ContainerTemperatureDamageThresholds
     coldDamageThreshold: 10
-  - type: Climbable  # Frontier
-    vaultable: false # Frontier
   - type: GuideHelp
     guides:
     - Cryogenics
