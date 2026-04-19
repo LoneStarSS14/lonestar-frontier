@@ -9,7 +9,6 @@ using Content.Server.Chat.Managers;
 using Content.Server.GameTicking;
 using Content.Server.Speech.EntitySystems;
 using Content.Server.Speech.Prototypes;
-using Content.Server.Station.Components;
 using Content.Server.Station.Systems;
 using Content.Shared._CS;
 using Content.Shared._CS.RolePlayIncentiveShared;
@@ -26,6 +25,7 @@ using Content.Shared.Players;
 using Content.Shared.Players.RateLimiting;
 using Content.Shared.Radio;
 using Content.Shared.Silicons.StationAi; //Required for supermatter yelling
+using Content.Shared.Station.Components;
 using Content.Shared.Whitelist;
 using Robust.Server.Player;
 using Robust.Shared.Audio;
@@ -88,7 +88,6 @@ public sealed partial class ChatSystem : SharedChatSystem
     public const bool SubtleLOOCGoesThroughWalls = false; // Subtle LOOC is not important, it is a secret, also pref-asking
 
     private static readonly ResolvedPathSpecifier DefaultAnnouncementResolvedSound = new(DefaultAnnouncementSound);
-
 
     private bool _loocEnabled = true;
     private bool _deadLoocEnabled;

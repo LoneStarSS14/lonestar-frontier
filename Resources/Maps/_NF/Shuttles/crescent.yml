@@ -24598,7 +24598,7 @@ entities:
     - type: Transform
       pos: -23.51038,-29.562366
       parent: 1
-- proto: SoapBorg
+- proto: SoapNT
   entities:
   - uid: 3175
     components:

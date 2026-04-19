@@ -20,6 +20,8 @@ using Robust.Shared.Physics.Systems;
 using Robust.Shared.Timing;
 using Content.Shared.Labels.EntitySystems;
 using Robust.Shared.EntitySerialization.Systems;
+using Content.Shared.Salvage.Expeditions; // Frontier
+using Content.Server.Salvage.Expeditions; // Frontier
 
 namespace Content.Server.Salvage
 {
@@ -77,6 +79,18 @@ namespace Content.Server.Salvage
             UpdateRunner();
                 UpdateExpeditionWeather();
         }
+
+        // Frontier: resolve expedition comp
+        public override bool ResolveExpedition(EntityUid? uid, ref SharedSalvageExpeditionComponent? component)
+        {
+            if (component is not null)
+                return true;
+
+            TryComp<SalvageExpeditionComponent>(uid, out var localComp);
+            component = localComp;
+            return component != null;
+        }
+        // End Frontier
     }
 }
 

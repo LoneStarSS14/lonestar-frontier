@@ -11,7 +11,6 @@ using Content.Server.Ghost.Roles.Components;
 using Content.Server.Parallax;
 using Content.Server.Procedural;
 using Content.Server.Salvage.Expeditions;
-using Content.Server.Salvage.Expeditions.Structure;
 using Content.Shared.Atmos;
 using Content.Shared.Construction.EntitySystems;
 using Content.Shared.Dataset;
@@ -37,12 +36,12 @@ using Content.Server.Shuttles.Components;
 // _CS Start: shared objective radar blips
 using Content.Server._NF.Radar;
 using Content.Server._NF.Salvage.Expeditions; // _CS
-using Content.Server.Station.Components; // _CS
 using Content.Server.Station.Systems; // _CS
 using Content.Server.Shuttles.Systems;
 using Content.Server._NF.Salvage.Expeditions.Structure; // _CS
 using Content.Shared.NPC.Prototypes;
 using Content.Shared._NF.Radar;
+using Content.Shared.Station.Components; // Frontier
 // _CS End: shared objective radar blips
 
 namespace Content.Server.Salvage;
@@ -255,7 +254,7 @@ public sealed class SpawnSalvageMissionJob : Job<bool>
         var stationData = _entManager.GetComponent<StationDataComponent>(Station);
 
         // Get ship bounding box relative to largest grid coords.
-        var shuttleUid = _station.GetLargestGrid(stationData);
+        var shuttleUid = _station.GetLargestGrid((Station, stationData));
         Box2 shuttleBox = new Box2();
 
         if (shuttleUid is { Valid: true } vesselUid &&

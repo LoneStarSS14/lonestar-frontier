@@ -4,7 +4,6 @@ using System.Collections.Generic;
 using Content.Server.Salvage.Expeditions;
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Events;
-using Content.Server.Station.Components;
 using Content.Shared.Chat;
 using Content.Shared.Humanoid;
 using Content.Shared.Mobs.Components;
@@ -15,6 +14,7 @@ using Content.Shared.Localizations;
 // _CS Start: shared expedition arrival and reservation handling
 using Content.Shared.Parallax.Biomes;
 // _CS End: shared expedition arrival and reservation handling
+using Content.Shared.Station.Components;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Player;
 using Robust.Shared.Map; // _CS

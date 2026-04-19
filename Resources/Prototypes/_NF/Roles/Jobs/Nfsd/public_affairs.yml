@@ -28,7 +28,7 @@
   - GeneralNfsdAccess
   special:
   - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, TrackingImplant ]
+    implants: [ MindShieldImplant, TrackingImplant, NFSDTrackingImplant ] # LoneStar
   - !type:AddComponentSpecial
     components:
     - type: CommandStaff
