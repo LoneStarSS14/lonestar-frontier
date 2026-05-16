@@ -137,3 +137,6 @@ guide-entry-shipyard-broom = Broom
 guide-entry-shipyard-dove = Dove
 guide-entry-shipyard-rusty = Rusty
 guide-entry-shipyard-gourd = Gourd
+# Unlisted entries
+nf-guide-blood-cult-staves = Blood Cult Staff Activation Guide
+nf-guide-wizard-federation-staves = Wizard Staff Activation Guide

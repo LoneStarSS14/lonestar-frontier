@@ -287,7 +287,7 @@
         Base: dead
         BaseUnshaded: dead-unshaded
   - type: BasicEntityAmmoProvider
-    proto: BulletFireBolt
+    proto: NFBulletMagicFireBoltMob
     capacity: 1
     count: 1
 
