@@ -259,6 +259,9 @@ uplink-pirate-hardsuit-desc = An EVA suit with a built in helmet commonly used b
 uplink-pirate-hardsuit-captain-name = Pirate Hardsuit
 uplink-pirate-hardsuit-captain-desc = An armored hardsuit, perfect for defending against space scurvy and toolbox-wielding scallywags.
 
+uplink-pirate-hardsuit-rogue-name = Rogue Hardsuit
+uplink-pirate-hardsuit-rogue-desc = Lightly armoured hardsuit designed to give you the speed you need to plunder in, and get out.
+
 uplink-pirate-hardsuit-elite-name = Elite Pirate's Hardsuit
 uplink-pirate-hardsuit-elite-desc = An ancient elite armored hardsuit, designed by an unknown bearded man and built like a brick house.
 
