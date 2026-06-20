@@ -210,6 +210,10 @@
     collection: FootstepBlood
     params:
       volume: 6
+  friction: 0.20 #Frontier
+  slipData: #Frontier
+    requiredSlipSpeed: 1 #Frontier
+
 
 - type: reagent
   id: Vomit
