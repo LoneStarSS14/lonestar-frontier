@@ -240,7 +240,7 @@
       - id: WeaponCaseLongSVSExpedition
       # - id: WeaponCaseLongKammererExpedition # LoneStar, moved to tier 1
       # - id: WeaponCaseShortLaserGunExpedition # LoneStar, moved to tier 1
-      # - id: WeaponCaseLongLaserRepeaterExpedition # LoneStar, we dont have this
+      - id: WeaponCaseLongLaserRepeaterExpedition # LoneStar
       # LoneStar v
       - id: WeaponCaseShortUniversalExpedition
       - id: WeaponCaseShortLuckyExpedition

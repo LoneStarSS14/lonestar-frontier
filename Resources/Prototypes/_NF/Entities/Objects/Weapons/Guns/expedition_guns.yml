@@ -278,6 +278,13 @@
   categories: [ HideSpawnMenu ]
   id: NFWeaponRifleAssaultEstocExpedition
 
+- type: entity
+  parent:
+  - BaseExpeditionWeaponTier2
+  - NFWeaponEnergyRifleAssaultLaserRepeater
+  categories: [ HideSpawnMenu ]
+  id: NFWeaponEnergyRifleAssaultLaserRepeaterExpedition # LoneStar
+
 ## Rifles
 - type: entity
   parent:

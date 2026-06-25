@@ -454,6 +454,18 @@
     - id: PowerCellHigh
       amount: 2
 
+# LoneStar
+- type: entity
+  parent: [WeaponCaseLong, RareWeaponCase]
+  id: WeaponCaseLongLaserRepeaterExpedition
+  suffix: Dungeon, Laser Repeater
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: StorageFill
+    contents:
+    - id: NFWeaponEnergyRifleAssaultLaserRepeater
+      amount: 1
+
 - type: entity
   parent: [WeaponCaseLong, RareWeaponCase]
   id: WeaponCaseLongLaserCarbineExpedition
