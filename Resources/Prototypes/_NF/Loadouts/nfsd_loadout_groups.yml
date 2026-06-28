@@ -170,9 +170,9 @@
   - NfsdClothingHeadsetAltNfsdBrown
   - NfsdClothingHeadsetAltNfsdCreamandBrown
   - NfsdClothingHeadsetAltNfsdGreen
-  - NfsdNFClothingWristsetNfsdBrown
-  - NfsdNFClothingWristsetNfsdCream
-  - NfsdNFClothingWristsetNfsdGreen
+  - NfsdNFClothingWristsetNfsdBrownCommand
+  - NfsdNFClothingWristsetNfsdCreamCommand
+  - NfsdNFClothingWristsetNfsdGreenCommand
   fallbacks:
   - NfsdClothingHeadsetAltNfsdBrown
 
@@ -184,9 +184,9 @@
   - NfsdClothingHeadsetAltNfsdBrown
   - NfsdClothingHeadsetAltNfsdCreamandBrown
   - NfsdClothingHeadsetAltNfsdGreen
-  - NfsdNFClothingWristsetNfsdBrown
-  - NfsdNFClothingWristsetNfsdCream
-  - NfsdNFClothingWristsetNfsdGreen
+  - NfsdNFClothingWristsetNfsdBrownCommand
+  - NfsdNFClothingWristsetNfsdCreamCommand
+  - NfsdNFClothingWristsetNfsdGreenCommand
   fallbacks:
   - NfsdClothingHeadsetAltNfsdCreamandBrown
 
@@ -198,8 +198,8 @@
   - NfsdClothingHeadsetAltNfsdBrown
   - NfsdClothingHeadsetAltNfsdCreamandBrown
   - NfsdClothingHeadsetAltNfsdGreen
-  - NfsdNFClothingWristsetNfsdBrown
-  - NfsdNFClothingWristsetNfsdCream
-  - NfsdNFClothingWristsetNfsdGreen
+  - NfsdNFClothingWristsetNfsdBrownCommand
+  - NfsdNFClothingWristsetNfsdCreamCommand
+  - NfsdNFClothingWristsetNfsdGreenCommand
   fallbacks:
   - NfsdClothingHeadsetAltNfsdGreen
