@@ -30,6 +30,7 @@ shipyard-console-rename-placeholder = New ship name
 shipyard-console-rename-button = Rename
 shipyard-console-no-voucher-redemptions = All voucher redemptions have been used.
 shipyard-console-invalid-voucher-type = This voucher cannot be used at this console.
+shipyard-console-borg-chip = Cyborg chips cannot be used to purchase a ship.
 
 shipyard-console-contraband-onboard = Smuggled contraband detected onboard.
 shipyard-console-station-resources = Vital station resources detected onboard.

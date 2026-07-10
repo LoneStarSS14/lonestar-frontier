@@ -44,6 +44,7 @@ using Robust.Server.Player;
 using Robust.Shared.Timing;
 using Content.Server._NF.GC.Components;
 using Content.Server._Mono.Shipyard;
+using Content.Shared._NF.Whitelist.Components;
 
 namespace Content.Server._NF.Shipyard.Systems;
 
@@ -92,6 +93,13 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
         if (idCard is null && voucher is null)
         {
             ConsolePopup(player, Loc.GetString("shipyard-console-no-idcard"));
+            PlayDenySound(player, shipyardConsoleUid, component);
+            return;
+        }
+
+        if (TryComp<NFIDChipComponent>(targetId, out var _))
+        {
+            ConsolePopup(player, Loc.GetString("shipyard-console-borg-chip"));
             PlayDenySound(player, shipyardConsoleUid, component);
             return;
         }
