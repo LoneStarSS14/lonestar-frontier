@@ -135,7 +135,7 @@
 
 - type: entity
   parent: [CadetIDCard, BaseC4Contraband]
-  id: ShriffIDCard
+  id: SheriffIDCard
   abstract: true # LoneStar
   name: LSRD Chief Ranger ID card # Lonestar changes NFSD -> LSRD
   components:
