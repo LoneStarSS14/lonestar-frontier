@@ -83,6 +83,7 @@ public sealed partial class AudioTab : Control
         Control.AddOptionCheckBox(CCVars.MentionSoundEnabled, MentionSoundCheckBox);
         Control.AddOptionCheckBox(CCVars.LoocSoundEnabled, LoocSoundCheckBox);
         Control.AddOptionCheckBox(CCVars.SubtleSoundEnabled, SubtleSoundCheckBox);
+        Control.AddOptionCheckBox(CCVars.AudioHrtf, AudioHrtfCheckBox);
 
         Control.Initialize();
     }
