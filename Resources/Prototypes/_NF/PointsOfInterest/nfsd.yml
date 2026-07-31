@@ -44,7 +44,7 @@
             LSChiefRanger: [ 2, 2 ]
             LSEnforcer: [ 5, 5 ]
             LSRetrievalOfficer: [ 5, 5 ]
-            LSDetective: [ 5, 5 ]
+            LSDetective: [ 1, 1 ] # LoneStar
             LSCorpsman: [ 5, 5 ]
             LSClerk: [ -1, -1 ]
         - type: StationDeadDropReporting
