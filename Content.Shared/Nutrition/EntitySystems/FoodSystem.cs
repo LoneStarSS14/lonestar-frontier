@@ -212,7 +212,7 @@ public sealed class FoodSystem : EntitySystem
             args.Types |= entity.Comp.Utensil;
     }
 
-    // TODO: When DrinkComponent and FoodComponent are properly obseleted, make the IsDigestionBools in IngestionSystem private again.
+    // TODO: When FoodComponent is properly obsoleted, make the IsDigestionBools in IngestionSystem private again.
     private void OnIsFoodDigestible(Entity<FoodComponent> ent, ref IsDigestibleEvent args)
     {
         if (ent.Comp.RequireDead && _mobState.IsAlive(ent))
