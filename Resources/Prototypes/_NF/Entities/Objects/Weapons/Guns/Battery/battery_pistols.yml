@@ -1,17 +1,6 @@
 # WizDen
 #region Laser
 - type: entity
-  id: NFWeaponEnergyPistolLaserSvalinn
-  parent: [ BaseC1Contraband, NFBaseWeaponFrameEnergyPistolNanotrasen, BaseWeaponPowerCellSmall ] # Coyote: Add BaseC1Contraband
-  name: svalinn
-  description: A cheap and widely used laser pistol.
-  components:
-  - type: Sprite
-    sprite: Objects/Weapons/Guns/Battery/svalinn.rsi
-  - type: Item
-    sprite: Objects/Weapons/Guns/Battery/svalinn.rsi
-
-- type: entity
   id: NFWeaponEnergyPistolLaserMakeshift
   parent: [ BaseC1ContrabandUnredeemable, NFBaseWeaponEnergyPistolHitScan, NFBaseWeaponFrameEnergyPistolFrontierGunsmith ] # Coyote: Add BaseC1ContrabandUnredeemable
   name: makeshift laser pistol
