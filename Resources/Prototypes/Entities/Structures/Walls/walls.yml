@@ -769,18 +769,18 @@
         acts: ["Destruction"]
   - type: RadiationBlocker
     resistance: 5
-  # Lonestar - Start
   - type: Construction
     graph: Girder
-    node: reinforceddiagonalWall
+    node: diagonalReinforcedWall
+  # LoneStar start
   - type: RCDDeconstructable
     deconstructable: true
     cost: 6
     delay: 8
     fx: EffectRCDDeconstruct8
+  # LoneStar end
   - type: StaticPrice
-    price: 90
-  # Lonestart - End
+    price: 100
 
 # Riveting
 - type: entity
@@ -1114,13 +1114,16 @@
           collection: MetalSlam
       - !type:DoActsBehavior
         acts: ["Destruction"]
-  # Lonestar - Start
+  # LoneStar start
   - type: RCDDeconstructable
     deconstructable: true
     cost: 6
     delay: 8
     fx: EffectRCDDeconstruct8
-  # Lonestar - End
+  # LoneStar end
+  - type: Construction
+    graph: Girder
+    node: diagonalWall
 
 - type: entity
   parent: WallSolid
