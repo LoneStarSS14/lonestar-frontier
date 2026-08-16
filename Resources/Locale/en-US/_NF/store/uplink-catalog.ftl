@@ -422,3 +422,6 @@ uplink-syndicate-segway-desc = Move around in style without dirtying your blood 
 uplink-Telecrystal = Telecrystal
 uplink-Telecrystal-desc = Telecrystals for use in Syndicate Uplinks
 # _CS End
+
+uplink-syndicate-spray-painter-name = Syndicate Spray Painter
+uplink-syndicate-spray-painter-desc = Turn your evil house into an evil home. Includes patented syndicate designs not provided by NT spray painters.
