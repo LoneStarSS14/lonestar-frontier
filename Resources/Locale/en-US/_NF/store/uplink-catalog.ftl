@@ -237,8 +237,21 @@ uplink-security-hoverbike-desc = Flatpack containing LSRD issued turbine with bi
 uplink-security-trackingdart-bundle-name = Tracking Dart Bundle
 uplink-security-trackingdart-bundle-desc = A bundle containing a Lake type launcher, 3 tracking darts and 3 pinpointers.
 
-uplink-security-emp-bundle-name = EMP Bundle
-uplink-security-emp-bundle-desc = A bundle containing a Lake type launcher and 12 EMP grenades.
+uplink-security-emp-grenade-ammo-name = EMP Grenade Ammo
+uplink-security-emp-grenade-ammo-desc = 4 EMP grenades for the NGP-40 projector.
+
+uplink-security-flash-grenade-ammo-name = Flash Grenade Ammo
+uplink-security-flash-grenade-ammo-desc = 4 flash grenades for the NGP-40 projector.
+
+uplink-security-gas-grenade-ammo-name = Tear Gas Grenade Ammo
+uplink-security-gas-grenade-ammo-desc = 4 tear gas grenades for the NGP-40 projector.
+
+uplink-security-net-grenade-ammo-name = Shock Net Grenade Ammo
+uplink-security-net-grenade-ammo-desc = 4 shock net grenades for the NGP-40 projector.
+
+uplink-security-grenade-ammo-name = Varied Grenade Ammo
+# LoneStar
+uplink-security-grenade-ammo-desc = Shock net grenades, tear gas grenades, flash grenades, and EMP grenades all for the NGP-40 projector.
 
 uplink-security-emp-ammo-name = EMP Projectile Ammo
 uplink-security-emp-ammo-desc = A box containing 4 EMP projectile grenades.
@@ -263,6 +276,9 @@ uplink-security-hristov-desc = A heavy, antimaterial rifle.
 
 uplink-security-hristov-ammo-name = .60 Ammo Box
 uplink-security-hristov-ammo-desc = A box of .60 ammunition, for antimaterial rifles.
+
+uplink-security-lake-name = NGP-40 projector
+uplink-security-lake-desc = Single shot grenade launcher able to lob both grenades and darts!
 
 # region Pirate
 uplink-pirate-EVA-name = Pirate EVA Suit

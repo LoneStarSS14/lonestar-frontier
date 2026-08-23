@@ -121,6 +121,8 @@
             - NFTrackingDart
             - NFCartridgeGrenade40mmEmp
             - NFCartridgeGrenade40mmFlash
+            - NFCartridgeGrenade40mmShockNet
+            - NFCartridgeGrenade40mmTearGas
   - type: ChamberMagazineAmmoProvider
     autoCycle: false
     boltClosed: false
