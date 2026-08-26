@@ -300,6 +300,13 @@
 
 - type: entity
   parent:
+  - BaseExpeditionWeaponTier4
+  - NFWeaponRifleAssaultRomulan
+  categories: [ HideSpawnMenu ]
+  id: NFWeaponRifleAssaultRomulanExpedition
+
+- type: entity
+  parent:
   #- BaseC2Contraband # Coyote: change. Prevents different base contraband levels from fighting with each other.
   - BaseExpeditionWeaponTier3Syndicate
   - NFWeaponRifleAssaultM90GrenadeLauncher

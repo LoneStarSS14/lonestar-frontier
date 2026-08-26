@@ -296,7 +296,7 @@
       children:
       - id: WeaponCaseLongSm
       # - id: WeaponCaseLongVulcanExpedition # LoneStar, faction unique
-      # - id: WeaponCaseLongRomulanExpedition # LoneStar, faction unique
+      - id: WeaponCaseLongRomulanExpedition # LoneStar
       - id: WeaponCaseLongBulldog
       # - id: WeaponCaseLongEnforcerExpedition # LoneStar, moved to tier 3
       # - id: WeaponCaseShortAntiqueLaserExpedition # LoneStar, moved to tier 3

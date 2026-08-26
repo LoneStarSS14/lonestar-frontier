@@ -346,7 +346,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: NFWeaponRifleAssaultRomulan
+    - id: NFWeaponRifleAssaultRomulanExpedition
       amount: 1
     - id: NFMagazineRifle20
       amount: 2
