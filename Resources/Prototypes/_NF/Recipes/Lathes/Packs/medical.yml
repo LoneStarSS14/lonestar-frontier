@@ -99,6 +99,7 @@
   - DefibrillatorCompact
   - ReinforcedJug
   - BorgModuleAdvancedParamedic
+  - BorgModulePill
   - MedicalPouch
 
 - type: latheRecipePack

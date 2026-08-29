@@ -8,6 +8,7 @@
   - BorgModuleTool
   - BorgModuleArtifact
   - BorgModuleAnomaly
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   inventoryTemplateId: borgUnified
   spriteBodyState: robot
@@ -28,6 +29,7 @@
   - BorgModuleConstruction
   - BorgModuleRCDShipyard
   - BorgModuleCable
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   inventoryTemplateId: borgUnified
   spriteBodyState: engineer
@@ -48,6 +50,7 @@
   - BorgModuleMining
   - BorgModuleTraversal
   - BorgModuleAppraisal
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   inventoryTemplateId: borgUnified
   spriteBodyState: miner
@@ -68,6 +71,7 @@
   - BorgModuleTool
   - BorgModuleCleaning
   - BorgModuleCustodial
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   inventoryTemplateId: borgUnified
   spriteBodyState: janitor
@@ -89,6 +93,7 @@
   - BorgModuleChemical
   - BorgModuleTopicals
   - BorgModuleRescue
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   # - BorgModuleLollypopMedical # LoneStar
   - BorgModuleAdvancedParamedic
@@ -126,6 +131,7 @@
   - BorgModuleHarvesting
   - BorgModuleNFService
   - BorgModuleChef
+  - BorgModuleBureaucracy
   inventoryTemplateId: borgUnified
   spriteBodyState: service
   spriteHasMindState: service_e
