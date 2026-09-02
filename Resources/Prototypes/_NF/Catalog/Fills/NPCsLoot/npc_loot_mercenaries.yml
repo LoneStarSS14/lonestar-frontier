@@ -54,6 +54,8 @@
         weight: 0.125 # LoneStar
       - id: WeaponCaseLongM90Expedition
         weight: 0.075 # LoneStar
+      - id: WeaponCaseLongEstoc
+        weight: 0.05
 
 # region energy
 - type: entity

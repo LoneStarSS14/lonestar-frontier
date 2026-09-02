@@ -364,6 +364,10 @@
     - NFMercenaryArchetypeStatic
     - LSMercenaryStatic # LoneStar
     - NFMercenaryArchetypeMeleeStatic
+
+  - type: EmagLatheRecipes
+    emagStaticPacks:
+    - NFMercenaryTechfabEmag
   - type: BlueprintReceiver
     whitelist:
       tags:
