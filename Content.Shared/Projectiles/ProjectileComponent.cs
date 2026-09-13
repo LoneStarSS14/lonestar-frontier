@@ -127,4 +127,7 @@ public sealed partial class ProjectileComponent : Component
     [DataField]
     public DamageSpecifier FalloffMinDamage = new();
 
+    // Goobstation
+    [DataField]
+    public float ArmorPenetration;
 }
