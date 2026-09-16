@@ -4,6 +4,11 @@
   name: somber cabinet
   description: "An expensive cabinet made of gloomy, patterned wood."
   components:
+  - type: Construction # Aurora's Song
+    graph: MantisFurniture
+    node: SomberCloset
+    containers: # Aurora's Song - Preserve cabinet contents
+    - entity_storage
   - type: Sprite
     sprite: _DEN/Structures/Storage/sombercloset.rsi
     layers:
@@ -107,6 +112,9 @@
   name: somber wall cabinet
   description: "An expensive wall cabinet made of gloomy, patterned wood. Unfortunately, the shelves are unstable, and it's likely to dump your things in the floor..."
   components:
+  - type: Construction # Aurora's Song
+    graph: MantisFurniture
+    node: SomberWallCloset
   - type: Sprite
     sprite: _DEN/Structures/Storage/somberwallcloset.rsi
     layers:
@@ -156,11 +164,11 @@
       - !type:SpawnEntitiesBehavior
         spawn:
           MaterialWoodPlank1:
-            min: 3
-            max: 3
+            min: 2 # Aurora's Song - Match construction recipe cost
+            max: 2 # Aurora's Song - Match construction recipe cost
           ScrapElectrum:
             min: 1
-            max: 3
+            max: 1 # Aurora's Song - Match construction recipe cost
       - !type:EmptyAllContainersBehaviour
 
 - type: entity

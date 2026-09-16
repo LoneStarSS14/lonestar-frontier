@@ -6,6 +6,11 @@
   id: Flash
 
 # Mantis tags start, alphabetized
+# Aurora's Song start
+- type: Tag
+  id: ElectrumScrap
+# Aurora's Song end
+
 - type: Tag
   id: MantisBoxCandlesStorable
 

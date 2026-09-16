@@ -19,9 +19,12 @@
     heldPrefix: mnemolith
     size: Small # Can be smaller than other materials since it's almost useless
   - type: Appearance
+  - type: ConstructionMaterials # Aurora's Song - Allow mnemolith in construction bags
   - type: Tag
     tags:
     - RawMaterial
+    - Ore # Aurora's Song - Allow mnemolith to be collected by ore bags.
+    - MantisBeltStorable # Why not, their gear is made of it
   - type: Stack
     stackType: Mnemolith
     baseLayer: base
