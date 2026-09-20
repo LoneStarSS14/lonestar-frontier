@@ -23,6 +23,8 @@
     ClothingShoesBootsPirate: 4294967295
     ClothingShoesBootsPirateLuffy: 4294967295
     PirateHandyFlag: 4
+    ClothingBackpackDuffelPirateBrown: 2
+    ClothingBackpackDuffelPirateRed: 2
   contrabandInventory:
     ClothingOuterCoatPirateCaptain: 4294967295
     ClothingPirateBaddieTurtleneck: 4294967295
