@@ -9,7 +9,7 @@
 - type: entity
   id: BoxFolderStc
   parent: BoxFolderBase
-  name: stc folder
+  name: STC form folder
   description: A folder filled with station traffic control paperwork templates.
   suffix: Forms
   components:
