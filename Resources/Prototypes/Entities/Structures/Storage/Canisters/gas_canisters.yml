@@ -120,6 +120,8 @@
     - type: Paintable
       group: Canisters
     - type: SpaceJanitor # delete me after a while if im just in space
+    - type: PirateBountyItem # Frontier
+      id: GasCanister # Frontier
 
 - type: entity
   parent: GasCanister
@@ -500,8 +502,6 @@
         - !type:DumpCanisterBehavior
 #    - type: Lock # Frontier
 #      locked: true # Frontier
-    - type: PirateBountyItem # Frontier
-      id: PlasmaCanister # Frontier
 
 - type: entity
   parent: GasCanister

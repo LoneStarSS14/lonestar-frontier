@@ -23,6 +23,8 @@
   id: ClothingMaskPullableBase
   components:
   - type: Mask
+  - type: PirateBountyItem # Frontier
+    id: ClothingMaskGas # Frontier
 
 - type: entity
   parent: BaseAction

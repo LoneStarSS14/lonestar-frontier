@@ -11,7 +11,11 @@
     ClothingHeadsetGrey: 4294967295
     NFClothingWristsetContractorCommonAlt: 4294967295 #infinite
     RubberStampSecretary: 4294967295 # LoneStar
+    RubberStampStc: 3
     RubberStampCaptain: 4294967295
+    RubberStampSr: 1
+    RubberStampDoc: 1
+    RubberStampPlantManager: 1
     RubberStampApproved: 4294967295
     RubberStampDenied: 4294967295
     BoxPaper: 4

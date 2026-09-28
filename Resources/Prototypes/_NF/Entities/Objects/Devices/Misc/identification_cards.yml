@@ -335,6 +335,8 @@
   components:
   - type: PresetIdCard
     name: Clippy
+  - type: PirateBountyItem
+    id: CatIDCard
 
 - type: entity
   parent: PlantTechnicianIDCard
@@ -343,6 +345,8 @@
   components:
   - type: PresetIdCard
     name: Curie
+  - type: PirateBountyItem
+    id: CatIDCard
 
 - type: entity
   parent: BaseLSFreelancerIDCard # LoneStar
@@ -359,6 +363,8 @@
   components:
   - type: PresetIdCard
     name: Cappy
+  - type: PirateBountyItem
+    id: CatIDCard
 
 - type: entity
   parent: MedicalIDCard
@@ -367,3 +373,5 @@
   components:
   - type: PresetIdCard
     name: Caddy
+  - type: PirateBountyItem
+    id: CatIDCard
