@@ -130,6 +130,7 @@
   - type: Tag
     tags:
     - RawMaterial
+    - Ore # Aurora's Song
   - type: Stack
     stackType: Eidolite
     baseLayer: base
