@@ -173,6 +173,8 @@
     sprite: Clothing/Shoes/Specific/swat.rsi
   - type: Clothing
     sprite: Clothing/Shoes/Specific/swat.rsi
+  - type: ClothingSlowOnDamageModifier # Frontier: added ClothingSlowOnDamageModifier
+    modifier: 0.65 # Frontier
 
 - type: entity
   parent: [ClothingShoesBaseButcherable, NotContraband] # Frontier: added NotContraband

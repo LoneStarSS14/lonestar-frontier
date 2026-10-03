@@ -11,7 +11,7 @@
   - type: Matchbox
 
 - type: entity
-  parent: ClothingShoesBootsCombat
+  parent: [BaseC2ContrabandUnredeemable, ClothingShoesBootsCombat]
   id: ClothingShoesBootsNfsdBrown
   name: LSRD boots # Lonestar changes NFSD -> LSRD
   description: Stylish boots for running in circles on a deck during emergencies.
@@ -20,6 +20,8 @@
     sprite: _LoneStar/Clothing/Shoes/Boots/lsrd_boots.rsi
   - type: Clothing
     sprite: _LoneStar/Clothing/Shoes/Boots/lsrd_boots.rsi
+  - type: ClothingSlowOnDamageModifier
+    modifier: 0.5
 
  # - type: entity # Lonestar changes, cream versions removed
  # parent: ClothingShoesBootsCombat
