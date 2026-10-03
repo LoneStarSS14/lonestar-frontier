@@ -61,6 +61,7 @@
     turnInValues:
       FrontierUplinkCoin: 1
       Doubloon: 1
+  - type: NFBlackMarketBonus
 
 - type: entity
   parent: BaseC2ContrabandUnredeemable
@@ -82,6 +83,7 @@
   - type: Contraband
     severity: Class3General
     allowedDepartments: []
+  - type: NFBlackMarketBonus
 
 - type: entity
   parent: BaseC3ContrabandUnredeemable
