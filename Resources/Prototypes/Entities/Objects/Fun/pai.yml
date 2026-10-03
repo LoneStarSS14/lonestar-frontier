@@ -104,6 +104,7 @@
   - type: Tag
     tags:
     - SiliconEmotes
+  - type: BorgBrain # Frontier
 
 - type: entity
   parent: [ PersonalAI, BaseC1Contraband] # Frontier: BaseSyndicateContraband<BaseC4Contraband
