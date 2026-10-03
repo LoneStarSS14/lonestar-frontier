@@ -276,6 +276,8 @@ uplink-security-hristov-desc = A heavy, antimaterial rifle.
 
 uplink-security-hristov-ammo-name = .60 Ammo Box
 uplink-security-hristov-ammo-desc = A box of .60 ammunition, for antimaterial rifles.
+uplink-security-esword-name = eNFSD Sword
+uplink-security-esword-desc = An NFSD energy sword, your righteous beam of light in the dark.
 
 uplink-security-lake-name = NGP-40 projector
 uplink-security-lake-desc = Single shot grenade launcher able to lob both grenades and darts!
