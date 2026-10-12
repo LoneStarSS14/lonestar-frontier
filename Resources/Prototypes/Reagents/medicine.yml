@@ -910,25 +910,19 @@
       effects:
       - !type:HealthChange
         conditions:
-        - !type:TotalDamage
-          max: 50
+        - !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
+          mobstate: Alive
         damage:
           groups:
             Brute: -1
-          types:
-            Poison: -0.5 ##Should be about what it was when it healed the toxin group
-            Heat: -0.33
-            Shock: -0.33
-            Cold: -0.33
-      # LoneStar below
+            Burn: -1
       - !type:HealthChange
         conditions:
-        - !type:TotalDamage
-          max: 10
+        - !type:MobStateCondition
+          mobstate: Alive
         damage:
           types:
-            Radiation: -0.1
-      # LoneStar end
+            Poison: -0.5 ##Should be about what it was when it healed the toxin group
 
 - type: reagent
   id: Lipozine
@@ -959,6 +953,9 @@
       metabolismRate : 0.1 # Coyote: Slower
       effects:
       - !type:EvenHealthChange
+        conditions:
+        - !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
+          mobstate: Alive
         damage: # Coyote: Same amount overall, just slower.
           Burn: -0.4
           Toxin: -0.4
@@ -1269,9 +1266,11 @@
       - !type:SatiateThirst
         factor: 3
       - !type:HealthChange
+        # Frontier start
         conditions:
-        - !type:TotalDamage
-          max: 50
+        - !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
+          mobstate: Alive
+        # Frontier end
         damage:
           types:
             Blunt: -0.2
@@ -1284,9 +1283,11 @@
       - !type:SatiateThirst
         factor: 3
       - !type:HealthChange
+        # Frontier start
         conditions:
-        - !type:TotalDamage
-          max: 50
+        - !type:MobStateCondition # no healing in crit so that dedicated single damage type meds can still have a niche.
+          mobstate: Alive
+        # Frontier end
         damage:
           types:
             Blunt: -0.2
