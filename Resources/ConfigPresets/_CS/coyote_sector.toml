@@ -14,3 +14,6 @@ appeal     = ""
 [hub]
 server_url = "ss14://ss14.coyotebayou.com:1212/"
 tags = "18+,lang:en-US,region:am_n_e,rp:med,no_tag_infer"
+
+[server]
+rules_file = "LoneStarRules"
