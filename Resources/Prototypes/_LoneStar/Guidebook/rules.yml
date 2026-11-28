@@ -1,0 +1,61 @@
+- type: guideEntry
+  id: LoneStarRules
+  name: guide-entry-lonestar-rules
+  ruleEntry: true
+  priority: -2
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/main.xml"
+  children:
+  - InGameOOCEtiquette
+  - CharacterExpectations
+  - ShipAndStationEtiquette
+  - PvPAndConfrontation
+  - ERPAndNSFW
+  - SpaceLaw
+  - LoneStarRangersDivision
+  - CivilianCommandAndStationSecurity
+  - Freelancers
+
+- type: guideEntry
+  id: InGameOOCEtiquette
+  name: guide-entry-lonestar-rules-ingame-ooc-etiquette
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/InGameRules/1-InGameOOCEtiquette.xml"
+
+- type: guideEntry
+  id: CharacterExpectations
+  name: guide-entry-lonestar-rules-character-expectations
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/InGameRules/2-CharacterExpectations.xml"
+
+- type: guideEntry
+  id: ShipAndStationEtiquette
+  name: guide-entry-lonestar-rules-ship-station-etiquette
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/InGameRules/3-ShipAndStationEtiquette.xml"
+
+- type: guideEntry
+  id: PvPAndConfrontation
+  name: guide-entry-lonestar-rules-pvp-confrontation
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/InGameRules/4-PvPAndConfrontation.xml"
+
+- type: guideEntry
+  id: ERPAndNSFW
+  name: guide-entry-lonestar-rules-erp-nsfw
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/InGameRules/5-ERPAndNSFW.xml"
+
+- type: guideEntry
+  id: SpaceLaw
+  name: guide-entry-lonestar-rules-space-law
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/SOP/1-SpaceLaw.xml"
+
+- type: guideEntry
+  id: LoneStarRangersDivision
+  name: guide-entry-lonestar-rules-lsrd
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/SOP/2-LoneStarRangersDivision.xml"
+
+- type: guideEntry
+  id: CivilianCommandAndStationSecurity
+  name: guide-entry-lonestar-rules-civilian-command-station-security
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/SOP/3-CivilianCommandAndStationSecurity.xml"
+
+- type: guideEntry
+  id: Freelancers
+  name: guide-entry-lonestar-rules-freelancers
+  text: "/ServerInfo/_LoneStar/Guidebook/ServerRules/Stash/SOP/4-Freelancers.xml"
