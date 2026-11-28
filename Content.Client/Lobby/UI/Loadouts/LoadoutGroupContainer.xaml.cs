@@ -111,6 +111,17 @@ public sealed partial class LoadoutGroupContainer : BoxContainer
             };
             var toggle = CreateToggleButton(groupKey, firstElement, subContainer);
 
+            LoadoutsContainer.AddChild(firstElement);
+            LoadoutsContainer.AddChild(subContainer);
+
+            var subList = subContainer.Grid;
+            foreach (var element in otherElements)
+                subList.AddChild(element);
+
+            UpdateToggleColor(toggle, subList);
+            UpdateSubGroupSelectedInfo(firstElement, firstElement.Text ?? string.Empty, subList);
+        }
+
         // Frontier: loadoutGroup subgroups
         // LoneStar: subgroup recursivity
         foreach (var loadoutProto in _groupProto.GetSubgroupLoadouts(protoMan))
