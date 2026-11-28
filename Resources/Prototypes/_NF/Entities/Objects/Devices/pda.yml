@@ -451,6 +451,7 @@
   parent: PiratePDA
   id: NFShantymanPDA
   name: shantyman PDA
+  abstract: true # LoneStar
   description: It's pirate party time!
   suffix: Frontier
   components:

@@ -130,7 +130,7 @@
   hidden: false # No point in showing this, it gets auto-selected.
   loadouts:
   - NFPirateCaptainNFPirateCaptainPDA
-  - NFPirateCaptainNFShantymanPDA
+  # - NFPirateCaptainNFShantymanPDA # LoneStar
   subgroups:
   - MercenaryPDA
   - PilotPDA
@@ -202,7 +202,7 @@
   hidden: false # No point in showing this, it gets auto-selected.
   loadouts:
   - NFPirateFirstMateNFPirateFirstMatePDA
-  - NFPirateFirstMateNFShantymanPDA
+  # - NFPirateFirstMateNFShantymanPDA # LoneStar
   subgroups:
   - MercenaryPDA
   - PilotPDA

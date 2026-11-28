@@ -21,6 +21,7 @@
 
 - type: loadout
   id: NFPirateNFShantymanPDA
+  abstract: true # LoneStar
   price: 5000
   equipment:
     id: NFShantymanPDA
