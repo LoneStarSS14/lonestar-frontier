@@ -27,12 +27,14 @@
 
 - type: loadout
   id: NFPirateCaptainNFShantymanPDA
+  abstract: true # LoneStar
   price: 5000
   equipment:
     id: NFCaptainShantymanPDA
 
 - type: loadout
   id: NFPirateFirstMateNFShantymanPDA
+  abstract: true # LoneStar
   price: 5000
   equipment:
     id: NFFirstMateShantymanPDA

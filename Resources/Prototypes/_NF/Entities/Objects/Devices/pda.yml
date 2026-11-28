@@ -477,6 +477,7 @@
 - type: entity
   parent: NFShantymanPDA
   id: NFCaptainShantymanPDA
+  abstract: true # LoneStar
   components:
   - type: Pda
     id: NFPirateCaptainIDCard
@@ -484,6 +485,7 @@
 - type: entity
   parent: NFShantymanPDA
   id: NFFirstMateShantymanPDA
+  abstract: true # LoneStar
   components:
   - type: Pda
     id: NFPirateFirstMateIDCard
