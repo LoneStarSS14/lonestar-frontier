@@ -43,3 +43,19 @@
     range: 10
     sound:
       path: "/Audio/Effects/Lightning/strobeepsilon.ogg"
+
+- type: entity
+  id: LSStrobeLightSodiumSiren
+  parent: LSStrobeLightEmpty
+  categories: [ HideSpawnMenu ]
+  suffix: "Siren, Sodium"
+  components:
+  - type: PointLight
+    enabled: true
+  - type: PoweredLight
+    hasLampOnSpawn: SodiumLightBulb
+  - type: AmbientSound
+    volume: 0
+    range: 20
+    sound:
+      path: "/Audio/Misc/adminlarm.ogg"
