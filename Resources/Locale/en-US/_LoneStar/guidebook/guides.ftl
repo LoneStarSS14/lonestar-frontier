@@ -1,15 +1,25 @@
-guide-entry-expeditions-guildhouse = Guild House
-guide-entry-expeditions-guildleader = Guild Leader
-
-guide-entry-sectorcommand-plantmanager = Plant Manager
-
+# Rules
 guide-entry-lonestar-rules = Lone Star Server Rules
-guide-entry-lonestar-rules-ingame-ooc-etiquette = In-Game OOC Etiquette
+guide-entry-lonestar-rules-gameplay-etiquette = Gameplay Etiquette
 guide-entry-lonestar-rules-character-expectations = Character Expectations
-guide-entry-lonestar-rules-ship-station-etiquette = Ship & Station Etiquette
-guide-entry-lonestar-rules-pvp-confrontation = PvP & Confrontation
-guide-entry-lonestar-rules-erp-nsfw = ERP & NSFW
-guide-entry-lonestar-rules-space-law = Space Law
-guide-entry-lonestar-rules-lsrd = Lone Star Rangers Division
-guide-entry-lonestar-rules-civilian-command-station-security = Civilian Command & Station Security
-guide-entry-lonestar-rules-freelancers = Freelancers
+guide-entry-lonestar-rules-ship-etiquette = Ship Etiquette
+guide-entry-lonestar-rules-escalation = Escalation
+guide-entry-lonestar-rules-erp = ERP
+
+# SOP
+guide-entry-lonestar-space-law = Space Law
+guide-entry-lonestar-sop = SOP
+
+guide-entry-sop-faction-sector-command = Sector Command
+guide-entry-sop-faction-lsrd = Lone Star Rangers Division
+guide-entry-sop-faction-freelancer = Freelancers Guild
+guide-entry-sop-faction-nash-staff = Nash Staff
+
+## Jobs
+# Sector Command
+guide-entry-sop-sector-command-plant-manager = Plant Manager
+guide-entry-sop-sector-command-guild-leader = Guild Leader
+guide-entry-sop-sector-command-director-of-care = Director of Care
+
+# Nash Staff
+guide-entry-sop-nash-staff-station-guard = Station Guard

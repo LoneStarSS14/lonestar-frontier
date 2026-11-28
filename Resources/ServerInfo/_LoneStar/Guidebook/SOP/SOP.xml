@@ -1,0 +1,33 @@
+<Document>
+  # Standard Operating Procedures
+  ## Sub-pages
+  - [textlink="1. Sector Command" link="SopSectorCommand"]
+  - [textlink="2. Nash Staff" link="SopNashStaff"]
+  - [textlink="3. Lone Star Rangers Division (LSRD)" link="SopLoneStarRangersDivision"]
+  - [textlink="4. Freelancers Guild" link="SopFreelancersGuild"]
+
+  ## Overview of how we view SOP
+  SOP are the 'In Character' way to explain rules of a job to other players.
+
+  They are not explicitely rules that will get you in trouble, but are largely expecations of the actions and responsibility a role has.
+
+  In general these are meant to be guidance on how to play first and foremost, deviation from them outside of egregious cases will net warnings at worst from admins if any action is taken.
+
+  ## SOP Severity-Color-Codes
+  SOP rules may feature colors, these express the severity; a level of expectation that rule holds.
+
+  Some specific rules may be in colors to outline their severity.
+
+  ### Color-Codes
+  [bold][color=lime]Lax[/color][/bold] - The rules outlined are suggestions, guidance, or superficial/flair.
+
+  [bold][color=yellow]Serious[/color][/bold] - These may be broken if you feel the situation is right, but are largely intended to be followed.
+
+  [bold][color=orange]Strict[/color][/bold] - Mostly involve interacting with other players, and will be viewed more seriously from admins.
+
+  [bold][color=red]Zero-Tolerance[/color][/bold] - You Should treat these as server-rules while playing under these.
+
+  ## Space Law
+  Space Law is referred to in some SOP, and is the simplified version of law that players operate under.
+  - [textlink="Space Law" link="SpaceLaw"]
+</Document>

@@ -1,0 +1,89 @@
+- type: guideEntry
+  id: SopRouting
+  name: guide-entry-lonestar-sop
+  priority: -1
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/SOP.xml"
+  children:
+  - SpaceLaw
+  - SopSectorCommand
+  - SopNashStaff
+  - SopLoneStarRangersDivision
+  - SopFreelancersGuild
+
+- type: guideEntry
+  id: SpaceLaw
+  priority: 100
+  name: guide-entry-lonestar-space-law
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/SpaceLaw.xml"
+
+#region Factions
+- type: guideEntry
+  id: SopSectorCommand
+  priority: 1
+  name: guide-entry-sop-faction-sector-command
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Factions/SectorCommand.xml"
+  children:
+  - SopGuildLeader
+  - SopDirectorOfCare
+  - SopPlantManager
+
+- type: guideEntry
+  id: SopLoneStarRangersDivision
+  priority: 3
+  name: guide-entry-sop-faction-lsrd
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Factions/LoneStarRangersDivision.xml"
+
+- type: guideEntry
+  id: SopFreelancersGuild
+  priority: 4
+  name: guide-entry-sop-faction-freelancer
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Factions/FreelancersGuild.xml"
+
+- type: guideEntry
+  id: SopNashStaff
+  priority: 2
+  name: guide-entry-sop-faction-nash-staff
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Factions/NashStaff.xml"
+  children:
+  - SopStationGuard
+#endregion
+
+#region Sector Command
+## TODO: SR, Secretary
+
+- type: guideEntry
+  id: SopPlantManager
+  name: guide-entry-sop-sector-command-plant-manager
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Jobs/SectorCommand/PlantManager.xml"
+
+- type: guideEntry
+  id: SopDirectorOfCare
+  name: guide-entry-sop-sector-command-director-of-care
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Jobs/SectorCommand/DirectorOfCare.xml"
+
+- type: guideEntry
+  id: SopGuildLeader
+  name: guide-entry-sop-sector-command-guild-leader
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Jobs/SectorCommand/GuildLeader.xml"
+#endregion
+
+#region Freelancers
+## TODO: MAA, FP, Smuggler, Spy, Ripperdoc, Escort
+#endregion
+
+#region LSRD
+## TODO: ChiefRanger, Enforcer, RO, Detective, Corpsmen, Clerk
+#endregion
+
+#region Nash Staff
+## TODO: Janitor, Service worker, Others?
+
+- type: guideEntry
+  id: SopStationGuard
+  name: guide-entry-sop-nash-staff-station-guard
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/Jobs/NashStaff/StationGuard.xml"
+#endregion
+
+#region Jobs
+## TODO: Plant technician, Medical Nurse
+#endregion
