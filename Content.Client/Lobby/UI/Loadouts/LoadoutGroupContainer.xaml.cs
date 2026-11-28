@@ -111,16 +111,20 @@ public sealed partial class LoadoutGroupContainer : BoxContainer
             };
             var toggle = CreateToggleButton(groupKey, firstElement, subContainer);
 
-            LoadoutsContainer.AddChild(firstElement);
-            LoadoutsContainer.AddChild(subContainer);
+        // Frontier: loadoutGroup subgroups
+        // LoneStar: subgroup recursivity
+        foreach (var loadoutProto in _groupProto.GetSubgroupLoadouts(protoMan))
+        {
+            if (!protoMan.TryIndex(loadoutProto, out var loadProto))
+                continue;
 
-            var subList = subContainer.Grid;
-            foreach (var element in otherElements)
-                subList.AddChild(element);
+            if (loadout.IsHidden(profile, session, loadoutProto, collection))
+                continue;
 
-            UpdateToggleColor(toggle, subList);
-            UpdateSubGroupSelectedInfo(firstElement, firstElement.Text ?? string.Empty, subList);
+            LoadoutsContainer.AddChild(CreateLoadoutUI(loadProto, profile, loadout, session, collection, loadoutSystem));
         }
+        // End LoneStar
+        // End Frontier
     }
 
     private ToggleLoadoutButton CreateToggleButton(string groupKey, LoadoutContainer firstElement, SubLoadoutContainer subContainer)
