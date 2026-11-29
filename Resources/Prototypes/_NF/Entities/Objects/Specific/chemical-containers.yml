@@ -183,7 +183,7 @@
   - type: Label
   # - type: TrashOnSolutionEmpty # LoneStar
   #   solution: beaker
-  # LoneStar
+  # LoneStar v
   - type: Tag 
     tags:
     - ChemDispensable
