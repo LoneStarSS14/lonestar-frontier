@@ -93,6 +93,11 @@
       price: 30 # Consistent with BaseBeakerMetallic
     - type: Destructible # Hacky - takes damage, but shouldn't be destructible
       thresholds: []
+    # LoneStar v
+    - type: Tag
+      tags:
+      - ChemDispensable
+      - DrinkBottle
 
 # Frontier: an unspillable jug for welding fuel.
 - type: entity
@@ -178,6 +183,10 @@
   - type: Label
   # - type: TrashOnSolutionEmpty # LoneStar
   #   solution: beaker
+  # LoneStar v
+  - type: Tag 
+    tags:
+    - ChemDispensable
 
 - type: entity
   parent: JerryCan
