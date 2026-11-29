@@ -85,9 +85,10 @@
   - type: ContainerContainer
     containers:
       paper_label: !type:ContainerSlot
-  - type: Tag # LoneStar
-    tags: # LoneStar
-    - DrinkBottle # LoneStar
+  # LoneStar v
+  - type: Tag
+    tags:
+    - DrinkBottle
 
 - type: entity
   parent: DrinkKegBase
