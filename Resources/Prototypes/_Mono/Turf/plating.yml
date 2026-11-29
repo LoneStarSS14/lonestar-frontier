@@ -3,28 +3,28 @@
   id: PlatingCornerNE
   parent: Plating
   name: plating corner NE
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/ne.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/north-east.png
   vertices: ["1, 0", "1, 1", "0, 1"]
 
 - type: tile
   id: PlatingCornerNW
   parent: Plating
   name: plating corner NW
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/nw.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/north-west.png
   vertices: ["0, 0", "1, 1", "0, 1"]
 
 - type: tile
   id: PlatingCornerSE
   parent: Plating
   name: plating corner SE
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/se.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/south-east.png
   vertices: ["0, 0", "1, 0", "1, 1"]
 
 - type: tile
   id: PlatingCornerSW
   parent: Plating
   name: plating corner SW
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/sw.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/south-west.png
   vertices: ["0, 0", "1, 0", "0, 1"]
 #endregion
 
@@ -33,14 +33,14 @@
   id: PlatingHalfV
   parent: Plating
   name: plating beam NS
-  sprite: /Textures/_Mono/Tiles/Plating/Beam/half_v.png
+  sprite: /Textures/_Mono/Tiles/Plating/Beam/vertical.png
   vertices: ['0.25, 0', '0.75, 0', '0.75, 1', '0.25, 1']
 
 - type: tile
   id: PlatingHalfH
   parent: Plating
   name: plating beam EW
-  sprite: /Textures/_Mono/Tiles/Plating/Beam/half_h.png
+  sprite: /Textures/_Mono/Tiles/Plating/Beam/horizontal.png
   vertices: ['0, 0.25', '0, 0.75', '1, 0.75', '1, 0.25']
 #endregion
 
@@ -49,28 +49,28 @@
   id: PlatingWedgeN
   parent: Plating
   name: plating wedge N
-  sprite: /Textures/_Mono/Tiles/Plating/Wedge/wedge_n.png
+  sprite: /Textures/_Mono/Tiles/Plating/Wedge/north.png
   vertices: ['0, 1', '1, 1', '0.5, 0.5']
 
 - type: tile
   id: PlatingWedgeE
   parent: Plating
   name: plating wedge E
-  sprite: /Textures/_Mono/Tiles/Plating/Wedge/wedge_e.png
+  sprite: /Textures/_Mono/Tiles/Plating/Wedge/east.png
   vertices: ['1, 1', '1, 0', '0.5, 0.5']
 
 - type: tile
   id: PlatingWedgeS
   parent: Plating
   name: plating wedge S
-  sprite: /Textures/_Mono/Tiles/Plating/Wedge/wedge_s.png
+  sprite: /Textures/_Mono/Tiles/Plating/Wedge/south.png
   vertices: ['1, 0', '0, 0', '0.5, 0.5']
 
 - type: tile
   id: PlatingWedgeW
   parent: Plating
   name: plating wedge W
-  sprite: /Textures/_Mono/Tiles/Plating/Wedge/wedge_w.png
+  sprite: /Textures/_Mono/Tiles/Plating/Wedge/west.png
   vertices: ['0, 0', '0, 1', '0.5, 0.5']
 #endregion
 
@@ -80,56 +80,56 @@
   id: PlatingHalfTiltNESLower
   parent: Plating
   name: plating half-tilt NE-S lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_ne_s_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-east_south_lower.png
   vertices: ['0, 1', '1, 1', '1, 0', '0.5, 0']
 
 - type: tile
   id: PlatingHalfTiltSEWLower
   parent: Plating
   name: plating half-tilt SE-W lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_se_w_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-east_west_lower.png
   vertices: ['1, 1', '1, 0', '0, 0', '0, 0.5']
 
 - type: tile
   id: PlatingHalfTiltSWNLower
   parent: Plating
   name: plating half-tilt SW-N lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_sw_n_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-west_north_lower.png
   vertices: ['1, 0', '0, 0', '0, 1', '0.5, 1']
 
 - type: tile
   id: PlatingHalfTiltNWELower
   parent: Plating
   name: plating half-tilt NW-E lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_nw_e_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-west_east_lower.png
   vertices: ['0, 0', '0, 1', '1, 1', '1, 0.5']
 
 - type: tile
   id: PlatingHalfTiltNEWLower
   parent: Plating
   name: plating half-tilt NE-W lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_ne_w_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-east_west_lower.png
   vertices: ['0, 1', '1, 1', '1, 0', '0, 0.5']
 
 - type: tile
   id: PlatingHalfTiltSENLower
   parent: Plating
   name: plating half-tilt SE-N lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_se_n_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-east_north_lower.png
   vertices: ['1, 1', '1, 0', '0, 0', '0.5, 1']
 
 - type: tile
   id: PlatingHalfTiltSWELower
   parent: Plating
   name: plating half-tilt SW-E lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_sw_e_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-west_east_lower.png
   vertices: ['1, 0', '0, 0', '0, 1', '1, 0.5']
 
 - type: tile
   id: PlatingHalfTiltNWSLower
   parent: Plating
   name: plating half-tilt NW-S lower
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_nw_s_l.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-west_south_lower.png
   vertices: ['0, 0', '0, 1', '1, 1', '0.5, 0']
 #endregion
 #region Upper
@@ -137,56 +137,56 @@
   id: PlatingHalfTiltNESUpper
   parent: Plating
   name: plating half-tilt NE-S upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_ne_s_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-east_south_upper.png
   vertices: ['0.5, 1', '1, 1', '1, 0']
 
 - type: tile
   id: PlatingHalfTiltSEWUpper
   parent: Plating
   name: plating half-tilt SE-W upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_se_w_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-east_west_upper.png
   vertices: ['1, 0.5', '1, 0', '0, 0']
 
 - type: tile
   id: PlatingHalfTiltSWNUpper
   parent: Plating
   name: plating half-tilt SW-N upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_sw_n_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-west_north_upper.png
   vertices: ['0.5, 0', '0, 0', '0, 1']
 
 - type: tile
   id: PlatingHalfTiltNWEUpper
   parent: Plating
   name: plating half-tilt NW-E upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_nw_e_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-west_east_upper.png
   vertices: ['0, 0.5', '0, 1', '1, 1']
 
 - type: tile
   id: PlatingHalfTiltNEWUpper
   parent: Plating
   name: plating half-tilt NE-W upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_ne_w_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-east_west_upper.png
   vertices: ['0, 1', '1, 1', '1, 0.5']
 
 - type: tile
   id: PlatingHalfTiltSENUpper
   parent: Plating
   name: plating half-tilt SE-N upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_se_n_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-east_north_upper.png
   vertices: ['1, 1', '1, 0', '0.5, 0']
 
 - type: tile
   id: PlatingHalfTiltSWEUpper
   parent: Plating
   name: plating half-tilt SW-E upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_sw_e_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/south-west_east_upper.png
   vertices: ['1, 0', '0, 0', '0, 0.5']
 
 - type: tile
   id: PlatingHalfTiltNWSUpper
   parent: Plating
   name: plating half-tilt NW-S upper
-  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/halftilt_nw_s_u.png
+  sprite: /Textures/_Mono/Tiles/Plating/HalfTilt/north-west_south_upper.png
   vertices: ['0, 0', '0, 1', '0.5, 1']
 #endregion
 #endregion

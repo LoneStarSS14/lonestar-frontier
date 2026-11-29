@@ -19,7 +19,7 @@
   id: LatticeCornerNE
   name: rcd-component-LatticeCornerNE
   category: LatticeTiles
-  sprite: /Textures/_Mono/Tiles/Lattice/Corner/ne.png
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/north-east.png
   mode: ConstructTile
   prototype: LatticeCornerNE
   cost: 1
@@ -33,7 +33,7 @@
   id: LatticeCornerNW
   name: rcd-component-LatticeCornerNW
   category: LatticeTiles
-  sprite: /Textures/_Mono/Tiles/Lattice/Corner/nw.png
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/north-west.png
   mode: ConstructTile
   prototype: LatticeCornerNW
   cost: 1
@@ -47,7 +47,7 @@
   id: LatticeCornerSE
   name: rcd-component-LatticeCornerSE
   category: LatticeTiles
-  sprite: /Textures/_Mono/Tiles/Lattice/Corner/se.png
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/south-east.png
   mode: ConstructTile
   prototype: LatticeCornerSE
   cost: 1
@@ -61,7 +61,7 @@
   id: LatticeCornerSW
   name: rcd-component-LatticeCornerSW
   category: LatticeTiles
-  sprite: /Textures/_Mono/Tiles/Lattice/Corner/sw.png
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/south-west.png
   mode: ConstructTile
   prototype: LatticeCornerSW
   cost: 1
@@ -77,7 +77,7 @@
   id: LatticeHalfV
   name: rcd-component-LatticeHalfV
   category: LatticeTiles
-  sprite: /Textures/_Mono/Tiles/Lattice/Beam/half_v.png
+  sprite: /Textures/_Mono/Tiles/Lattice/Beam/vertical.png
   mode: ConstructTile
   prototype: LatticeHalfV
   cost: 1
@@ -91,7 +91,7 @@
   id: LatticeHalfH
   name: rcd-component-LatticeHalfH
   category: LatticeTiles
-  sprite: /Textures/_Mono/Tiles/Lattice/Beam/half_h.png
+  sprite: /Textures/_Mono/Tiles/Lattice/Beam/horizontal.png
   mode: ConstructTile
   prototype: LatticeHalfH
   cost: 1
@@ -108,7 +108,7 @@
   id: PlatingCornerNE
   name: rcd-component-PlatingCornerNE
   category: PlatingTiles
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/ne.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/north-east.png
   mode: ConstructTile
   prototype: PlatingCornerNE
   cost: 1
@@ -122,7 +122,7 @@
   id: PlatingCornerNW
   name: rcd-component-PlatingCornerNW
   category: PlatingTiles
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/nw.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/north-west.png
   mode: ConstructTile
   prototype: PlatingCornerNW
   cost: 1
@@ -136,7 +136,7 @@
   id: PlatingCornerSE
   name: rcd-component-PlatingCornerSE
   category: PlatingTiles
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/se.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/south-east.png
   mode: ConstructTile
   prototype: PlatingCornerSE
   cost: 1
@@ -150,7 +150,7 @@
   id: PlatingCornerSW
   name: rcd-component-PlatingCornerSW
   category: PlatingTiles
-  sprite: /Textures/_Mono/Tiles/Plating/Corner/sw.png
+  sprite: /Textures/_Mono/Tiles/Plating/Corner/south-west.png
   mode: ConstructTile
   prototype: PlatingCornerSW
   cost: 1
@@ -166,7 +166,7 @@
   id: PlatingHalfV
   name: V half-plating
   category: PlatingTiles
-  sprite: /Textures/_Mono/Tiles/Plating/Beam/half_v.png
+  sprite: /Textures/_Mono/Tiles/Plating/Beam/vertical.png
   mode: ConstructTile
   prototype: PlatingHalfV
   cost: 1
@@ -180,7 +180,7 @@
   id: PlatingHalfH
   name: H half-plating
   category: PlatingTiles
-  sprite: /Textures/_Mono/Tiles/Plating/Beam/half_h.png
+  sprite: /Textures/_Mono/Tiles/Plating/Beam/horizontal.png
   mode: ConstructTile
   prototype: PlatingHalfH
   cost: 1
