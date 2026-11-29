@@ -182,9 +182,10 @@
   - type: Label
   # - type: TrashOnSolutionEmpty # LoneStar
   #   solution: beaker
-  - type: Tag # LoneStar
-    tags: # LoneStar
-    - ChemDispensable # LoneStar
+  # LoneStar
+  - type: Tag 
+    tags:
+    - ChemDispensable
 
 - type: entity
   parent: JerryCan
