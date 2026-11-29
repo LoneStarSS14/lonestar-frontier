@@ -5034,3 +5034,12 @@ Entries:
   id: 538
   time: '2026-11-27T06:01:23.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/342
+- author: tenmillimaster
+  changes:
+    - type: Tweak
+      message: Casks, small cartons, bluespace jugs can now go in drink dispensers
+    - type: Tweak
+      message: Welding fuel jerries can go in chem dispensers
+  id: 539
+  time: '2026-11-29T22:56:29.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/309
