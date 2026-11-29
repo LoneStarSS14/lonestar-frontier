@@ -43,7 +43,7 @@
   - type: TrashOnSolutionEmpty
     solution: drink
   - type: DnaSubstanceTrace
-  # LoneStar below
+  # LoneStar v
   - type: Tag
     tags:
     - DrinkBottle
