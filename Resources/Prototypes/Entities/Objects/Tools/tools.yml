@@ -337,10 +337,10 @@
     - Catwalk
     # Tiles
     - Plating
-    - PlatingNE
-    - PlatingNW
-    - PlatingSE
-    - PlatingSW
+    - PlatingCornerNE
+    - PlatingCornerNW
+    - PlatingCornerSE
+    - PlatingCornerSW
     - PlatingHalfV
     - PlatingHalfH
     - Lattice
