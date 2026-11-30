@@ -15,14 +15,13 @@
   - Director of Care
   - Guild Leader
   - Secretary
-  - Chief Ranger*
-  - Masters at Arms*
+  - Chief Ranger* / Masters at Arms*
 
-  *May only task you with matters pertaining to their respective POI
+  [italic]*May only task you with matters pertaining to their respective POI.[/italic]
 
   ## Responsibilities
 
-  Ensure the safety of Nash residents and other working personnel in the sector while they are in proximity of a POIs. This includes, but is not limited to:
+  Ensure the safety of Nash residents and other working personnel in the sector while they are in proximity of a POI. This includes, but is not limited to:
 
   - Dispatching hostile flora and fauna
   - Preventing active criminal activity
@@ -35,10 +34,10 @@
 
   You are licensed to invoke Space Law for crimes that occur on POIs. You may detain, charge, and invoke Space Law for matters committed on, and in the immediate airspace of, a POI.
 
-  - Charging beyond a Misdemeanor requires involving the Guild Leader or superior.
+  - Charging beyond a Misdemeanor requires involving the Guild Leader or a superior.
   - You are provided cells aboard Nash for such cases.
   - Bail paid by the detained must be handed off [bold]in full[/bold] to the Station Representative or other Sector Command staff.
-  - You are [bold]not[/bold] to invoke Space Law in purview of wanted statuses made by the LSRD or Freelancers guild.
+  - You are [bold]not[/bold] to invoke Space Law in purview of wanted statuses made by the LSRD or the Freelancers Guild.
 
   ### Fleeing Suspects
 
@@ -52,26 +51,29 @@
 
   You may request a personnel search of anyone openly carrying long-arms (wieldable weapons) outside of mercenary areas on a POI.
 
-  a search may be freely refused outside of raised alert, on exception if the person has previously been charged with misdemeanors.
+  A search may be freely refused outside of a raised alert, except where the person has previously been charged with misdemeanors.
 
-  During a search you may;
-  - Check bags, belts, and other loose storages on their person.
+  During a search you may:
+
+  - Check bags, belts, and other loose storage on their person.
   - Check coat pockets or boot holsters.
   - Check jumpsuit pockets.
 
-  If you deem the contents of such to be a cause of concern, you may look to begin a charge for posession.
+  If you deem the contents to be a cause for concern, you may begin a charge for possession.
 
-  It is recommeneded to give benefit of the doubt to those travelling between shuttles, or to issue warnings for first offenses.
+  It is recommended to give the benefit of the doubt to those travelling between shuttles, or to issue warnings for first offenses.
 
   ### Vessel Searches
 
-  After declaring such over shortband radio, you may perform an uninvasive search of a vessel for the following reasons:
-  - its [bold]owner[/bold] has been charged with a Capital Crime.
-  - it has docked without its IFF on.
-  - you are actively holding its owner custody in a cell.
-  - its [bold]owner[/bold] has given you explicit permission.
+  After declaring it over shortband radio, you may perform an uninvasive search of a vessel for any of the following reasons:
 
-  During an uninvasive search you may:
+  - Its [bold]owner[/bold] has been charged with a Capital Crime.
+  - It has docked without its IFF on.
+  - You are actively holding its owner in custody in a cell.
+  - Its [bold]owner[/bold] has given you explicit permission.
+
+  During an uninvasive search you [bold]may[/bold]:
+
   - Enter any unbolted areas.
   - Return any previously confiscated items.
   - Enable any IFF consoles.
@@ -79,18 +81,20 @@
   - Disable fuel-powered generators should the owner be in custody for a long period.
   - Do anything its owner has given you permission to do.
 
-  During an uninvasive search you never:
+  During an uninvasive search you [color=#ff5555]never[/color]:
+
   - Breach into bolted areas, non-destructively or otherwise.
   - Search through locked crates or loose bags.
 
   ### Equipment Seizure
 
-  You may never sell or destroy confiscated belongings, anything confiscated should be secured within an evidence locker on Nash.
+  You may never sell or destroy confiscated belongings. Anything confiscated must be secured within an evidence locker on Nash.
 
-  Items taken are to be returned unless:
+  Items taken are to be returned, unless:
+
   - They are reported as stolen.
-  - They were used as the opening of a set of charges (Retalliation during arrest forgoes this).
-  - They called you shit-sec or other specifically similar derogatory terms.
+  - They were used as the opening of a set of charges. (Retaliation during an arrest forgoes this.)
+  - The owner called you "shit-sec" or other similarly derogatory terms.
 
   ## Equipment Protocol and Standards
 
@@ -98,7 +102,7 @@
 
   - You must carry 1 pair of standard handcuffs.
   - You must carry non-lethal options at all times.
-  - If you carry lethals, you must also have an equivalent non-lethal option (baton + katana).
+  - If you carry lethals, you must also have an equivalent non-lethal option (e.g. baton + katana).
   - You must attempt to expend non-lethal options before resorting to lethal ones.
   - You must carry or have equipped standard body armor.
   - You must have basic first aid supplies, such as a roll of gauze.
@@ -107,8 +111,10 @@
   ## Restrictions
 
   You are [bold]not[/bold] permitted to:
+
   - Breach the expectations outlined under Equipment Seizure.
-  - Perform searches outside of those outlined in Vessel Searches.
+  - Perform searches outside of those outlined in Personnel Searches and Vessel Searches.
   - Request searches on personnel with absolutely zero grounds.
-  - Initiate in ship-to-ship combat over matters of your lisence to invoke Space Law.
+  - Initiate ship-to-ship combat over matters of your license to invoke Space Law.
+  - Pocket bail payments made by anyone detained as part of your salary.
 </Document>
