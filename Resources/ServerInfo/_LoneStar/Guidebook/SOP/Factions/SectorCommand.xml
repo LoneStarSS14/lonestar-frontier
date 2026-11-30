@@ -1,4 +1,81 @@
 <Document>
+  # [color=#ffaa00]Work in Progress[/color]
+
+  This document is a work in progress and may lack information.
+
+  ## Relevant Sub-pages
+
+  - [textlink="Station Representative's SOP" link="SopDirectorOfCare"]
+  - [textlink="Plant Manager's SOP" link="SopPlantManager"]
+  - [textlink="Director of Care's SOP" link="SopDirectorOfCare"]
+  - [textlink="Guild Leader's SOP" link="SopGuildLeader"]
+  - [textlink="Secretary's SOP" link="SopSecretary"]
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
   # Sector Command
-  This document is a work in progress.
+
+  ## Overview
+
+  You are hired by Colonial Command to maintain and see to the operation of the sector's stations.
+
+  Alongside this goal, you are held to a [bold]moderate level of scrutiny[/bold]:
+
+  - Ensure command-marked areas remain secure and not open to the public. All individuals inside are to be kept under supervision.
+  - Avoid employing individuals on your station for jobs that invalidate the roles of other stations. Request their help when needed.
+  - You are permitted to take breaks or cryo, but you are required to inform anyone under your command before doing so.
+  - You are [bold]not[/bold] to abuse your authority to lord over others, coerce, or intimidate them.
+
+  <ColorBox Margin="1" OutlineThickness="0" VerticalAlignment="Top">
+    <Box Orientation="Vertical" HorizontalAlignment="Stretch" Margin="6">
+      <Box HorizontalAlignment="Left">[bold][color=#a4885c][head=2]Chain of Command[/head][/color][/bold]</Box>
+      <Box HorizontalAlignment="Left">ColComm / TSF</Box>
+      <Box HorizontalAlignment="Left">Station Representative (SR)</Box>
+      <Box HorizontalAlignment="Left">Plant Manager (PM)</Box>
+      <Box HorizontalAlignment="Left">Director of Care (DoC)</Box>
+      <Box HorizontalAlignment="Left">Guild Leader (GL)</Box>
+      <Box HorizontalAlignment="Left">Secretary</Box>
+      <Box HorizontalAlignment="Left">Station Guard</Box>
+      <Box HorizontalAlignment="Left">[italic][color=gray]Authority is to be respected by those above you[/color][/italic]</Box>
+    </Box>
+  </ColorBox>
+  <ColorBox Margin="1" OutlineThickness="0" VerticalAlignment="Top">
+    <Box Orientation="Vertical" HorizontalAlignment="Stretch" Margin="6">
+      <Box HorizontalAlignment="Left">[bold][color=#a4885c][head=2]Faction Command[/head][/color][/bold]</Box>
+      <Box HorizontalAlignment="Left">Chief Rangers</Box>
+      <Box HorizontalAlignment="Left">Master at Arms</Box>
+      <Box HorizontalAlignment="Left">[italic][color=gray]Both are to respect the TSFs orders[/color][/italic]</Box>
+    </Box>
+  </ColorBox>
+
+  ## Purchasing LL4 / LL5 Vessels
+
+  Only Sector Command may purchase these license levels of shuttles, due to their size and capabilities.
+
+  ### Purchasing for Yourself
+
+  It is recommended to purchase them only if you plan to crew them for the majority of the shift.
+
+  It is recommended [bold]not[/bold] to purchase these ships if:
+
+  - They will only be crewed by 1 or 2 people for the majority of the shift.
+  - A smaller LL3 ship would suffice.
+
+  You may, if able, fund these purchases entirely with your department funds.
+
+  ### Purchasing for Others
+
+  You may be asked to assist personnel in purchasing these vessels, which you may do. To go about this:
+
+  1. Confirm the purchasing price of the vessel.
+  2. Receive the funds from the other party.
+  3. Purchase the vessel with your own ID card, or a spare ID card with command access.
+  4. Using the other party's ID card at the shuttle records computer, transfer ownership to the other party's ID.
+
+  [color=#ff5555]Do not:[/color]
+
+  - Give them the spare ID with command access.
+  - Purchase the vessel on your own ID and not transfer it.
+
+  You are to use your own judgement regarding purchasing an LL4+ vessel for others, and you are not required to purchase one for them.
 </Document>
