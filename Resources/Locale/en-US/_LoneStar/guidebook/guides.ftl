@@ -17,9 +17,11 @@ guide-entry-sop-faction-nash-staff = Nash Staff
 
 ## Jobs
 # Sector Command
+guide-entry-sop-sector-command-station-representative = Station Representative
 guide-entry-sop-sector-command-plant-manager = Plant Manager
 guide-entry-sop-sector-command-guild-leader = Guild Leader
 guide-entry-sop-sector-command-director-of-care = Director of Care
+guide-entry-sop-sector-command-secretary = Secretary
 
 # Nash Staff
 guide-entry-sop-nash-staff-station-guard = Station Guard
