@@ -106,8 +106,6 @@
                                          StyleClasses="OpenLeft"
                                          Margin="0"/>
                     </controls:BoxContainer>
-                </controls:ScrollContainer>
-</controls:BoxContainer>
                     <!-- End Frontier - Inertia dampener controls-->
 
                     <!-- Wayfarer - Autopilot button below mode buttons -->
@@ -318,8 +316,9 @@
                                 </controls:GridContainer>
                             </controls:ScrollContainer></controls1:StripeBack>
                         </controls:PanelContainer></controls:GridContainer></controls:PanelContainer>
-                    </controls:BoxContainer>
                     <!-- End Network Port Buttons -->
                     <!-- note from jaeger: they should make UI code that doesn't have me tweaking -->
-                    </controls:BoxContainer>
+                </controls:BoxContainer>
+                </controls:ScrollContainer>
+</controls:BoxContainer>
 

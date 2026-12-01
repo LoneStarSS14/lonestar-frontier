@@ -59,7 +59,7 @@
 
 # Walls
 - type: rcd
-  id: WallMining
+  id: PirateWallMining # LoneStar: avoid collision with normal RCD.
   category: PirateWallsAndFlooring
   sprite: /Textures/_NF/Interface/Radial/RCD/mining.png
   mode: ConstructObject
@@ -71,7 +71,7 @@
   fx: EffectRCDConstruct2
 
 - type: rcd
-  id: WallMiningDiagonal
+  id: PirateWallMiningDiagonal # LoneStar: avoid collision with normal RCD.
   category: PirateWallsAndFlooring
   sprite: /Textures/_NF/Interface/Radial/RCD/mining_diagonal.png
   mode: ConstructObject
@@ -108,7 +108,7 @@
 
 # Windows
 - type: rcd
-  id: MiningWindow
+  id: PirateMiningWindow # LoneStar: avoid collision with normal RCD.
   category: PirateWindowsAndGrilles
   sprite: /Textures/_NF/Interface/Radial/RCD/mining_window.png
   mode: ConstructObject
@@ -122,7 +122,7 @@
   fx: EffectRCDConstruct3
 
 - type: rcd
-  id: MiningWindowDiagonal
+  id: PirateMiningWindowDiagonal # LoneStar: avoid collision with normal RCD.
   category: PirateWindowsAndGrilles
   sprite: /Textures/_NF/Interface/Radial/RCD/mining_window_diagonal.png
   mode: ConstructObject
