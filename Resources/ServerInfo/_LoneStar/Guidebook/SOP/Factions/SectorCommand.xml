@@ -36,7 +36,7 @@
       <Box HorizontalAlignment="Left">Guild Leader (GL)</Box>
       <Box HorizontalAlignment="Left">Secretary</Box>
       <Box HorizontalAlignment="Left">Station Guard</Box>
-      <Box HorizontalAlignment="Left">[italic][color=gray]Authority is to be respected by those above you[/color][/italic]</Box>
+      <Box HorizontalAlignment="Left">[italic][color=gray]Authority is to be respected from those above you[/color][/italic]</Box>
     </Box>
   </ColorBox>
   <ColorBox Margin="1" OutlineThickness="0" VerticalAlignment="Top">
