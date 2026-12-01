@@ -686,7 +686,7 @@
     materialUseMultiplier: 1.25
     timeMultiplier: 1.5
     staticPacks:
-    - CivilianOreSmelting    
+    - CivilianOreSmelting
 
 - type: entity
   id: PirateTechFab
@@ -714,4 +714,3 @@
     idleState: icon
     runningState: icon
   - type: OreSiloClient
-

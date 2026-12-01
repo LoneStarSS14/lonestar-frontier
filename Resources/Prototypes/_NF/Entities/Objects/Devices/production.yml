@@ -147,9 +147,9 @@
       state: engineering
     - type: MachineBoard
       prototype: OreProcessorCivilian
-      requirements: 
+      requirements:
         MatterBin: 1
-        Manipulator: 3 
+        Manipulator: 3
       stackRequirements:
         Glass: 1
 

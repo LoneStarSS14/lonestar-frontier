@@ -370,7 +370,7 @@
   suffix: Empty, Frontier
   parent: [LockerWallColorHydroponics, BaseStructureWallmount]
   name: botanist wall locker
-  components: 
+  components:
   - type: EntityStorageVisuals
     stateBaseClosed: base
     stateDoorOpen: open
