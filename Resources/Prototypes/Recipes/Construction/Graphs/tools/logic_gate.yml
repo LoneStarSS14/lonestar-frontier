@@ -49,6 +49,10 @@
       - machinePart: Manipulator # LoneStar: use existing machinePart serializer
         store: machine_parts
         amount: 2
+        name: machine-part-name-manipulator
+        icon:
+          sprite: _NF/Objects/Misc/stock_parts.rsi
+          state: micro_mani
         doAfter: 1
       - material: Cable
         amount: 2

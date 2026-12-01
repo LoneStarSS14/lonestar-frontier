@@ -62,6 +62,6 @@
                                   VerticalExpand="True"/>
                 </controls:ScrollContainer>
               </controls:BoxContainer>
+              </controls:BoxContainer>
             </controls:ScrollContainer>
-        </controls:BoxContainer>
 </controls:BoxContainer>

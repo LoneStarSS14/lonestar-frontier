@@ -7,4 +7,3 @@ rcd-component-pirate-airlocks = Airlocks
 ### Prototype names
 
 rcd-component-floor-dark-steel = dark steel tile
-rcd-component-floor-wood = wood floor

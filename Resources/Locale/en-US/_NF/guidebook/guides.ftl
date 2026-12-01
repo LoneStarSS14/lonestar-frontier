@@ -133,7 +133,6 @@ guide-entry-frontier-rule-12 = 12. Security
 guide-entry-frontier-rule-13 = 13. Command
 guide-entry-shifts-and-persistence = Shifts and Persistence
 guide-entry-autopilot = Autopilot
-guide-entry-shipyard-tyne = Tyne
 guide-entry-shipyard-broom = Broom
 guide-entry-shipyard-dove = Dove
 guide-entry-shipyard-rusty = Rusty
