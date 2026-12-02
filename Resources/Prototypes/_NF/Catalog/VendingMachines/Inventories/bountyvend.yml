@@ -117,8 +117,8 @@
     NFShieldReflective: 4294967295
     IonizedBluespaceDustBag: 4294967295 # Lonestar
     PinpointerScanner: 4294967295 # Lonestar
-    NFBaseClothingNeckHolsterThigh: 4294967295 # Infinite
-    NFBaseClothingNeckSheathThigh: 4294967295 # Infinite
+    NFBaseClothingNeckHolsterThigh: 4294967295
+    NFBaseClothingNeckSheathThigh: 4294967295
 # Mercenary
     ClothingHeadBandMercenary: 4294967295
     ClothingHeadHatBeretMercenary: 4294967295
@@ -129,7 +129,7 @@
     ClothingUniformJumpskirtMercenary: 4294967295
     ClothingOuterVestWebMercenary: 4294967295
     ClothingOuterEVASuitMercenary: 4294967295
-    ClothingNeckBodyCameraOff: 4294967295 # Infinite
+    ClothingNeckBodyCameraOff: 4294967295
     ClothingBeltMercenaryWebbing: 4294967295
     ClothingShoesBootsMercenary: 4294967295
     ClothingOuterBioArmoredMercenary: 4294967295
