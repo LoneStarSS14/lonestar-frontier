@@ -4,7 +4,7 @@
   table: !type:AllSelector
     children:
     - !type:UniqueGroupSelector
-      count: 4
+      count: 3
       children:
       - id: LSRecordWestern
       - id: LSRecordPirate
@@ -13,6 +13,7 @@
       - id: LSRecordCorporate
       - id: LSRecordDelta
       - id: LSRecordSpace
+      - id: LSRecordDream
     - id: LSRecordChristmas
       conditions:
       - !type:HolidayCondition
@@ -40,6 +41,7 @@
     - id: LSRecordCorporate
     - id: LSRecordDelta
     - id: LSRecordSpace
+    - id: LSRecordDream
 
 - type: entityTable
   id: LSRecordTableRare
