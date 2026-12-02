@@ -30,11 +30,6 @@ public sealed class RCDMenuBoundUserInterface : BoundUserInterface
             ["StainedGlass"] = ("rcd-component-stainedglass", new SpriteSpecifier.Texture(new ResPath("/Textures/_Everdream/Interface/Radial/RCD/christian2alt.png"))), // LoneStar
             ["Altars"] = ("rcd-component-altars", new SpriteSpecifier.Texture(new ResPath("/Textures/_Everdream/Interface/Radial/RCD/space-christian.png"))), // LoneStar
             ["WaterAndWaterfalls"] = ("rcd-component-water", new SpriteSpecifier.Texture(new ResPath("/Textures/_Everdream/Interface/Radial/RCD/shoreline_water.png"))), // LoneStar
-            /// Frontier - Pirate RCD
-            ["PirateWallsAndFlooring"] = ("rcd-component-pirate-walls-and-flooring", new SpriteSpecifier.Texture(new ResPath("/Textures/_NF/Interface/Radial/RCD/walls_and_flooring.png"))),
-            ["PirateWindowsAndGrilles"] = ("rcd-component-pirate-windows-and-grilles", new SpriteSpecifier.Texture(new ResPath("/Textures/_NF/Interface/Radial/RCD/windows_and_grilles.png"))),
-            ["PirateAirlocks"] = ("rcd-component-pirate-airlocks", new SpriteSpecifier.Texture(new ResPath("/Textures/_NF/Interface/Radial/RCD/airlocks.png"))),
-            /// End Frontier
         };
 
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
