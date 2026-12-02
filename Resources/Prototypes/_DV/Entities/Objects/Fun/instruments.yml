@@ -42,7 +42,7 @@
   - type: MeleeWeapon
     soundHit:
       path: /Audio/_DV/Weapons/electricguitarhit.ogg
-    bluntStaminaDamageFactor: 4.5
+    bluntStaminaDamageFactor: 1.5 # LoneStar, 2-hit wielded stamcrit? na.
     attackRate: 1.25
     range: 1.85
     damage:
