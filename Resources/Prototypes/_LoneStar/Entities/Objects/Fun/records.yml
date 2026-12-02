@@ -6,7 +6,9 @@
   description: Full of the REAL classics.
   components:
   - type: Sprite
-    state: dusty
+    layers:
+      - state: icon_vinyl
+      - state: label_western
   - type: JukeboxContainer
     tracks:
     - sinner
@@ -23,7 +25,9 @@
   description: Ya like jazz?
   components:
   - type: Sprite
-    state: jazz
+    layers:
+      - state: icon_vinyl
+      - state: label_jazz
   - type: JukeboxContainer
     tracks:
     - bringinthehorns
@@ -41,7 +45,9 @@
   description: The blood stains are NOT part of the vinyl.
   components:
   - type: Sprite
-    state: punk
+    layers:
+      - state: icon_vinyl
+      - state: label_punk
   - type: JukeboxContainer
     tracks:
     - skubstep
@@ -59,7 +65,9 @@
   description: Fresh from earth radio, human music.
   components:
   - type: Sprite
-    state: corpo
+    layers:
+      - state: icon_vinyl
+      - state: label_corporate
   - type: JukeboxContainer
     tracks:
     - singuloose
@@ -75,7 +83,9 @@
   description: WORK IN PROGRESS.
   components:
   - type: Sprite
-    state: pirate
+    layers:
+      - state: icon_vinyl
+      - state: label_pirate
   - type: JukeboxContainer
     tracks:
     - dreadpirateroberts
@@ -88,11 +98,12 @@
   description: Freshly imported music from a cultural hotspot
   components:
   - type: Sprite
-    state: delta
+    layers:
+      - state: icon_vinyl
+      - state: label_delta
   - type: JukeboxContainer
     tracks:
     - AmieSuperpos
-    - DeckTheHalls
     - DrozAlone
     - DrozLeisure
     - GhirScratch
@@ -111,7 +122,9 @@
   description: You recognize the track names, but you're not sure why.
   components:
   - type: Sprite
-    state: space
+    layers:
+      - state: icon_vinyl
+      - state: label_space
   - type: JukeboxContainer
     tracks:
     - Constellations
@@ -129,7 +142,9 @@
   description: Whiskey Echo Whiskey.
   components:
   - type: Sprite
-    state: blood
+    layers:
+      - state: icon_vinyl
+      - state: label_bloodred
   - type: JukeboxContainer
     tracks:
     - skubstep
@@ -142,7 +157,9 @@
   description: Certified HITs.
   components:
   - type: Sprite
-    state: golden
+    layers:
+      - state: icon_golden
+      - state: label_golden
   - type: JukeboxContainer
     tracks:
     - frontierarrivals
@@ -159,12 +176,10 @@
   components:
   - type: Sprite
     layers:
-    - state: wizard
-    - sprite: _NF/Objects/Specific/Wizard/runes.rsi
-      state: rune-words-05
-      color: lightblue
-      scale: 0.32, 0.32
-      shader: unshaded
+      - state: icon_vinyl
+      - state: label_wizard
+      - state: label_wizard-unshaded
+        shader: unshaded
   - type: JukeboxContainer
     tracks:
     - thewizard
@@ -172,4 +187,18 @@
     radius: 1.5
     energy: 2
   - type: RgbLightController
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordChristmas
+  name: wreath record
+  description: Its printed on cookie—how does that even... you know what, christmas magic.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_cookie
+      - state: label_christmas
+  - type: JukeboxContainer
+    tracks:
+    - DeckTheHalls
 #endregion

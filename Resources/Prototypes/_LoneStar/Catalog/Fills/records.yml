@@ -1,16 +1,22 @@
 
 - type: entityTable # Starting fill for jukeboxes
   id: LSJukeboxRecordFill
-  table: !type:UniqueGroupSelector
-    count: 4
+  table: !type:AllSelector
     children:
-    - id: LSRecordWestern
-    - id: LSRecordPirate
-    - id: LSRecordJazz
-    - id: LSRecordPunk
-    - id: LSRecordCorporate
-    - id: LSRecordDelta
-    - id: LSRecordSpace
+    - !type:UniqueGroupSelector
+      count: 4
+      children:
+      - id: LSRecordWestern
+      - id: LSRecordPirate
+      - id: LSRecordJazz
+      - id: LSRecordPunk
+      - id: LSRecordCorporate
+      - id: LSRecordDelta
+      - id: LSRecordSpace
+    - id: LSRecordChristmas
+      conditions:
+      - !type:HolidayCondition
+        holiday: FestiveSeason
 
 - type: entityTable
   id: LSRecordTable
@@ -42,3 +48,4 @@
     - id: LSRecordGolden
     - id: LSRecordBloodRed
     - id: LSRecordWizard
+    - id: LSRecordChristmas

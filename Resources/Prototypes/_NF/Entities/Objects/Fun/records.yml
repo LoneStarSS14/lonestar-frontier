@@ -1,3 +1,5 @@
+## LoneStar: file is in ignoredPrototypes
+
 - type: entity
   parent: BaseItem
   id: BaseRecord
@@ -6,9 +8,12 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: _NF/Objects/Fun/records.rsi
-    state: baserecord
-    # scale: 0.5, 0.5 # LoneStar, it looks so ass at half scale...
+    # LoneStar start
+    sprite: _LoneStar/Objects/Fun/records.rsi
+    layers:
+      - state: icon_vinyl
+      - state: label_corporate
+    # LoneStar end
   - type: Item
     shape:
     - 0,0,1,1
