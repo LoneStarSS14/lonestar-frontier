@@ -5052,3 +5052,26 @@ Entries:
   id: 540
   time: '2026-11-30T06:54:45.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/347
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        We have upstreamed to frontier from last year november, see frontier and
+        wizden changelogs.
+    - type: Tweak
+      message: Here are a few of the major changes you will noticed.
+    - type: Tweak
+      message: slipping drops items.
+    - type: Tweak
+      message: you can throw things into trash cans.
+    - type: Tweak
+      message: laying down no longer vaults tables.
+    - type: Add
+      message: low stamina visuals.
+    - type: Tweak
+      message: guns slightly push you back while firing.
+    - type: Fix
+      message: links in the guidebook to other pages function again.
+  id: 541
+  time: '2026-12-02T14:03:30.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/346
