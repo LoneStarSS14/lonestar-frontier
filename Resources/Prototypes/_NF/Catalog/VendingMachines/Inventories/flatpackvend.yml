@@ -9,8 +9,8 @@
     StationRecordsConsoleFlatpack: 4294967295 # LoneStar
     # Salvage
     #SalvageTechfabNFFlatpack: 4294967295
-    #OreProcessorFlatpack: 4294967295
-    CivilianOreProcessorFlatpack: 4294967295
+    OreProcessorFlatpack: 4294967295 # LoneStar
+    # CivilianOreProcessorFlatpack: 4294967295 # LoneStar
     MaterialReclaimerFlatpack: 4294967295
     ScrapProcessorFlatpack: 4294967295
     ShuttleGunKineticFlatpack: 4294967295
