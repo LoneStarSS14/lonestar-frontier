@@ -7,9 +7,7 @@
 # Discord: ???
 
 # Shuttle Notes:
-# Archetypes = Salvage
-# Halftypes = Medical/Service
-# Domestic Areas = Moderate
+#
 - type: vessel
   id: Sprinter
   parent: BaseVessel

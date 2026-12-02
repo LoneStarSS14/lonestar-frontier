@@ -27,7 +27,7 @@
       - MailMetricsCartridge
       - AppraisalCartridge
       - NetProbeCartridge
-      - NanoChatCartridge # DeltaV
+      - NanoChatCartridge # LoneStar
   - type: BlipCartridge
     enabled: false
 
@@ -166,7 +166,7 @@
     - AstroNavCartridge
     - WantedListCartridge
     - LedgerCartridge
-    - NanoChatCartridge # DeltaV
+    - NanoChatCartridge # LoneStar
 
 - type: entity
   parent: BaseSecurityPDA
@@ -396,7 +396,7 @@
     - AstroNavCartridge
     - LedgerCartridge
     - MailMetricsCartridge
-    - NanoChatCartridge # DeltaV
+    - NanoChatCartridge # LoneStar
   - type: BlipCartridge
     defaultPreset: BlipPresetCommand
 
@@ -448,6 +448,50 @@
         pda-pirate
 
 - type: entity
+  parent: PiratePDA
+  id: NFShantymanPDA
+  name: shantyman PDA
+  abstract: true # LoneStar
+  description: It's pirate party time!
+  suffix: Frontier
+  components:
+  - type: Pda
+    id: NFPirateIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-shantyman
+  - type: Instrument
+    allowPercussion: false
+    handheld: true
+    bank: 1
+    program: 2
+  - type: SwappableInstrument
+    instrumentList:
+      "Default": {2: 1}
+      "Accordion": {21: 0}
+      "Fiddle": {110: 0}
+      "Guitar": {24: 0}
+      "Lyre": {46: 0}
+
+- type: entity
+  parent: NFShantymanPDA
+  id: NFCaptainShantymanPDA
+  abstract: true # LoneStar
+  components:
+  - type: Pda
+    id: NFPirateCaptainIDCard
+
+- type: entity
+  parent: NFShantymanPDA
+  id: NFFirstMateShantymanPDA
+  abstract: true # LoneStar
+  components:
+  - type: Pda
+    id: NFPirateFirstMateIDCard
+
+- type: entity
   parent: PassengerPDA
   id: ContractorPDA
   name: resident PDA
@@ -485,7 +529,7 @@
         pda-janitor
 
 - type: entity
-  parent: [CMOPDA, BaseC4Contraband]
+  parent: [CMOPDA, BaseCommandContraband]
   id: DocPDA
   name: director of care PDA
   description: It smells like disinfectant.
@@ -519,7 +563,7 @@
     - AstroNavCartridge
     - LedgerCartridge
     - MedTekCartridge
-    - NanoChatCartridge # DeltaV
+    - NanoChatCartridge # LoneStar
 
 - type: entity
   parent: BasePDA
@@ -566,6 +610,6 @@
     - BountyContractsCartridge
     - AstroNavCartridge
     - LedgerCartridge
-    - NanoChatCartridge # DeltaV
-  - type: BlipCartridge
+    - NanoChatCartridge # LoneStar
+  - type: BlipCartridge # LoneStar
     defaultPreset: BlipPresetCommand

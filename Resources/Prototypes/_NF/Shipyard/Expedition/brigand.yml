@@ -7,9 +7,7 @@
 # Discord: erhardsteinhauer
 
 # Shuttle Notes:
-# Archetypes = Salvage/Mercenary
-# Halftypes = Medical
-# Domestic Areas = Moderate
+#
 - type: vessel
   id: Brigand
   parent: BaseVessel

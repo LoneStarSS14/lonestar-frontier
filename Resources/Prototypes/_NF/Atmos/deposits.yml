@@ -1,3 +1,5 @@
+## LoneStar, heavily modified, compare to upstream for differences.
+
 # Generation presets for gas deposits
 - type: gasDeposit
   id: AirLike

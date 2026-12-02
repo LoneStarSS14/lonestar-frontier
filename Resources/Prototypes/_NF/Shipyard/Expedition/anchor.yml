@@ -7,9 +7,7 @@
 # Discord: ???
 
 # Shuttle Notes:
-# Archetypes = Service/Medical
-# Halftypes = Engineering
-# Domestic Areas = Full
+#
 - type: vessel
   id: Anchor
   parent: BaseVessel
