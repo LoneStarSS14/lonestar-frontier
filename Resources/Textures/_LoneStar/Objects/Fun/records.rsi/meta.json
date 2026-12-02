@@ -54,6 +54,24 @@
         },
         {
             "name": "label_dream"
+        },
+        {
+            "name": "label_bee"
+        },
+        {
+            "name": "label_classical"
+        },
+        {
+            "name": "label_metal"
+        },
+        {
+            "name": "label_party"
+        },
+        {
+            "name": "label_rusty"
+        },
+        {
+            "name": "label_chill"
         }
     ]
 }
