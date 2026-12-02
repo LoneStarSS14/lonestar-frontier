@@ -38,6 +38,7 @@ public sealed class OreSiloSystem : SharedOreSiloSystem
 
         _entityLookup.GetGridEntities(xform.GridUid.Value, _clientLookup);
 
+
         foreach (var client in _clientLookup)
         {
             // don't show already-linked clients.
