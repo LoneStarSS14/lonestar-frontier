@@ -80,3 +80,20 @@ ShriffIDCard: LSLSRDChiefRangerIDCard
 
 ## BangWiz migration
 LSPunkSmartFridge: BangWiz
+
+## Records
+WesternRecord: LSRecordWestern
+JazzRecord: LSRecordJazz
+PunkRecord: LSRecordPunk
+CorporateRecord: LSRecordCorporate
+PirateRecord: LSRecordPirate
+DeltaRecord: LSRecordDelta
+SpaceRecord: LSRecordSpace
+SyndieRecord: LSRecordBloodRed
+GoldenRecord: LSRecordGolden
+WizardRecord: LSRecordWizard
+JukeboxWallmountShip: JukeboxWallmountFilled
+JukeboxWallmount: JukeboxWallmountFilled
+JukeboxPOI: JukeboxFilled
+Jukebox: JukeboxFilled
+JukeboxEmpty: Jukebox
