@@ -50,14 +50,16 @@
   parent: Gyroscope
   name: small gyroscope
   components:
+  # LoneStar start
   - type: Thruster
     thrusterType: Angular
     requireSpace: false
-    baseThrust: 650
-    thrust: 650
-    thrustPerPartLevel: [650, 812, 974, 1136]
+    baseThrust: 250
+    thrust: 250
+    thrustPerPartLevel: [250, 312.5, 375, 437.5]
   - type: ApcPowerReceiver
-    powerLoad: 500
+    powerLoad: 200
+  # LoneStar end
   - type: Sprite
     sprite: _NF/Structures/Shuttles/gyroscope.rsi
     layers:
@@ -187,12 +189,14 @@
   name: small gyroscope
   suffix: Security
   components:
+  # LoneStar start
   - type: Thruster
-    baseThrust: 650
-    thrust: 650
-    thrustPerPartLevel: [650, 812, 974, 1136]
+    baseThrust: 250
+    thrust: 250
+    thrustPerPartLevel: [250, 312.5, 375, 437.5]
   - type: ApcPowerReceiver
-    powerLoad: 500
+    powerLoad: 200
+  # LoneStar end
   - type: Sprite
     sprite: _NF/Structures/Shuttles/gyroscope.rsi
     layers:
