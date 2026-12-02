@@ -386,7 +386,7 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     private void PlayRecordScratch(Entity<JukeboxComponent> jukebox)
     {
         var scratch = Audio.PlayPvs(Audio.ResolveSound(RecordScratch), jukebox,
-            AudioParams.Default.WithVolume(-8f).WithMaxDistance(10f));
+            AudioParams.Default.WithVolume(-8f).WithMaxDistance(10f).WithVariation(0.05f));
 
         if (scratch != null &&
             TryComp(scratch.Value.Entity, out TransformComponent? xform))
