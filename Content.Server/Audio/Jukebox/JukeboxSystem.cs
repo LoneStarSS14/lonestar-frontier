@@ -6,7 +6,6 @@ using Robust.Server.GameObjects;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Components;
 using Robust.Shared.Audio.Systems;
-using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using JukeboxComponent = Content.Shared.Audio.Jukebox.JukeboxComponent;
 using Robust.Shared.Random; // Frontier
@@ -17,6 +16,12 @@ namespace Content.Server.Audio.Jukebox;
 
 public sealed class JukeboxSystem : SharedJukeboxSystem
 {
+    private static readonly ResolvedPathSpecifier StartingSong =
+        new("/Audio/_LoneStar/Structures/Jukebox/starting_song.ogg");
+    private static readonly SoundCollectionSpecifier RecordScratch =
+        new("LSJukeboxRecordScratch");
+    private const float TrackStartDelay = 0.5f;
+
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly IRobustRandom _random = default!; // Frontier
@@ -31,9 +36,9 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         SubscribeLocalEvent<JukeboxComponent, JukeboxPauseMessage>(OnJukeboxPause);
         SubscribeLocalEvent<JukeboxComponent, JukeboxStopMessage>(OnJukeboxStop);
         SubscribeLocalEvent<JukeboxComponent, JukeboxSetPlaybackModeMessage>(OnJukeboxSetPlayback); // Frontier
-        SubscribeLocalEvent<JukeboxComponent, JukeboxSetTimeMessage>(OnJukeboxSetTime);
         SubscribeLocalEvent<JukeboxComponent, ComponentInit>(OnComponentInit);
         SubscribeLocalEvent<JukeboxComponent, ComponentShutdown>(OnComponentShutdown);
+        SubscribeLocalEvent<JukeboxComponent, EntRemovedFromContainerMessage>(OnRecordRemoved);
 
         SubscribeLocalEvent<JukeboxComponent, ComponentStartup>(OnComponentStartup); // Frontier
         SubscribeLocalEvent<JukeboxComponent, PowerChangedEvent>(OnPowerChanged);
@@ -116,11 +121,23 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
                 return;
             }
 
-            component.AudioStream = Audio.PlayPvs(jukeboxProto.Path, uid, AudioParams.Default.WithMaxDistance(10f))?.Entity;
+            if (!TryGetRecordForSong(uid, component.SelectedSongId.Value, component.PlayingRecord, out var record))
+                return;
 
-            // Frontier: wallmount jukebox, shuffle state
-            if (TryComp<TransformComponent>(component.AudioStream, out var xform))
-                _transform.SetLocalPosition(component.AudioStream.Value, component.AudioOffset, xform);
+            if (component.PlayingRecord != record)
+            {
+                component.PlayingRecord = record;
+                component.PendingTrackStart = true;
+                component.TrackStartTimeRemaining =
+                    (float) Audio.GetAudioLength(StartingSong).TotalSeconds + TrackStartDelay;
+                component.AudioStream = Audio.PlayPvs(StartingSong, uid,
+                    AudioParams.Default.WithMaxDistance(10f))?.Entity;
+                SetAudioOffset(component);
+            }
+            else
+            {
+                PlaySelectedTrack(uid, component, jukeboxProto);
+            }
 
             component.FirstPlay = false;
             // End Frontier
@@ -154,15 +171,6 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     }
     // End Frontier: Shuffle & Repeat
 
-    private void OnJukeboxSetTime(EntityUid uid, JukeboxComponent component, JukeboxSetTimeMessage args)
-    {
-        if (TryComp(args.Actor, out ActorComponent? actorComp))
-        {
-            var offset = actorComp.PlayerSession.Channel.Ping * 1.5f / 1000f;
-            Audio.SetPlaybackPosition(component.AudioStream, args.SongTime + offset);
-        }
-    }
-
     private void OnPowerChanged(Entity<JukeboxComponent> entity, ref PowerChangedEvent args)
     {
         TryUpdateVisualState(entity);
@@ -178,25 +186,46 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         Stop(entity);
     }
 
-    // Frontier: Modified Stop() function for the Shuffling & Replay features.
-    private void Stop(Entity<JukeboxComponent> entity)
+    private void OnRecordRemoved(Entity<JukeboxComponent> entity, ref EntRemovedFromContainerMessage args)
     {
+        if (args.Entity != entity.Comp.PlayingRecord)
+            return;
+
+        Stop(entity, true);
+    }
+
+    // Frontier: Modified Stop() function for the Shuffling & Replay features.
+    private void Stop(Entity<JukeboxComponent> entity, bool recordRemoved = false)
+    {
+        if (Audio.IsPlaying(entity.Comp.AudioStream))
+            PlayRecordScratch(entity);
+
         //Audio.SetState(entity.Comp.AudioStream, AudioState.Stopped); // No longer needed since we're removing the AudioStream.
         entity.Comp.AudioStream = Audio.Stop(entity.Comp.AudioStream);
         entity.Comp.FirstPlay = true;
+        entity.Comp.PendingTrackStart = false;
+        entity.Comp.TrackStartTimeRemaining = 0f;
+        if (recordRemoved)
+            entity.Comp.PlayingRecord = null;
+
         Dirty(entity);
     }
     // End Frontier
 
     private void OnJukeboxSelected(EntityUid uid, JukeboxComponent component, JukeboxSelectedMessage args)
     {
-        // Frontier: allow selecting songs while they're playing
         bool wasPlaying = Audio.IsPlaying(component.AudioStream);
+        if (wasPlaying && component.SelectedSongId != args.SongId)
+            PlayRecordScratch((uid, component));
+
+        // Frontier: allow selecting songs while they're playing
         component.SelectedSongId = args.SongId;
         DirectSetVisualState(uid, JukeboxVisualState.Select);
         component.Selecting = true;
         component.SelectAccumulator = 0;
         component.AudioStream = Audio.Stop(component.AudioStream);
+        component.PendingTrackStart = false;
+        component.TrackStartTimeRemaining = 0f;
         component.FirstPlay = true; // Prevent shuffling
         if (wasPlaying)
         {
@@ -227,6 +256,27 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
                 }
             }
 
+            if (comp.PendingTrackStart)
+            {
+                if (GetAudioState(comp.AudioStream) != AudioState.Paused)
+                {
+                    comp.TrackStartTimeRemaining -= frameTime;
+                    if (comp.TrackStartTimeRemaining <= 0f)
+                    {
+                        comp.PendingTrackStart = false;
+                        comp.TrackStartTimeRemaining = 0f;
+                        comp.AudioStream = Audio.Stop(comp.AudioStream);
+
+                        if (_protoManager.TryIndex(comp.SelectedSongId, out var jukeboxProto))
+                            PlaySelectedTrack(uid, comp, jukeboxProto);
+
+                        Dirty(uid, comp);
+                    }
+                }
+
+                continue;
+            }
+
             // Frontier: Replay feature. Please pitch in if you have better ideas. This is a pretty bad implementation.
             if (comp.PlaybackMode != JukeboxPlaybackMode.Single && comp.AudioStream != null &&
                 GetAudioState(comp.AudioStream) == AudioState.Stopped)
@@ -235,6 +285,65 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
                 OnJukeboxPlay(uid, comp, ref msg);
             }
             // End Frontier
+        }
+    }
+
+    private bool TryGetRecordForSong(EntityUid jukebox, ProtoId<JukeboxPrototype> song,
+        EntityUid? preferredRecord, out EntityUid record)
+    {
+        record = EntityUid.Invalid;
+
+        if (TryComp<ContainerManagerComponent>(jukebox, out var containers))
+        {
+            foreach (var container in containers.Containers.Values)
+            {
+                foreach (var entity in container.ContainedEntities)
+                {
+                    if (!TryComp(entity, out JukeboxContainerComponent? tracklist) ||
+                        !tracklist.Tracks.Contains(song))
+                    {
+                        continue;
+                    }
+
+                    if (entity == preferredRecord)
+                    {
+                        record = entity;
+                        return true;
+                    }
+
+                    if (record == EntityUid.Invalid)
+                        record = entity;
+                }
+            }
+        }
+
+        return record != EntityUid.Invalid;
+    }
+
+    private void PlaySelectedTrack(EntityUid jukebox, JukeboxComponent component,
+        JukeboxPrototype jukeboxProto)
+    {
+        component.AudioStream = Audio.PlayPvs(jukeboxProto.Path, jukebox,
+            AudioParams.Default.WithMaxDistance(10f))?.Entity;
+
+        SetAudioOffset(component);
+    }
+
+    private void SetAudioOffset(JukeboxComponent component)
+    {
+        if (TryComp<TransformComponent>(component.AudioStream, out var xform))
+            _transform.SetLocalPosition(component.AudioStream.Value, component.AudioOffset, xform);
+    }
+
+    private void PlayRecordScratch(Entity<JukeboxComponent> jukebox)
+    {
+        var scratch = Audio.PlayPvs(Audio.ResolveSound(RecordScratch), jukebox,
+            AudioParams.Default.WithVolume(-8f).WithMaxDistance(10f));
+
+        if (scratch != null &&
+            TryComp(scratch.Value.Entity, out TransformComponent? xform))
+        {
+            _transform.SetLocalPosition(scratch.Value.Entity, jukebox.Comp.AudioOffset, xform);
         }
     }
 

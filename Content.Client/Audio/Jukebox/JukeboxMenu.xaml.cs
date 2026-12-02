@@ -6,7 +6,6 @@ using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Audio.Components;
-using Robust.Shared.Input;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 using FancyWindow = Content.Client.UserInterface.Controls.FancyWindow;
@@ -31,11 +30,8 @@ public sealed partial class JukeboxMenu : FancyWindow
     public event Action? OnStopPressed;
     public event Action<JukeboxPlaybackMode>? OnModeChanged; // Frontier
     public event Action<ProtoId<JukeboxPrototype>>? OnSongSelected;
-    public event Action<float>? SetTime;
 
     private EntityUid? _audio;
-
-    private float _lockTimer;
 
     public JukeboxMenu()
     {
@@ -62,7 +58,7 @@ public sealed partial class JukeboxMenu : FancyWindow
         {
             OnStopPressed?.Invoke();
         };
-        PlaybackSlider.OnReleased += PlaybackSliderKeyUp;
+        PlaybackSlider.Disabled = true;
 
         // Frontier: Shuffle & Repeat
         ShuffleButton.OnToggled += args =>
@@ -90,25 +86,19 @@ public sealed partial class JukeboxMenu : FancyWindow
         _audio = audio;
     }
 
-    private void PlaybackSliderKeyUp(Slider args)
-    {
-        SetTime?.Invoke(PlaybackSlider.Value);
-        _lockTimer = 0.5f;
-    }
-
     /// <summary>
     /// Re-populates the list of jukebox prototypes available.
     /// </summary>
-    public void Populate(IEnumerable<JukeboxPrototype> jukeboxProtos)
+    public void Populate(IEnumerable<(string RecordName, IEnumerable<JukeboxPrototype> Tracks)> records)
     {
         MusicList.Clear();
 
-        var jukeboxProtoList = jukeboxProtos.ToList(); // Frontier: Sort the jukebox list
-        jukeboxProtoList.Sort((p1, p2) => p1.Name.CompareTo(p2.Name)); // Frontier
-
-        foreach (var entry in jukeboxProtoList) // Frontier: jukeboxProtoList<jukeboxProtos
+        foreach (var (recordName, tracks) in records)
         {
-            MusicList.AddItem(entry.Name, metadata: entry.ID);
+            MusicList.AddItem($"— {recordName} —", selectable: false);
+
+            foreach (var track in tracks.OrderBy(track => track.Name))
+                MusicList.AddItem(track.Name, metadata: track.ID);
         }
     }
 
@@ -139,13 +129,6 @@ public sealed partial class JukeboxMenu : FancyWindow
     {
         base.FrameUpdate(args);
 
-        if (_lockTimer > 0f)
-        {
-            _lockTimer -= args.DeltaSeconds;
-        }
-
-        PlaybackSlider.Disabled = _lockTimer > 0f;
-
         if (_entManager.TryGetComponent(_audio, out AudioComponent? audio))
         {
             DurationLabel.Text = $@"{TimeSpan.FromSeconds(audio.PlaybackPosition):mm\:ss} / {_audioSystem.GetAudioLength(audio.FileName):mm\:ss}";
@@ -154,9 +137,6 @@ public sealed partial class JukeboxMenu : FancyWindow
         {
             DurationLabel.Text = $"00:00 / 00:00";
         }
-
-        if (PlaybackSlider.Grabbed)
-            return;
 
         if (audio != null || _entManager.TryGetComponent(_audio, out audio))
         {

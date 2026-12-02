@@ -1,7 +1,6 @@
 using Content.Shared.Audio.Jukebox;
 using Robust.Client.Audio;
 using Robust.Client.UserInterface;
-using Robust.Shared.Audio.Components;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Containers; // Frontier
 
@@ -51,8 +50,6 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         };
         // End Frontier: Shuffle & Repeat
 
-        _menu.SetTime += SetTime;
-        PopulateMusic();
         Reload();
     }
 
@@ -64,6 +61,7 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         if (_menu == null || !EntMan.TryGetComponent(Owner, out JukeboxComponent? jukebox))
             return;
 
+        PopulateMusic();
         _menu.SetAudioStream(jukebox.AudioStream);
 
         if (_protoManager.TryIndex(jukebox.SelectedSongId, out var songProto))
@@ -84,7 +82,7 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         if (!EntMan.TryGetComponent<ContainerManagerComponent>(Owner, out var containers))
             return;
 
-        HashSet<JukeboxPrototype> availableMusic = new();
+        List<(string RecordName, IEnumerable<JukeboxPrototype> Tracks)> records = new();
 
         foreach (var container in containers.Containers.Values)
         {
@@ -93,40 +91,30 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
                 if (!EntMan.TryGetComponent(ent, out JukeboxContainerComponent? tracklist))
                     continue;
 
+                List<JukeboxPrototype> tracks = new();
                 foreach (var trackID in tracklist.Tracks)
                 {
                     if (_protoManager.TryIndex<JukeboxPrototype>(trackID, out var track))
-                        availableMusic.Add(track);
+                        tracks.Add(track);
                 }
+
+                if (tracks.Count == 0)
+                    continue;
+
+                var recordName = EntMan.TryGetComponent<MetaDataComponent>(ent, out var metadata)
+                    ? metadata.EntityName
+                    : "Record";
+                records.Add((recordName, tracks));
             }
         }
 
-        _menu?.Populate(availableMusic);
+        _menu?.Populate(records);
         // End Frontier: Music Discs
     }
 
     public void SelectSong(ProtoId<JukeboxPrototype> songid)
     {
         SendMessage(new JukeboxSelectedMessage(songid));
-    }
-
-    public void SetTime(float time)
-    {
-        var sentTime = time;
-
-        // You may be wondering, what the fuck is this
-        // Well we want to be able to predict the playback slider change, of which there are many ways to do it
-        // We can't just use SendPredictedMessage because it will reset every tick and audio updates every frame
-        // so it will go BRRRRT
-        // Using ping gets us close enough that it SHOULD, MOST OF THE TIME, fall within the 0.1 second tolerance
-        // that's still on engine so our playback position never gets corrected.
-        if (EntMan.TryGetComponent(Owner, out JukeboxComponent? jukebox) &&
-            EntMan.TryGetComponent(jukebox.AudioStream, out AudioComponent? audioComp))
-        {
-            audioComp.PlaybackPosition = time;
-        }
-
-        SendMessage(new JukeboxSetTimeMessage(sentTime));
     }
 
     // Frontier: Shuffle & Repeat
