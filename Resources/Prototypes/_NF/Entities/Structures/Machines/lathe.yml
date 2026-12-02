@@ -684,7 +684,7 @@
   - type: Machine
     board: OreProcessorCivilianCircuitboard
   - type: Lathe
-    materialUseMultiplier: 1.25
+    materialUseMultiplier: 1 # LoneStar
     timeMultiplier: 1.5
     staticPacks:
     - CivilianOreSmelting
