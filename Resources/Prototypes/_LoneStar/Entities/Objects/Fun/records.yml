@@ -191,8 +191,8 @@
 - type: entity
   parent: BaseRecord
   id: LSRecordChristmas
-  name: wreath record
-  description: Its printed on cookie—how does that even... you know what, christmas magic.
+  name: cookie record
+  description: Its printed on cookie—how does that even... you know, whatever.
   components:
   - type: Sprite
     layers:
