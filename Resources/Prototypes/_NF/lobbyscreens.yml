@@ -58,13 +58,13 @@
   id: Medics
   background: /Textures/_NF/LobbyScreens/medics.webp
 
-- type: lobbyBackground
-  id: PlayWithCat
-  background: /Textures/_NF/LobbyScreens/playwithcat.webp
+# - type: lobbyBackground # LoneStar, it has a nouse in it.
+#   id: PlayWithCat
+#   background: /Textures/_NF/LobbyScreens/playwithcat.webp
 
-- type: lobbyBackground
-  id: Pirate
-  background: /Textures/_NF/LobbyScreens/pirate.webp
+# - type: lobbyBackground # LoneStar, too referential to one person
+#   id: Pirate
+#   background: /Textures/_NF/LobbyScreens/pirate.webp
 
 - type: lobbyBackground
   id: Spacemoff
