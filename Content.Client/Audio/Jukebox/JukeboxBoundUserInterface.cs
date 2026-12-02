@@ -1,6 +1,7 @@
 using Content.Shared.Audio.Jukebox;
 using Robust.Client.Audio;
 using Robust.Client.UserInterface;
+// using Robust.Shared.Audio.Components; // LoneStar
 using Robust.Shared.Prototypes;
 using Robust.Shared.Containers; // Frontier
 
@@ -49,7 +50,10 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
             SendMessage(new JukeboxSetPlaybackModeMessage(playbackMode));
         };
         // End Frontier: Shuffle & Repeat
-
+        // LoneStar start; Jukebox UX
+        // _menu.SetTime += SetTime;
+        // PopulateMusic();
+        // LoneStar end
         Reload();
     }
 
@@ -61,7 +65,7 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         if (_menu == null || !EntMan.TryGetComponent(Owner, out JukeboxComponent? jukebox))
             return;
 
-        PopulateMusic();
+        PopulateMusic(); // LoneStar
         _menu.SetAudioStream(jukebox.AudioStream);
 
         if (_protoManager.TryIndex(jukebox.SelectedSongId, out var songProto))
@@ -79,6 +83,7 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
     {
         //_menu?.Populate(_protoManager.EnumeratePrototypes<JukeboxPrototype>());
         // Frontier: Music Discs
+        // LoneStar start; Jukebox ux
         if (!EntMan.TryGetComponent<ContainerManagerComponent>(Owner, out var containers))
             return;
 
@@ -97,7 +102,6 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
                     if (_protoManager.TryIndex<JukeboxPrototype>(trackID, out var track))
                         tracks.Add(track);
                 }
-
                 if (tracks.Count == 0)
                     continue;
 
@@ -109,6 +113,7 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         }
 
         _menu?.Populate(records);
+        // End LoneStar: Music Discs
         // End Frontier: Music Discs
     }
 
@@ -117,12 +122,32 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         SendMessage(new JukeboxSelectedMessage(songid));
     }
 
-    // Frontier: Shuffle & Repeat
+    // public void SetTime(float time) // LoneStar, Jukebox UX
+    // {
+    //     var sentTime = time;
+
+    //     // You may be wondering, what the fuck is this
+    //     // Well we want to be able to predict the playback slider change, of which there are many ways to do it
+    //     // We can't just use SendPredictedMessage because it will reset every tick and audio updates every frame
+    //     // so it will go BRRRRT
+    //     // Using ping gets us close enough that it SHOULD, MOST OF THE TIME, fall within the 0.1 second tolerance
+    //     // that's still on engine so our playback position never gets corrected.
+    //     if (EntMan.TryGetComponent(Owner, out JukeboxComponent? jukebox) &&
+    //         EntMan.TryGetComponent(jukebox.AudioStream, out AudioComponent? audioComp))
+    //     {
+    //         audioComp.PlaybackPosition = time;
+    //     }
+    //     SendMessage(new JukeboxSetTimeMessage(sentTime));
+    // }
+    //     SendMessage(new JukeboxSetTimeMessage(sentTime));
+    // }
+
+    // LoneStar; Jukebox UX
     protected override void UpdateState(BoundUserInterfaceState state)
     {
         base.UpdateState(state);
         _menu?.UpdateState(state);
     }
-    // End Frontier
+    // LoneStar end
 }
 
