@@ -149,6 +149,10 @@
     tracks:
     - skubstep
     - DosHighUmb
+    - blatantlynuclear
+    - runningout
+    - soundstation14
+    - countdown
 
 - type: entity
   parent: BaseRecord
