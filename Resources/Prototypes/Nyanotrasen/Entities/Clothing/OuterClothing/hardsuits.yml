@@ -1,5 +1,5 @@
 - type: entity
-  parent: [ClothingOuterHardsuitBaseNF, BaseCentcommContraband]
+  parent: [ClothingOuterHardsuitBaseNF, BaseC4Contraband]
   id: ClothingOuterHardsuitERTCentcomm
   name: CentComm hardsuit
   description: An incredibly protective, gold-accented hardsuit worn by Central Command.
