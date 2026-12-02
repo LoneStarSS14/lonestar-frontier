@@ -93,4 +93,5 @@
   - type: EmptyOnMachineDeconstruct
     containers:
       - storagebase
+  - type: Dumpable # LoneStar
   # End Frontier: Music Discs
