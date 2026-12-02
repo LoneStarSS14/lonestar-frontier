@@ -1024,7 +1024,7 @@
   - ContractorMedicalTrackingImplanter
   - ContractorLightImplanter
   - ContractorBikeHornImplanter
-  - ContractorWehImplanter 
+  # - ContractorWehImplanter # LoneStar
   - ContractorSadTromboneImplanter
   - ContractorMimePowersImplanter
   - ContractorBibleUserImplanter
