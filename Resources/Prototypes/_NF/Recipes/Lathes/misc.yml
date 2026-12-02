@@ -256,14 +256,12 @@
 - type: latheRecipe
   id: NFClothingShoesBootsJetpack
   result: NFClothingShoesBootsJetpack
-  completetime: 5 
-  materials: 
-    Steel: 1500 
-    Cloth: 1500
-    Glass: 1500 
-    Plastic: 1000 
-    Gold: 300 
-    Silver: 800
+  completetime: 5
+  materials: # LoneStar v
+    Steel: 1200
+    Cloth: 600
+    Plastic: 300
+    Silver: 200
 
 - type: latheRecipe
   id: DoubleEmergencyAirTank
