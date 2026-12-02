@@ -60,6 +60,7 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     {
         if (Exists(component.AudioStream))
         {
+            PlayRecordScratch((uid, component));
             Audio.SetState(component.AudioStream, AudioState.Playing);
         }
         else
@@ -143,6 +144,9 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
 
     private void OnJukeboxPause(Entity<JukeboxComponent> ent, ref JukeboxPauseMessage args)
     {
+        if (Audio.IsPlaying(ent.Comp.AudioStream))
+            PlayRecordScratch(ent);
+
         Audio.SetState(ent.Comp.AudioStream, AudioState.Paused);
     }
 
@@ -191,8 +195,11 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     private void OnJukeboxSelected(EntityUid uid, JukeboxComponent component, JukeboxSelectedMessage args)
     {
         // LoneStar start; Jukebox UX
+        if (component.PendingTrackStart)
+            return;
+
         bool wasPlaying = Audio.IsPlaying(component.AudioStream);
-        if (wasPlaying && component.SelectedSongId != args.SongId)
+        if (wasPlaying)
             PlayRecordScratch((uid, component));
 
         component.SelectedSongId = args.SongId;
