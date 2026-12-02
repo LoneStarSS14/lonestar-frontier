@@ -32,11 +32,9 @@
     tracks:
     - bringinthehorns
     - caffeinated
-    - LoneDigger # Still no idea how this one happened
     - lifeisgreat
     - PTMinute
     - retrofunky
-    - FlipFlap
 
 - type: entity
   parent: BaseRecord
@@ -70,11 +68,13 @@
       - state: label_corporate
   - type: JukeboxContainer
     tracks:
-    - singuloose
+    - IanMarhaba
+    - FlipFlap
     - Tintin
     - Thunderdome
     - sunset
-    - frontierarrivals
+    - SunbeamPhoron
+    - DrozLeisure
 
 - type: entity
   parent: BaseRecord
@@ -105,21 +105,17 @@
     tracks:
     - AmieSuperpos
     - DrozAlone
-    - DrozLeisure
     - GhirScratch
-    - IanMarhaba
     - KCHaxors
     - AutEqu
     - AggAss
-    - SunbeamEvery
-    - SunbeamLaser
-    - SunbeamPhoron
+    - singuloose
 
 - type: entity
   parent: BaseRecord
   id: LSRecordSpace
   name: space record
-  description: You recognize the track names, but you're not sure why.
+  description: WIP.
   components:
   - type: Sprite
     layers:
@@ -130,8 +126,23 @@
     - Constellations
     - Drifting
     - starlight
-    - NymphsForest
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordDream
+  name: dream record
+  description: You recognize the track names, but you're not sure why.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_dream
+  - type: JukeboxContainer
+    tracks:
+    - SunbeamEvery
+    - SunbeamLaser
     - frontierarrivals
+    - NymphsForest
 #endregion
 
 #region Rare Records
@@ -147,7 +158,6 @@
       - state: label_bloodred
   - type: JukeboxContainer
     tracks:
-    - skubstep
     - DosHighUmb
     - blatantlynuclear
     - runningout

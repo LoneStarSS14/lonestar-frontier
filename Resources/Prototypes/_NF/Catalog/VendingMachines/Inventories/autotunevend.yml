@@ -52,6 +52,7 @@
     LSRecordJazz: 4294967295
     LSRecordPirate: 4294967295
     LSRecordPunk: 4294967295
+    LSRecordDream: 4294967295
     LSRecordGolden: 4294967295
   contrabandInventory:
 #    SeashellInstrument: 1 This is actully just static noises
