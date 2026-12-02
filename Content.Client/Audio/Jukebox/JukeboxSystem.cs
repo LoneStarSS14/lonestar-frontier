@@ -1,6 +1,7 @@
 using Content.Shared.Audio.Jukebox;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
+using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Audio.Jukebox;
@@ -20,6 +21,8 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         SubscribeLocalEvent<JukeboxComponent, AppearanceChangeEvent>(OnAppearanceChange);
         SubscribeLocalEvent<JukeboxComponent, AnimationCompletedEvent>(OnAnimationCompleted);
         SubscribeLocalEvent<JukeboxComponent, AfterAutoHandleStateEvent>(OnJukeboxAfterState);
+        SubscribeLocalEvent<JukeboxComponent, EntInsertedIntoContainerMessage>(OnMusicChanged);
+        SubscribeLocalEvent<JukeboxComponent, EntRemovedFromContainerMessage>(OnMusicChanged);
 
         _protoManager.PrototypesReloaded += OnProtoReload;
     }
@@ -52,6 +55,22 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
             return;
 
         bui.Reload();
+    }
+
+    private void OnMusicChanged(Entity<JukeboxComponent> ent, ref EntInsertedIntoContainerMessage args)
+    {
+        PopulateMusic(ent);
+    }
+
+    private void OnMusicChanged(Entity<JukeboxComponent> ent, ref EntRemovedFromContainerMessage args)
+    {
+        PopulateMusic(ent);
+    }
+
+    private void PopulateMusic(Entity<JukeboxComponent> ent)
+    {
+        if (_uiSystem.TryGetOpenUi<JukeboxBoundUserInterface>(ent.Owner, JukeboxUiKey.Key, out var bui))
+            bui.PopulateMusic();
     }
 
     private void OnAnimationCompleted(EntityUid uid, JukeboxComponent component, AnimationCompletedEvent args)
