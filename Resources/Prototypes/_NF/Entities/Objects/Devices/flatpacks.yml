@@ -968,7 +968,7 @@
   description: A flatpack used for constructing a jukebox.
   components:
   - type: Flatpack
-    entity: JukeboxEmpty
+    entity: Jukebox
   - type: StaticPrice
     price: 250
 

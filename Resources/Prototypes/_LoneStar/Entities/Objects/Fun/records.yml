@@ -1,0 +1,175 @@
+#region Common
+- type: entity
+  parent: BaseRecord
+  id: LSRecordWestern
+  name: western record
+  description: Full of the REAL classics.
+  components:
+  - type: Sprite
+    state: dusty
+  - type: JukeboxContainer
+    tracks:
+    - sinner
+    - rattlesnakerailroad
+    - meanwhilebackatthesaloon
+    - murderonthebayou
+    - lateraligator
+    - SpaceAsshowl
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordJazz
+  name: jazz record
+  description: Ya like jazz?
+  components:
+  - type: Sprite
+    state: jazz
+  - type: JukeboxContainer
+    tracks:
+    - bringinthehorns
+    - caffeinated
+    - LoneDigger # Still no idea how this one happened
+    - lifeisgreat
+    - PTMinute
+    - retrofunky
+    - FlipFlap
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordPunk
+  name: punk record
+  description: The blood stains are NOT part of the vinyl.
+  components:
+  - type: Sprite
+    state: punk
+  - type: JukeboxContainer
+    tracks:
+    - skubstep
+    - ADiffReal
+    - sensless
+    - JukeShiba
+    - dustsucker
+    - victory
+    - DosHighUmb
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordCorporate
+  name: corporate record
+  description: Fresh from earth radio, human music.
+  components:
+  - type: Sprite
+    state: corpo
+  - type: JukeboxContainer
+    tracks:
+    - singuloose
+    - Tintin
+    - Thunderdome
+    - sunset
+    - frontierarrivals
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordPirate
+  name: desert-island record
+  description: WORK IN PROGRESS.
+  components:
+  - type: Sprite
+    state: pirate
+  - type: JukeboxContainer
+    tracks:
+    - dreadpirateroberts
+    - threesheetstothewind
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordDelta
+  name: delta record
+  description: Freshly imported music from a cultural hotspot
+  components:
+  - type: Sprite
+    state: delta
+  - type: JukeboxContainer
+    tracks:
+    - AmieSuperpos
+    - DeckTheHalls
+    - DrozAlone
+    - DrozLeisure
+    - GhirScratch
+    - IanMarhaba
+    - KCHaxors
+    - AutEqu
+    - AggAss
+    - SunbeamEvery
+    - SunbeamLaser
+    - SunbeamPhoron
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordSpace
+  name: space record
+  description: You recognize the track names, but you're not sure why.
+  components:
+  - type: Sprite
+    state: space
+  - type: JukeboxContainer
+    tracks:
+    - Constellations
+    - Drifting
+    - starlight
+    - NymphsForest
+    - frontierarrivals
+#endregion
+
+#region Rare Records
+- type: entity
+  parent: BaseRecord
+  id: LSRecordBloodRed
+  name: blood-red record
+  description: Whiskey Echo Whiskey.
+  components:
+  - type: Sprite
+    state: blood
+  - type: JukeboxContainer
+    tracks:
+    - skubstep
+    - DosHighUmb
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordGolden
+  name: golden record
+  description: Certified HITs.
+  components:
+  - type: Sprite
+    state: golden
+  - type: JukeboxContainer
+    tracks:
+    - frontierarrivals
+    - PTMinute
+  - type: StaticPrice
+    price: 5000
+    vendPrice: 10000
+
+- type: entity
+  parent: BaseRecord
+  id: LSRecordWizard
+  name: magic record
+  description: This one smells ethereal.
+  components:
+  - type: Sprite
+    layers:
+    - state: wizard
+    - sprite: _NF/Objects/Specific/Wizard/runes.rsi
+      state: rune-words-05
+      color: lightblue
+      scale: 0.32, 0.32
+      shader: unshaded
+  - type: JukeboxContainer
+    tracks:
+    - thewizard
+  - type: PointLight
+    radius: 1.5
+    energy: 2
+  - type: RgbLightController
+#endregion
