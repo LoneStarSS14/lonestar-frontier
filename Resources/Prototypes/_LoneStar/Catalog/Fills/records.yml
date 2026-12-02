@@ -14,6 +14,12 @@
       - id: LSRecordDelta
       - id: LSRecordSpace
       - id: LSRecordDream
+      - id: LSRecordBee
+      - id: LSRecordChill
+      - id: LSRecordClassical
+      - id: LSRecordMetal
+      - id: LSRecordParty
+      - id: LSRecordRusty
     - id: LSRecordChristmas
       conditions:
       - !type:HolidayCondition
@@ -42,6 +48,12 @@
     - id: LSRecordDelta
     - id: LSRecordSpace
     - id: LSRecordDream
+    - id: LSRecordBee
+    - id: LSRecordChill
+    - id: LSRecordClassical
+    - id: LSRecordMetal
+    - id: LSRecordParty
+    - id: LSRecordRusty
 
 - type: entityTable
   id: LSRecordTableRare
