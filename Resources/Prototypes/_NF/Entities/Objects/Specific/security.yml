@@ -85,7 +85,7 @@
 - type: entity
   parent: BaseSecurityUplinkRadio
   id: BaseSecurityUplinkRadioSheriff
-  suffix: 20 FUC, Chief Ranger # Lonestar changes NFSD -> LSRD
+  suffix: 20 FUC, Chief Ranger
   components:
   - type: Store
     balance:
@@ -94,7 +94,7 @@
 - type: entity
   parent: BaseSecurityUplinkRadio
   id: BaseSecurityUplinkRadioOfficer
-  suffix: 15 FUC, Ranger # Lonestar changes NFSD -> LSRD
+  suffix: 15 FUC, Ranger
   components:
   - type: Store
     balance:

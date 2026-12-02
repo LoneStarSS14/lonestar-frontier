@@ -645,7 +645,7 @@
   productEntity: NFBoxMagazineTopMountedSubMachineGun35Overpressure
   icon: { sprite: _NF/Objects/Storage/boxes.rsi, state: icon-magazine }
   cost:
-    FrontierUplinkCoin: 1
+    FrontierUplinkCoin: 4 # LoneStar
   categories:
     - UplinkSecurityAmmo
   conditions:
@@ -657,7 +657,7 @@
     #   whitelist:
     #     - Sheriff
 
-- type: listing
+- type: listing # Coyote, replaced from .35 to .40
   id: UplinkSecurityPistolMagazineRubber
   name:  uplink-security-magazinepistol-rubber-40-name
   description: uplink-security-magazinepistol-rubber-40-desc
@@ -730,10 +730,10 @@
       whitelist:
         tags:
           - SecurityUplink
-    - !type:BuyerJobCondition
-      whitelist:
-        - Bailiff
-        - Sheriff
+    # - !type:BuyerJobCondition # Coyote
+    #   whitelist:
+    #     - Bailiff
+    #     - Sheriff
 
 - type: listing
   id: UplinkSecurityHypo
