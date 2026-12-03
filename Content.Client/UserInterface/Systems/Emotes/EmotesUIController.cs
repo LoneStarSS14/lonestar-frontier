@@ -263,12 +263,15 @@ public sealed class EmotesUIController : UIController, IOnStateChanged<GameplayS
             return false; // non-available emotes require speech component
         if (speech.AllowedEmotes.Contains(emote.ID))
             return true; // explicitly allowed emotes are allowed
-        // check the supplemental sounds for vocal emotes
+        // LoneStar start: include both the active voice pack and supplemental emotes.
         if (!EntityManager.TryGetComponent<VocalComponent>(player, out var vocal))
             return false; // no vocal component, no vocal emotes
-        if (vocal.EmoteSounds is not { } sounds || !_prototypeManager.TryIndex(sounds, out var esp))
-            return false; // no configured sounds, no vocal emotes
-        return esp.Sounds.ContainsKey(emote.ID); // only allow if we have sounds for them
+        return (vocal.EmoteSounds is { } sounds
+                && _prototypeManager.TryIndex(sounds, out var esp)
+                && esp.Sounds.ContainsKey(emote.ID))
+            || (_prototypeManager.TryIndex(vocal.SupplementalSounds, out var supplemental)
+                && supplemental.Sounds.ContainsKey(emote.ID));
+        // LoneStar end
     }
 
     private void HandleRadialButtonClick(EmotePrototype prototype)

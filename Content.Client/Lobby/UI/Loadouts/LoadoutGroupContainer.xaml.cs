@@ -66,15 +66,7 @@ public sealed partial class LoadoutGroupContainer : BoxContainer
 
         LoadoutsContainer.DisposeAllChildren();
 
-        var loadoutIds = new HashSet<ProtoId<LoadoutPrototype>>(_groupProto.Loadouts);
-        foreach (var subgroupId in _groupProto.Subgroups)
-        {
-            if (!protoMan.TryIndex(subgroupId, out var subgroup))
-                continue;
-
-            foreach (var loadoutId in subgroup.Loadouts)
-                loadoutIds.Add(loadoutId);
-        }
+        var loadoutIds = _groupProto.GetAllLoadouts(protoMan); // LoneStar: subgroup recursion
 
         // Skip missing or hidden loadouts before grouping.
         var validProtos = loadoutIds
@@ -121,21 +113,6 @@ public sealed partial class LoadoutGroupContainer : BoxContainer
             UpdateToggleColor(toggle, subList);
             UpdateSubGroupSelectedInfo(firstElement, firstElement.Text ?? string.Empty, subList);
         }
-
-        // Frontier: loadoutGroup subgroups
-        // LoneStar: subgroup recursivity
-        foreach (var loadoutProto in _groupProto.GetSubgroupLoadouts(protoMan))
-        {
-            if (!protoMan.TryIndex(loadoutProto, out var loadProto))
-                continue;
-
-            if (loadout.IsHidden(profile, session, loadoutProto, collection))
-                continue;
-
-            LoadoutsContainer.AddChild(CreateLoadoutUI(loadProto, profile, loadout, session, collection, loadoutSystem));
-        }
-        // End LoneStar
-        // End Frontier
     }
 
     private ToggleLoadoutButton CreateToggleButton(string groupKey, LoadoutContainer firstElement, SubLoadoutContainer subContainer)

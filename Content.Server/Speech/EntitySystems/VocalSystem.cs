@@ -65,13 +65,10 @@ public sealed class VocalSystem : EntitySystem
             return;
         }
 
-        if (component.EmoteSounds is not { } sounds)
-            return;
-
         // just play regular sound based on emote proto
         args.Handled = _chat.TryPlayEmoteSound(
             uid,
-            _proto.Index(sounds),
+            component.EmoteSounds is { } sounds ? _proto.Index(sounds) : null, // LoneStar: allow supplemental-only sounds
             component.SupplementalSounds,
             args.Emote);
     }
@@ -93,12 +90,9 @@ public sealed class VocalSystem : EntitySystem
             return true;
         }
 
-        if (component.EmoteSounds is not { } sounds)
-            return false;
-
         return _chat.TryPlayEmoteSound(
             uid,
-            _proto.Index(sounds),
+            component.EmoteSounds is { } sounds ? _proto.Index(sounds) : null, // LoneStar: allow supplemental-only sounds
             component.SupplementalSounds,
             component.ScreamId);
     }
@@ -116,6 +110,10 @@ public sealed class VocalSystem : EntitySystem
         if (!_proto.HasIndex(protoId))
             return;
 
-        component.EmoteSounds = protoId;
+        if (component.EmoteSounds != protoId) // LoneStar start: synchronize voice pack changes
+        {
+            component.EmoteSounds = protoId;
+            Dirty(uid, component);
+        } // LoneStar end
     }
 }

@@ -125,7 +125,6 @@
         amount: 5
   - type: FireVisuals
     alternateState: Standing
-  - type: LayingDown
   - type: ModifyUndies
   - type: RoleplayIncentive
   - type: Crawler

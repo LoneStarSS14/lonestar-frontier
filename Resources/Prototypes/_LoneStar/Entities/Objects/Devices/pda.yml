@@ -64,6 +64,16 @@
     state: pda-freelancer
   - type: BlipCartridge
     defaultPreset: BlipPresetPirate
+  - type: CartridgeLoader
+    preinstalled:
+    - CrewManifestCartridge
+    - NotekeeperCartridge
+    - NanoTaskCartridge
+    - NewsReaderCartridge
+    - BountyContractsCartridge
+    - AstroNavCartridge
+    - WantedListCartridge
+    - NanoChatCartridge
 
 - type: entity
   parent: BaseLSFreelancerPDA
@@ -270,4 +280,15 @@
       enum.PdaVisuals.PdaType:
         !type:String
         pda-lsrd-chief-ranger
+  - type: CartridgeLoader
+    preinstalled:
+    - CrewManifestCartridge
+    - NotekeeperCartridge
+    - NanoTaskCartridge
+    - NewsReaderCartridge
+    - BountyContractsCartridge
+    - AstroNavCartridge
+    - WantedListCartridge
+    - NanoChatCartridge
+    - LedgerCartridge
 #endregion
