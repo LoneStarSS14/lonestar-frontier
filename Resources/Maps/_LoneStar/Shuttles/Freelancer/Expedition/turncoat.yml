@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Grid
-  engineVersion: 267.3.0
+  engineVersion: 267.3.11
   forkId: ""
   forkVersion: ""
-  time: 11/25/2026 20:11:13
-  entityCount: 744
+  time: 12/01/2026 02:49:57
+  entityCount: 747
 maps: []
 grids:
 - 1
@@ -888,6 +888,18 @@ entities:
     components:
     - type: Transform
       pos: -3.5,12.5
+      parent: 1
+  - uid: 746
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -2.5,8.5
+      parent: 1
+  - uid: 747
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -2.5,9.5
       parent: 1
 - proto: AtmosFixBlockerMarker
   entities:
