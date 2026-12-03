@@ -209,28 +209,27 @@ public partial class ChatSystem
     /// </summary>
     /// <param name="uid"></param>
     /// <param name="textInput"></param>
+    /// <param name="customEmote">Whether the input did not match an available emote.</param>
     /// <param name="actuallyEmote">If true, will invoke the emote event and play sounds. If false, will only check if the emote is valid.</param>
-    /// <returns>True if the chat message should be displayed (because the emote was explicitly cancelled), false if it should not be.</returns>
-    public bool TryEmoteChatInput(EntityUid uid, string textInput, bool actuallyEmote = true) // Frontier: void<bool
+    /// <returns>False if the emote was cancelled; otherwise true.</returns>
+    public bool TryEmoteChatInput(EntityUid uid, string textInput, out bool customEmote, bool actuallyEmote = true) // LoneStar
     {
+        customEmote = true; // LoneStar
         var actionTrimmedLower = TrimPunctuation(textInput.ToLower());
         if (!_wordEmoteDict.TryGetValue(actionTrimmedLower, out var emotes)) // DeltaV, renames to emotes
             return true;
 
-        var validEmote = false; // DeltaV - Multiple emotes for the same trigger
         foreach (var emote in emotes)
         {
             if (!AllowedToUseEmote(uid, emote))
                 continue;
 
+            customEmote = false; // LoneStar
             if (!actuallyEmote || TryInvokeEmoteEvent(uid, emote))
-            {
-                validEmote = true; // DeltaV
-                break; // Frontier: break on first emote (avoid playing multiple sounds at once)
-            }
+                return true; // LoneStar: stop after the first successful emote
         }
 
-        return validEmote;
+        return customEmote; // LoneStar: suppress cancelled emotes, but allow unmatched custom text
     }
 
     static string TrimPunctuation(string textInput)

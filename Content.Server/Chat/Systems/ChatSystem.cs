@@ -768,13 +768,19 @@ public sealed partial class ChatSystem : SharedChatSystem
                 ("message", FormattedMessage.RemoveMarkupOrThrow(action)),
                 ("chatColor", chatColor ?? Color.White.ToHex())); // Coyote: makes the your name color right
 
-        if (checkEmote &&
-            !TryEmoteChatInput(source, action))
+        // LoneStar start: forward custom emotes without forwarding cancelled emotes.
+        if (checkEmote)
         {
-            var ev = new NFEntityEmotedEvent(source, action); // Frontier
-            RaiseLocalEvent(source, ev, true); // Frontier
-            return;
+            if (!TryEmoteChatInput(source, action, out var customEmote))
+                return;
+
+            if (customEmote)
+            {
+                var ev = new NFEntityEmotedEvent(source, action);
+                RaiseLocalEvent(source, ev, true);
+            }
         }
+        // LoneStar end
 
         var surveillanceEmoteEv = new SurveillanceCameraEmoteMessageEvent(source, action);
         RaiseLocalEvent(source, surveillanceEmoteEv, true);
