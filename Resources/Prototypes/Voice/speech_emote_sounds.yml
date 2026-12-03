@@ -120,6 +120,16 @@
       collection: Weh
     Hew:
       collection: Hew
+    # Begin DeltaV Additions (Frontier PR #4994)
+    Cough:
+      collection: MaleCoughs
+    Sneeze:
+      collection: MaleSneezes
+    Sigh:
+      collection: MaleSigh
+    Yawn:
+      collection: MaleYawn
+    # End DeltaV Additions
     Gasp:
       collection: MaleGasp
     DefaultDeathgasp:
@@ -158,6 +168,16 @@
       collection: Weh
     Hew:
       collection: Hew
+    # Begin DeltaV Additions (Frontier PR #4994)
+    Cough:
+      collection: FemaleCoughs
+    Sneeze:
+      collection: FemaleSneezes
+    Sigh:
+      collection: FemaleSigh
+    Yawn:
+      collection: FemaleYawn
+    # End DeltaV Additions
     Gasp:
       collection: FemaleGasp
     DefaultDeathgasp:

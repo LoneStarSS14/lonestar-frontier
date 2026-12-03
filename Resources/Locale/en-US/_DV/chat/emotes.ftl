@@ -12,3 +12,6 @@ delta-chat-emote-name-whine = Whimper
 delta-chat-emote-name-howl = Howl
 delta-chat-emote-name-awoo = Awoo
 delta-chat-emote-name-gnash = Gnash
+# LoneStar: Frontier PR #4994
+delta-chat-emote-name-quack = Quack
+delta-chat-emote-name-squawk = Squawk
