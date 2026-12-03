@@ -21,6 +21,7 @@ public sealed partial class SprayPainterDecals : Control
     public Action<Color?>? OnColorChanged;
     public Action<int>? OnAngleChanged;
     public Action<bool>? OnSnapChanged;
+    public Action<bool>? OnColorPickerToggled;
 
     private SpriteSystem? _sprite;
     private string _selectedDecal = string.Empty;
@@ -38,6 +39,7 @@ public sealed partial class SprayPainterDecals : Control
         UseCustomColorCheckBox.OnPressed += UseCustomColorCheckBoxOnOnPressed;
         SnapToTileCheckBox.OnPressed += SnapToTileCheckBoxOnOnPressed;
         ColorSelector.OnColorChanged += OnColorSelected;
+        ColorPicker.OnPressed += args => OnColorPickerToggled?.Invoke(args.Button.Pressed);
     }
 
     private void UseCustomColorCheckBoxOnOnPressed(BaseButton.ButtonEventArgs _)
@@ -146,6 +148,11 @@ public sealed partial class SprayPainterDecals : Control
 
     public void SetSelectedDecal(string name)
     {
+        // LoneStar start: Avoid rebuilding the decal grid for unrelated state updates.
+        if (_selectedDecal == name)
+            return;
+        // LoneStar end
+
         _selectedDecal = name;
 
         if (_sprite is null)
@@ -161,6 +168,12 @@ public sealed partial class SprayPainterDecals : Control
 
     public void SetColor(Color? color)
     {
+        // LoneStar start
+        if (UseCustomColorCheckBox.Pressed == color.HasValue &&
+            (!color.HasValue || ColorSelector.Color == color.Value))
+            return;
+        // LoneStar end
+
         UseCustomColorCheckBox.Pressed = color != null;
         if (color != null)
             ColorSelector.Color = color.Value;
@@ -170,5 +183,10 @@ public sealed partial class SprayPainterDecals : Control
     public void SetSnap(bool snap)
     {
         SnapToTileCheckBox.Pressed = snap;
+    }
+
+    public void SetColorPicker(bool enabled)
+    {
+        ColorPicker.Pressed = enabled;
     }
 }

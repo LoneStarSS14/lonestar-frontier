@@ -10,7 +10,14 @@
         </ScrollContainer>
 
         <BoxContainer Orientation="Vertical">
-            <ColorSelectorSliders Name="ColorSelector" IsAlphaVisible="True" />
+            <ColorSelectorSliders Name="ColorSelector" IsAlphaVisible="True">
+                <BoxContainer HorizontalAlignment="Right" VerticalAlignment="Top" SetHeight="29">
+                    <!-- LoneStar: Eyedropper tooltip. -->
+                    <Button Name="ColorPicker" ToggleMode="True" ToolTip="{Loc 'spray-painter-color-picker'}">
+                        <TextureRect TexturePath="/Textures/Interface/eyedropper.svg.png" Stretch="KeepAspectCentered" SetSize="16 16" />
+                    </Button>
+                </BoxContainer>
+            </ColorSelectorSliders>
             <CheckBox Name="UseCustomColorCheckBox" Text="{Loc 'spray-painter-use-custom-color'}" />
             <CheckBox Name="SnapToTileCheckBox" Text="{Loc 'spray-painter-use-snap-to-tile'}" />
         </BoxContainer>
