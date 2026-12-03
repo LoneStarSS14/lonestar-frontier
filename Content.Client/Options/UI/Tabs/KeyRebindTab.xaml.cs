@@ -181,8 +181,6 @@ namespace Content.Client.Options.UI.Tabs
             AddButton(ContentKeyFunctions.RotateStoredItem);
             AddButton(ContentKeyFunctions.SaveItemLocation);
             // EE section
-            AddButton(ContentKeyFunctions.ToggleStanding);
-            AddButton(ContentKeyFunctions.ToggleCrawlingUnder);
             AddButton(ContentKeyFunctions.LookUp);
             AddCheckBox("ui-options-function-hold-look-up", _cfg.GetCVar(FloofCCVars.HoldLookUp), HandleHoldLookUp);
             // EE section end
