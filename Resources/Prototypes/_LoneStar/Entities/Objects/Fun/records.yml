@@ -80,7 +80,7 @@
   parent: BaseRecord
   id: LSRecordPirate
   name: desert-island record
-  description: WORK IN PROGRESS.
+  description: Whats a pirates favourite letter? you'd think its R, but its actually the C.
   components:
   - type: Sprite
     layers:
@@ -115,7 +115,7 @@
   parent: BaseRecord
   id: LSRecordSpace
   name: space record
-  description: WIP.
+  description: What's your favorite thing about space? Mine is space.
   components:
   - type: Sprite
     layers:
