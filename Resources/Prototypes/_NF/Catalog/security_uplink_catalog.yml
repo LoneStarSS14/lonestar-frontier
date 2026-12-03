@@ -358,7 +358,7 @@
   name:  uplink-security-drozd-name
   description: uplink-security-drozd-desc
   productEntity: NFWeaponSubMachineGunDrozd
-  icon: { sprite: Objects/Weapons/Guns/SMGs/drozd.rsi, state: icon }
+  icon: { sprite: _NF/Objects/Weapons/Guns/SMGs/drozd.rsi, state: icon }
   cost:
     FrontierUplinkCoin: 8 # LoneStar
   categories:
