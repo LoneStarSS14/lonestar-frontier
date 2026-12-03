@@ -191,6 +191,7 @@
         proper: true
     - type: Climbing
     - type: StandingState
+    - type: Crawler # LoneStar
     - type: MindContainer
       showExamineInfo: true
     - type: SSDIndicator

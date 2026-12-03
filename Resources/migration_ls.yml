@@ -55,6 +55,7 @@ PoweredStrobePink: LSStrobeLightPink
 PoweredStrobeOrange: LSStrobeLightOrange
 PoweredStrobeRed: LSStrobeLightRed
 PoweredStrobeGreen: LSStrobeLightGreen
+PoweredStrobeSodiumSiren: LSStrobeLightSodiumSiren
 #- /nf_migration.yml
 PoweredlightBlueInterior: LSLightBlue
 PoweredlightColoredRed: LSLightRed
@@ -76,3 +77,6 @@ NFSpawnPointDetective: SpawnPointLSDetective
 SpawnPointBrigmedic: SpawnPointLSCorpsman
 SpawnPointPublicAffairsLiaison: SpawnPointLSClerk
 ShriffIDCard: LSLSRDChiefRangerIDCard
+
+## BangWiz migration
+LSPunkSmartFridge: BangWiz

@@ -3,8 +3,8 @@
 # Discord: ???
 
 # Maintainer Info
-# GitHub: ???
-# Discord: ???
+# GitHub: dustylens (https://github.com/dustylens)
+# Discord: dustylens
 
 # Shuttle Notes:
 #
@@ -22,7 +22,7 @@
   - Salvage
   - Engineering
   engine:
-  - AME
+  - Uranium
 
 - type: gameMap
   id: Comet

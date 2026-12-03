@@ -3,13 +3,11 @@
 # Discord: ???
 
 # Maintainer Info
-# GitHub: none
-# Discord: none
+# GitHub: crystalHex (https://github.com/crystalHex)
+# Discord: ???
 
 # Shuttle Notes:
-# Archetypes = Salvage
-# Halftypes = Medical
-# Domestic Areas = minimal
+#
 - type: vessel
   id: Dragonfly
   parent: BaseVessel

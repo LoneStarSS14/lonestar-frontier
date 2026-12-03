@@ -54,8 +54,7 @@ public sealed class VocalSystem : EntitySystem
 
     private void OnEmote(EntityUid uid, VocalComponent component, ref EmoteEvent args)
     {
-        // if (args.Handled || !args.Emote.Category.HasFlag(EmoteCategory.Vocal))
-        //     return;
+        // Coyote: Vocal sound packs can define sounds for non-vocal emotes.
         if (args.Handled)
             return;
 
@@ -69,7 +68,7 @@ public sealed class VocalSystem : EntitySystem
         // just play regular sound based on emote proto
         args.Handled = _chat.TryPlayEmoteSound(
             uid,
-            component.EmoteSounds,
+            component.EmoteSounds is { } sounds ? _proto.Index(sounds) : null, // LoneStar: allow supplemental-only sounds
             component.SupplementalSounds,
             args.Emote);
     }
@@ -93,7 +92,7 @@ public sealed class VocalSystem : EntitySystem
 
         return _chat.TryPlayEmoteSound(
             uid,
-            component.EmoteSounds,
+            component.EmoteSounds is { } sounds ? _proto.Index(sounds) : null, // LoneStar: allow supplemental-only sounds
             component.SupplementalSounds,
             component.ScreamId);
     }
@@ -107,6 +106,14 @@ public sealed class VocalSystem : EntitySystem
 
         if (!component.Sounds.TryGetValue(sex.Value, out var protoId))
             return;
-        _proto.TryIndex(protoId, out component.EmoteSounds);
+
+        if (!_proto.HasIndex(protoId))
+            return;
+
+        if (component.EmoteSounds != protoId) // LoneStar start: synchronize voice pack changes
+        {
+            component.EmoteSounds = protoId;
+            Dirty(uid, component);
+        } // LoneStar end
     }
 }

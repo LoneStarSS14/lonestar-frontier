@@ -176,7 +176,7 @@
   - type: EmitBuzzWhileDamaged
   - type: CanHostGuardian
   # - type: WeldingHealable # Coyote: Remove, they have their own topical system
-  - type: LayingDown
+  - type: Crawler
   - type: HumanoidAppearance
     species: IPC
   - type: ModifyUndies  # FLOOF Add

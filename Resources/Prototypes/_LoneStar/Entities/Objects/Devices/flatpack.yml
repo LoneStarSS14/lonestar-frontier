@@ -77,12 +77,12 @@
 #region Generic
 - type: entity
   parent: BaseFlatpack
-  id: PunkSmartFridgeFlatpack
+  id: BangWizFlatpack
   name: Bang Wiz vendomat flatpack
   description: A flatpack used for constructing a Bang Wiz gun fridge.
   components:
   - type: Flatpack
-    entity: LSPunkSmartFridge
+    entity: BangWiz
 
 - type: entity
   parent: BaseNFFlatpack

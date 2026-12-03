@@ -305,7 +305,7 @@ public sealed partial class SprayPainterWindow : DefaultWindow
     {
         _sprayPainterDecals?.SetColorPicker(colorPickerEnabled);
     }
-    #endregion
+    # endregion
 }
 
 public record SpriteListData(string Group, string Style, EntProtoId Prototype, int SelectedIndex) : ListData;

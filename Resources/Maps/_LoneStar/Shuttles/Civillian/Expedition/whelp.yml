@@ -461,8 +461,6 @@ entities:
         chunkSize: 4
     - type: GasTileOverlay
     - type: RadiationGridResistance
-    - type: BecomesStation
-      id: Whelp
     - type: NavMap
 - proto: AirAlarm
   entities:
