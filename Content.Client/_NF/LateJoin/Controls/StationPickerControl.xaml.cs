@@ -2,6 +2,7 @@ using System.Linq;
 using Content.Client._NF.LateJoin.Interfaces;
 using Content.Client._NF.LateJoin.ListItems;
 using Content.Client.Lobby;
+using Content.Client.Message;
 using Content.Client.Players.PlayTimeTracking;
 using Content.Shared.GameTicking;
 using Content.Shared.Preferences;
@@ -10,6 +11,7 @@ using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Utility;
 
 namespace Content.Client._NF.LateJoin.Controls;
 
@@ -62,7 +64,7 @@ public sealed partial class StationPickerControl : PickerControl
         }
 
         StationName.Text = _lastSelectedStation?.StationName ?? "";
-        StationDescription.Text = _lastSelectedStation?.StationDescription ?? "";
+        StationDescription.SetUserText(FormattedMessage.FromMarkupPermissive(_lastSelectedStation?.StationDescription ?? ""));
     }
 
     private void OnStationPressed(StationListItem.ViewState stationItemViewState)

@@ -87,6 +87,11 @@ public sealed partial class WantedListUiFragment : BoxContainer
         FormattedMessage GetLoc(string fluentId, params (string,object)[] args)
         {
             var msg = new FormattedMessage();
+            for (var i = 0; i < args.Length; i++)
+            {
+                if (args[i].Item2 is string text)
+                    args[i].Item2 = FormattedMessage.EscapeText(text);
+            }
             var fluent = Loc.GetString(fluentId, args);
             msg.AddMarkupPermissive(fluent);
             return msg;

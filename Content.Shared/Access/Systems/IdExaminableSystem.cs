@@ -71,10 +71,10 @@ public sealed class IdExaminableSystem : EntitySystem
 
         var val = string.IsNullOrWhiteSpace(id.FullName)
             ? Loc.GetString(id.NameLocId,
-                ("jobSuffix", jobSuffix))
+                ("jobSuffix", FormattedMessage.EscapeText(jobSuffix)))
             : Loc.GetString(id.FullNameLocId,
-                ("fullName", id.FullName),
-                ("jobSuffix", jobSuffix));
+                ("fullName", FormattedMessage.EscapeText(id.FullName)),
+                ("jobSuffix", FormattedMessage.EscapeText(jobSuffix)));
 
         return val;
     }
