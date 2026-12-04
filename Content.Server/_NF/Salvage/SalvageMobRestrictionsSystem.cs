@@ -5,10 +5,10 @@ using Content.Shared.Mobs;
 using Content.Server.Administration.Logs;
 using Content.Server.Chat.Managers;
 using Content.Server.Popups;
-using Content.Server.Shuttles.Components;
 using Content.Shared.Database;
 using Content.Shared.Popups;
 using Robust.Shared.Player;
+using System.Linq; // LoneStar
 
 namespace Content.Server._NF.Salvage;
 
@@ -32,6 +32,11 @@ public sealed class SalvageMobRestrictionsSystem : EntitySystem
 
     private void OnInit(EntityUid uid, NFSalvageMobRestrictionsComponent component, ComponentInit args)
     {
+        // LoneStar start
+        if (component.ReleasedFromGrid)
+            return;
+        // LoneStar end
+
         var gridUid = Transform(uid).ParentUid;
         if (!EntityManager.EntityExists(gridUid))
         {
@@ -58,11 +63,20 @@ public sealed class SalvageMobRestrictionsSystem : EntitySystem
 
     private void OnRemoveGrid(EntityUid uid, SalvageMobRestrictionsGridComponent component, ComponentRemove args)
     {
-        foreach (EntityUid target in component.MobsToKill)
+        foreach (EntityUid target in component.MobsToKill.ToArray()) // LoneStar
         {
             // Don't destroy yourself, don't destroy things being destroyed.
             if (uid == target || TerminatingOrDeleted(target))
                 continue;
+
+            // LoneStar start
+            if (Transform(target).GridUid != uid &&
+                TryComp<NFSalvageMobRestrictionsComponent>(target, out var restrictions))
+            {
+                ReleaseFromGrid(target, restrictions);
+                continue;
+            }
+            // LoneStar end
 
             if (TryComp(target, out BodyComponent? body))
             {
@@ -79,6 +93,22 @@ public sealed class SalvageMobRestrictionsSystem : EntitySystem
             }
         }
     }
+
+    // LoneStar start
+    public void ReleaseFromGrid(EntityUid uid, NFSalvageMobRestrictionsComponent component)
+    {
+        if (component.ReleasedFromGrid)
+            return;
+
+        if (TryComp(component.LinkedGridEntity, out SalvageMobRestrictionsGridComponent? grid))
+            grid.MobsToKill.Remove(uid);
+
+        component.LinkedGridEntity = EntityUid.Invalid;
+        component.ReleasedFromGrid = true;
+        EntityManager.AddComponents(uid, component.AddComponentsReturnGrid);
+        EntityManager.RemoveComponents(uid, component.RemoveComponentsReturnGrid);
+    }
+    // LoneStar end
 
     private void OnMobState(EntityUid uid, NFSalvageMobRestrictionsComponent component, MobStateChangedEvent args)
     {
@@ -104,30 +134,13 @@ public sealed class SalvageMobRestrictionsSystem : EntitySystem
         if (TerminatingOrDeleted(uid))
             return;
 
+        // LoneStar start
+        if (component.ReleasedFromGrid)
+            return;
+        // LoneStar end
+
         var gridUid = Transform(uid).GridUid;
         var popupMessage = Loc.GetString(component.LeaveGridPopup);
-
-        // If this NPC gets onto a shuttle grid, release salvage restrictions permanently.
-        // This allows it to return with the ship and avoids expedition cleanup deleting it.
-        // Keep the component so death-state add/remove behavior still runs (e.g. Unrevivable on death).
-        if (gridUid is { } currentGrid && HasComp<ShuttleComponent>(currentGrid))
-        {
-            if (component.LinkedGridEntity != currentGrid)
-            {
-                if (TryComp(component.LinkedGridEntity, out SalvageMobRestrictionsGridComponent? oldGrid))
-                    oldGrid.MobsToKill.Remove(uid);
-
-                if (!TryComp(currentGrid, out SalvageMobRestrictionsGridComponent? shuttleGrid))
-                    shuttleGrid = AddComp<SalvageMobRestrictionsGridComponent>(currentGrid);
-
-                shuttleGrid.MobsToKill.Add(uid);
-                component.LinkedGridEntity = currentGrid;
-            }
-
-            EntityManager.AddComponents(uid, component.AddComponentsReturnGrid);
-            EntityManager.RemoveComponents(uid, component.RemoveComponentsReturnGrid);
-            return;
-        }
 
         if (component.LinkedGridEntity == gridUid && HasComp<SalvageMobRestrictionsGridComponent>(gridUid))
         {

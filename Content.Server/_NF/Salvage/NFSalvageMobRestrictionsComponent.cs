@@ -15,9 +15,16 @@ public sealed partial class NFSalvageMobRestrictionsComponent : Component
     [DataField, ViewVariables(VVAccess.ReadOnly)]
     public EntityUid LinkedGridEntity = EntityUid.Invalid;
 
+    // LoneStar start
     /// <summary>
-    /// If set to false, this mob will not be despawned when its linked entity is despawned.
-    /// Useful for event ghost roles, for instance.
+    /// Grid cleanup and movement restrictions have been released while death behavior remains active.
+    /// </summary>
+    [DataField]
+    public bool ReleasedFromGrid;
+    // LoneStar end
+
+    /// <summary>
+    /// Controls leave-grid warnings; mobs off the linked grid survive grid cleanup. // LoneStar
     /// </summary>
     [DataField]
     public bool DespawnIfOffLinkedGrid = true;
