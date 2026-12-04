@@ -1,5 +1,5 @@
 ﻿using Content.Client.ContextMenu.UI;
-using Content.Client.Message;
+using Content.Client.Message; // LoneStar
 using Content.Shared.Verbs;
 using Robust.Shared.Maths;
 using Robust.Shared.Utility;
@@ -19,7 +19,7 @@ public sealed partial class ConfirmationMenuElement : ContextMenuElement
             var message = new FormattedMessage();
             message.PushColor(Color.White);
             message.AddMarkupPermissive(value.Trim());
-            Label.SetUserText(message);
+            Label.SetUserText(message); // LoneStar
         }
     }
 

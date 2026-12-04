@@ -1,5 +1,5 @@
 using System.Linq;
-using Content.Client.Message;
+using Content.Client.Message; // LoneStar
 using Content.Client._NF.LateJoin.Interfaces;
 using Content.Client._NF.LateJoin.ListItems;
 using Content.Client.Lobby;
@@ -87,7 +87,7 @@ public sealed partial class CrewPickerControl : PickerControl
         }
 
         StationName.Text = _lastSelectedStation?.StationName ?? "";
-        StationDescription.SetUserText(BuildDescription(_lastSelectedStation));
+        StationDescription.SetUserText(BuildDescription(_lastSelectedStation)); // LoneStar
     }
 
     private void ToggleHideJoblessShips()
@@ -242,7 +242,7 @@ public sealed partial class CrewPickerControl : PickerControl
 
             foreach (var crewMember in state.Crew.Values)
             {
-                msg.AddText($"• {crewMember}");
+                msg.AddText($"• {crewMember}"); // LoneStar
                 msg.PushNewline();
             }
         }

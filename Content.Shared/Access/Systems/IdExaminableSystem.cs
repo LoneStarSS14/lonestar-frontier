@@ -69,12 +69,14 @@ public sealed class IdExaminableSystem : EntitySystem
     {
         var jobSuffix = string.IsNullOrWhiteSpace(id.LocalizedJobTitle) ? string.Empty : $" ({id.LocalizedJobTitle})";
 
+        // LoneStar start
         var val = string.IsNullOrWhiteSpace(id.FullName)
             ? Loc.GetString(id.NameLocId,
                 ("jobSuffix", FormattedMessage.EscapeText(jobSuffix)))
             : Loc.GetString(id.FullNameLocId,
                 ("fullName", FormattedMessage.EscapeText(id.FullName)),
                 ("jobSuffix", FormattedMessage.EscapeText(jobSuffix)));
+        // LoneStar end
 
         return val;
     }
