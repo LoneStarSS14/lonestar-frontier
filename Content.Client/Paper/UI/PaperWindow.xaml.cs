@@ -12,6 +12,7 @@ using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Utility;
 using Robust.Client.UserInterface.RichText;
 using Content.Client.UserInterface.RichText;
+using Content.Client.Message; // LoneStar
 using Robust.Shared.Input;
 using Robust.Shared.IoC;
 
@@ -312,7 +313,7 @@ namespace Content.Client.Paper.UI
             }
             // End Frontier
 
-            WrittenTextLabel.SetMessage(msg, _allowedTags, DefaultTextColor);
+            WrittenTextLabel.SetMessage(RichTextLabelExt.NormalizeFormattingAliases(msg), _allowedTags, DefaultTextColor); // LoneStar
 
             WrittenTextLabel.Visible = !isEditing && state.Text.Length > 0;
             WrittenTextContainer.Visible = false;
@@ -350,7 +351,7 @@ namespace Content.Client.Paper.UI
             // The markup system converts [form] and [signature] tags into interactive buttons
             var fm = new FormattedMessage();
             fm.AddMarkupPermissive(state.Text);
-            WrittenTextLabel.SetMessage(fm, _allowedTags, DefaultTextColor);
+            WrittenTextLabel.SetMessage(RichTextLabelExt.NormalizeFormattingAliases(fm), _allowedTags, DefaultTextColor); // LoneStar
 
             // Add extra bottom margin based on tag count to prevent cutoff (only in read mode)
             var tagCount = CountTags(state.Text);
