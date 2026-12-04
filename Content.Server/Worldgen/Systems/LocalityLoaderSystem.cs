@@ -13,6 +13,7 @@ public sealed class LocalityLoaderSystem : BaseWorldSystem
 {
     [Dependency] private readonly TransformSystem _xformSys = default!;
     [Dependency] private readonly LinkedLifecycleGridSystem _linkedLifecycleGrid = default!; // Frontier
+    [Dependency] private readonly SalvageMobRestrictionsSystem _mobRestrictions = default!; // LoneStar
 
     // Frontier: space debris destruction
     public override void Initialize()
@@ -74,8 +75,15 @@ public sealed class LocalityLoaderSystem : BaseWorldSystem
 
         while (query.MoveNext(out var salvUid, out var salvMob))
         {
-            if (entity == salvMob.LinkedGridEntity)
+            // LoneStar start
+            if (entity != salvMob.LinkedGridEntity)
+                continue;
+
+            if (Transform(salvUid).GridUid == entity)
                 QueueDel(salvUid);
+            else
+                _mobRestrictions.ReleaseFromGrid(salvUid, salvMob);
+            // LoneStar end
         }
 
         // Do not delete the grid, it is being deleted.

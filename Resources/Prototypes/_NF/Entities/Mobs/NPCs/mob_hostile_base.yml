@@ -116,22 +116,24 @@
 - type: entity
   abstract: true
   id: NFMobBossRestrictions
-  components:
-  - type: NFSalvageMobRestrictions
-    addComponentsLeaveGrid:
-    - type: TimedDespawn
-      lifetime: 15
-    - type: PassiveDamage
-      allowedStates:
-      - Alive
-      damage:
-        types:
-          Cellular: 1
-    - type: Pacified
-    removeComponentsReturnGrid:
-    - type: TimedDespawn
-    - type: PassiveDamage
-    - type: Pacified
+  # LoneStar start
+  # components:
+  # - type: NFSalvageMobRestrictions
+  #   addComponentsLeaveGrid:
+  #   - type: TimedDespawn
+  #     lifetime: 15
+  #   - type: PassiveDamage
+  #     allowedStates:
+  #     - Alive
+  #     damage:
+  #       types:
+  #         Cellular: 1
+  #   - type: Pacified
+  #   removeComponentsReturnGrid:
+  #   - type: TimedDespawn
+  #   - type: PassiveDamage
+  #   - type: Pacified
+  # LoneStar end
 
 - type: entity
   abstract: true
@@ -145,14 +147,14 @@
         enum.StrippingUiKey.Key:
          type: StrippableBoundUserInterface
     removeComponentsOnDeath:
-#    - type: Pullable # TODO: This makes the mob stuck to your hand if it dies when you pull it
+    # - type: Pullable # TODO: This makes the mob stuck to your hand if it dies when you pull it
     - type: Carriable # Carrying system from nyanotrasen.
     - type: Tool
     - type: Prying
     - type: MovementIgnoreGravity
     - type: Access
     addComponentsOnRevival:
-#    - type: Pullable # TODO: This makes the mob stuck to your hand if it dies when you pull it
+    # - type: Pullable # TODO: This makes the mob stuck to your hand if it dies when you pull it
     - type: Carriable # Carrying system from nyanotrasen.
     - type: Tool
       speedModifier: 1.5
