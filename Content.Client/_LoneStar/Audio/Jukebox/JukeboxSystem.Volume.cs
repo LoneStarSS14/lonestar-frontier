@@ -1,5 +1,6 @@
 using Content.Shared.Audio.Jukebox;
 using Content.Shared.CCVar;
+using Robust.Client.Audio;
 using Robust.Shared.Audio.Components;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Configuration;
@@ -15,16 +16,26 @@ public sealed partial class JukeboxSystem
 
     private void InitializeJukeboxVolume()
     {
+        SubscribeLocalEvent<AudioComponent, ComponentStartup>(OnAudioStartup);
+        SubscribeLocalEvent<AudioComponent, ComponentShutdown>(OnAudioShutdown);
+        SubscribeLocalEvent<AudioComponent, AfterAutoHandleStateEvent>(
+            OnAudioState, after: [typeof(AudioSystem)]);
         Subs.CVar(_cfg, CCVars.JukeboxVolume, OnJukeboxVolumeChanged, true);
     }
 
-    public override void Update(float frameTime)
+    private void OnAudioStartup(Entity<AudioComponent> audio, ref ComponentStartup args)
     {
-        base.Update(frameTime);
+        UpdateJukeboxAudioVolume(audio);
+    }
 
-        var query = EntityQueryEnumerator<AudioComponent>();
-        while (query.MoveNext(out var uid, out var component))
-            UpdateJukeboxAudioVolume((uid, component));
+    private void OnAudioShutdown(Entity<AudioComponent> audio, ref ComponentShutdown args)
+    {
+        _jukeboxBaseVolumes.Remove(audio.Owner);
+    }
+
+    private void OnAudioState(Entity<AudioComponent> audio, ref AfterAutoHandleStateEvent args)
+    {
+        UpdateJukeboxAudioVolume(audio);
     }
 
     private void OnJukeboxVolumeChanged(float volume)
