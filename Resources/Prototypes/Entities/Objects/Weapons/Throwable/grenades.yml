@@ -434,9 +434,7 @@
       path: /Audio/Items/smoke_grenade_prime.ogg
 
 - type: entity
-  parent:
-  - SmokeGrenade
-  - NotContraband # Frontier: removed BaseCivilianContraband
+  parent: [ BaseClearContraband, SmokeGrenade ] # Frontier: BaseCivilianContraband<BaseClearContraband
   id: CleanerGrenade
   name: cleanade
   description: Special grenade for janitors, releasing large cloud of space cleaner foam.
@@ -475,7 +473,7 @@
 - type: entity
   parent:
   - SmokeGrenade
-  - NotContraband
+  - BaseClearContraband # Frontier: BaseEngineeringContraband<BaseClearContraband
   id: MetalFoamGrenade
   name: metal foam grenade
   description: An emergency tool used for patching hull breaches with special quick-set metal foam. Almost as good as real floors!

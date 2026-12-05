@@ -1,9 +1,6 @@
 #region Bunnysuit
 - type: loadout
   id: FreelancerClothingBunnyEarsPirate
-  hideEffects:
-  - !type:GroupLoadoutEffect
-    proto: NFHeadwearCapable
   price: 0
   equipment:
     head: BunnyEarsPirate

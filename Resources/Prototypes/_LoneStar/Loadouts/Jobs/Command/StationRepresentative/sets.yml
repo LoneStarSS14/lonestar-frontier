@@ -1,9 +1,6 @@
 #region Bunnysuit
 - type: loadout
   id: StationRepClothingBunnyEarsSR
-  hideEffects:
-  - !type:GroupLoadoutEffect
-    proto: NFHeadwearCapable
   price: 0
   equipment:
     head: BunnyEarsSR

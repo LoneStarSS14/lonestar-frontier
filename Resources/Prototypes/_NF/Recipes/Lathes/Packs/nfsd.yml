@@ -32,6 +32,9 @@
   - NFAmmunitionBoxPistol45
   - NFAmmunitionBoxPistol45Overpressure
   - NFAmmunitionBoxPistol45Rubber
+  - NFMagazineGrenadeEmpty
+  - NFGrenadeFlash
+  - NFGrenadeEMP
 
 - type: latheRecipePack
   id: NfsdToolsStatic
@@ -53,6 +56,10 @@
   - PowerCageMedium
   - PowerCageSmall
   - PowerCageRechargerCircuitboard
+  - NFClothingNeckCardNfsdWrit
+  - NFBaseClothingNeckHolsterThighNfsd
+  - NFBaseClothingNeckSheathThighNfsd
+  - JetpackNfsd
 
 - type: latheRecipePack
   id: NfsdTargetsStatic
@@ -81,3 +88,12 @@
   recipes:
   - GyroscopeNfsdMachineCircuitboard
   - ThrusterNfsdMachineCircuitboard
+
+- type: latheRecipePack
+  id: NfsdReportingStatic
+  recipes:
+  - CassetteTape
+  - TapeRecorder
+  - ClothingNeckBodyCameraNFSD
+  - Gavel
+  - GavelBlock

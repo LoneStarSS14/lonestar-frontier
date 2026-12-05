@@ -13,6 +13,7 @@
     MedicalTrackingImplanter: 4294967295
     SadTromboneImplanter: 4294967295
     BikeHornImplanter: 4294967295
+    # WehImplanter: 4294967295 # Infinite # LoneStar
     LightImplanter: 4294967295
     BalanceImplanter: 4294967295 # LoneStar
     MedTekCartridge: 4294967295
