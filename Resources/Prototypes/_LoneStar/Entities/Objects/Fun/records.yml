@@ -196,7 +196,7 @@
     - LSVinylSpaceGardener
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordBee
   name: bee record
   description: Honk?
@@ -213,7 +213,7 @@
     - LSVinylLayEggIsTrue
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordChill
   name: chill record
   description: For taking it easy, no matter where the shift takes you.
@@ -233,7 +233,7 @@
     - LSVinylWaystations
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordClassical
   name: classical record
   description: Timeless music for a timeless universe.
@@ -254,7 +254,7 @@
     - LSVinylWinterVivaldi
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordMetal
   name: metal record
   description: The grooves are heavy. So is the personnel loss.
@@ -272,7 +272,7 @@
     - LSVinylXtra
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordParty
   name: party record
   description: A guaranteed cure for an otherwise productive day.
@@ -291,7 +291,7 @@
     - LSVinylSpaceRadiation
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordRusty
   name: rusty record
   description: It sounds exactly as questionable as it looks.
