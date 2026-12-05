@@ -15,8 +15,6 @@
                 <ui:OptionSlider Name="SliderVolumeWeatherEffects" Title="{Loc 'ui-options-weather-effects-volume'}" />
                 <!-- _CS End -->
                 <ui:OptionSlider Name="SliderVolumeExpedMusic" Title="{Loc 'ui-options-exped-music-volume'}" /> <!-- Frontier: exped volume slider -->
-                <!-- LoneStar: jukebox volume slider -->
-                <ui:OptionSlider Name="SliderVolumeJukebox" Title="{Loc 'ui-options-jukebox-volume'}" />
                 <ui:OptionSlider Name="SliderVolumeLobby" Title="{Loc 'ui-options-lobby-volume'}" />
                 <ui:OptionSlider Name="SliderVolumeInterface" Title="{Loc 'ui-options-interface-volume'}" />
                 <ui:OptionSlider Name="SliderMaxAmbienceSounds" Title="{Loc 'ui-options-ambience-max-sounds'}"
