@@ -8,12 +8,9 @@
   abstract: true
   components:
   - type: Sprite
-    # LoneStar start
-    sprite: _LoneStar/Objects/Fun/records.rsi
-    layers:
-      - state: icon_vinyl
-      - state: label_corporate
-    # LoneStar end
+    sprite: _NF/Objects/Fun/records.rsi
+    state: baserecord
+    scale: 0.5, 0.5
   - type: Item
     shape:
     - 0,0,1,1
