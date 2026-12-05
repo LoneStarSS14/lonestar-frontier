@@ -42,21 +42,18 @@ public sealed class RotationVisualizerSystem : SharedRotationVisualsSystem
     /// </summary>
     public void AnimateSpriteRotation(EntityUid uid, SpriteComponent spriteComp, Angle rotation, float animationTime)
     {
-        // LoneStar start: cancel stale animations even when the sprite already matches the new target.
-        const string animationKey = "rotate";
-        if (TryComp<AnimationPlayerComponent>(uid, out var existingAnimation) &&
-            _animation.HasRunningAnimation(existingAnimation, animationKey))
-        {
-            _animation.Stop((uid, existingAnimation), animationKey);
-        }
-        // LoneStar end
-
         if (spriteComp.Rotation.Equals(rotation))
         {
             return;
         }
 
         var animationComp = EnsureComp<AnimationPlayerComponent>(uid);
+        const string animationKey = "rotate";
+        // Stop the current rotate animation and then start a new one
+        if (_animation.HasRunningAnimation(animationComp, animationKey))
+        {
+            _animation.Stop((uid, animationComp), animationKey);
+        }
 
         var animation = new Animation
         {
