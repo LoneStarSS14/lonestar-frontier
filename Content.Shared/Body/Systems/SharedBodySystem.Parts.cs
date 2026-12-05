@@ -162,7 +162,7 @@ public partial class SharedBodySystem
             UpdateMovementSpeed(bodyEnt);
             Dirty(bodyEnt, bodyEnt.Comp);
 
-            if (!bodyEnt.Comp.LegEntities.Any())
+            if (!_timing.ApplyingState && !bodyEnt.Comp.LegEntities.Any()) // LoneStar: PVS detaches are not actual leg removals.
             {
                 Standing.Down(bodyEnt);
             }
