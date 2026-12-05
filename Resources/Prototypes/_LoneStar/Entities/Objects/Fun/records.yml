@@ -1,6 +1,22 @@
-#region Common
 - type: entity
   parent: BaseRecord
+  id: LSBaseRecord
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Fun/records.rsi
+    layers:
+      - state: icon_vinyl
+      - state: label_corporate
+  - type: Item
+    shape:
+    - 0,0,1,1
+  - type: StaticPrice
+    price: 100
+
+#region Common
+- type: entity
+  parent: LSBaseRecord
   id: LSRecordWestern
   name: western record
   description: Full of the REAL classics.
@@ -22,7 +38,7 @@
     - LSVinylDawsonsChristian
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordJazz
   name: jazz record
   description: Ya like jazz?
@@ -42,7 +58,7 @@
     - LSVinylSpaceJazz
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordPunk
   name: punk record
   description: The blood stains are NOT part of the vinyl.
@@ -64,7 +80,7 @@
     - LSVinylGetThatAntag
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordCorporate
   name: corporate record
   description: Fresh from earth radio, human music.
@@ -94,7 +110,7 @@
     - LSVinylVibingOverVenus
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordPirate
   name: desert-island record
   description: Whats a pirates favourite letter? you'd think its R, but its actually the C.
@@ -109,7 +125,7 @@
     - threesheetstothewind
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordDelta
   name: delta record
   description: Freshly imported music from a cultural hotspot
@@ -134,7 +150,7 @@
     - LSVinylTraitorousIntent
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordSpace
   name: space record
   description: What's your favorite thing about space? Mine is space.
@@ -156,7 +172,7 @@
     - LSVinylMonument
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordDream
   name: dream record
   description: You recognize the track names, but you're not sure why.
@@ -301,7 +317,7 @@
 
 #region Rare Records
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordBloodRed
   name: blood-red record
   description: Whiskey Echo Whiskey.
@@ -322,7 +338,7 @@
     - LSVinylViolet
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordGolden
   name: golden record
   description: Certified HITs.
@@ -343,7 +359,7 @@
     vendPrice: 10000
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordWizard
   name: magic record
   description: This one smells ethereal.
@@ -363,7 +379,7 @@
   - type: RgbLightController
 
 - type: entity
-  parent: BaseRecord
+  parent: LSBaseRecord
   id: LSRecordChristmas
   name: cookie record
   description: Its printed on cookie—how does that even... you know, whatever.
