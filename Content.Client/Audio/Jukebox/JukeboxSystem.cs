@@ -8,7 +8,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.Audio.Jukebox;
 
 
-public sealed partial class JukeboxSystem : SharedJukeboxSystem // LoneStar
+public sealed class JukeboxSystem : SharedJukeboxSystem
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
     [Dependency] private readonly AnimationPlayerSystem _animationPlayer = default!;
@@ -24,7 +24,6 @@ public sealed partial class JukeboxSystem : SharedJukeboxSystem // LoneStar
         SubscribeLocalEvent<JukeboxComponent, AfterAutoHandleStateEvent>(OnJukeboxAfterState);
         SubscribeLocalEvent<JukeboxComponent, EntInsertedIntoContainerMessage>(OnMusicChanged); // LoneStar
         SubscribeLocalEvent<JukeboxComponent, EntRemovedFromContainerMessage>(OnMusicChanged); // LoneStar
-        InitializeJukeboxVolume(); // LoneStar
 
         _protoManager.PrototypesReloaded += OnProtoReload;
     }

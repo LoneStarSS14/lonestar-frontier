@@ -63,12 +63,6 @@ public sealed partial class AudioTab : Control
             SliderVolumeLobby,
             scale: ContentAudioSystem.LobbyMultiplier);
 
-        // LoneStar start
-        Control.AddOptionPercentSlider(
-            CCVars.JukeboxVolume,
-            SliderVolumeJukebox);
-        // LoneStar end
-
         Control.AddOptionPercentSlider(
             CCVars.InterfaceVolume,
             SliderVolumeInterface,
