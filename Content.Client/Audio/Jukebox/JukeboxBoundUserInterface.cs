@@ -52,7 +52,7 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         // End Frontier: Shuffle & Repeat
         // LoneStar start; Jukebox UX
         // _menu.SetTime += SetTime;
-        // PopulateMusic();
+        PopulateMusic(); // LoneStar
         // LoneStar end
         Reload();
     }
@@ -65,7 +65,6 @@ public sealed class JukeboxBoundUserInterface : BoundUserInterface
         if (_menu == null || !EntMan.TryGetComponent(Owner, out JukeboxComponent? jukebox))
             return;
 
-        PopulateMusic(); // LoneStar
         _menu.SetAudioStream(jukebox.AudioStream);
 
         if (_protoManager.TryIndex(jukebox.SelectedSongId, out var songProto))
