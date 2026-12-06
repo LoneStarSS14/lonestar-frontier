@@ -58,7 +58,6 @@
     LSRecordClassical: 4294967295
     LSRecordMetal: 4294967295
     LSRecordParty: 4294967295
-    LSRecordRusty: 4294967295
     LSRecordGolden: 4294967295
   contrabandInventory:
 #    SeashellInstrument: 1 This is actully just static noises

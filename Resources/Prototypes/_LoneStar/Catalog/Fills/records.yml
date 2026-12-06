@@ -19,7 +19,6 @@
       - id: LSRecordClassical
       - id: LSRecordMetal
       - id: LSRecordParty
-      - id: LSRecordRusty
     - id: LSRecordChristmas
       conditions:
       - !type:HolidayCondition
@@ -53,7 +52,7 @@
     - id: LSRecordClassical
     - id: LSRecordMetal
     - id: LSRecordParty
-    - id: LSRecordRusty
+    - id: LSRecordRusty # Only from random, its just fart noises.
 
 - type: entityTable
   id: LSRecordTableRare
