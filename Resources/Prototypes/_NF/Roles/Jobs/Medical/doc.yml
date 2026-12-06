@@ -45,7 +45,7 @@
     back:
     - StationAdministrationConsoleFlatpack
     - MobileComputerTabletopCommsFlatpack
-    - BoxFolderMedicalDoctor
+    - BoxFolderDoc
     - RubberStampDoc
 
 - type: chameleonOutfit

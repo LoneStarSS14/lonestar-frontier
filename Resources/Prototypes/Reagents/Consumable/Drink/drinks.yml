@@ -464,7 +464,7 @@
         type: Remove
       - !type:AdjustReagent
         reagent: Theobromine
-        amount: 0.025
+        amount: 0.05
       - !type:AdjustReagent # Frontier
         conditions: # Frontier
         - !type:ReagentThreshold # Frontier

@@ -9,10 +9,10 @@
   - ShipyardAkupara
   - ShipyardAlbatross
   - ShipyardAmbition
+  - ShipyardAnchor
   - ShipyardApothecary
   - ShipyardBarge
   - ShipyardBaroness
-  - ShipyardBazaar
   - ShipyardBocadillo
   - ShipyardBodkin
   - ShipyardBookworm
@@ -42,6 +42,7 @@
   - ShipyardHauler
   - ShipyardHarbormaster
   - ShipyardHonker
+  - ShipyardHound
   - ShipyardInvestigator
   - ShipyardIzakaya
   - ShipyardKestrel
@@ -69,6 +70,7 @@
   - ShipyardStronghold
   - ShipyardSurveyor
   - ShipyardTide
+  - ShipyardTyne
   - ShipyardVagabond
   - ShipyardVoltage
   - ShipyardVitalis
@@ -99,6 +101,11 @@
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Ambition.xml"
 
 - type: guideEntry
+  id: ShipyardAnchor
+  name: guide-entry-shipyard-anchor
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Anchor.xml"
+
+- type: guideEntry
   id: ShipyardApothecary
   name: guide-entry-shipyard-apothecary
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Apothecary.xml"
@@ -117,11 +124,6 @@
   id: ShipyardBaroness
   name: guide-entry-shipyard-baroness
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Baroness.xml"
-
-- type: guideEntry
-  id: ShipyardBazaar
-  name: guide-entry-shipyard-bazaar
-  text: "/ServerInfo/_NF/Guidebook/Shipyard/Bazaar.xml"
 
 - type: guideEntry
   id: ShipyardBocadillo
@@ -269,6 +271,11 @@
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Honker.xml"
 
 - type: guideEntry
+  id: ShipyardHound
+  name: guide-entry-shipyard-hound
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Hound.xml"
+
+- type: guideEntry
   id: ShipyardInvestigator
   name: guide-entry-shipyard-investigator
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Investigator.xml"
@@ -413,6 +420,11 @@
   id: ShipyardTide
   name: guide-entry-shipyard-tide
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Tide.xml"
+
+- type: guideEntry
+  id: ShipyardTyne
+  name: guide-entry-shipyard-tyne
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Tyne.xml"
 
 - type: guideEntry
   id: ShipyardVitalis

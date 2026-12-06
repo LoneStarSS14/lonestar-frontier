@@ -9,7 +9,12 @@
     "apothecary, charon, caladrius, dragoon, gaslight, druid, pulsar, retort, stasis, surveyor by dustylens (discord/github).",
     "barge, eagle, hauler, phoenix, placebo, skipper, sparrow by Mygnol (discord/github)",
     "izakaya by AmbitiousFailure (discord/github)",
-    "nook by Chervjakys (discord/github)"
+    "nook by Chervjakys (discord/github)",
+    "anchor by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "mccargo by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "hound by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "firefighter by bartholomew_dingleberry/Bartholemew-Dingleberry (discord/github)",
+    "baroness, bodkin, bookworm, ceres, hammer, lyrae, tyne by Arimah (discord/github)"
   ],
   "metaAtlas": false,
   "size": {
@@ -24,16 +29,25 @@
       "name": "ambition"
     },
     {
+      "name": "anchor"
+    },
+    {
       "name": "apothecary"
     },
     {
       "name": "barge"
     },
     {
-      "name": "bazaar"
+      "name": "baroness"
     },
     {
       "name": "bocadillo"
+    },
+    {
+      "name": "bodkin"
+    },
+    {
+      "name": "bookworm"
     },
     {
       "name": "brigand"
@@ -75,6 +89,9 @@
       "name": "eagle"
     },
     {
+      "name": "firefighter"
+    },
+    {
       "name": "garden"
     },
     {
@@ -84,6 +101,9 @@
       "name": "gaslight"
     },
     {
+      "name": "hammer"
+    },
+    {
       "name": "harbormaster"
     },
     {
@@ -91,6 +111,9 @@
     },
     {
       "name": "honker"
+    },
+    {
+      "name": "hound"
     },
     {
       "name": "investigator"
@@ -112,6 +135,12 @@
     },
     {
       "name": "loader"
+    },
+    {
+      "name": "lyrae"
+    },
+    {
+      "name": "mccargo"
     },
     {
       "name": "nightlight"
@@ -154,6 +183,9 @@
     },
     {
       "name": "tide"
+    },
+    {
+      "name": "tyne"
     },
     {
       "name": "vagabond"

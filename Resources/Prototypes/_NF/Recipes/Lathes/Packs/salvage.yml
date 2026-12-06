@@ -12,13 +12,14 @@
   - NFMetalShield
   - Signaller
   - ArmorPlateSteel # Mono
+  - PinpointerUniversalNF
 
 - type: latheRecipePack
   id: NFSalvageBoardsStatic
   recipes:
   - ShuttleGunKineticCircuitboard
   - NFScrapProcessorCircuitboard
-  - OreProcessorMachineCircuitboard
+  - OreProcessorCivilianCircuitboard
 
 - type: latheRecipePack
   id: NFSalvageArchetypeStatic

@@ -9,7 +9,8 @@
     StationRecordsConsoleFlatpack: 4294967295 # LoneStar
     # Salvage
     #SalvageTechfabNFFlatpack: 4294967295
-    OreProcessorFlatpack: 4294967295
+    OreProcessorFlatpack: 4294967295 # LoneStar
+    # CivilianOreProcessorFlatpack: 4294967295 # LoneStar
     MaterialReclaimerFlatpack: 4294967295
     ScrapProcessorFlatpack: 4294967295
     ShuttleGunKineticFlatpack: 4294967295
@@ -18,7 +19,7 @@
     CutterMachineFlatpack: 4294967295
     ComputerWithdrawBankATMFlatpack: 4294967295
     TelevisionFlatpack: 4294967295
-#    UniformPrinterFlatpack: 6 # Loadouts are a thing
+  #    UniformPrinterFlatpack: 6 # Loadouts are a thing
     # Engineering
     #EngineeringTechFabFlatpack: 4294967295
     MaterialSiloFlatpack: 4294967295
