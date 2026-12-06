@@ -49,7 +49,7 @@ public sealed class SolarFlareRule : StationEventSystem<SolarFlareRuleComponent>
                 // Frontier: shielded lights
                 var prob = component.LightBreakChancePerSecond * light.SolarFlareShieldingCoefficient;
                 if (RobustRandom.Prob(prob))
-                    _poweredLight.TryDestroyBulb(lightEnt, light);
+                    _poweredLight.TryDestroyBulb(lightEnt, light, rewardFixing: true); // LoneStar
                 // End Frontier: shielded lights
             }
             var airlockQuery = EntityQueryEnumerator<AirlockComponent, DoorComponent>();
