@@ -1016,19 +1016,7 @@
     - state: red
     - sprite: _NF/Objects/Fun/records.rsi
       state: baserecord
-  - type: RandomSpawner
-    prototypes:
-    - WesternRecord
-    - PirateRecord
-    - JazzRecord
-    - PunkRecord
-    - CorporateRecord
-    - DeltaRecord
-    - SpaceRecord
-    chance: 0.95
-    rarePrototypes:
-    - GoldenRecord
-    - SyndieRecord
-    - WizardRecord
-    rareChance: 0.05
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: LSRecordTable
     offset: 0.0

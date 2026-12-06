@@ -156,7 +156,7 @@
       - JukeboxContainer
   - type: StorageFill
     contents:
-    - id: WizardRecord
+    - id: LSRecordWizard # LoneStar
 
 
 #region Inf. canisters

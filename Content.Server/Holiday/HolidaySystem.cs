@@ -2,6 +2,7 @@ using System.Linq;
 using Content.Server.Chat.Managers;
 using Content.Server.GameTicking;
 using Content.Shared.CCVar;
+using Content.Shared.EntityTable.Conditions; // LoneStar; jukebox UX
 using Content.Shared.Holiday;
 using Robust.Shared.Configuration;
 using Robust.Shared.Map.Events;
@@ -25,6 +26,7 @@ namespace Content.Server.Holiday
         public override void Initialize()
         {
             Subs.CVar(_configManager, CCVars.HolidaysEnabled, OnHolidaysEnableChange);
+            SubscribeLocalEvent<HolidayConditionCheckEvent>(OnHolidayConditionCheck); // LoneStar; jukebox UX
             SubscribeLocalEvent<GameRunLevelChangedEvent>(OnRunLevelChanged);
             SubscribeLocalEvent<HolidayVisualsComponent, ComponentInit>(OnVisualsInit);
             SubscribeLocalEvent<BeforeEntityReadEvent>(OnBeforeRead);
@@ -81,6 +83,13 @@ namespace Content.Server.Holiday
 
             return _currentHolidays.Contains(prototype);
         }
+
+        // LoneStar start; jukebox UX
+        private void OnHolidayConditionCheck(ref HolidayConditionCheckEvent ev)
+        {
+            ev.IsActive = IsCurrentlyHoliday(ev.Holiday);
+        }
+        // LoneStar end
 
         private void OnHolidaysEnableChange(bool enabled)
         {

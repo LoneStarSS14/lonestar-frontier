@@ -1,0 +1,234 @@
+- type: entity
+  parent: BaseRecord
+  id: LSBaseRecord
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Fun/records.rsi
+    layers:
+      - state: icon_vinyl
+      - state: label_corporate
+  - type: Item
+    shape:
+    - 0,0,1,1
+  - type: StaticPrice
+    price: 100
+
+#region Common
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordWestern
+  name: western record
+  description: Full of the REAL classics.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_western
+  - type: JukeboxContainer
+    tracks:
+    - sinner
+    - rattlesnakerailroad
+    - meanwhilebackatthesaloon
+    - murderonthebayou
+    - lateraligator
+    - SpaceAsshowl
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordJazz
+  name: jazz record
+  description: Ya like jazz?
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_jazz
+  - type: JukeboxContainer
+    tracks:
+    - bringinthehorns
+    - caffeinated
+    - lifeisgreat
+    - PTMinute
+    - retrofunky
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordPunk
+  name: punk record
+  description: The blood stains are NOT part of the vinyl.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_punk
+  - type: JukeboxContainer
+    tracks:
+    - skubstep
+    - ADiffReal
+    - sensless
+    - JukeShiba
+    - dustsucker
+    - victory
+    - DosHighUmb
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordCorporate
+  name: corporate record
+  description: Fresh from earth radio, human music.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_corporate
+  - type: JukeboxContainer
+    tracks:
+    - IanMarhaba
+    - FlipFlap
+    - Tintin
+    - Thunderdome
+    - sunset
+    - SunbeamPhoron
+    - DrozLeisure
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordPirate
+  name: desert-island record
+  description: Whats a pirates favourite letter? you'd think its R, but its actually the C.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_pirate
+  - type: JukeboxContainer
+    tracks:
+    - dreadpirateroberts
+    - threesheetstothewind
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordDelta
+  name: delta record
+  description: Freshly imported music from a cultural hotspot
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_delta
+  - type: JukeboxContainer
+    tracks:
+    - AmieSuperpos
+    - DrozAlone
+    - GhirScratch
+    - KCHaxors
+    - AutEqu
+    - AggAss
+    - singuloose
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordSpace
+  name: space record
+  description: What's your favorite thing about space? Mine is space.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_space
+  - type: JukeboxContainer
+    tracks:
+    - Constellations
+    - Drifting
+    - starlight
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordDream
+  name: dream record
+  description: You recognize the track names, but you're not sure why.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_dream
+  - type: JukeboxContainer
+    tracks:
+    - SunbeamEvery
+    - SunbeamLaser
+    - frontierarrivals
+    - NymphsForest
+#endregion
+
+#region Rare Records
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordBloodRed
+  name: blood-red record
+  description: Whiskey Echo Whiskey.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_bloodred
+  - type: JukeboxContainer
+    tracks:
+    - DosHighUmb
+    - blatantlynuclear
+    - runningout
+    - soundstation14
+    - countdown
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordGolden
+  name: golden record
+  description: Certified HITs.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_golden
+      - state: label_golden
+  - type: JukeboxContainer
+    tracks:
+    - frontierarrivals
+    - PTMinute
+  - type: StaticPrice
+    price: 5000
+    vendPrice: 10000
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordWizard
+  name: magic record
+  description: This one smells ethereal.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_wizard
+      - state: label_wizard-unshaded
+        shader: unshaded
+  - type: JukeboxContainer
+    tracks:
+    - thewizard
+  - type: PointLight
+    radius: 1.5
+    energy: 2
+  - type: RgbLightController
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordChristmas
+  name: cookie record
+  description: Its printed on cookie—how does that even... you know, whatever.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_cookie
+      - state: label_christmas
+  - type: JukeboxContainer
+    tracks:
+    - DeckTheHalls
+#endregion
