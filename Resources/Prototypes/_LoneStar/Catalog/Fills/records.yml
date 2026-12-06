@@ -14,6 +14,11 @@
       - id: LSRecordDelta
       - id: LSRecordSpace
       - id: LSRecordDream
+      - id: LSRecordBee
+      - id: LSRecordChill
+      - id: LSRecordClassical
+      - id: LSRecordMetal
+      - id: LSRecordParty
     - id: LSRecordChristmas
       conditions:
       - !type:HolidayCondition
@@ -42,6 +47,12 @@
     - id: LSRecordDelta
     - id: LSRecordSpace
     - id: LSRecordDream
+    - id: LSRecordBee
+    - id: LSRecordChill
+    - id: LSRecordClassical
+    - id: LSRecordMetal
+    - id: LSRecordParty
+    - id: LSRecordRusty # Only from random, its just fart noises.
 
 - type: entityTable
   id: LSRecordTableRare

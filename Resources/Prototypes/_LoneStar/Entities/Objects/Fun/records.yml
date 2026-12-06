@@ -33,6 +33,9 @@
     - murderonthebayou
     - lateraligator
     - SpaceAsshowl
+    - LSVinylBanjo
+    - LSVinylCorncob
+    - LSVinylDawsonsChristian
 
 - type: entity
   parent: LSBaseRecord
@@ -51,6 +54,8 @@
     - lifeisgreat
     - PTMinute
     - retrofunky
+    - LSVinylNightInVenice
+    - LSVinylSpaceJazz
 
 - type: entity
   parent: LSBaseRecord
@@ -71,6 +76,8 @@
     - dustsucker
     - victory
     - DosHighUmb
+    - LSVinylBoogieParty
+    - LSVinylGetThatAntag
 
 - type: entity
   parent: LSBaseRecord
@@ -91,6 +98,16 @@
     - sunset
     - SunbeamPhoron
     - DrozLeisure
+    - LSVinylAirportLounge
+    - LSVinylDanceOnASpaceVolcano
+    - LSVinylDeadlyRoulette
+    - LSVinylEveryoneIsSoAlive
+    - LSVinylGroovy
+    - LSVinylKeyLime
+    - LSVinylLunch
+    - LSVinylUpbeat1
+    - LSVinylUpbeat2
+    - LSVinylVibingOverVenus
 
 - type: entity
   parent: LSBaseRecord
@@ -126,6 +143,11 @@
     - AutEqu
     - AggAss
     - singuloose
+    - LSVinylDistantStar
+    - LSVinylEphedrineOverdose
+    - LSVinylItFeelsGoodToBeAliveToo
+    - LSVinylLaw2OpenArmory
+    - LSVinylTraitorousIntent
 
 - type: entity
   parent: LSBaseRecord
@@ -142,6 +164,12 @@
     - Constellations
     - Drifting
     - starlight
+    - LSVinylAbsconditus
+    - LSVinylAlsoSprachZarathustra
+    - LSVinylAtlas
+    - LSVinylAtomicAmnesiaMmx
+    - LSVinylCometHaley
+    - LSVinylMonument
 
 - type: entity
   parent: LSBaseRecord
@@ -159,6 +187,132 @@
     - SunbeamLaser
     - frontierarrivals
     - NymphsForest
+    - LSVinylAnonymous
+    - LSVinylBeaches
+    - LSVinylBiodome
+    - LSVinylBlackWingInterface
+    - LSVinylMesmerizingGalaxyLoop
+    - LSVinylRepose
+    - LSVinylSpaceGardener
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordBee
+  name: bee record
+  description: Honk?
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_bee
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylClownAlwaysWins
+    - LSVinylClownWmv
+    - LSVinylHonk
+    - LSVinylLayEggIsTrue
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordChill
+  name: chill record
+  description: For taking it easy, no matter where the shift takes you.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_chill
+  - type: JukeboxContainer
+    tracks:
+    - PTMinute
+    - LSVinylChill1
+    - LSVinylFloaty
+    - LSVinylLateNightRadio
+    - LSVinylOhNoEvilStar
+    - LSVinylPlanets
+    - LSVinylWaystations
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordClassical
+  name: classical record
+  description: Timeless music for a timeless universe.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_classical
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylBachCelloSuite
+    - LSVinylBumblebee
+    - LSVinylChill3
+    - LSVinylFlowerDuet
+    - LSVinylRideOfTheValkyries
+    - LSVinylRomeoAndJuliet
+    - LSVinylRussianDance
+    - LSVinylWinterVivaldi
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordMetal
+  name: metal record
+  description: The grooves are heavy. So is the personnel loss.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_metal
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylBurnTheWorldWaltz
+    - LSVinylFeralAngelWaltz
+    - LSVinylGiga
+    - LSVinylMaxi
+    - LSVinylXtra
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordParty
+  name: party record
+  description: A guaranteed cure for an otherwise productive day.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_party
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylAdventure3
+    - LSVinylAdventure4
+    - LSVinylAdventure5
+    - LSVinylFunkadelic
+    - LSVinylHighTechnologicBeat
+    - LSVinylSpaceRadiation
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordRusty
+  name: rusty record
+  description: It sounds exactly as questionable as it looks.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_rusty
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylButtris
+    - LSVinylCoreOfPoo
+    - LSVinylDiscoPoo
+    - LSVinylEggshell
+    - LSVinylFartElise
+    - LSVinylHonkmas
+    - LSVinylPeakAsshole
+    - LSVinylPoo
+    - LSVinylUguu
+    - LSVinylWarriorsHonk
+    - LSVinylWeAreNumberTwo
 #endregion
 
 #region Rare Records
@@ -179,6 +333,9 @@
     - runningout
     - soundstation14
     - countdown
+    - LSVinylNukiesTrap
+    - LSVinylRunningOutCover
+    - LSVinylViolet
 
 - type: entity
   parent: LSBaseRecord
@@ -193,7 +350,10 @@
   - type: JukeboxContainer
     tracks:
     - frontierarrivals
-    - PTMinute
+    - LSVinylRedSun
+    - LSVinylSneedsFeedAndSeed
+    - LSVinylTheFutureSoon
+    - LSVinylChollima
   - type: StaticPrice
     price: 5000
     vendPrice: 10000
@@ -231,4 +391,6 @@
   - type: JukeboxContainer
     tracks:
     - DeckTheHalls
+    - LSVinylChristmasSong
+    - LSVinylJingleBells
 #endregion
