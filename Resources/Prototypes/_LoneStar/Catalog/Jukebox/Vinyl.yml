@@ -18,19 +18,19 @@
 
 - type: jukebox
   id: LSVinylLayEggIsTrue
-  name: Lay Egg Is True
+  name: Unknown - Lay Egg Is True
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/bee/lay_egg_is_true.ogg
 
 - type: jukebox
   id: LSVinylChill1
-  name: Chill 1
+  name: Unknown - Chill 1
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/chill/chill_1.ogg
 
 - type: jukebox
   id: LSVinylFloaty
-  name: Floaty
+  name: Unknown - Floaty
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/chill/floaty.ogg
 
@@ -42,19 +42,19 @@
 
 - type: jukebox
   id: LSVinylOhNoEvilStar
-  name: Oh No Evil Star
+  name: Unknown - Oh No Evil Star
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/chill/oh_no_evil_star.ogg
 
 - type: jukebox
   id: LSVinylPlanets
-  name: Planets
+  name: Unknown - Planets
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/chill/planets.ogg
 
 - type: jukebox
   id: LSVinylWaystations
-  name: Waystations
+  name: Unknown - Waystations
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/chill/waystations.ogg
 
@@ -66,13 +66,13 @@
 
 - type: jukebox
   id: LSVinylBumblebee
-  name: Bumblebee
+  name: Nikolai Rimsky-Korsakov - Bumblebee # Not author but original composer
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/classical/bumblebee.ogg
 
 - type: jukebox
   id: LSVinylChill3
-  name: Chill 3
+  name: Unknown - Chill 3
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/classical/chill_3.ogg
 
@@ -120,49 +120,49 @@
 
 - type: jukebox
   id: LSVinylGiga
-  name: Giga
+  name: LFM - Giga
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/metal/giga.ogg
 
 - type: jukebox
   id: LSVinylMaxi
-  name: Maxi
+  name: LFM - Maxi
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/metal/maxi.ogg
 
 - type: jukebox
   id: LSVinylXtra
-  name: Xtra
+  name: LFM - Xtra
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/metal/xtra.ogg
 
 - type: jukebox
   id: LSVinylAdventure3
-  name: Adventure 3
+  name: Unknown - Adventure 3
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/party/adventure_3.ogg
 
 - type: jukebox
   id: LSVinylAdventure4
-  name: Adventure 4
+  name: Unknown - Adventure 4
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/party/adventure_4.ogg
 
 - type: jukebox
   id: LSVinylAdventure5
-  name: Adventure 5
+  name: Unknown - Adventure 5
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/party/adventure_5.ogg
 
 - type: jukebox
   id: LSVinylFunkadelic
-  name: Funkadelic
+  name: LFM - Funkadelic
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/party/funkadelic.ogg
 
 - type: jukebox
   id: LSVinylHighTechnologicBeat
-  name: High Technologic Beat
+  name: LFM - High Technologic Beat
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/party/high_technologic_beat.ogg
 
@@ -174,37 +174,37 @@
 
 - type: jukebox
   id: LSVinylButtris
-  name: Buttris
+  name: Noah Buttes - Buttris
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/buttris.ogg
 
 - type: jukebox
   id: LSVinylCoreOfPoo
-  name: Core of Poo
+  name: Unknown - Core of Poo
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/core_of_poo.ogg
 
 - type: jukebox
   id: LSVinylDiscoPoo
-  name: Disco Poo
+  name: Unknown - Disco Poo
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/disco_poo.ogg
 
 - type: jukebox
   id: LSVinylEggshell
-  name: Eggshell
+  name: Unknown - Eggshell
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/eggshell.ogg
 
 - type: jukebox
   id: LSVinylFartElise
-  name: Fart Elise
+  name: Unknown - Fart Elise
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/fart_elise.ogg
 
 - type: jukebox
   id: LSVinylHonkmas
-  name: Honkmas
+  name: Noah Buttes - Honkmas
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/honkmas.ogg
 
@@ -216,31 +216,31 @@
 
 - type: jukebox
   id: LSVinylPoo
-  name: Poo
+  name: Unknown - Poo
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/poo.ogg
 
 - type: jukebox
   id: LSVinylUguu
-  name: Uguu
+  name: Unknown - Uguu
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/uguu.ogg
 
 - type: jukebox
   id: LSVinylWarriorsHonk
-  name: Warriors Honk
+  name: Unknown - Warriors Honk
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/warriors_honk.ogg
 
 - type: jukebox
   id: LSVinylWeAreNumberTwo
-  name: We Are Number Two
+  name: Unknown - We Are Number Two
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/crap/we_are_number_two.ogg
 
 - type: jukebox
   id: LSVinylBanjo
-  name: Banjo 1
+  name: Tum Tum Philips - Banjo 1
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/western/Banjo1.ogg
 
@@ -288,7 +288,7 @@
 
 - type: jukebox
   id: LSVinylDanceOnASpaceVolcano
-  name: Dance on a Space Volcano
+  name: Unknown - Dance on a Space Volcano
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/corporate/dance_on_a_space_volcano.ogg
 
@@ -300,37 +300,37 @@
 
 - type: jukebox
   id: LSVinylEveryoneIsSoAlive
-  name: Everyone Is So Alive
+  name: LFM - Everyone Is So Alive
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/corporate/everyone_is_so_alive.ogg
 
 - type: jukebox
   id: LSVinylGroovy
-  name: Groovy
+  name: LFM - Groovy
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/corporate/groovy.ogg
 
 - type: jukebox
   id: LSVinylKeyLime
-  name: Key Lime
+  name: Unknown - Key Lime
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/corporate/key_lime.ogg
 
 - type: jukebox
   id: LSVinylLunch
-  name: Lunch
+  name: LFM - Lunch
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/corporate/lunch.ogg
 
 - type: jukebox
   id: LSVinylUpbeat1
-  name: Upbeat 1
+  name: Unknown - Upbeat 1
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/corporate/upbeat_1.ogg
 
 - type: jukebox
   id: LSVinylUpbeat2
-  name: Upbeat 2
+  name: Unknown - Upbeat 2
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/corporate/upbeat_2.ogg
 
@@ -342,7 +342,7 @@
 
 - type: jukebox
   id: LSVinylDistantStar
-  name: Distant Star
+  name: Thundermine - Distant Star
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/delta/distant_star.ogg
 
@@ -354,7 +354,7 @@
 
 - type: jukebox
   id: LSVinylItFeelsGoodToBeAliveToo
-  name: It Feels Good to Be Alive Too
+  name: LFM - It Feels Good to Be Alive Too
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/delta/it_feels_good_to_be_alive_too.ogg
 
@@ -384,7 +384,7 @@
 
 - type: jukebox
   id: LSVinylAtlas
-  name: Atlas
+  name: Unknown - Atlas
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/space/atlas.ogg
 
@@ -408,25 +408,25 @@
 
 - type: jukebox
   id: LSVinylAnonymous
-  name: Anonymous
+  name: Anonymous420 - Anonymous
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/dream/anonymous.ogg
 
 - type: jukebox
   id: LSVinylBeaches
-  name: Beaches
+  name: Unknown - Beaches
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/dream/beaches.ogg
 
 - type: jukebox
   id: LSVinylBiodome
-  name: Biodome
+  name: Unknown - Biodome
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/dream/biodome.ogg
 
 - type: jukebox
   id: LSVinylBlackWingInterface
-  name: Black Wing Interface
+  name: Unknown - Black Wing Interface
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/dream/black_wing_interface.ogg
 
@@ -438,13 +438,13 @@
 
 - type: jukebox
   id: LSVinylRepose
-  name: Repose
+  name: Unknown - Repose
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/dream/repose.ogg
 
 - type: jukebox
   id: LSVinylSpaceGardener
-  name: Space Gardener
+  name: Unknown - Space Gardener
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/dream/space_gardener.ogg
 
@@ -492,7 +492,7 @@
 
 - type: jukebox
   id: LSVinylChristmasSong
-  name: Christmas Song
+  name: Noah Buttes - Christmas Song
   path:
     path: /Audio/_LoneStar/Music/vinyl-songs/christmas/christmassong.ogg
 
