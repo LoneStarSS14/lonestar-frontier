@@ -137,7 +137,9 @@
       Piercing: 0.55
       Heat: 0.15
 
-# Breakables
+## Breakables
+# These are for armors to act as padded HP.
+# They should have slowdowns and stamina conversions.
 - type: entity
   parent: BaseArmorPlateBreakable
   id: ArmorPlateDurathread
@@ -223,7 +225,6 @@
   parent: BaseArmorPlateBreakable
   id: ArmorPlatePlasteel
   name: armor plate (plasteel)
-  description: A heavy-duty plasteel plate manufactured by a layered cold-stamping process proprietary to Aether.
   description: A plasteel armor plate designed to sit inside armor and offload incoming damage. Somehow not as heavy as it looks.
   components:
   - type: Sprite
