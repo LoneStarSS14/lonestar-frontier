@@ -1,8 +1,10 @@
 - type: entity
-  parent: ClothingOuterCoatBHTrench # LoneStar. Inherit stats from bounty hunter flak trenchcoat
+  parent:
+  - LSClothingOuterArmorBaseBasic
+  - ClothingOuterBase
   id: ClothingOuterArmorTacticalMaid
   name: mercenary maid discreet armour vest
-  description: An armored durathread apron. There are loops on the back for holding your 'mop'.
+  description: A basic armored durathread apron.
   components:
   - type: Sprite
     sprite: _Bubber/Clothing/OuterClothing/tacticalmaid.rsi
@@ -59,4 +61,3 @@
   - type: Tag
     tags:
     - WhitelistChameleon
-
