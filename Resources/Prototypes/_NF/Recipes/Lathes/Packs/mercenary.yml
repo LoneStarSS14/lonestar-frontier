@@ -118,8 +118,7 @@
   - ClothingEyesHudBountyHunter
   - BolaNF
   - NFHandcuffs
-  - ArmorPlateLight # Mono
-  - ArmorPlateSteel # Mono
+  - ArmorPlateDurathread # Mono
 
 - type: latheRecipePack
   id: NFMercenaryArchetypeMeleeStatic

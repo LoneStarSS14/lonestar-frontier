@@ -1,19 +1,19 @@
 #Armor Plates
 - type: latheRecipe
-  id: ArmorPlateLight
+  id: ArmorPlateDurathread
   categories:
   - ArmorNF
-  result: ArmorPlateLight
+  result: ArmorPlateDurathread
   completetime: 5
   materials:
     Steel: 300
     Durathread: 800
 
 - type: latheRecipe
-  id: ArmorPlateMedium
+  id: ArmorPlateCeramic
   categories:
   - ArmorNF
-  result: ArmorPlateMedium
+  result: ArmorPlateCeramic
   completetime: 5
   materials:
     Steel: 300
@@ -21,10 +21,10 @@
     Plastic: 1000
 
 - type: latheRecipe
-  id: ArmorPlateTactical
+  id: ArmorPlatePlasteel
   categories:
   - ArmorNF
-  result: ArmorPlateTactical
+  result: ArmorPlatePlasteel
   completetime: 5
   materials:
     Steel: 300
@@ -33,10 +33,10 @@
     Plasteel: 1000
 
 - type: latheRecipe
-  id: ArmorPlateRefractive
+  id: ArmorPlatePlasUranium
   categories:
   - ArmorNF
-  result: ArmorPlateRefractive
+  result: ArmorPlatePlasUranium
   completetime: 5
   materials:
     Durathread: 400
