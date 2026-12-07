@@ -323,9 +323,19 @@ public sealed class SharedArmorPlateSystem : EntitySystem
 
         msg.PushNewline();
 
-        msg.AddMarkupOrThrow(Loc.GetString("armor-plate-initial-durability",
-            ("durability", plate.MaxDurability)
-        ));
+        if (plate.MaxDurability != 0)
+        {
+            msg.AddMarkupOrThrow(Loc.GetString(
+                "armor-plate-initial-damagable",
+                ("durability", plate.MaxDurability)
+            ));
+        }
+        else
+        {
+            msg.AddMarkupOrThrow(Loc.GetString(
+                "armor-plate-initial-indestructable"
+            ));
+        }
 
         var walkModifierCalc = MathF.Round((plate.WalkSpeedModifier - 1.0f) * 100f, 1);
         var sprintModifierCalc = MathF.Round((plate.SprintSpeedModifier - 1.0f) * 100f, 1);
@@ -363,10 +373,12 @@ public sealed class SharedArmorPlateSystem : EntitySystem
         }
 
         msg.PushNewline();
-        var staminaPercent = MathF.Round(plate.StaminaDamageMultiplier * 100f, 1);
-        msg.AddMarkupOrThrow(Loc.GetString("armor-plate-stamina-value",
-            ("multiplier", staminaPercent)));
-
+        if (plate.StaminaDamageMultiplier != 0)
+        {
+            var staminaPercent = MathF.Round(plate.StaminaDamageMultiplier * 100f, 1);
+            msg.AddMarkupOrThrow(Loc.GetString("armor-plate-stamina-value",
+                ("multiplier", staminaPercent)));
+        }
         return msg;
     }
 

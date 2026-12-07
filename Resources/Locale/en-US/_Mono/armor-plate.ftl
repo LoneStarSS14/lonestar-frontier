@@ -16,7 +16,8 @@ armor-plate-item-examine-indestructable = Durability: [color=cyan]It cant break.
 armor-plate-examinable-verb-message = Examine protection and durability characteristics.
 
 armor-plate-attributes-examine = This armor plate:
-armor-plate-initial-durability = Is rated for [color=yellow]{ $durability }[/color] standard units of damage.
+armor-plate-initial-damagable = Is rated for [color=yellow]{ $durability }[/color] standard units of damage.
+armor-plate-initial-indestructable = Is [color=cyan]Indestructable[/color].
 armor-plate-speed-display =
     { $deltasign ->
         [-1] Increases your {$gait} by [color=yellow]{$speedPercent}%[/color].
@@ -32,7 +33,7 @@ armor-plate-ratios-display =
         [-1] [color=cyan]Absorbs[/color] [color=yellow]{$ratioPercent}%[/color] of [color=yellow]{$dmgType}[/color] and takes it as [color=yellow]x{$multiplier}[/color] durability damage.
          [0] Is unaffected by {$dmgType}
          [1] [color=fuchsia]Amplifies[/color] [color=yellow]{$dmgType}[/color] by [color=yellow]{$ratioPercent}%[/color] and takes the added damage as [color=yellow]x{$multiplier}[/color] durability damage.
-        *[other] {$dmgType} shouldn't be have this absorption value!
+        *[other] {$dmgType} shouldn't have this absorption value!
     }
 armor-plate-stamina-value = Inflicts [color=yellow]{$multiplier}%[/color] of absorbed damage as stamina damage.
 
