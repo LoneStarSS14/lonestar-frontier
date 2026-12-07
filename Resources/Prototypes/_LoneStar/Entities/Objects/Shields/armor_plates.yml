@@ -148,7 +148,6 @@
   components:
   - type: Sprite
     state: armor-durathread
-    color: "#c1c1c1"
   - type: ArmorPlateItem
     maxDurability: 25
     walkSpeedModifier: 1.0
@@ -178,7 +177,6 @@
   components:
   - type: Sprite
     state: armor-steel
-    color: "#ffffff"
   - type: ArmorPlateItem
     maxDurability: 60
     walkSpeedModifier: 0.9
