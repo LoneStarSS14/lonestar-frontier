@@ -323,7 +323,7 @@ public sealed class SharedArmorPlateSystem : EntitySystem
 
         msg.PushNewline();
 
-        if (plate.MaxDurability != 0)
+        if (plate.MaxDurability > 0)
         {
             msg.AddMarkupOrThrow(Loc.GetString(
                 "armor-plate-initial-damagable",
@@ -368,6 +368,7 @@ public sealed class SharedArmorPlateSystem : EntitySystem
                 ("deltasign", deltaSign),
                 ("dmgType", dmgType),
                 ("ratioPercent", Math.Abs(ratioPercent)),
+                ("hasDurabilityDamage", multiplier != 0),
                 ("multiplier", multiplierStr)
             ));
         }
@@ -476,7 +477,7 @@ public sealed class SharedArmorPlateSystem : EntitySystem
         if (maxDurability <= 0)
             return 100f;
 
-        var durabilityPercent = (maxDurability - totalDamage / (float)maxDurability) * 100f;
+        var durabilityPercent = (maxDurability - totalDamage) / (float)maxDurability * 100f;
         return Math.Clamp(durabilityPercent, 0f, 100f);
     }
 
