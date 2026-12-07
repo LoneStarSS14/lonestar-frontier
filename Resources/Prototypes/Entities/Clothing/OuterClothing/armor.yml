@@ -6,7 +6,7 @@
 - type: entity
   abstract: true
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterBaseMedium
   - AllowSuitStorageClothing
   - BaseC1Contraband # Frontier: BaseSecurityContraband<BaseC1Contraband
@@ -158,7 +158,7 @@
 #Web vest
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterStorageBase
   - AllowSuitStorageClothing
   - BaseC2Contraband # Frontier: BaseSyndicateContraband<BaseC4Contraband
@@ -187,7 +187,7 @@
 #Elite web vest
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterStorageBase
   - AllowSuitStorageClothing
   - BaseC3Contraband # Frontier: BaseSyndicateContraband<BaseC4Contraband
@@ -223,7 +223,7 @@
 - type: entity
   parent:
   - BaseC1Contraband
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterStorageBase # Frontier: ClothingOuterVestWeb < "ClothingOuterStorageBase"
   - AllowSuitStorageClothing # Frontier: AllowSuitStorageClothing
   id: ClothingOuterVestWebMercenary # Frontier: Merc<Mercenary

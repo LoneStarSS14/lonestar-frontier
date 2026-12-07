@@ -79,7 +79,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterWinterCoat # Frontier: ClothingOuterCoatStasecWarden<ClothingOuterWinterCoat
   - BaseC1Contraband # Frontier: changed contraband tag from Command to C1
   id: ClothingLongcoatFormal # Frontier: ClothingLongcoatWarden<ClothingLongcoatFormal
@@ -101,7 +101,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterWinterCoat # Frontier: Removed contraband tag
   id: ClothingLongcoatMedic # Frontier: ClothingLongcoatBrigmedic<ClothingLongcoatMedic
   name: medic's sterile longcoat # Frontier: corpsman's armored longcoat<medic's sterile longcoat
@@ -118,7 +118,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterWinterCoat # Frontier: ClothingOuterCoatStasecHoS<ClothingOuterWinterCoat
   - BaseC1Contraband # Frontier: changed contraband tag from Command to C1
   id: ClothingLongcoatRegal # Frontier: ClothingLongcoatHoS<ClothingLongcoatRegal

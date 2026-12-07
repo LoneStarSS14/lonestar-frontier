@@ -2,7 +2,7 @@
   abstract: true
   parent:
   - Clothing
-  - ClothingArmorPlatePaddingBase
+  - ArmorPlatePaddingBase # LoneStar
   - AllowSuitStorageClothing # Frontier: added AllowSuitStorageClothing
   - RecyclableItemClothDurable # Frontier: added RecyclableItemClothDurable
   id: ClothingOuterBase
@@ -18,7 +18,7 @@
 - type: entity
   abstract: true
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterBase
   id: ClothingOuterBaseLarge
   components:
@@ -111,7 +111,7 @@
   abstract: true
   parent:
   - RecyclableItemClothHardsuit # Frontier: added RecyclableItemClothHardsuit
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterBase
   - GeigerCounterClothing
   - AllowSuitStorageClothing

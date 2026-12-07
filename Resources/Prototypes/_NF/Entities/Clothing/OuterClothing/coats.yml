@@ -139,7 +139,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterStorageFoldableBase
   id: ClothingOuterCoatArcadiaTrench
   name: arcadia flak trenchcoat

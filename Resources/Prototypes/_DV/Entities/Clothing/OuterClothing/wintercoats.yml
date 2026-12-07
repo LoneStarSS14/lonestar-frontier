@@ -1,6 +1,6 @@
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterWinterCoat
   - BaseCentcommContraband
   id: ClothingOuterArmoredWinterCoatCentComm

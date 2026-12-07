@@ -1,6 +1,6 @@
 - type: entity
   abstract: true
-  parent: ClothingArmorPlateBreakableBase
+  parent: ArmorPlateBreakableBase
   id: LSClothingOuterArmorBaseBasic
   components:
   - type: Armor
@@ -16,7 +16,7 @@
 
 - type: entity
   abstract: true
-  parent: ClothingArmorPlateBreakableBase
+  parent: ArmorPlateBreakableBase
   id: LSClothingOuterArmorBaseBallistic
   components:
   - type: Armor
@@ -32,7 +32,7 @@
 
 - type: entity
   abstract: true
-  parent: ClothingArmorPlateBreakableBase
+  parent: ArmorPlateBreakableBase
   id: LSClothingOuterArmorBaseRiot
   components:
   - type: Armor

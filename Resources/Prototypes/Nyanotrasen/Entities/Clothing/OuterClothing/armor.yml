@@ -1,6 +1,6 @@
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterBase
   id: ClothingOuterArmorGladiator
   name: gladiator armor
@@ -19,7 +19,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterBase
   id: ClothingOuterArmorKendoBogu
   name: bogu
@@ -40,7 +40,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase # LoneStar
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterBase
   id: ClothingOuterArmorTouseiGusoku
   name: tousei-gusoku

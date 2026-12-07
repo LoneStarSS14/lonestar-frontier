@@ -2,7 +2,7 @@
 - type: entity
   abstract: true
   parent:
-  - ClothingArmorPlatePaddingBase # LoneStar
+  - ArmorPlatePaddingBase # LoneStar
   - NFClothingOuterEVASuitBase
   id: NFDepartmentalEVASuit
   components:

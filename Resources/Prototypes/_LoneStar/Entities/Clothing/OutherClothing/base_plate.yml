@@ -1,6 +1,6 @@
 - type: entity # This is for CLOTHING without inherent resistance that can use indestructable armor plates.
   abstract: true
-  id: ClothingArmorPlatePaddingBase
+  id: ArmorPlatePaddingBase
   components:
   - type: ArmorPlateHolder
   - type: ItemSlots
@@ -21,7 +21,7 @@
 
 - type: entity # This is for ARMOR with inherent resistance.
   abstract: true
-  id: ClothingArmorPlateBreakableBase
+  id: ArmorPlateBreakableBase
   components:
   - type: ItemSlots
     slots:

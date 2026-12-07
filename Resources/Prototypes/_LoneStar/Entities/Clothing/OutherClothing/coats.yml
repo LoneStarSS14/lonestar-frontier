@@ -1,6 +1,7 @@
 - type: entity
   parent:
   - LSClothingOuterArmorBaseBallistic
+  - ClothingOuterStorageBase
   - BaseC4ContrabandUnredeemable
   id: ClothingOuterCoatLsrdArmorLongCoat
   name: LSRD armored long coat

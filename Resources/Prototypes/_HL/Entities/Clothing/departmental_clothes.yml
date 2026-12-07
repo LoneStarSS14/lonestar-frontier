@@ -753,7 +753,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase
+  - ArmorPlateBreakableBase
   - ClothingOuterStorageFoldableBase
   id: ClothingOuterSecurityFullCoat
   name: Security Full Coat
@@ -827,7 +827,7 @@
 
 - type: entity
   parent:
-  - ClothingArmorPlateBreakableBase
+  - ArmorPlateBreakableBase
   - ClothingOuterStorageFoldableBase
   id: ClothingOuterHoSFullCoat
   name: Head of Security Full Coat
