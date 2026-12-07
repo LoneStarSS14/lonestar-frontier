@@ -26,13 +26,16 @@
             "name": "armor-fiberglass"
         },
         {
-            "name": "armor-steel"
-        },
-        {
             "name": "armor-plasteel"
         },
         {
             "name": "armor-plastitanium"
+        },
+        {
+            "name": "armor-plastitanium-unshaded"
+        },
+        {
+            "name": "armor-steel"
         },
         {
             "name": "armor-heatsink"
