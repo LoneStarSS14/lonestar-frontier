@@ -77,6 +77,11 @@
     walkSpeedModifier: 1.0
     sprintSpeedModifier: 1.0
     staminaDamageMultiplier: 0.0
+    damageMultipliers:
+      Blunt: 0
+      Slash: 0
+      Piercing: 0
+      Heat: 0
     absorptionRatios:
       Blunt: 0.3
       Slash: 0.3
@@ -95,11 +100,16 @@
     walkSpeedModifier: 1.0
     sprintSpeedModifier: 1.0
     staminaDamageMultiplier: 0.0
+    damageMultipliers:
+      Blunt: 0
+      Slash: 0
+      Piercing: 0
+      Heat: 0
     absorptionRatios:
       Blunt: 0.45
       Slash: 0.45
       Piercing: 0.5
-      Heat: 0.3
+      Heat: 0.5
 
 - type: entity
   parent: BaseArmorPlatePadding
@@ -113,6 +123,11 @@
     walkSpeedModifier: 0.9
     sprintSpeedModifier: 0.9
     staminaDamageMultiplier: 0.0
+    damageMultipliers:
+      Blunt: 0
+      Slash: 0
+      Piercing: 0
+      Heat: 0
     absorptionRatios:
       Blunt: 0.55
       Slash: 0.55
@@ -131,6 +146,11 @@
     walkSpeedModifier: 1.0
     sprintSpeedModifier: 1.0
     staminaDamageMultiplier: 0.0
+    damageMultipliers:
+      Blunt: 0
+      Slash: 0
+      Piercing: 0
+      Heat: 0
     absorptionRatios:
       Blunt: 0.15
       Slash: 0.15
@@ -165,34 +185,6 @@
     - trigger:
         !type:DamageTrigger
         damage: 25
-      behaviors:
-      - !type:DoActsBehavior
-        acts: [ "Destruction" ]
-
-- type: entity
-  parent: BaseArmorPlateBreakable
-  id: ArmorPlateSteel
-  name: armor plate (steel)
-  description: A steel armor plate designed to sit inside armor and offload incoming damage. It WILL outlive you.
-  components:
-  - type: Sprite
-    state: armor-steel
-  - type: ArmorPlateItem
-    maxDurability: 60
-    walkSpeedModifier: 0.9
-    sprintSpeedModifier: 0.85
-    staminaDamageMultiplier: 1.65
-    damageMultipliers:
-      Piercing: 0.5
-    absorptionRatios:
-      Blunt: 0.15
-      Slash: 0.15
-      Piercing: 0.3
-  - type: Destructible
-    thresholds:
-    - trigger:
-        !type:DamageTrigger
-        damage: 60
       behaviors:
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
@@ -249,17 +241,30 @@
   parent: BaseArmorPlateBreakable
   id: ArmorPlatePlastitanium
   name: armor plate (plastitanium)
-  description: A plastitanium armor plate designed to sit inside armor and offload incoming damage. Where did you even get this...
+  description: A plastitanium armor plate designed to sit inside armor and offload incoming damage. Im sure all these wires are safe.
   components:
   - type: Sprite
-    state: armor-plastitanium
+    layers:
+      - state: armor-plastitanium
+      - state: armor-plastitanium-unshaded
+        shader: unshaded
   - type: ArmorPlateItem
     maxDurability: 100
     walkSpeedModifier: 1.0
     sprintSpeedModifier: 1.0
     staminaDamageMultiplier: 0.0
+    damageMultipliers:
+      Blunt: 2.5
+      Slash: 2.5
+      Piercing: 1.25
+      Heat: 1.25
+      Shock: 0
     absorptionRatios:
+      Blunt: 0.4
+      Slash: 0.4
       Piercing: 1
+      Heat: -0.5
+      Shock: -2.5
   - type: Damageable
     damageContainer: Inorganic
   - type: Destructible
@@ -267,6 +272,34 @@
     - trigger:
         !type:DamageTrigger
         damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseArmorPlateBreakable
+  id: ArmorPlateSteel
+  name: armor plate (steel)
+  description: A steel armor plate designed to sit inside armor and offload incoming damage. It WILL outlive you.
+  components:
+  - type: Sprite
+    state: armor-steel
+  - type: ArmorPlateItem
+    maxDurability: 60
+    walkSpeedModifier: 0.9
+    sprintSpeedModifier: 0.85
+    staminaDamageMultiplier: 1.65
+    damageMultipliers:
+      Piercing: 0.5
+    absorptionRatios:
+      Blunt: 0.15
+      Slash: 0.15
+      Piercing: 0.3
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 60
       behaviors:
       - !type:DoActsBehavior
         acts: [ "Destruction" ]

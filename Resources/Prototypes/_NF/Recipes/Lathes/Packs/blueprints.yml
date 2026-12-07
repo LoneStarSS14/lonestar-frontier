@@ -548,6 +548,9 @@
   - ArmorPlateSteel
   - ArmorPlatePlasteel
   - ArmorPlateHeatsink
+  - ArmorPlatePaddingBasic
+  - ArmorPlatePaddingRiot
+  - ArmorPlatePaddingBallistic
 
 # region Engineering & Science
 - type: latheRecipePack
