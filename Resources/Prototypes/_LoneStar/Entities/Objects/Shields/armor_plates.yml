@@ -7,7 +7,7 @@
   description: A basic armor padding designed to sit inside clothing and provide basic resistances.
   components:
   - type: Sprite
-    sprite: _LoneStar/Objects/Shields/ArmorPlates/generic.rsi
+    sprite: _LoneStar/Objects/Shields/armor_plate.rsi
     state: padding-basic
   - type: Item
     size: Large
