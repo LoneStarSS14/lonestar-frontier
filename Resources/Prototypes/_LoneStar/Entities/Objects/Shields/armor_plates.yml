@@ -1,0 +1,304 @@
+# Base
+- type: entity
+  abstract: true
+  parent: BaseItem
+  id: BaseArmorPlatePadding
+  name: armor padding
+  description: A basic armor padding designed to sit inside clothing and provide basic resistances.
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Shields/ArmorPlates/generic.rsi
+    state: padding-basic
+  - type: Item
+    size: Large
+    shape:
+    - 0,0,1,1
+  - type: ArmorPlateItem
+    maxDurability: 0
+    walkSpeedModifier: 1.0
+    sprintSpeedModifier: 1.0
+    staminaDamageMultiplier: 0.0
+    absorptionRatios:
+      Blunt: 0.1
+      Slash: 0.1
+      Piercing: 0.1
+      Heat: 0.1
+  - type: Tag
+    tags:
+      - ArmorPlateArmor
+
+- type: entity
+  abstract: true
+  parent: BaseArmorPlatePadding
+  id: BaseArmorPlateBreakable
+  name: armor plate
+  description: A basic armor plate designed to sit inside armor and offload incoming damage.
+  components:
+  - type: Sprite
+    state: icon-breakable
+  - type: Tag
+    tags:
+      - ArmorPlateArmor
+      - ArmorPlateBreakable
+  - type: ArmorPlateItem
+    maxDurability: 25
+    walkSpeedModifier: 1.0
+    sprintSpeedModifier: 1.0
+    staminaDamageMultiplier: 1.0
+    absorptionRatios:
+      Blunt: 1
+      Slash: 1
+      Piercing: 1
+      Heat: 1
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 25
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+## Paddings
+# These are for clothing that dont have armor.
+# They dont require slowdowns outside of replicating existing armors that do have armor.
+# They should always be 'slightly' worse than real armors to make real armors more desired.
+- type: entity
+  parent: BaseArmorPlatePadding
+  id: ArmorPlatePaddingBasic
+  name: armor padding (basic)
+  components:
+  - type: Sprite
+    state: padding-basic
+  - type: ArmorPlateItem
+    maxDurability: 0
+    walkSpeedModifier: 1.0
+    sprintSpeedModifier: 1.0
+    staminaDamageMultiplier: 0.0
+    absorptionRatios:
+      Blunt: 0.3
+      Slash: 0.3
+      Piercing: 0.3
+      Heat: 0.2
+
+- type: entity # 45% all
+  parent: BaseArmorPlatePadding
+  id: ArmorPlatePaddingElite
+  name: armor padding (elite)
+  components:
+  - type: Sprite
+    state: padding-elite
+  - type: ArmorPlateItem
+    maxDurability: 0
+    walkSpeedModifier: 1.0
+    sprintSpeedModifier: 1.0
+    staminaDamageMultiplier: 0.0
+    absorptionRatios:
+      Blunt: 0.45
+      Slash: 0.45
+      Piercing: 0.5
+      Heat: 0.3
+
+- type: entity
+  parent: BaseArmorPlatePadding
+  id: ArmorPlatePaddingRiot
+  name: armor padding (riot)
+  components:
+  - type: Sprite
+    state: padding-riot
+  - type: ArmorPlateItem
+    maxDurability: 0
+    walkSpeedModifier: 0.9
+    sprintSpeedModifier: 0.9
+    staminaDamageMultiplier: 0.0
+    absorptionRatios:
+      Blunt: 0.55
+      Slash: 0.55
+      Piercing: 0.15
+      Heat: 0.15
+
+- type: entity
+  parent: BaseArmorPlatePadding
+  id: ArmorPlatePaddingBallistic
+  name: armor padding (ballistic)
+  components:
+  - type: Sprite
+    state: padding-ballistic
+  - type: ArmorPlateItem
+    maxDurability: 0
+    walkSpeedModifier: 1.0
+    sprintSpeedModifier: 1.0
+    staminaDamageMultiplier: 0.0
+    absorptionRatios:
+      Blunt: 0.15
+      Slash: 0.15
+      Piercing: 0.55
+      Heat: 0.15
+
+# Breakables
+- type: entity
+  parent: BaseArmorPlateBreakable
+  id: ArmorPlateDurathread
+  name: armor plate (durathread)
+  description: A durathread armor plate designed to sit inside armor and offload incoming damage. Its better than nothing, I guess.
+  components:
+  - type: Sprite
+    color: "#c1c1c1"
+  - type: ArmorPlateItem
+    maxDurability: 25
+    walkSpeedModifier: 1.0
+    sprintSpeedModifier: 1.0
+    staminaDamageMultiplier: 1.0
+    absorptionRatios:
+      Blunt: 1
+      Slash: 1
+      Piercing: 1
+      Heat: 1
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 25
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseArmorPlateBreakable
+  id: ArmorPlateSteel
+  name: armor plate (steel)
+  description: A steel armor plate designed to sit inside armor and offload incoming damage. It will most likely outlive you.
+  components:
+  - type: Sprite
+    color: "#ffffff"
+  - type: ArmorPlateItem
+    maxDurability: 60
+    walkSpeedModifier: 0.9
+    sprintSpeedModifier: 0.85
+    staminaDamageMultiplier: 1.65
+    damageMultipliers:
+      Piercing: 0.5
+    absorptionRatios:
+      Blunt: 0.15
+      Slash: 0.15
+      Piercing: 0.3
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 60
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseArmorPlateBreakable
+  id: ArmorPlateCeramic
+  name: armor plate (ceramic)
+  description: A ceramic armor plate designed to sit inside armor and offload incoming damage. You'd have thought it would be heavier for ceramic.
+  components:
+  - type: Sprite
+    color: "#ac5647"
+  - type: ArmorPlateItem
+    maxDurability: 50
+    walkSpeedModifier: 0.92
+    sprintSpeedModifier: 0.92
+    staminaDamageMultiplier: 1.0
+    absorptionRatios:
+      Piercing: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseArmorPlateBreakable
+  id: ArmorPlatePlasteel
+  name: armor plate (plasteel)
+  description: A heavy-duty plasteel plate manufactured by a layered cold-stamping process proprietary to Aether.
+  description: A plasteel armor plate designed to sit inside armor and offload incoming damage. Somehow not as heavy as it looks.
+  components:
+  - type: Sprite
+    color: "#5c5c5c"
+  - type: ArmorPlateItem
+    maxDurability: 75
+    walkSpeedModifier: 0.90
+    sprintSpeedModifier: 0.90
+    staminaDamageMultiplier: 1.0
+    absorptionRatios:
+      Piercing: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 75
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseArmorPlateBreakable
+  id: ArmorPlatePlastitanium
+  name: armor plate (plastitanium)
+  description: A plastitanium armor plate designed to sit inside armor and offload incoming damage. Where did you even get this...
+  components:
+  - type: Sprite
+    color: "#375f32"
+  - type: ArmorPlateItem
+    maxDurability: 100
+    walkSpeedModifier: 1.0
+    sprintSpeedModifier: 1.0
+    staminaDamageMultiplier: 0.0
+    absorptionRatios:
+      Piercing: 1
+  - type: Damageable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: BaseArmorPlateBreakable
+  id: ArmorPlatePlasUranium
+  name: armor plate (plas-uranium laminate)
+  description: A plasma-uranium composite armor plate designed to sit inside armor and offload incoming damage. The tingling feeling means its working.
+  components:
+  - type: Sprite
+    color: "#8efd90"
+  - type: ArmorPlateItem
+    maxDurability: 60
+    walkSpeedModifier: 0.9
+    sprintSpeedModifier: 0.9
+    staminaDamageMultiplier: 0.8
+    damageMultipliers:
+      Blunt: 5
+      Slash: 5
+      Piercing: 5
+      Heat: 0.75
+    absorptionRatios:
+      Blunt: 0.05
+      Slash: 0.05
+      Piercing: 0.05
+      Heat: 1
+      Radiation: 0.5
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 60
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
