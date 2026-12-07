@@ -35,7 +35,7 @@
   description: A basic armor plate designed to sit inside armor and offload incoming damage.
   components:
   - type: Sprite
-    state: icon-breakable
+    state: armor-durathread
   - type: Tag
     tags:
       - ArmorPlateArmor
@@ -61,7 +61,7 @@
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
 
-## Paddings
+#region Armor Paddings
 # These are for clothing that dont have armor.
 # They dont require slowdowns outside of replicating existing armors that do have armor.
 # They should always be 'slightly' worse than real armors to make real armors more desired.
@@ -137,7 +137,7 @@
       Piercing: 0.55
       Heat: 0.15
 
-## Breakables
+#region Armor Plates
 # These are for armors to act as padded HP.
 # They should have slowdowns and stamina conversions.
 - type: entity
@@ -147,6 +147,7 @@
   description: A durathread armor plate designed to sit inside armor and offload incoming damage. Its better than nothing, I guess.
   components:
   - type: Sprite
+    state: armor-durathread
     color: "#c1c1c1"
   - type: ArmorPlateItem
     maxDurability: 25
@@ -173,9 +174,10 @@
   parent: BaseArmorPlateBreakable
   id: ArmorPlateSteel
   name: armor plate (steel)
-  description: A steel armor plate designed to sit inside armor and offload incoming damage. It will most likely outlive you.
+  description: A steel armor plate designed to sit inside armor and offload incoming damage. It WILL outlive you.
   components:
   - type: Sprite
+    state: armor-steel
     color: "#ffffff"
   - type: ArmorPlateItem
     maxDurability: 60
@@ -199,12 +201,12 @@
 
 - type: entity
   parent: BaseArmorPlateBreakable
-  id: ArmorPlateCeramic
-  name: armor plate (ceramic)
-  description: A ceramic armor plate designed to sit inside armor and offload incoming damage. You'd have thought it would be heavier for ceramic.
+  id: ArmorPlateFiberglass
+  name: armor plate (fiberglass)
+  description: A fiberglass armor plate designed to sit inside armor and offload incoming damage. The asbestos will probably kill you before the bullets do.
   components:
   - type: Sprite
-    color: "#ac5647"
+    state: armor-fiberglass
   - type: ArmorPlateItem
     maxDurability: 50
     walkSpeedModifier: 0.92
@@ -228,7 +230,7 @@
   description: A plasteel armor plate designed to sit inside armor and offload incoming damage. Somehow not as heavy as it looks.
   components:
   - type: Sprite
-    color: "#5c5c5c"
+    state: armor-plasteel
   - type: ArmorPlateItem
     maxDurability: 75
     walkSpeedModifier: 0.90
@@ -252,7 +254,7 @@
   description: A plastitanium armor plate designed to sit inside armor and offload incoming damage. Where did you even get this...
   components:
   - type: Sprite
-    color: "#375f32"
+    state: armor-plastitanium
   - type: ArmorPlateItem
     maxDurability: 100
     walkSpeedModifier: 1.0
@@ -273,12 +275,12 @@
 
 - type: entity
   parent: BaseArmorPlateBreakable
-  id: ArmorPlatePlasUranium
-  name: armor plate (plas-uranium laminate)
-  description: A plasma-uranium composite armor plate designed to sit inside armor and offload incoming damage. The tingling feeling means its working.
+  id: ArmorPlateHeatsink
+  name: armor plate (heatsink)
+  description: A heatsink armor plate designed to sit inside armor and offload incoming damage. It feels so cold, that means its working.
   components:
   - type: Sprite
-    color: "#8efd90"
+    state: armor-heatsink
   - type: ArmorPlateItem
     maxDurability: 60
     walkSpeedModifier: 0.9

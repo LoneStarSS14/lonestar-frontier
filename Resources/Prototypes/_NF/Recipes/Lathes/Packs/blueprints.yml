@@ -544,10 +544,10 @@
   - CSMagazinePistol40Empty
   - CSMagazineSubMachineGun40Empty
   # Monolith
-  - ArmorPlateCeramic
+  - ArmorPlateFiberglass
   - ArmorPlateSteel
   - ArmorPlatePlasteel
-  - ArmorPlatePlasUranium
+  - ArmorPlateHeatsink
 
 # region Engineering & Science
 - type: latheRecipePack

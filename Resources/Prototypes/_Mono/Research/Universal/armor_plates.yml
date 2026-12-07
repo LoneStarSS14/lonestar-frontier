@@ -1,12 +1,12 @@
 - type: technology
   id: UniversalArmorPlatesT1
   name: research-technology-universal-armorplates-1
-  entityIcon: ArmorPlateCeramic
+  entityIcon: ArmorPlateFiberglass
   discipline: NFArsenalMercenary # Coyote: FactionUniversal < NFArsenalMercenary
   tier: 1
   cost: 10000
   recipeUnlocks:
-  - ArmorPlateCeramic
+  - ArmorPlateFiberglass
   - ArmorPlateSteel
   technologyPrerequisites:
   - NFNonlethalAmmunition # Coyote: UniversalMaterialResearchT1 < NFNonlethalAmmunition
@@ -21,7 +21,7 @@
   cost: 20000
   recipeUnlocks:
   - ArmorPlatePlasteel
-  - ArmorPlatePlasUranium
+  - ArmorPlateHeatsink
   technologyPrerequisites:
   - UniversalArmorPlatesT1
   - NFHardsuitsArmored # Coyote: UniversalMaterialResearchT2 < NFHardsuitsArmored

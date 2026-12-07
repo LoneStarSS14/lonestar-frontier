@@ -10,10 +10,10 @@
     Durathread: 800
 
 - type: latheRecipe
-  id: ArmorPlateCeramic
+  id: ArmorPlateFiberglass
   categories:
   - ArmorNF
-  result: ArmorPlateCeramic
+  result: ArmorPlateFiberglass
   completetime: 5
   materials:
     Steel: 300
@@ -33,10 +33,10 @@
     Plasteel: 1000
 
 - type: latheRecipe
-  id: ArmorPlatePlasUranium
+  id: ArmorPlateHeatsink
   categories:
   - ArmorNF
-  result: ArmorPlatePlasUranium
+  result: ArmorPlateHeatsink
   completetime: 5
   materials:
     Durathread: 400
