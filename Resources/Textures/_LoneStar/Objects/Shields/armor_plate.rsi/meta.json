@@ -20,7 +20,22 @@
             "name": "padding-ballistic"
         },
         {
-            "name": "icon-breakable"
+            "name": "armor-durathread"
+        },
+        {
+            "name": "armor-fibreglass"
+        },
+        {
+            "name": "armor-steel"
+        },
+        {
+            "name": "armor-plasteel"
+        },
+        {
+            "name": "armor-plastitanium"
+        },
+        {
+            "name": "armor-heatsink"
         }
     ]
 }
