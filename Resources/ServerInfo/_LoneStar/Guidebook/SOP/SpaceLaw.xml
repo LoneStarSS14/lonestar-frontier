@@ -1,5 +1,12 @@
 <Document>
   # Space Law
+  <Box Margin="5"></Box>
+  <ColorBox Margin="1" OutlineThickness="0" VerticalAlignment="Top">
+    <Box Orientation="Vertical" HorizontalAlignment="Stretch" Margin="6">
+      <Box HorizontalAlignment="Left">[bold][color=#a4885c][head=2]Relevant Sub-pages:[/head][/color][/bold]</Box>
+      <Box HorizontalAlignment="Left">[textlink="Court & Legal Proceedings" link="LSCourt"]</Box>
+    </Box>
+  </ColorBox>
 
   ## Sentencing Preface
 

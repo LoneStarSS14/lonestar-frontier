@@ -8,7 +8,9 @@ guide-entry-lonestar-rules-erp = ERP
 
 # SOP
 guide-entry-lonestar-space-law = Space Law
+guide-entry-lonestar-court = Court & Legal
 guide-entry-lonestar-sop = SOP
+
 
 guide-entry-sop-faction-sector-command = Sector Command
 guide-entry-sop-faction-lsrd = Lone Star Rangers Division

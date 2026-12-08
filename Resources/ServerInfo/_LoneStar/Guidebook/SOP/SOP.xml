@@ -1,13 +1,15 @@
 <Document>
   # Standard Operating Procedures
-
-  ## Sub-pages
-
-  - [textlink="1. Sector Command" link="SopSectorCommand"]
-  - [textlink="2. Nash Staff" link="SopNashStaff"]
-  - [textlink="3. Lone Star Rangers Division (LSRD)" link="SopLoneStarRangersDivision"]
-  - [textlink="4. Freelancers Guild" link="SopFreelancersGuild"]
-
+  <Box Margin="5"></Box>
+  <ColorBox Margin="1" OutlineThickness="0" VerticalAlignment="Top">
+    <Box Orientation="Vertical" HorizontalAlignment="Stretch" Margin="6">
+      <Box HorizontalAlignment="Left">[bold][color=#a4885c][head=2]SOP Groups:[/head][/color][/bold]</Box>
+      <Box HorizontalAlignment="Left">[textlink="1. Sector Command" link="SopSectorCommand"]</Box>
+      <Box HorizontalAlignment="Left">[textlink="2. Nash Staff" link="SopNashStaff"]</Box>
+      <Box HorizontalAlignment="Left">[textlink="3. Lone Star Rangers Division (LSRD)" link="SopLoneStarRangersDivision"]</Box>
+      <Box HorizontalAlignment="Left">[textlink="4. Freelancers Guild" link="SopFreelancersGuild"]</Box>
+    </Box>
+  </ColorBox>
   ## How We View SOP
 
   SOPs are the [bold]in-character[/bold] way to explain the rules of a job to other players.
@@ -20,5 +22,5 @@
 
   Space Law is referred to in some SOPs. It is the simplified version of law that players are to operate under.
 
-  - [textlink="Space Law" link="SpaceLaw"]
+  - [textlink="Space Law" link="LSSpaceLaw"]
 </Document>

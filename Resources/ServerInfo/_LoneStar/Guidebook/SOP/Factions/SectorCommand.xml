@@ -1,15 +1,7 @@
 <Document>
-  # [color=#ffaa00]Work in Progress[/color]
+  # Work in Progress
 
   This document is a work in progress and may lack information.
-
-  ## Relevant Sub-pages
-
-  - [textlink="Station Representative's SOP" link="SopDirectorOfCare"]
-  - [textlink="Plant Manager's SOP" link="SopPlantManager"]
-  - [textlink="Director of Care's SOP" link="SopDirectorOfCare"]
-  - [textlink="Guild Leader's SOP" link="SopGuildLeader"]
-  - [textlink="Secretary's SOP" link="SopSecretary"]
 
   [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
 
@@ -30,11 +22,11 @@
     <Box Orientation="Vertical" HorizontalAlignment="Stretch" Margin="6">
       <Box HorizontalAlignment="Left">[bold][color=#a4885c][head=2]Chain of Command[/head][/color][/bold]</Box>
       <Box HorizontalAlignment="Left">ColComm / TSF</Box>
-      <Box HorizontalAlignment="Left">Station Representative (SR)</Box>
-      <Box HorizontalAlignment="Left">Plant Manager (PM)</Box>
-      <Box HorizontalAlignment="Left">Director of Care (DoC)</Box>
-      <Box HorizontalAlignment="Left">Guild Leader (GL)</Box>
-      <Box HorizontalAlignment="Left">Secretary</Box>
+      <Box HorizontalAlignment="Left">[textlink="Station Representative" link="SopStationRepresentative"] (SR)</Box>
+      <Box HorizontalAlignment="Left">[textlink="Plant Manager" link="SopPlantManager"] (PM)</Box>
+      <Box HorizontalAlignment="Left">[textlink="Director of Care" link="SopDirectorOfCare"] (DoC)</Box>
+      <Box HorizontalAlignment="Left">[textlink="Guild Leader" link="SopGuildLeader"] (GL)</Box>
+      <Box HorizontalAlignment="Left">[textlink="Secretary" link="SopSecretary"]</Box>
       <Box HorizontalAlignment="Left">Station Guard</Box>
       <Box HorizontalAlignment="Left">[italic][color=gray]Authority is to be respected from those above you[/color][/italic]</Box>
     </Box>
@@ -78,4 +70,12 @@
   - Purchase the vessel on your own ID and not transfer it.
 
   You are to use your own judgement regarding purchasing an LL4+ vessel for others, and you are not required to purchase one for them.
+
+  ## Restrictions
+
+  As Sector Command, You are [bold]not[/bold] permitted to:
+
+  - Withdraw large portions of sector funds to hand out.
+  - Pay overtly lavish amounts for basic supplies or services with private ledgers.
+  - Give command access to other members of the sector.
 </Document>
