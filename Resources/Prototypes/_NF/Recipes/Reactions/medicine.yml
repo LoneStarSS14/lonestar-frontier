@@ -3,7 +3,7 @@
   reactants:
     Cryoxadone:
       amount: 1
-    SalicylicAcid:
+    Carbosulfonate: # LoneStar
       amount: 1
     Lipozine:
       amount: 1

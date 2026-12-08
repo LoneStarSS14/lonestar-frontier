@@ -1,0 +1,13 @@
+
+- type: reaction
+  id: Rhymatine
+  minTemp: 320
+  reactants:
+    FluorosulfuricAcid:
+      amount: 2
+    Ethylredoxrazine:
+      amount: 1
+    Doxarubixadone:
+      amount: 2
+  products:
+    Rhymatine: 5

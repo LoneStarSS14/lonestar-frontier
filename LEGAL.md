@@ -55,9 +55,11 @@ The table below lists Namespaces in the repository that map to a single known up
 | `_EstacaoPirata` | Estacao Pirata | https://github.com/estacao-pirata/estacao-pirata | AGPL 3.0 |
 | `_Goobstation` | Goob Station | https://github.com/Goob-Station/Goob-Station | AGPL 3.0 |
 | `_HL` | HardLight | https://github.com/HardLightSector/HardLight/ | AGPL 3.0 |
+| `_Mono` | Monolight | https://github.com/Monolith-Station/Monolith | AGPL 3.0 |
 | `_Impstation` | Impstation | https://github.com/impstation/imp-station-14 | AGPL 3.0 |
 | `_NC` | Nuclear 14 | https://github.com/Vault-Overseers/nuclear-14 | AGPL 3.0 |
 | `_NC14` | Nuclear 14 | https://github.com/Vault-Overseers/nuclear-14 | AGPL 3.0 |
+| `_Trauma` | Trauma-Station | https://github.com/Trauma-Station/Trauma-Station | AGPL 3.0 |
 | `_WF` | Wayfarer 14 | https://github.com/project-wayfarer/wayfarer-14 | AGPL 3.0 |
 | `_White` | White Dream | https://github.com/WWhiteDreamProject/wwdpublic | AGPL 3.0 |
 | `_white` | White Dream | https://github.com/WWhiteDreamProject/wwdpublic | AGPL 3.0 |
