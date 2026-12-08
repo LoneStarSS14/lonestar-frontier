@@ -162,12 +162,12 @@
       - !type:Paralyze
         probability: 0.05
         paralyzeTime: 2
-    reactiveEffects:
-      Flammable:
-        methods: [ Touch ]
-        effects:
-        - !type:FlammableReaction
-          multiplier: 0.4
+  reactiveEffects:
+    Flammable:
+      methods: [ Touch ]
+      effects:
+      - !type:FlammableReaction
+        multiplier: 0.4
 
 - type: reagent
   id: Aranesp
