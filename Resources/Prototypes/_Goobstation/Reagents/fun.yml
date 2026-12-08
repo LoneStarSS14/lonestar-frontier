@@ -17,16 +17,17 @@
         showInChat: true
         force: true
         probability: 0.5
-      # - !type:Polymorph # LoneStar TODO: IDK if its permenant or not and i'd need to fish through more yaml
+      # - !type:Polymorph # LoneStar, I'd need to fish through more yaml to make this work.
       #   prototype: Cat
       #   conditions:
       #   - !type:OrganType
       #     type: Animal
+      #     shouldHave: false
       #   - !type:ReagentThreshold
       #     min: 50
-      - !type:AdjustReagent
-        reagent: CatDrugs
-        amount: -20
-        conditions:
-        - !type:ReagentThreshold
-          min: 50
+      # - !type:AdjustReagent
+      #   reagent: CatDrugs
+      #   amount: -20
+      #   conditions:
+      #   - !type:ReagentThreshold
+      #     min: 50
