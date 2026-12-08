@@ -1,25 +1,14 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.EntityEffects;
 using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
 
-namespace Content.Goobstation.shared.Chemistry;
-
-public sealed partial class TakeStaminaDamageSystem : EntityEffectSystem<StaminaComponent, TakeStaminaDamage>
-{
-    [Dependency] private readonly SharedStaminaSystem _stamina = default!;
-
-    protected override void Effect(Entity<StaminaComponent> entity, ref EntityEffectEvent<TakeStaminaDamage> args)
-    {
-        _stamina.TakeStaminaDamage(entity.Owner, args.Effect.Amount, visual: false, immediate: args.Effect.Immediate, ignoreResist: true); // ignores armor resistances
-    }
-}
+namespace Content.Shared._Goobstation.Chemistry;
 
 [UsedImplicitly]
-public sealed partial class TakeStaminaDamage : EntityEffectBase<TakeStaminaDamage>
+public sealed partial class TakeStaminaDamage : EntityEffect
 {
     /// <summary>
     /// How much stamina damage to take.
@@ -33,10 +22,20 @@ public sealed partial class TakeStaminaDamage : EntityEffectBase<TakeStaminaDama
     [DataField]
     public bool Immediate;
 
-    public override string? EntityEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
+    protected override string? ReagentEffectGuidebookText(IPrototypeManager prototype, IEntitySystemManager entSys)
         => Loc.GetString("reagent-effect-guidebook-deal-stamina-damage",
             ("immediate", Immediate),
             ("amount", MathF.Abs(Amount)),
             ("chance", Probability),
             ("deltasign", MathF.Sign(Amount)));
+
+    public override void Effect(EntityEffectBaseArgs args)
+    {
+        var amount = (float)Amount;
+        if (args is EntityEffectReagentArgs reagentArgs)
+            amount *= reagentArgs.Scale.Float();
+
+        var stamina = args.EntityManager.System<SharedStaminaSystem>();
+        stamina.TakeStaminaDamage(args.TargetEntity, amount, visual: false, ignoreResist: true);
+    }
 }

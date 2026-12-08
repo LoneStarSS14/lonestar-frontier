@@ -237,12 +237,12 @@
   color: "#6E2828"
   boilingPoint: 255.0
   meltingPoint: 36.0
-  # metabolisms: # LoneStar TODO: Port this effect
-  #   Poison:
-  #     effects:
-  #     - !type:TakeStaminaDamage
-  #       amount: 13
-  #       immediate: false
+  metabolisms:
+    Poison:
+      effects:
+      - !type:TakeStaminaDamage
+        amount: 13
+        immediate: false
 
 - type: reagent
   id: NevcottaPowder

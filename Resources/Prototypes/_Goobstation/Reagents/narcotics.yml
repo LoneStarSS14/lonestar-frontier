@@ -100,9 +100,9 @@
       - !type:GenericStatusEffect
         key: Stutter
         component: StutteringAccent
-      # - !type:TakeStaminaDamage # LoneStar TODO: Port this effect
-      #   amount: 7
-      #   immediate: false
+      - !type:TakeStaminaDamage
+        amount: 7
+        immediate: false
       - !type:PopupMessage
         visualType: MediumCaution
         type: Local
@@ -202,9 +202,9 @@
         key: Adrenaline
         component: IgnoreSlowOnDamage
         time: 5
-      # - !type:TakeStaminaDamage # LoneStar TODO: Port this effect
-      #   amount: -5
-      #   immediate: true
+      - !type:TakeStaminaDamage
+        amount: -5
+        immediate: true
       # - !type:RemoveComponentEffect # LoneStar, we dont have this.
       #   component: DelayedKnockdown
       #   locale: reagent-effect-guidebook-remove-delayed-knockdown

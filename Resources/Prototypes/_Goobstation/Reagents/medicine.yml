@@ -807,9 +807,9 @@
         damage:
           types:
             Asphyxiation: -6 # intended to be stronger, but more annoying than inapr
-      # - !type:TakeStaminaDamage # LoneStar TODO: Port this effect
-      #   amount: 3 # full syringe doesn't stamcrit (maybe it should?)
-      #   immediate: false
+      - !type:TakeStaminaDamage
+        amount: 3
+        immediate: false
       - !type:MovespeedModifier
         walkSpeedModifier: 0.75
         sprintSpeedModifier: 0.75
