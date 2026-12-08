@@ -1,6 +1,8 @@
 - type: reagent
+  # LoneStar start, SalicylicAcid -> Carbosulfonate
   id: Carbosulfonate
   name: reagent-name-carbosulfonate
   desc: reagent-desc-carbosulfonate
+  # LoneStar end
   physicalDesc: reagent-physical-desc-powdery
   color: "#EEEEEE"
