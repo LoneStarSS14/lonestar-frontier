@@ -331,18 +331,19 @@
     maxDurability: 60
     walkSpeedModifier: 0.9
     sprintSpeedModifier: 0.9
-    staminaDamageMultiplier: 0.8
+    staminaDamageMultiplier: 0.5
     damageMultipliers:
-      Blunt: 5
-      Slash: 5
+      Blunt: 2
+      Slash: 2
       Piercing: 5
-      Heat: 0.75
+      Heat: 0.25
+      Radiation: 1
     absorptionRatios:
-      Blunt: 0.05
-      Slash: 0.05
-      Piercing: 0.05
-      Heat: 1
-      Radiation: 0.5
+      Blunt: 0.1
+      Slash: 0.1
+      Piercing: 0.1
+      Heat: 0.8
+      Radiation: 0.4
   - type: Destructible
     thresholds:
     - trigger:
