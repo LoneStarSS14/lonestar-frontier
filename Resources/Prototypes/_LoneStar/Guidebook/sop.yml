@@ -4,17 +4,19 @@
   priority: -2
   text: "/ServerInfo/_LoneStar/Guidebook/SOP/SOP.xml"
   children:
-  - SpaceLaw
+  - LSSpaceLaw
   - SopSectorCommand
   - SopNashStaff
   - SopLoneStarRangersDivision
   - SopFreelancersGuild
 
 - type: guideEntry
-  id: SpaceLaw
+  id: LSSpaceLaw
   priority: 100
   name: guide-entry-lonestar-space-law
   text: "/ServerInfo/_LoneStar/Guidebook/SOP/SpaceLaw.xml"
+  children:
+  - LSCourt
 
 #region Factions
 - type: guideEntry
@@ -96,4 +98,11 @@
 
 #region Jobs
 ## TODO: Plant technician, Medical Nurse
+#endregion
+
+#region SpaceLaw
+- type: guideEntry
+  id: LSCourt
+  name: guide-entry-lonestar-court
+  text: "/ServerInfo/_LoneStar/Guidebook/SOP/SpaceLaw/Court.xml"
 #endregion
