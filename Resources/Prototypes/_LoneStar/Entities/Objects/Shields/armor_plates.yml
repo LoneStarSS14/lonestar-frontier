@@ -186,6 +186,9 @@
         !type:DamageTrigger
         damage: 25
       behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: CeramicBreak
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
 
@@ -210,6 +213,9 @@
         !type:DamageTrigger
         damage: 50
       behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: CeramicBreak
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
 
@@ -234,6 +240,9 @@
         !type:DamageTrigger
         damage: 75
       behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: CeramicBreak
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
 
@@ -273,6 +282,9 @@
         !type:DamageTrigger
         damage: 100
       behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: CeramicBreak
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
 
@@ -301,6 +313,9 @@
         !type:DamageTrigger
         damage: 60
       behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: CeramicBreak
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
 
@@ -334,5 +349,8 @@
         !type:DamageTrigger
         damage: 60
       behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: CeramicBreak
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
