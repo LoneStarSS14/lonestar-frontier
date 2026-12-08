@@ -2,6 +2,7 @@
 - type: entity
   abstract: true
   parent:
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterStorageBase # Added pockets to make this suit somewhat viable alternative to hardsuits
   - ClothingOuterEVASuitBase
   - ClothingOuterHardsuitBase

@@ -1,5 +1,8 @@
 - type: entity
-  parent: [ClothingOuterArmorBaseCarapace, ClothingOuterWinterCoat, BaseCentcommContraband]
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterWinterCoat
+  - BaseCentcommContraband
   id: ClothingOuterArmoredWinterCoatCentComm
   name: central command armored winter coat
   description: A tough, utilitarian coat designed for the wardens of Central Command. Reinforced kevlar plating and high quality fur allow the user to look stylish while staying protected.

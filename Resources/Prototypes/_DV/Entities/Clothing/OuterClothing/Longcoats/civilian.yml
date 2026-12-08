@@ -78,7 +78,10 @@
     sprite: _Floof/Clothing/OuterClothing/Longcoats/captain.rsi
 
 - type: entity
-  parent: [ClothingOuterWinterCoat, BaseC1Contraband] # Frontier: ClothingOuterCoatStasecWarden<ClothingOuterWinterCoat, changed contraband tag from Command to C1
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterWinterCoat # Frontier: ClothingOuterCoatStasecWarden<ClothingOuterWinterCoat
+  - BaseC1Contraband # Frontier: changed contraband tag from Command to C1
   id: ClothingLongcoatFormal # Frontier: ClothingLongcoatWarden<ClothingLongcoatFormal
   name: armored formal longcoat # Frontier: warden's armored longcoat<armored formal longcoat
   description: A black double-breasted longcoat with silver buttons and cuffs, reinforced with light armor plates. Offers minor protection. # Frontier: Description altered to remove reference to Security.
@@ -97,7 +100,9 @@
         Caustic: 0.9 # Frontier
 
 - type: entity
-  parent: ClothingOuterWinterCoat # Frontier: Removed contraband tag
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterWinterCoat # Frontier: Removed contraband tag
   id: ClothingLongcoatMedic # Frontier: ClothingLongcoatBrigmedic<ClothingLongcoatMedic
   name: medic's sterile longcoat # Frontier: corpsman's armored longcoat<medic's sterile longcoat
   description: A black double-breasted longcoat with silver buttons, blue bands, and sterile fabric cuffs. Cut-resistant fibers provide some measure of protection against infectious bites. # Frontier: Altered description to hint at poison resistance
@@ -112,7 +117,10 @@
         Poison: 0.8 # Frontier: Added poison resist, previously had none
 
 - type: entity
-  parent: [ClothingOuterWinterCoat, BaseC1Contraband] # Frontier: ClothingOuterCoatStasecHoS<ClothingOuterWinterCoat, changed contraband tag from Command to C1
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterWinterCoat # Frontier: ClothingOuterCoatStasecHoS<ClothingOuterWinterCoat
+  - BaseC1Contraband # Frontier: changed contraband tag from Command to C1
   id: ClothingLongcoatRegal # Frontier: ClothingLongcoatHoS<ClothingLongcoatRegal
   name: armored regal longcoat # Frontier: head of security's armored longcoat<armored regal longcoat
   description: A black double-breasted longcoat with gold buttons and trim, reinforced with finely crafted plastitanium weave. A true mark of luxury. # Frontier: Altered description to avoid references to Securitye

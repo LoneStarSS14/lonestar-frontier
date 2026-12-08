@@ -1,6 +1,10 @@
 - type: entity
   abstract: true
-  parent: [ Clothing, AllowSuitStorageClothing, RecyclableItemClothDurable ] # Frontier: added AllowSuitStorageClothing and RecyclableItemClothDurable
+  parent:
+  - Clothing
+  - ArmorPlatePaddingBase # LoneStar
+  - AllowSuitStorageClothing # Frontier: added AllowSuitStorageClothing
+  - RecyclableItemClothDurable # Frontier: added RecyclableItemClothDurable
   id: ClothingOuterBase
   components:
   - type: Clothing
@@ -13,7 +17,9 @@
 
 - type: entity
   abstract: true
-  parent: ClothingOuterBase
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterBase
   id: ClothingOuterBaseLarge
   components:
   - type: Item
@@ -28,7 +34,7 @@
 
 - type: entity
   abstract: true
-  parent: [ ClothingOuterBase, ClothingArmorPlate ] # Coyote: Allows outerwear that has storage to use armor plates.
+  parent: ClothingOuterBase
   id: ClothingOuterStorageBase
   components:
   - type: Storage
@@ -103,7 +109,12 @@
 
 - type: entity
   abstract: true
-  parent: [RecyclableItemClothHardsuit, ClothingOuterBase, GeigerCounterClothing, AllowSuitStorageClothing, ClothingArmorPlate] # Frontier: added RecyclableItemClothHardsuit # Mono - armor plates.
+  parent:
+  - RecyclableItemClothHardsuit # Frontier: added RecyclableItemClothHardsuit
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterBase
+  - GeigerCounterClothing
+  - AllowSuitStorageClothing
   id: ClothingOuterHardsuitBase
   name: base hardsuit
   components:

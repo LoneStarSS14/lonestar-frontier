@@ -5,7 +5,12 @@
 #Basic armor vest for inheritance
 - type: entity
   abstract: true
-  parent: [ClothingOuterBaseMedium, AllowSuitStorageClothing, BaseC1Contraband, RecyclableItemClothArmor] # Frontier: BaseSecurityContraband<BaseC1Contraband, added RecyclableItemClothArmor
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterBaseMedium
+  - AllowSuitStorageClothing
+  - BaseC1Contraband # Frontier: BaseSecurityContraband<BaseC1Contraband
+  - RecyclableItemClothArmor # Frontier: added RecyclableItemClothArmor
   id: ClothingOuterArmorBase
   name: armor vest
   description: A standard Type I armored vest that provides decent protection against most types of damage.
@@ -27,7 +32,7 @@
 
 #Standard armor vest, allowed for security and bartenders
 - type: entity
-  parent: [ClothingOuterArmorBase, ClothingArmorPlate] # Frontier: removed BaseSecurityBartenderContraband # Mono - armor plates
+  parent: ClothingOuterArmorBase # Frontier: removed BaseSecurityBartenderContraband
   id: ClothingOuterArmorBasic
   components:
   - type: Tag
@@ -152,7 +157,13 @@
 
 #Web vest
 - type: entity
-  parent: [ClothingOuterStorageBase, AllowSuitStorageClothing, BaseC2Contraband, ContrabandClothing] # Frontier: BaseSyndicateContraband<BaseC4Contraband, add ContrabandClothing
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterStorageBase
+  - AllowSuitStorageClothing
+  - BaseC2Contraband # Frontier: BaseSyndicateContraband<BaseC4Contraband
+  - ContrabandClothing # Frontier: add ContrabandClothing
+
   id: ClothingOuterVestWeb
   name: web vest
   description: A synthetic armor vest. This one has added webbing and ballistic plates.
@@ -175,7 +186,12 @@
 
 #Elite web vest
 - type: entity
-  parent: [ClothingOuterStorageBase, AllowSuitStorageClothing, BaseC3Contraband, ContrabandClothing] # Frontier: BaseSyndicateContraband<BaseC4Contraband, add ContrabandClothing
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterStorageBase
+  - AllowSuitStorageClothing
+  - BaseC3Contraband # Frontier: BaseSyndicateContraband<BaseC4Contraband
+  - ContrabandClothing # Frontier: add ContrabandClothing
   id: ClothingOuterVestWebElite
   name: elite web vest
   description: A synthetic armor vest. This one has added webbing and heat resistant fibers.
@@ -205,7 +221,11 @@
 
 #Mercenary web vest
 - type: entity
-  parent: [ BaseC1Contraband, ClothingOuterStorageBase, AllowSuitStorageClothing] #web vest so it should have some pockets for ammo # Frontier: ClothingOuterVestWeb < "ClothingOuterStorageBase, AllowSuitStorageClothing"
+  parent:
+  - BaseC1Contraband
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterStorageBase # Frontier: ClothingOuterVestWeb < "ClothingOuterStorageBase"
+  - AllowSuitStorageClothing # Frontier: AllowSuitStorageClothing
   id: ClothingOuterVestWebMercenary # Frontier: Merc<Mercenary
   name: mercenary web vest
   description: A high-quality armored vest made from a hard synthetic material. It's surprisingly flexible and light, despite formidable armor plating.

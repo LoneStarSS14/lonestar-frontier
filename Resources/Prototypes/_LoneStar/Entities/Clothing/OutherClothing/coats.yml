@@ -1,5 +1,8 @@
 - type: entity
-  parent: [ ClothingOuterStorageBase, BaseC4ContrabandUnredeemable ]
+  parent:
+  - LSClothingOuterArmorBaseBallistic
+  - ClothingOuterStorageBase
+  - BaseC4ContrabandUnredeemable
   id: ClothingOuterCoatLsrdArmorLongCoat
   name: LSRD armored long coat
   description: Big iron on his hip... but armored...
@@ -8,13 +11,6 @@
     sprite: _LoneStar/Clothing/OuterClothing/Misc/lsrdarmor_long.rsi
   - type: Clothing
     sprite: _LoneStar/Clothing/OuterClothing/Misc/lsrdarmor_long.rsi
-  - type: Armor # same as bounty hunter flak trenchoat
-    modifiers:
-      coefficients:
-        Blunt: 0.9
-        Slash: 0.9
-        Piercing: 0.4
-        Heat: 0.9
 
 # Gorlex long lab coat
 - type: entity
