@@ -2,39 +2,33 @@
 
 using Content.Shared.Body.Components;
 using Content.Shared.Chemistry.EntitySystems;
-using Content.Shared.EntityConditions;
-using Robust.Shared.Prototypes;
+using Content.Shared.EntityEffects;
+using Content.Shared.EntityEffects.EffectConditions;
 
-namespace Content.Goobstation.Server.EntityEffects.EffectConditions;
+namespace Content.Server.EntityEffects.EffectConditions;
 
-public sealed partial class UniqueBloodstreamChemThresholdSystem : EntityConditionSystem<BloodstreamComponent, UniqueBloodstreamChemThreshold>
+public sealed class UniqueBloodstreamChemThresholdSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solution = default!;
 
-    protected override void Condition(Entity<BloodstreamComponent> entity, ref EntityConditionEvent<UniqueBloodstreamChemThreshold> args)
+    public override void Initialize()
     {
-        if (_solution.ResolveSolution(entity.Owner, entity.Comp.BloodSolutionName, ref entity.Comp.BloodSolution, out var chemSolution))
+        base.Initialize();
+        SubscribeLocalEvent<CheckEntityEffectConditionEvent<UniqueBloodstreamChemThreshold>>(OnCheckCondition);
+    }
+
+    private void OnCheckCondition(ref CheckEntityEffectConditionEvent<UniqueBloodstreamChemThreshold> args)
+    {
+        var entity = args.Args.TargetEntity;
+        if (!TryComp<BloodstreamComponent>(entity, out var bloodstream)
+            || !_solution.ResolveSolution(entity, bloodstream.ChemicalSolutionName,
+                ref bloodstream.ChemicalSolution, out var solution))
         {
-            args.Result = chemSolution.Contents.Count > args.Condition.Min &&
-                          chemSolution.Contents.Count < args.Condition.Max;
+            args.Result = false;
             return;
         }
-        args.Result = false;
-    }
-}
 
-public sealed partial class UniqueBloodstreamChemThreshold : EntityConditionBase<UniqueBloodstreamChemThreshold>
-{
-    [DataField]
-    public int Max = int.MaxValue;
-
-    [DataField]
-    public int Min = -1;
-
-    public override string EntityConditionGuidebookText(IPrototypeManager prototype)
-    {
-        return Loc.GetString("reagent-effect-condition-guidebook-unique-bloodstream-chem-threshold",
-            ("max", Max),
-            ("min", Min));
+        args.Result = solution.Contents.Count >= args.Condition.Min
+                      && solution.Contents.Count <= args.Condition.Max;
     }
 }
