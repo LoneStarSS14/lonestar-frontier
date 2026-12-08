@@ -38,9 +38,9 @@
       catalyst: true
     Oxygen:
       amount: 1
-  # effects: # LoneStar TODO: Port this effect
-  #   - !type:AdjustSolutionThermalEnergy
-  #     delta: -100 # I know noone will use this one since hotbeakering and second recipe, but one can dream
+  effects:
+    - !type:AdjustSolutionThermalEnergy
+      delta: -500 # I know noone will use this one since hotbeakering and second recipe, but one can dream
 
 - type: reaction
   id: CryostylaneIodineCooling
@@ -51,6 +51,6 @@
       catalyst: true
     Iodine:
       amount: 1
-  # effects: # LoneStar TODO: Port this effect
-  #   - !type:AdjustSolutionThermalEnergy
-  #     delta: -200
+  effects:
+    - !type:AdjustSolutionThermalEnergy
+      delta: -1000
