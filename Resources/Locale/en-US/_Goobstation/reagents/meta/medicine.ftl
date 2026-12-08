@@ -1,10 +1,3 @@
-# SPDX-FileCopyrightText: 2024 Armok <155400926+ARMOKS@users.noreply.github.com>
-# SPDX-FileCopyrightText: 2024 BombasterDS <115770678+BombasterDS@users.noreply.github.com>
-# SPDX-FileCopyrightText: 2024 Piras314 <p1r4s@proton.me>
-# SPDX-FileCopyrightText: 2025 Aiden <28298836+Aidenkrz@users.noreply.github.com>
-# SPDX-FileCopyrightText: 2025 Aiden <aiden@djkraz.com>
-# SPDX-FileCopyrightText: 2025 SX-7 <92227810+SX-7@users.noreply.github.com>
-#
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 reagent-name-stasizium = Stasizium
@@ -79,10 +72,6 @@ reagent-desc-procenyl-lazide = Somewhat strong brute medicine with low overdose 
 reagent-name-bozaide = bozaide
 reagent-desc-bozaide = A passive, slow acting brute medication that acts as a catalyst for natural tissue regeneration.
 
-reagent-name-genecide = genecide
-# Omu
-reagent-desc-genecide = Blows rot and genetic damage away, literally. Make sure to monitor and heal patients taking it. Works on dead patients but retains its side effects.
-
 reagent-name-procenyl-lazide-sludge = procenyl lazide sludge
 reagent-desc-procenyl-lazide-sludge = Relatively easy to create solution, needs heating to bind properly in a notoriously inefficient reaction.
 
@@ -92,17 +81,7 @@ reagent-desc-styptic-crystal-catalyst = Staple of any school chemistry lab, this
 reagent-name-synthflesh = synthflesh
 reagent-desc-synthflesh = Whilst it's just seemingly uninteresting ground up synthmeat, cells with great healing potential can be separated from it. Synthmeat can be created from a somewhat complex reaction with hydroxide byproduct.
 
-reagent-name-hercuri = hercuri
-reagent-desc-hercuri = Strong coolant, both serviceable for internal and external application, though care must be taken not to freeze the patients too much.
-
-reagent-name-herignis = herignis
-reagent-desc-herignis = Can thaw out most chilled of lizardmen, recommended to only use in small doses, as it can quickly heat up its metaboliser to dangerous levels.
-
-reagent-name-immurin = immurin
-reagent-desc-immurin = A chemical that boosts your immune system, making it work faster and harder. The boost remains for some time even after the chemical has metabolised. Tastes terrible.
-
-reagent-name-spaceacilin = spaceacilin
-reagent-desc-spaceacilin = Commonly used and effective anti-bacterial medicine. Slightly weakens your immunity.
-
-reagent-name-devirate = devirate
-reagent-desc-devirate = Anti-viral medicine. Slightly toxic.
+reagent-name-formaldehyde = formaldehyde
+reagent-desc-formaldehyde =
+    A toxic chemical used in preserving corpses and manufacturing explosives.
+    Also prevents the wraith's absorption ability when the corpse has at least 25 units inside it.

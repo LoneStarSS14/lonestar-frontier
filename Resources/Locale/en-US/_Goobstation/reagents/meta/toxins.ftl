@@ -1,8 +1,3 @@
-# SPDX-FileCopyrightText: 2025 Aiden <28298836+Aidenkrz@users.noreply.github.com>
-# SPDX-FileCopyrightText: 2025 Aiden <aiden@djkraz.com>
-# SPDX-FileCopyrightText: 2025 PunishedJoe <PunishedJoeseph@proton.me>
-# SPDX-FileCopyrightText: 2025 SX-7 <92227810+SX-7@users.noreply.github.com>
-#
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 reagent-name-triclor = triclor
@@ -28,9 +23,3 @@ reagent-desc-nevcottapowder = A highly toxic powder created from grinding the ba
 
 reagent-name-microplastics = microplastics
 reagent-desc-microplastics = A mildly toxic pollutant found in a lot of everyday objects. Its toxic effects do not seem to affect Vox.
-
-reagent-name-caffeine = caffeine
-reagent-desc-caffeine = Increases movement speed in low doses, but causes jittering, chest pain and slowed movement if too much is present in the bloodstream.
-
-reagent-name-junk-food = junk food
-reagent-desc-junk-food = Makes you sluggish if you eat too much of it.

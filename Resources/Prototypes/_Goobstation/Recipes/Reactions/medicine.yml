@@ -257,9 +257,11 @@
       amount: 10
     Sodium:
       amount: 10
-  effects:
-    - !type:SpawnEntity
-      entity: ShardCrystalStyptic
+  products: # LoneStar added so it shows up in the guidebook
+    TableSalt: 5
+  # effects: # LoneStar TODO: Port this entity
+  #   - !type:CreateEntityReactionEffect
+  #     entity: ShardCrystalStyptic
 
 - type: reaction
   id: MeatSynth
@@ -275,9 +277,9 @@
       amount: 10
   products:
     Hydroxide: 5 # frankly it's there so that this recipe appears in the guidebook at all
-  effects:
-    - !type:SpawnEntity
-      entity: FoodMeatSynth
+  # effects: # LoneStar TODO: Port this entity
+  #   - !type:CreateEntityReactionEffect
+  #     entity: FoodMeatSynth
 
 - type: reaction
   id: Synthcells
@@ -349,76 +351,10 @@
     Atropine: 4
 
 - type: reaction
-  id: Genecide
-  impact: Medium # even if it's not very dangerous
-  reactants:
-    Phalanximine:
-      amount: 1
-    ChlorineTrifluoride:
-      amount: 1 # funny
-    Benzene:
-      amount: 1
-  products:
-    Genecide: 3
-
-- type: reaction
-  id: Hercuri
-  maxTemp: 100
-  reactants:
-    Cryostylane:
-      amount: 3
-    SodiumHydroxide:
-      amount: 1
-    PotassiumIodide:
-      amount: 1
-  products:
-    Hercuri: 5
-
-- type: reaction
-  id: Herignis
-  impact: Medium # potentially dangerous ingredient
-  minTemp: 600
-  reactants:
-    Hercuri:
-      amount: 3
-    Phlogiston:
-      amount: 2
-  products:
-    Herignis: 5
-
-- type: reaction
-  id: Tramadol
-  reactants:
-    Acetone:
-      amount: 1
-    Inaprovaline:
-      amount: 1
-    Ethanol:
-      amount: 1
-  products:
-    Tramadol: 3
-
-- type: reaction
-  id: Oxycodone
-  reactants:
-    Tramadol:
-      amount: 1
-    Heroin:
-      amount: 1
-    Epinephrine:
-      amount: 1
-    Plasma:
-      amount: 1
-      catalyst: true
-  products:
-    Oxycodone: 1
-
-# Wraith
-- type: reaction
   id: Formaldehyde
   minTemp: 357 # trauma - temp, reactants, and products adjusted with explosives PR
   reactants:
-    Methanol:
+    Ethanol: # LoneStar TODO: was Methanol
       amount: 1
     Oxygen:
       amount: 1
@@ -428,36 +364,3 @@
   products:
     Formaldehyde: 1
     Water: 1
-
-# Viro
-- type: reaction
-  id: Immurin
-  reactants:
-    Sugar:
-      amount: 1
-    Inaprovaline:
-      amount: 1
-    Iron:
-      amount: 1
-  products:
-    Immurin: 3
-
-- type: reaction
-  id: Spaceacilin
-  reactants:
-    Immurin:
-      amount: 2
-    Dylovene:
-      amount: 1
-  products:
-    Spaceacilin: 3
-
-- type: reaction
-  id: Devirate
-  reactants:
-    Immurin:
-      amount: 2
-    Copper:
-      amount: 1
-  products:
-    Devirate: 2

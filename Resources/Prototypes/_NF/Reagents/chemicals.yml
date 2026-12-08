@@ -1,6 +1,6 @@
 - type: reagent
-  id: SalicylicAcid
-  name: reagent-name-salicylicacid
-  desc: reagent-desc-salicylicacid
+  id: Carbosulfonate
+  name: reagent-name-carbosulfonate
+  desc: reagent-desc-carbosulfonate
   physicalDesc: reagent-physical-desc-powdery
   color: "#EEEEEE"
