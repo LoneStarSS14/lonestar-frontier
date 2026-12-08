@@ -11,10 +11,6 @@
       metabolismRate: 0.5
       effects:
       - !type:HealthChange
-        conditions:
-        - !type:MetabolizerTypeCondition # Goobstation - Yowie
-          type: [ Yowie ]
-          inverted: true
         damage:
           types: # methanol is bad for your health
             Poison: 3
