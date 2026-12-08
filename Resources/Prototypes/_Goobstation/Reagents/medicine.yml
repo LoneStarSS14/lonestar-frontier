@@ -407,12 +407,12 @@
         conditions:
         - !type:ReagentThreshold
           max: 10
-        # - !type:TypedDamageThresholdCondition # LoneStar TODO: Port this condition
-        #   damage:
-        #     groups:
-        #       Brute: 1
-        #       Burn: 1
-        #   inverted: true
+        - !type:TypedDamageThresholdCondition
+          damage:
+            groups:
+              Brute: 1
+              Burn: 1
+          inverted: true
 #endregion
 
 #region Spray Meds
@@ -631,10 +631,10 @@
           groups:
             Brute: -12
         conditions:
-        # - !type:TypedDamageThresholdCondition # LoneStar TODO: Port this condition
-        #   damage:
-        #     groups:
-        #       Brute: 30 # Omu
+        - !type:TypedDamageThresholdCondition
+          damage:
+            groups:
+              Brute: 30 # Omu
         - !type:ReagentThreshold
           max: 12 # Omu
       - !type:HealthChange
@@ -642,11 +642,11 @@
           groups:
             Brute: -3
         conditions:
-        # - !type:TypedDamageThresholdCondition # LoneStar TODO: Port this condition
-        #   damage:
-        #     groups:
-        #       Brute: 30 # Omu
-        #   inverted: true
+        - !type:TypedDamageThresholdCondition
+          damage:
+            groups:
+              Brute: 30 # Omu
+          inverted: true
         - !type:ReagentThreshold
           max: 12 # Omu
       - !type:HealthChange
@@ -679,10 +679,10 @@
             Cold: -4
             Caustic: -3
         conditions:
-        # - !type:TypedDamageThresholdCondition # LoneStar TODO: Port this condition
-        #   damage:
-        #     groups:
-        #       Burn: 30 # Omu
+        - !type:TypedDamageThresholdCondition
+          damage:
+            groups:
+              Burn: 30 # Omu
         - !type:ReagentThreshold
           max: 12 # Omu
       - !type:HealthChange
@@ -690,11 +690,11 @@
           groups:
             Burn: -4
         conditions:
-        # - !type:TypedDamageThresholdCondition # LoneStar TODO: Port this condition
-        #   damage:
-        #     groups:
-        #       Burn: 30 # Omu
-        #   inverted: true
+        - !type:TypedDamageThresholdCondition
+          damage:
+            groups:
+              Burn: 30 # Omu
+          inverted: true
         - !type:ReagentThreshold
           max: 12 # Omu
       - !type:HealthChange

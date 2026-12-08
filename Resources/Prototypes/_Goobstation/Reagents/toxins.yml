@@ -109,10 +109,10 @@
           types:
             Radiation: 2
         conditions:
-        # - !type:TypedDamageThresholdCondition # LoneStar TODO: Port this condition
-        #   damage:
-        #     types:
-        #       Radiation: 2 # kinda arbitrary, it'll trigger after some rads
+        - !type:TypedDamageThresholdCondition
+          damage:
+            types:
+              Radiation: 2 # kinda arbitrary, it'll trigger after some rads
       - !type:GenericStatusEffect
         key: Stutter
         component: StutteringAccent
