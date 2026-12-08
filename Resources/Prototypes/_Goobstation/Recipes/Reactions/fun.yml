@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: reaction
+  id: CreateBananaSoap
+  impact: Low
+  quantized: true
+  reactants:
+    Fat:
+      amount: 15
+    TableSalt:
+      amount: 10
+    JuiceBanana:
+      amount: 20
+  # effects: # LoneStar TODO: Port this entity
+  #   - !type:CreateEntityReactionEffect
+  #     entity: SoapHomemadeBanana
+
+- type: reaction
+  id: CatDrugs
+  minTemp: 370
+  reactants:
+    SpaceDrugs:
+      amount: 1
+    THC:
+      amount: 1
+    Fluorine:
+      amount: 1
+    Mercury:
+      amount: 1
+  products:
+    CatDrugs: 4

@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+- type: reagent
+  id: CatDrugs
+  name: reagent-name-cat-drugs
+  group: Toxins
+  desc: reagent-desc-cat-drugs
+  physicalDesc: reagent-physical-desc-fuzzy
+  flavor: fizzy
+  color: "#ffff40"
+  metabolisms:
+    Poison:
+      metabolismRate: 0.1
+      effects:
+      - !type:Emote
+        emote: CatMeow
+        showInChat: true
+        force: true
+        probability: 0.5
+      # - !type:Polymorph # LoneStar TODO: IDK if its permenant or not and i'd need to fish through more yaml
+      #   prototype: Cat
+      #   conditions:
+      #   - !type:OrganType
+      #     type: Animal
+      #   - !type:ReagentThreshold
+      #     min: 50
+      - !type:AdjustReagent
+        reagent: CatDrugs
+        amount: -20
+        conditions:
+        - !type:ReagentThreshold
+          min: 50
