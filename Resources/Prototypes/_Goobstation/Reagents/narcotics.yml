@@ -159,17 +159,15 @@
         conditions:
         - !type:ReagentThreshold
           min: 30
-      # - !type:Flammable # LoneStar, we dont have this.
-      #   multiplier: 0.3
       - !type:Paralyze
         probability: 0.05
         paralyzeTime: 2
-  # reactiveEffects: # LoneStar TODO: sort this out.
-  #   Flammable:
-  #     methods: [ Touch ]
-  #     effects:
-  #     - !type:Flammable
-  #       multiplier: 0.4
+    reactiveEffects:
+      Flammable:
+        methods: [ Touch ]
+        effects:
+        - !type:FlammableReaction
+          multiplier: 0.4
 
 - type: reagent
   id: Aranesp
