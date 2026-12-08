@@ -263,9 +263,9 @@
       - !type:AdjustReagent
         group: Medicine
         amount: -3
-        # conditions: # LoneStar TODO: Port this condition
-        # - !type:UniqueBloodstreamChemThreshold
-        #   max: 3 # the gist is, 2 and below this sucks, 3 and above it's great; mix with water etc for good results
+        conditions:
+        - !type:UniqueBloodstreamChemThreshold
+          max: 2
       - !type:AdjustReagent
         group: Poison
         amount: -3
@@ -277,9 +277,9 @@
           types:
             Poison: -1
       - !type:HealthChange
-        # conditions: # LoneStar TODO: Port this condition
-        # - !type:UniqueBloodstreamChemThreshold
-        #   min: 3
+        conditions:
+        - !type:UniqueBloodstreamChemThreshold
+          min: 3
         damage:
           types:
             Poison: -3
@@ -307,9 +307,9 @@
     Medicine:
       effects:
       - !type:HealthChange
-        # conditions: # LoneStar TODO: Port this condition
-        # - !type:UniqueBloodstreamChemThreshold
-        #   max: 2
+        conditions:
+        - !type:UniqueBloodstreamChemThreshold
+          max: 2
         damage:
           types:
             Poison: -3 # slightly better than dylo, but the side effect is easy to fall into
@@ -317,9 +317,9 @@
         damage:
           groups:
             Brute: 1
-        # conditions: # LoneStar TODO: Port this condition
-        # - !type:UniqueBloodstreamChemThreshold
-        #   min: 1 # potential use for checking bloodstream cleanliness?
+        conditions:
+        - !type:UniqueBloodstreamChemThreshold
+          min: 1 # potential use for checking bloodstream cleanliness?
 
 - type: reagent
   id: Calomel
