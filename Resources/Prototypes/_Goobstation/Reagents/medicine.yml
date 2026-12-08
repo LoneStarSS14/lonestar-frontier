@@ -434,19 +434,16 @@
     Acidic:
       methods: [ Touch ]
       effects:
-      - !type:HealthChange
+      - !type:EvenHealthChange
+        scaleByQuantity: true
         ignoreResistances: false
         damage:
-          types:
-            Heat: -1.5
-            Cold: -1.5
-            Shock: -1
-            Caustic: -1
-        # conditions: # LoneStar TODO: find replacement or port condition
-        # - !type:HasComponentOnEquipmentCondition
-        #   components:
-        #   - type: PressureProtection # can't get through this to reach the bodyparts!
-        #   inverted: true
+          Burn: -1.5
+        conditions:
+        - !type:HasComponentOnEquipmentCondition
+          components:
+          - type: PressureProtection
+          inverted: true
   metabolisms:
     Medicine:
       metabolismRate: 3
@@ -493,25 +490,23 @@
     Acidic:
       methods: [ Touch ]
       effects:
-      - !type:HealthChange
+      - !type:EvenHealthChange
+        scaleByQuantity: true
         ignoreResistances: false
         damage:
-          types:
-            Blunt: -2
-            Piercing: -1 # limits combat effectivness
-            Slash: -2
-        # conditions: # LoneStar TODO: find replacement or port condition
-        # - !type:HasComponentOnEquipmentCondition
-        #   components:
-        #   - type: PressureProtection # can't get through this to reach the bodyparts!
-        #   inverted: true
+          Brute: -1.5
+        conditions:
+        - !type:HasComponentOnEquipmentCondition
+          components:
+          - type: PressureProtection
+          inverted: true
       - !type:ModifyBleedAmount
         amount: -2
-        # conditions: # LoneStar TODO: find replacement or port condition
-        # - !type:HasComponentOnEquipmentCondition
-        #   components:
-        #   - type: PressureProtection
-        #   inverted: true
+        conditions:
+        - !type:HasComponentOnEquipmentCondition
+          components:
+          - type: PressureProtection
+          inverted: true
   metabolisms:
     Medicine:
       metabolismRate: 3
@@ -542,29 +537,24 @@
     Acidic:
       methods: [ Touch ]
       effects:
-      - !type:HealthChange
+      - !type:EvenHealthChange
         ignoreResistances: false
-        damage: #1/4th of the brute healing of Styptic Powder and 1/4th the burn healing of Silver Sulfide, so 1/2 of the overall healing of either chem
-          types:
-            Blunt: -0.5
-            Piercing: -0.25
-            Slash: -0.5
-            Heat: -0.38
-            Cold: -0.38
-            Shock: -0.25
-            Caustic: -0.25
-        # conditions: # LoneStar TODO: find replacement or port condition
-        # - !type:HasComponentOnEquipmentCondition
-        #   components:
-        #   - type: PressureProtection # can't get through this to reach the bodyparts! (copy pasted comment)
-        #   inverted: true
+        scaleByQuantity: true
+        damage:
+          Brute: -0.375
+          Burn: -0.375
+        conditions:
+        - !type:HasComponentOnEquipmentCondition
+          components:
+          - type: PressureProtection
+          inverted: true
       - !type:ModifyBleedAmount
         amount: -2
-        # conditions: # LoneStar TODO: find replacement or port condition
-        # - !type:HasComponentOnEquipmentCondition
-        #   components:
-        #   - type: PressureProtection
-        #   inverted: true
+        conditions:
+        - !type:HasComponentOnEquipmentCondition
+          components:
+          - type: PressureProtection
+          inverted: true
 
 - type: reagent
   id: Synthcells
@@ -584,29 +574,38 @@
     Acidic:
       methods: [ Touch ]
       effects:
-      - !type:HealthChange
-        ignoreResistances: false # theoretically allows for degenerate behaviour, in practice should be unlikely; also low healing amount
+      - !type:EvenHealthChange
+        ignoreResistances: false
+        scaleByQuantity: true
         damage:
-          types:
-            Blunt: 0.25
-            Poison: -2
-            Radiation: -1
-        # conditions: # LoneStar TODO: find replacement or port condition
-        # - !type:HasComponentOnEquipmentCondition
-        #   components:
-        #   - type: PressureProtection # can't get through this to reach the bodyparts!
-        #   inverted: true
+          Toxin: -1
+        conditions:
+        - !type:HasComponentOnEquipmentCondition
+          components:
+          - type: PressureProtection
+          inverted: true
+      - !type:HealthChange
+        ignoreResistances: false
+        scaleByQuantity: true
+        damage:
+          groups:
+            Brute: 0.25
+        conditions:
+        - !type:HasComponentOnEquipmentCondition
+          components:
+          - type: PressureProtection
+          inverted: true
   metabolisms:
     Medicine:
       effects:
       - !type:HealthChange
         damage:
           groups:
-            Toxin: -2
+            Toxin: -1
       - !type:HealthChange
         damage:
           types:
-            Blunt: 2
+            Blunt: 1
 #endregion
 
 #region T3 meds
