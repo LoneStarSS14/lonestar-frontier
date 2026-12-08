@@ -273,7 +273,7 @@
       Slash: 0.4
       Piercing: 1
       Heat: -0.5
-      Shock: -2.5
+      Shock: -1.5
   - type: Damageable
     damageContainer: Inorganic
   - type: Destructible
