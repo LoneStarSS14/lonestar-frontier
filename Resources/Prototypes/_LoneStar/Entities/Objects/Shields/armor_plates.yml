@@ -297,21 +297,25 @@
   - type: Sprite
     state: armor-steel
   - type: ArmorPlateItem
-    maxDurability: 60
-    walkSpeedModifier: 0.9
-    sprintSpeedModifier: 0.85
+    maxDurability: 120
+    walkSpeedModifier: 0.85
+    sprintSpeedModifier: 0.8
     staminaDamageMultiplier: 1.65
     damageMultipliers:
-      Piercing: 0.5
+      Blunt: 1
+      Slash: 1
+      Piercing: 1.2
+      Heat: 3
     absorptionRatios:
-      Blunt: 0.15
-      Slash: 0.15
+      Blunt: 0.3
+      Slash: 0.3
       Piercing: 0.3
+      Heat: -0.2
   - type: Destructible
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 60
+        damage: 120
       behaviors:
       - !type:PlaySoundBehavior
         sound:
