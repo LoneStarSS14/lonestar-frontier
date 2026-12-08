@@ -1,0 +1,191 @@
+- type: entity # TODO, remove this with wizdens BaseSprayBottle in future when we get that eventually.
+  id: MedicalSprayBottle
+  parent: [BaseItem, RecyclableItemPlasticSmall]
+  name: medical spray bottle
+  description: A generic medical spray bottle.
+  suffix: Empty
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Specific/Medical/spray_bottle.rsi
+    layers:
+      - state: icon
+      - state: icon-color
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      - state: inhand-left-color
+      right:
+      - state: inhand-right
+      - state: inhand-right-color
+  - type: Tag
+    tags:
+    - Spray
+  - type: Drink
+    solution: spray
+    ignoreEmpty: true
+    useSound:
+      path: /Audio/Effects/spray3.ogg
+    transferAmount: 10
+  - type: SolutionContainerManager
+    solutions:
+      spray:
+        maxVol: 100
+  - type: SolutionTransfer
+    canChangeTransferAmount: true
+  - type: RefillableSolution
+    solution: spray
+  - type: DrainableSolution
+    solution: spray
+  - type: SolutionItemStatus
+    solution: spray
+  - type: ExaminableSolution
+    solution: spray
+  - type: TrashOnSolutionEmpty
+    solution: spray
+  - type: UseDelay
+  - type: Spray
+    transferAmount: 10
+    sprayVelocity: 2
+    spraySound:
+      path: /Audio/Effects/spray2.ogg
+
+- type: entity
+  parent: MedicalSprayBottle
+  id: MedicalSprayBottleStypticPowder
+  suffix: Empty, Styptic powder
+  components:
+  - type: Sprite
+    layers:
+      - state: icon
+      - state: icon-stypticpowder
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      - state: inhand-left-color
+        color: "#d9152c"
+      right:
+      - state: inhand-right
+      - state: inhand-right-color
+        color: "#d9152c"
+
+- type: entity
+  parent: MedicalSprayBottleStypticPowder
+  id: MedicalSprayBottleStypticPowderFilled
+  suffix: Filled, Styptic powder
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      spray:
+        maxVol: 100
+        reagents:
+        - ReagentId: StypticPowder
+          Quantity: 100
+  - type: Label
+    currentLabel: reagent-name-styptic-powder
+
+- type: entity
+  parent: MedicalSprayBottle
+  id: MedicalSprayBottleSilverSulfadiazine
+  suffix: Empty, Silver Sulfadiazine
+  components:
+  - type: Sprite
+    layers:
+      - state: icon
+      - state: icon-silversulfadiazine
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      - state: inhand-left-color
+        color: "#ffc527"
+      right:
+      - state: inhand-right
+      - state: inhand-right-color
+        color: "#ffc527"
+
+- type: entity
+  parent: MedicalSprayBottleSilverSulfadiazine
+  id: MedicalSprayBottleSilverSulfadiazineFilled
+  suffix: Filled, Silver Sulfadiazine
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      spray:
+        maxVol: 100
+        reagents:
+        - ReagentId: SilverSulfadiazine
+          Quantity: 100
+  - type: Label
+    currentLabel: reagent-name-silver-sulfadiazine
+
+- type: entity
+  parent: MedicalSprayBottle
+  id: MedicalSprayBottleSynthcells
+  suffix: Empty, Synthcells
+  components:
+  - type: Sprite
+    layers:
+      - state: icon
+      - state: icon-synthcells
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      - state: inhand-left-color
+        color: "#552866"
+      right:
+      - state: inhand-right
+      - state: inhand-right-color
+        color: "#552866"
+
+- type: entity
+  parent: MedicalSprayBottleSynthcells
+  id: MedicalSprayBottleSynthcellsFilled
+  suffix: Filled, Synthcells
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      spray:
+        maxVol: 100
+        reagents:
+        - ReagentId: Synthcells
+          Quantity: 100
+  - type: Label
+    currentLabel: reagent-name-synthcells
+
+- type: entity
+  parent: MedicalSprayBottle
+  id: MedicalSprayBottleSynthflesh
+  suffix: Empty, Synthflesh
+  components:
+  - type: Sprite
+    layers:
+      - state: icon
+      - state: icon-synthflesh
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      - state: inhand-left-color
+        color: "#ab521d"
+      right:
+      - state: inhand-right
+      - state: inhand-right-color
+        color: "#ab521d"
+
+- type: entity
+  parent: MedicalSprayBottleSynthflesh
+  id: MedicalSprayBottleSynthfleshFilled
+  suffix: Filled, Synthflesh
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      spray:
+        maxVol: 100
+        reagents:
+        - ReagentId: Synthflesh
+          Quantity: 100
+  - type: Label
+    currentLabel: reagent-name-synthflesh
