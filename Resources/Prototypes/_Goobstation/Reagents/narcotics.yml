@@ -55,15 +55,15 @@
         key: Stutter
         component: StutteringAccent
       - !type:Jitter
-      # - !type:ModifyParalysis # loss of muscle control # LoneStar TODO: Look into this, may involve goob stam, may just be forced knockdown.
-      #   probability: 0.05
-      #   time: 2
-      # - !type:ModifyParalysis # more severe effects when you are overdosing
-      #   conditions:
-      #   - !type:ReagentThreshold
-      #     min: 5
-      #   probability: 0.05
-      #   time: 4
+      - !type:Paralyze
+        probability: 0.05
+        paralyzeTime: 2
+      - !type:Paralyze
+        conditions:
+        - !type:ReagentThreshold
+          min: 5
+        probability: 0.05
+        paralyzeTime: 4
       - !type:GenericStatusEffect # tripping balls, duh
         key: SeeingRainbows
         component: SeeingRainbows
@@ -161,9 +161,9 @@
           min: 30
       # - !type:Flammable # LoneStar, we dont have this.
       #   multiplier: 0.3
-      # - !type:ModifyParalysis # LoneStar TODO: Look into this, may involve goob stam, may just be forced knockdown.
-      #   probability: 0.05
-      #   time: 2
+      - !type:Paralyze
+        probability: 0.05
+        paralyzeTime: 2
   # reactiveEffects: # LoneStar TODO: sort this out.
   #   Flammable:
   #     methods: [ Touch ]
