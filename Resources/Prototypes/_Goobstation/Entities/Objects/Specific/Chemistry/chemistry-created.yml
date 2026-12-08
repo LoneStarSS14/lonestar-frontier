@@ -32,7 +32,7 @@
           Quantity: 5
         - ReagentId: GastroToxin
           Quantity: 5
-  - type: FoodSequenceElement
-    entries:
-      Burger: FSE_FoodMeatSynth # just in case you really want to
-      Taco: FSE_FoodMeatSynth
+  # - type: FoodSequenceElement # LoneStar, i cba...
+  #   entries:
+  #     Burger: FSE_FoodMeatSynth # just in case you really want to
+  #     Taco: FSE_FoodMeatSynth
