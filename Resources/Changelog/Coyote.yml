@@ -5075,3 +5075,10 @@ Entries:
   id: 541
   time: '2026-12-02T14:03:30.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/346
+- author: archee1
+  changes:
+    - type: Fix
+      message: Carbosulfonate is now named correctly
+  id: 542
+  time: '2026-12-09T16:15:33.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/366
