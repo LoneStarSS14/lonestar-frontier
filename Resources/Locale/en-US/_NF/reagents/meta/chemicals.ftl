@@ -1,5 +1,5 @@
 # LoneStar, renamed salicylicacid -> carbosulfonate
-reagent-name-carbosulfonate = salicylic acid
+reagent-name-carbosulfonate = carbosulfonate
 reagent-desc-carbosulfonate = A powdery substance used for dermatological treatments.
 
 reagent-name-caffeine = caffeine
