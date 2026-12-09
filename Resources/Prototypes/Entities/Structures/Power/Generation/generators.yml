@@ -221,6 +221,13 @@
   components:
   - type: PowerSupplier
     supplyRate: 8000 # supposed to be low power at no fuel cost to power derelicts
+  # LoneStar start
+  - type: AtmosphericPowerSupplier
+    minTemperature: 0
+    maxTemperature: 323
+    minPressure: 25
+    maxPressure: 500
+  # LoneStar end
   - type: Sprite
     sprite: Structures/Power/Generation/rtg.rsi
     state: rtg
