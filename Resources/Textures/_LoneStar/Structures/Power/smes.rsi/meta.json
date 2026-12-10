@@ -1,0 +1,84 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "https://github.com/ParadiseSS13/Paradise @7b94184c8c469e20dfa2e9bd67f99d5f1b3b98de, Modified by Archee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "smes"
+        },
+        {
+            "name": "advancedsmes"
+        },
+        {
+            "name": "static"
+        },
+        {
+            "name": "advancedsmes-static"
+        },
+        {
+            "name": "bles-static"
+        },
+        {
+            "name": "smes-open",
+            "delays": [
+                [
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1,
+                    0.1
+                ]
+            ]
+        },
+        {
+            "name": "smes-op1",
+            "delays": [
+                [
+                    1,
+                    1
+                ]
+            ]
+        },
+        {
+            "name": "smes-op2"
+        },
+        {
+            "name": "smes-oc0"
+        },
+        {
+            "name": "smes-oc1",
+            "delays": [
+                [
+                    0.3,
+                    0.3
+                ]
+            ]
+        },
+        {
+            "name": "smes-og1",
+            "delays": [
+                [
+                    1,
+                    1
+                ]
+            ]
+        },
+        {
+            "name": "smes-og2"
+        },
+        {
+            "name": "smes-og3"
+        },
+        {
+            "name": "smes-og4"
+        },
+        {
+            "name": "smes-og5"
+        }
+    ]
+}
