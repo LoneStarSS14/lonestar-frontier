@@ -216,17 +216,22 @@
   parent: BaseGenerator
   id: GeneratorRTG
   name: RTG
-  description: A Radioisotope Thermoelectric Generator for long term power.
-  suffix: 8kW
+  description: A Radioisotope Thermoelectric Generator, it creates power through the stirling cycle using air from its environment. # LoneStar
+  suffix: 7.5kW # LoneStar
   components:
-  - type: PowerSupplier
-    supplyRate: 8000 # supposed to be low power at no fuel cost to power derelicts
   # LoneStar start
+  - type: PowerSupplier
+    supplyRate: 7500 # They call me a monster.
+  - type: PowerSupplierAdjacencyBonus
+    groups:
+    - RTG
+    factor: 0.2
+    heatPerSecond: 1000
   - type: AtmosphericPowerSupplier
     minTemperature: 0
-    maxTemperature: 323
+    maxTemperature: 353
     minPressure: 25
-    maxPressure: 500
+    maxPressure: 300
   # LoneStar end
   - type: Sprite
     sprite: Structures/Power/Generation/rtg.rsi
@@ -275,11 +280,21 @@
   parent: GeneratorRTG
   id: GeneratorRTGDamaged
   name: damaged RTG
-  description: A Radioisotope Thermoelectric Generator for long term power. This one has damaged shielding.
-  suffix: 8kW
+  description: A Radioisotope Thermoelectric Generator, this one is leaking more heat and is lacking shielding. # LoneStar
+  suffix: 7.5kW # LoneStar
   components:
-  - type: PowerSupplier
-    supplyRate: 5000
+  # LoneStar start
+  - type: PowerSupplierAdjacencyBonus
+    groups:
+    - RTG
+    factor: 0.3
+    heatPerSecond: 2500
+  - type: AtmosphericPowerSupplier
+    minTemperature: 0
+    maxTemperature: 393
+    minPressure: 25
+    maxPressure: 300
+  # LoneStar end
   - type: Sprite
     sprite: Structures/Power/Generation/rtg.rsi
     layers:
