@@ -735,7 +735,7 @@
         - !type:AdjustReagent
           reagent: NFZombieBiteToxin
           amount: -1
-        - !type:PopupMessage          
+        - !type:PopupMessage
           type: Local
           visualType: Medium
           messages: [ "generic-reagent-effect-nauseous" ]
@@ -749,7 +749,7 @@
           conditions:
           - !type:ReagentThreshold
             min: 5
-        
+
         # Frontier end
 
 - type: reagent
@@ -1368,7 +1368,7 @@
       - !type:HealthChange
         damage:
           types:
-            Shock: -4 # Frontier -1.5<-4 # 6 per u
+            Shock: -4
       - !type:AdjustReagent
         reagent: Licoxide
         amount: -2
@@ -1385,7 +1385,7 @@
           min: 12
         damage:
           types:
-            Cold: 2 # Frontier: 1<2 # 4 per u
+            Cold: 2
       - !type:AdjustTemperature
         conditions:
         - !type:ReagentThreshold

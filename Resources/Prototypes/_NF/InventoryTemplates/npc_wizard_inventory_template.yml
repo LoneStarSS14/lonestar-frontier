@@ -127,8 +127,7 @@
       strippingWindowPos: 2,2
       displayName: Suit
 
-    # LoneStar start
-    # LoneStar, aint no way frontier forgot this...
+    # LoneStar start, aint no way frontier forgot this...
     - name: wallet
       stripTime: 1.5
       stripHidden: false

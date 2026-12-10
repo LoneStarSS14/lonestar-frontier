@@ -200,9 +200,9 @@
     sprite: _DEN/Clothing/Neck/Collars/collar_syndi.rsi
   - type: Clothing
     sprite: _DEN/Clothing/Neck/Collars/collar_syndi.rsi
-      
+
 - type: entity
-  parent: ClothingNeckAdvancedCollarBase
+  parent: [ ClothingNeckAdvancedCollarBase, BaseChameleon ]
   id: ClothingNeckAdvancedCollarChameleon
   name: advanced chameleon collar
   description: A modular black collar that can have various functional modules installed.
@@ -218,8 +218,4 @@
     requireTag: WhitelistChameleonAdvancedCollar
     slot: [NECK]
     default: ClothingNeckCollarBlack
-  - type: UserInterface
-    interfaces:
-      enum.ChameleonUiKey.Key:
-        type: ChameleonBoundUserInterface
 #endregion

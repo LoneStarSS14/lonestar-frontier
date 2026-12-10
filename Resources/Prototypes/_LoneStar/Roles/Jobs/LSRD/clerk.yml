@@ -26,7 +26,7 @@
     - type: IsLsrd
       worth: 0
   - !type:AddImplantSpecial
-    implants: [ FreelanceTrackingImplant ]
+    implants: [ NFSDTrackingImplant ]
   #RPI
   - !type:AddRpiJobModifierSpecial
     modifiersToAdd:
