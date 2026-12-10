@@ -8,6 +8,7 @@ using Robust.Server.GameObjects;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
 using Robust.Shared.Maths;
+using Robust.Shared.Physics;
 using System.Linq;
 
 namespace Content.Server._LoneStar.Power.EntitySystems;
@@ -68,6 +69,18 @@ public sealed class PowerSupplierAdjacencyBonusSystem : EntitySystem
         Entity<PowerSupplierAdjacencyBonusComponent> entity,
         ref AnchorStateChangedEvent args)
     {
+        if (args.Detaching)
+        {
+            entity.Comp.ReceivingFactor = 1f;
+            ApplyFactor(entity);
+
+            foreach (var influenced in entity.Comp.InfluencedEntities)
+                Refresh(influenced, entity.Owner);
+
+            entity.Comp.InfluencedEntities.Clear();
+            return;
+        }
+
         RefreshAround(entity);
     }
 
@@ -77,7 +90,8 @@ public sealed class PowerSupplierAdjacencyBonusSystem : EntitySystem
         toRefresh.Add(entity.Owner);
 
         if (TryComp<TransformComponent>(entity, out var transform) &&
-            transform is { Anchored: true, GridUid: not null })
+            transform is { Anchored: true, GridUid: not null } &&
+            HasComp<BroadphaseComponent>(transform.GridUid.Value))
         {
             var tile = _transform.GetGridTilePositionOrDefault((entity, transform));
             foreach (var offset in CardinalOffsets)
@@ -163,7 +177,9 @@ public sealed class PowerSupplierAdjacencyBonusSystem : EntitySystem
         }
 
         bonus.ReceivingFactor = 1f;
-        if (transform.GridUid is not { } grid || !transform.Anchored)
+        if (transform.GridUid is not { } grid ||
+            !transform.Anchored ||
+            !HasComp<BroadphaseComponent>(grid))
         {
             ApplyFactor((uid, bonus));
             return;
