@@ -1,27 +1,17 @@
 
 - type: entity
-  parent: BaseGenerator
-  id: GeneratorCoolRTG
+  parent: GeneratorRTG
+  id: GeneratorRTGBluespace
   name: B-RTG
   description: A Bluespace Radioisotope Thermoelectric Generator for long term power.
-  suffix: 16kW
+  suffix: 15kW
   components:
   - type: PowerSupplier
-    supplyRate: 16000
+    supplyRate: 15000
   - type: Sprite
-    sprite: _CS/Structures/Power/Generation/coolrtg.rsi
-    state: rtg
+    sprite: _LoneStar/Structures/Power/Generation/rtg-bluespace.rsi
   - type: PowerMonitoringDevice
-    sprite: _CS/Structures/Power/Generation/coolrtg.rsi
-    state: rtg
-  - type: AmbientSound
-    range: 5
-    sound:
-      path: /Audio/Ambience/Objects/buzzing.ogg
-  - type: GuideHelp # Coyote
-    guides:
-    - RTG
-    - Power
+    sprite: _LoneStar/Structures/Power/Generation/rtg-bluespace.rsi
   - type: Destructible
     thresholds:
       - trigger:
@@ -39,28 +29,33 @@
               collection: MetalBreak
           - !type:SpawnEntitiesBehavior
             spawn:
-              GeneratorCoolRTGDamaged:
+              GeneratorRTGBluespaceDamaged:
                 min: 1
                 max: 1
           - !type:DoActsBehavior
             acts: [ "Destruction" ]
 
 - type: entity
-  parent: GeneratorRTG
-  id: GeneratorCoolRTGDamaged
+  parent: GeneratorRTGBluespace
+  id: GeneratorRTGBluespaceDamaged
   name: damaged B-RTG
-  description: A Bluespace Radioisotope Thermoelectric Generator for long term power. This one has damaged shielding.
-  suffix: 10kW # LoneStar, correction
+  description: A Bluespace Radioisotope Thermoelectric Generator, this one is leaking more heat and is lacks shielding. # LoneStar
+  suffix: 15kW
   components:
-  - type: PowerSupplier
-    supplyRate: 10000
+  - type: PowerSupplierAdjacencyBonus
+    heatPerSecond: 2500
+    factor: 0.3
+  - type: AtmosphericPowerSupplier
+    maxTemperature: 393
   - type: Sprite
-    sprite: _CS/Structures/Power/Generation/coolrtg.rsi
     layers:
-      - state: rtg_damaged
-      - state: rtg_glow
+    - state: rtg_damaged
+    - map: [ "enum.PowerSupplierVisualLayers.Enabled" ]
+      state: rtg-on
+      shader: unshaded
+    - state: rtg_glow
   - type: PowerMonitoringDevice
-    sprite: _CS/Structures/Power/Generation/coolrtg.rsi
+    sprite: _LoneStar/Structures/Power/Generation/rtg-bluespace.rsi
     state: rtg_damaged
   - type: RadiationSource
     intensity: 1

@@ -221,23 +221,38 @@
   components:
   # LoneStar start
   - type: PowerSupplier
-    supplyRate: 7500 # They call me a monster.
+    supplyRate: 7500
   - type: PowerSupplierAdjacencyBonus
+    heatPerSecond: 1000
+    factor: 0.2
     groups:
     - RTG
-    factor: 0.2
-    heatPerSecond: 1000
   - type: AtmosphericPowerSupplier
     minTemperature: 0
     maxTemperature: 353
     minPressure: 25
     maxPressure: 300
-  # LoneStar end
   - type: Sprite
-    sprite: Structures/Power/Generation/rtg.rsi
-    state: rtg
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi
+    layers:
+    - state: rtg
+    - map: [ "enum.PowerSupplierVisualLayers.Enabled" ]
+      state: rtg-on
+      shader: unshaded
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.SupplierEnabled:
+        enum.PowerSupplierVisualLayers.Enabled:
+          True: { state: rtg-on }
+          False: { state: rtg-off }
+      enum.AnchorVisuals.Anchored:
+        enum.PowerSupplierVisualLayers.Enabled:
+          True: { visible: true }
+          False: { visible: false }
+  - type: Appearance
+  # LoneStar end
   - type: PowerMonitoringDevice
-    sprite: Structures/Power/Generation/rtg.rsi
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi
     state: rtg
   - type: RadiationSource # ideally only when opened.
     intensity: 0.4
@@ -280,28 +295,26 @@
   parent: GeneratorRTG
   id: GeneratorRTGDamaged
   name: damaged RTG
-  description: A Radioisotope Thermoelectric Generator, this one is leaking more heat and is lacking shielding. # LoneStar
+  description: A Radioisotope Thermoelectric Generator, this one is leaking more heat and is lacks shielding. # LoneStar
   suffix: 7.5kW # LoneStar
   components:
   # LoneStar start
   - type: PowerSupplierAdjacencyBonus
-    groups:
-    - RTG
-    factor: 0.3
     heatPerSecond: 2500
+    factor: 0.3
   - type: AtmosphericPowerSupplier
-    minTemperature: 0
     maxTemperature: 393
-    minPressure: 25
-    maxPressure: 300
-  # LoneStar end
   - type: Sprite
-    sprite: Structures/Power/Generation/rtg.rsi
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi # LoneStar
     layers:
-      - state: rtg_damaged
-      - state: rtg_glow
+    - state: rtg_damaged
+    - map: [ "enum.PowerSupplierVisualLayers.Enabled" ]
+      state: rtg-on
+      shader: unshaded
+    - state: rtg_glow
+  # LoneStar end
   - type: PowerMonitoringDevice
-    sprite: Structures/Power/Generation/rtg.rsi
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi # LoneStar
     state: rtg_damaged
   - type: RadiationSource # ideally only when opened.
     intensity: 2
