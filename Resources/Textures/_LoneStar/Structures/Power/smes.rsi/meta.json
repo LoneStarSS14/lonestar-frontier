@@ -20,6 +20,9 @@
             "name": "advancedsmes-static"
         },
         {
+            "name": "bles-static"
+        },
+        {
             "name": "smes-open",
             "delays": [
                 [
