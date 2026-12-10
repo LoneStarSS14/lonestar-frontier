@@ -5103,3 +5103,10 @@ Entries:
   id: 543
   time: '2026-12-10T06:31:23.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/367
+- author: archee1
+  changes:
+    - type: Tweak
+      message: SMES textures have been changed.
+  id: 544
+  time: '2026-12-10T15:49:41.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/368
