@@ -19,7 +19,7 @@ using Robust.Server.GameObjects;
 using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
-using Content.Server._NF.Shipyard.Systems; // Frontier
+using Content.Server._LoneStar.Shipyard.Systems; // LoneStar
 using Content.Shared._NF.Shipyard.Components; // Frontier
 using static Content.Shared._NF.Shipyard.Components.ShuttleDeedComponent; // Frontier
 

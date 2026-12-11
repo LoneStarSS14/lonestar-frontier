@@ -1,6 +1,6 @@
 using Content.Shared._NF.Shipyard.Components;
 using Content.Shared.Examine;
-using Content.Server._NF.Shipyard.Systems;
+using Content.Server._LoneStar.Shipyard.Systems; // LoneStar
 
 namespace Content.Shared._NF.Shipyard;
 

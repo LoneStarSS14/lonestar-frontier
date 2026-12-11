@@ -26,7 +26,7 @@ using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Content.Shared._NF.Bank.Components; // Frontier
 using Content.Shared._NF.Shipyard.Components; // Frontier
-using Content.Server._NF.Shipyard.Systems; // Frontier
+using Content.Server._LoneStar.Shipyard.Systems; // LoneStar
 using Content.Server._NF.SectorServices; // Frontier
 
 namespace Content.Server.PDA

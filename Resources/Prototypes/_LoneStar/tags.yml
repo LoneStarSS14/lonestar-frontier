@@ -1,3 +1,5 @@
+### Please add a comment after tag explaining what the tag is for.
+
 - type: Tag
   id: Vial
 
@@ -27,6 +29,9 @@
 
 - type: Tag
   id: Scroll
+
+- type: Tag   # marks docks that must not be used for FTL docking.
+  id: PreventFTL
 
 - type: Tag # Armor plates that provide base armor values to coats etc.
   id: ArmorPlateArmor

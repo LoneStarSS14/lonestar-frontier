@@ -1,7 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Numerics;
-using Content.Server._NF.Shipyard.Systems;
+using Content.Server._LoneStar.Shipyard.Systems; // LoneStar
 using Content.Server.DoAfter;
 using Content.Server.EUI;
 using Content.Server.Ghost;
