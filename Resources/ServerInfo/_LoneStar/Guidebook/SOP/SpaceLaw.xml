@@ -1,0 +1,128 @@
+<Document>
+  # Space Law
+  <Box Margin="5"></Box>
+  <ColorBox Margin="1" OutlineThickness="0" VerticalAlignment="Top">
+    <Box Orientation="Vertical" HorizontalAlignment="Stretch" Margin="6">
+      <Box HorizontalAlignment="Left">[bold][color=#a4885c][head=2]Relevant Sub-pages:[/head][/color][/bold]</Box>
+      <Box HorizontalAlignment="Left">[textlink="Court & Legal Proceedings" link="LSCourt"]</Box>
+    </Box>
+  </ColorBox>
+
+  ## Sentencing Preface
+
+  Crimes are neither additive nor stackable. Only the [bold]highest level[/bold] of committed crime may be applied as a punishment. However, for legal purposes, all crimes committed are still considered "charges".
+
+  Charges should be recorded on a character's criminal history for record keeping.
+
+  ## Criminal Persistence
+
+  All criminal matters are considered [bold]void upon the ending of a shift[/bold].
+
+  Players are free to mutually agree to roleplay charges upon themselves between shifts.
+
+  ## Punishments
+
+  While rightfully charged, the detained may offer to pay bail for their release.
+
+  Any money paid as bail is to be given to Sector Command, to be put into their job-provided bank's funds.
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  # Crimes
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  ## Misdemeanours
+
+  [bold]Punishment:[/bold] up to $20,000 / 20 minutes brig
+
+  ### Crimes
+
+  - [bold]Theft[/bold] - Taking an item without consent.
+  - [bold]Possession[/bold] - Carrying an item considered illegal while on a ColComm-managed POI.
+  - [bold]Vandalism[/bold] - Damaging another person's property without consent.
+  - [bold]Recklessness[/bold] - Operation of a ship, or an action that puts another in danger.
+  - [bold]Trespass[/bold] - Entering a vessel or restricted area without permission or authority.
+  - [bold]Fearmongering[/bold] - Deliberate false raising of public fear, or escalation.
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  ## Felonies
+
+  [bold]Punishment:[/bold] up to $100,000 / 40 minutes brig
+
+  ### Crimes
+
+  - [bold]Assault[/bold] - Contact with another person that threatens their safety or health.
+  - [bold]Battery[/bold] - Unpermitted contact with another person that harms their health or well-being.
+  - [bold]Endangerment[/bold] - Putting the life of others in jeopardy through inaction or action.
+  - [bold]Manslaughter[/bold] - Unintentionally acting or behaving in a way that results in death.
+  - [bold]Vessel Theft[/bold] - Taking a ship without the permission of the owner.
+  - [bold]Piracy[/bold] - Boarding a vessel without permission to force the surrender of the owner.
+  - [bold]Kidnapping[/bold] - Unlawful confinement or restriction of free movement of an individual.
+  - [bold]Harassment[/bold] - Demeaning, humiliating, or intimidating an individual with malicious intent.
+  - [bold]Smuggling[/bold] - Deliberate transit of contraband into or out of the sector's controlled space.
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  ## Capital Crimes
+
+  [bold]Punishment:[/bold] up to $180,000 / 60 minutes brig
+
+  ### Crimes
+
+  - [bold]Murder[/bold] - Intentional killing of another individual in a malicious manner.
+  - [bold]Sabotage[/bold] - Rendering a vessel or POI completely inoperable or uninhabitable.
+  - [bold]Prevention of Revival[/bold] - Intentionally preventing someone from receiving medical attention without good reason.
+  - [bold]Sedition[/bold] - Attempting, or succeeding, to overthrow an established chain of command without legitimate cause.
+  - [bold]Hostage Taking[/bold] - Confining or restricting an individual for personal gain or to invoke a state of terror.
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  # Examples
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  ## Case 1
+
+  While parked in space, a player trespasses onto another's ship, shoots them once, then leaves.
+
+  ### Charges
+
+  Assault, Trespass
+
+  ### Maximum Possible Punishment
+
+  Up to $100,000 [bold]OR[/bold] up to 40 minutes brig time
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  ## Case 2
+
+  A player crashes into another player's ship while it is mining on an asteroid. They then board and steal some plastic, and bust a bolted door down to exit.
+
+  ### Charges
+
+  Recklessness, Trespass, Theft, Vandalism
+
+  ### Maximum Possible Punishment
+
+  Up to $20,000 [bold]OR[/bold] up to 20 minutes brig time
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+  ## Case 3
+
+  A player trashes the Nash bar.
+
+  ### Charges
+
+  Vandalism
+
+  ### Maximum Possible Punishment
+
+  Up to $20,000 [bold]OR[/bold] up to 20 minutes brig time
+
+  [bold][color=#a4885c]________________________________________________________________________[/color][/bold]
+
+</Document>

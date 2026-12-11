@@ -3,7 +3,6 @@
   name: guide-entry-engineering
   text: "/ServerInfo/Guidebook/Engineering/Engineering.xml"
   children:
-  - PlantManager # LoneStar
   - Construction
   - Power
   - Atmospherics

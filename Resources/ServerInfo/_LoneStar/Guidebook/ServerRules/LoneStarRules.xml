@@ -1,0 +1,31 @@
+<Document>
+  # Server Rules
+
+  By playing on the server you agree to abide by the rules listed in this section. Failure to do so will be met with admin intervention.
+  <Box Margin="5"></Box>
+  <ColorBox Margin="1" OutlineThickness="0" VerticalAlignment="Top">
+    <Box Orientation="Vertical" HorizontalAlignment="Stretch" Margin="6">
+      <Box HorizontalAlignment="Left">[bold][color=#a4885c][head=2]Basic rules:[/head][/color][/bold]</Box>
+      <Box HorizontalAlignment="Left">[textlink="1: Gameplay Etiquette" link="RulesGameplayEtiquette"]</Box>
+      <Box HorizontalAlignment="Left">[textlink="2: Character Expectations" link="RulesCharacterExpectations"]</Box>
+      <Box HorizontalAlignment="Left">[textlink="3: Ship Etiquette" link="RulesShipEtiquette"]</Box>
+      <Box HorizontalAlignment="Left">[textlink="4: Escalation" link="RulesEscalation"]</Box>
+      <Box HorizontalAlignment="Left">[textlink="5: ERP" link="RulesERP"]</Box>
+    </Box>
+  </ColorBox>
+  ## Standard Operating Procedures
+
+  - [textlink="Main SOP routing page" link="SopRouting"]
+
+  While not explicitly rules, SOP is expected to be followed as a baseline for how to play a role.
+
+  You will not be punished for breaking SOP in small measures, but large cases of intentionally going against it, or intentfully disregarding it may lead to admin intervention.
+
+  A given Job is liable to both its SOP and its Group's SOP, for example the guild leader is under the sector command SOP aswell as its own, in cases of conflicts, go with Job pages over a Groups
+
+  Some SOP feature a 'restrictions' section, which should be treated like rules.
+
+  ## Space Law
+
+  - [textlink="Space Law" link="LSSpaceLaw"]
+</Document>
