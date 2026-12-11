@@ -56,7 +56,7 @@ public sealed class VoreSystem : EntitySystem
     {
         base.Initialize();
 
-        SubscribeLocalEvent<VoreComponent, MapInitEvent>(OnInit);
+        SubscribeLocalEvent<VoreComponent, ComponentInit>(OnInit); // LoneStar
         SubscribeLocalEvent<VoreComponent, GetVerbsEvent<InnateVerb>>(AddVerbs);
         SubscribeLocalEvent<VoreComponent, BeingGibbedEvent>(OnGibContents);
         SubscribeLocalEvent<VoreComponent, ExaminedEvent>((uid, _, args) => OnExamine(uid, args));
@@ -66,7 +66,7 @@ public sealed class VoreSystem : EntitySystem
         SubscribeLocalEvent<VoredComponent, CanSeeAttemptEvent>(OnSeeAttempt);
     }
 
-    private void OnInit(EntityUid uid, VoreComponent component, MapInitEvent args)
+    private void OnInit(EntityUid uid, VoreComponent component, ComponentInit args) // LoneStar
     {
         component.Stomach = _containerSystem.EnsureContainer<Container>(uid, "stomach");
     }
