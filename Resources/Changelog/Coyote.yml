@@ -5110,3 +5110,10 @@ Entries:
   id: 544
   time: '2026-12-10T15:49:41.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/368
+- author: archee1
+  changes:
+    - type: Fix
+      message: Removing armor plates by verb-menu now displays text.
+  id: 545
+  time: '2026-12-11T03:05:02.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/369
