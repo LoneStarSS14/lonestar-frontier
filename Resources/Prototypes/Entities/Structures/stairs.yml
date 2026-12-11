@@ -6,6 +6,9 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: Anchorable
+    flags:
+    - Anchorable
   - type: Clickable
   - type: Sprite
     sprite: Structures/stairs.rsi
@@ -114,7 +117,7 @@
     state: stairs_wood
     drawdepth: FloorTiles
   ## LoneStar: Start
-  - type: Construction 
+  - type: Construction
     graph: LSStairs
     node: wood
   - type: Damageable
@@ -140,7 +143,7 @@
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
   ## LoneStar: End
-    
+
 
 - type: entity
   id: StairStageWood

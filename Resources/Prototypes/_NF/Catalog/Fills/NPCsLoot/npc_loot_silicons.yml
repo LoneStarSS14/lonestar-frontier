@@ -93,7 +93,7 @@
         weight: 0.005
         children:
         - id: BorgModuleSyndicateWeapon
-        - id: BorgModuleEsword
+        - id: BorgModuleDoubleEsword # LoneStar
         - id: BorgModuleL6C
 
 # region blueprints

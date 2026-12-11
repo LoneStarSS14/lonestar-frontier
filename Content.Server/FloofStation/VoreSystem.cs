@@ -50,13 +50,13 @@ public sealed class VoreSystem : EntitySystem
     [Dependency] private readonly ContestsSystem _contests = default!;
     [Dependency] private readonly StandingStateSystem _standingState = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly FoodSystem _food = default!;
+    [Dependency] private readonly IngestionSystem _ingestion = default!;
 
     public override void Initialize()
     {
         base.Initialize();
 
-        SubscribeLocalEvent<VoreComponent, MapInitEvent>(OnInit);
+        SubscribeLocalEvent<VoreComponent, ComponentInit>(OnInit); // LoneStar
         SubscribeLocalEvent<VoreComponent, GetVerbsEvent<InnateVerb>>(AddVerbs);
         SubscribeLocalEvent<VoreComponent, BeingGibbedEvent>(OnGibContents);
         SubscribeLocalEvent<VoreComponent, ExaminedEvent>((uid, _, args) => OnExamine(uid, args));
@@ -66,7 +66,7 @@ public sealed class VoreSystem : EntitySystem
         SubscribeLocalEvent<VoredComponent, CanSeeAttemptEvent>(OnSeeAttempt);
     }
 
-    private void OnInit(EntityUid uid, VoreComponent component, MapInitEvent args)
+    private void OnInit(EntityUid uid, VoreComponent component, ComponentInit args) // LoneStar
     {
         component.Stomach = _containerSystem.EnsureContainer<Container>(uid, "stomach");
     }
@@ -185,7 +185,7 @@ public sealed class VoreSystem : EntitySystem
         if (!Resolve(uid, ref component))
             return;
 
-        if (_food.IsMouthBlocked(uid, uid))
+        if (!_ingestion.HasMouthAvailable(uid, uid))
             return;
 
         _popups.PopupEntity(Loc.GetString("vore-attempt-devour", ("entity", uid), ("prey", target)), uid, PopupType.LargeCaution);

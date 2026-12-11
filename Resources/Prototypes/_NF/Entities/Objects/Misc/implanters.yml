@@ -26,6 +26,14 @@
     implant: FreelanceTrackingImplant
 
 - type: entity
+  id: NFSDTrackingImplanter
+  name: nfsd tracking implanter
+  parent: TrackingImplanter
+  components:
+  - type: Implanter
+    implant: NFSDTrackingImplant
+
+- type: entity
   id: DeathAcidifierImplanterNF
   name: death acidifier implanter
   parent: BaseImplantOnlyImplanterSyndi

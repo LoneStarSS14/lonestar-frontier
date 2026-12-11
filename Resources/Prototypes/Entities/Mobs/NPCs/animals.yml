@@ -1102,10 +1102,10 @@
     quantityPerUpdate: 25
     growthDelay: 20
   - type: Wooly
-  - type: Food
+  - type: Edible
+    destroyOnEmpty: false
     solution: wool
     requiresSpecialDigestion: true
-    # Wooly prevents eating wool deleting the goat so its fine
     requireDead: false
   - type: FlavorProfile
     flavors:
@@ -2342,16 +2342,6 @@
       path: /Audio/Animals/parrot_raught.ogg
   - type: Bloodstream
     bloodMaxVolume: 50
-  # Frontier - parrot repeating nearby phrases UPSTREAM MERGE TODO: DECIDE WHETHER TO USE WIZDEN IMPLEMENTATION
-  - type: ParrotSpeech
-    blacklist:
-      components:
-        - ParrotSpeech # Stop parrots repeating their own speech
-        - SurveillanceCamera
-        - SurveillanceCameraMonitor
-        - RadioSpeaker
-        - VendingMachine
-  # End Frontier
 
 - type: entity
   parent: MobParrotBase
@@ -2421,6 +2411,7 @@
       types:
         Heat : 0.2 #per second, scales with temperature & other constants
 
+# TODO: Make grenade penguin voice activated like the rest of the stealth items.
 - type: entity
   name: grenade penguin
   parent: [ MobPenguin, MobCombat, BaseC4Contraband ] # Frontier: BaseSyndicateContraband<BaseC4Contraband
@@ -2472,7 +2463,8 @@
   - type: Item
     size: Normal
     sprite: Mobs/Animals/grenadepenguin.rsi
-  - type: OnUseTimerTrigger
+  - type: TriggerOnUse
+  - type: TimerTrigger
     delay: 10
     beepSound:
       path: /Audio/Weapons/Guns/MagOut/pistol_magout.ogg #funny sfx use
@@ -2485,6 +2477,8 @@
     intensitySlope: 20
     totalIntensity: 225
   - type: ExplodeOnTrigger
+    keysIn:
+    - timer
   - type: Destructible
     thresholds:
     - trigger:
@@ -2969,6 +2963,7 @@
   - type: HTN
     rootTask:
       task: RuminantHostileCompound
+  - type: MessyDrinker
   - type: Tag
     tags:
     - VimPilot
@@ -3018,6 +3013,7 @@
       gender: epicene
   - type: MobPrice
     price: 200
+  - type: MessyDrinker
 
 - type: entity
   parent: MobCorgiBase

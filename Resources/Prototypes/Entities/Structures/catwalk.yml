@@ -6,6 +6,9 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: Anchorable
+    flags:
+    - Anchorable
   - type: Clickable
   - type: Sprite
     sprite: Structures/catwalk.rsi
