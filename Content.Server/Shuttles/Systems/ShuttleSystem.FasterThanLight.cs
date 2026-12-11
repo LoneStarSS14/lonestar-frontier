@@ -1,7 +1,7 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Numerics;
-using Content.Server._NF.PublicTransit.Components;
+using Content.Server._NF.PublicTransit.Components; // LoneStar: Transit shuttles
 using Content.Server._NF.Shuttles.Components; // Frontier: FTL knockdown immunity
 using Content.Shared._NF.Atmos.Components; // Frontier
 using Content.Server.Shuttles.Components;
@@ -314,6 +314,7 @@ public sealed partial class ShuttleSystem
     /// Moves a shuttle from its current position to docked on the target one.
     /// If no docks are free when FTLing it will arrive in proximity
     /// </summary>
+    // LoneStar start
     public void FTLToDock(
         EntityUid shuttleUid,
         ShuttleComponent component,
@@ -328,8 +329,6 @@ public sealed partial class ShuttleSystem
         var config = _dockSystem.GetDockingConfig(shuttleUid, target, priorityTag);
         StartFTLToDock(shuttleUid, component, target, startupTime.Value, hyperspaceTime.Value, priorityTag, config);
     }
-
-    // LoneStar start
     // Prevent duplicate queued transit requests while the docking search runs.
     private readonly HashSet<EntityUid> _pendingDockingFtl = new();
 
