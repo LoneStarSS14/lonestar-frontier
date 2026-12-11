@@ -1,6 +1,5 @@
-# Sergeant
-
 - type: job
+  abstract: true # LoneStar
   id: SeniorOfficer
   name: job-name-senior-officer
   description: job-description-senior-officer
@@ -35,25 +34,26 @@
     prototype: FrontierBirthdayGift
   - !type:AddComponentSpecial
     components:
-    - type: IsNfsd
+    - type: IsLsrd # LoneStar
       worth: 2
 
 - type: startingGear
+  abstract: true # LoneStar
   id: SeniorOfficerGear
   equipment:
     pocket1: NFWeaponPistolUniversalNfsdLessLethal
   storage:
     back:
     - Flash
-    - CSMagazinePistol40Overpressure # Coyote: NFMagazineHighCapacityPistol35Overpressure < CSMagazinePistol40Overpressure
-    - CSMagazinePistol40Rubber # Coyote: NFMagazineHighCapacityPistol35Rubber < CSMagazinePistol40Rubber
+    - CSMagazinePistol40Overpressure # Coyote
+    - CSMagazinePistol40Rubber # Coyote
     - BaseSecurityUplinkRadioOfficer
-    - FrontierUplinkCoin5 # Coyote: added 5 FUCs to Sergeants
+    - FrontierUplinkCoin5 # Coyote
     - ShipVoucherNfsdSergeant
-    - RubberStampSergeant
     - EncryptionKeyCommand
 
 - type: chameleonOutfit
+  abstract: true # LoneStar
   id: SeniorOfficerChameleonOutfit
   job: SeniorOfficer
   hasMindShield: true

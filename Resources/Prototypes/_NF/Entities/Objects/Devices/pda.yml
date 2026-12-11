@@ -27,7 +27,7 @@
       - MailMetricsCartridge
       - AppraisalCartridge
       - NetProbeCartridge
-      - NanoChatCartridge # DeltaV
+      - NanoChatCartridge # LoneStar
   - type: BlipCartridge
     enabled: false
 
@@ -127,6 +127,7 @@
 - type: entity
   parent: [BaseSecurityPDA, BaseC4Contraband]
   id: SheriffPDA
+  abstract: true # LoneStar
   name: chief ranger PDA # Lonestar changes NFSD -> LSRD
   description: Whosoever bears this PDA is the law.
   components:
@@ -165,11 +166,12 @@
     - AstroNavCartridge
     - WantedListCartridge
     - LedgerCartridge
-    - NanoChatCartridge # DeltaV
+    - NanoChatCartridge # LoneStar
 
 - type: entity
   parent: BaseSecurityPDA
   id: CadetPDA
+  abstract: true # LoneStar
   name: junior ranger PDA # Lonestar changes NFSD -> LSRD
   description: Whosoever bears this PDA could be the law.
   components:
@@ -196,6 +198,7 @@
 - type: entity
   parent: BaseSecurityPDA
   id: DeputyPDA
+  abstract: true # LoneStar
   name: ranger PDA # Lonestar changes NFSD -> LSRD
   description: Whosoever bears this PDA is close to being the law.
   components:
@@ -222,6 +225,7 @@
 - type: entity
   parent: BaseSecurityPDA
   id: BrigmedicNFPDA
+  abstract: true # LoneStar
   name: corpsman PDA # Lonestar changes NFSD -> LSRD
   description: Whosoever bears this PDA heals the law.
   components:
@@ -248,6 +252,7 @@
 - type: entity
   parent: BaseSecurityPDA
   id: SergeantPDA
+  abstract: true # LoneStar
   name: senior ranger PDA # Lonestar changes NFSD -> LSRD
   description: Whosoever bears this PDA puts the law on their back.
   components:
@@ -274,6 +279,7 @@
 - type: entity
   parent: BaseSecurityPDA
   id: BailiffPDA
+  abstract: true # LoneStar
   name: armorer PDA # Lonestar changes NFSD -> LSRD
   description: Whosoever bears this PDA puts the law on their back.
   components:
@@ -300,6 +306,7 @@
 - type: entity
   parent: BaseSecurityPDA
   id: NFDetectivePDA
+  abstract: true # LoneStar
   name: detective PDA
   description: Smells like rain... pouring down the rooftops...
   components:
@@ -325,6 +332,7 @@
 - type: entity
   parent: BaseSecurityPDA
   id: PublicAffairsLiaisonPDA
+  abstract: true # LoneStar
   name: public affairs liaison PDA
   description: Paperwork, paperwork, paperwork!
   components:
@@ -388,13 +396,14 @@
     - AstroNavCartridge
     - LedgerCartridge
     - MailMetricsCartridge
-    - NanoChatCartridge # DeltaV
+    - NanoChatCartridge # LoneStar
   - type: BlipCartridge
     defaultPreset: BlipPresetCommand
 
 - type: entity
   parent: PiratePDA
   id: NFPiratePDA
+  abstract: true # LoneStar
   name: pirate PDA
   suffix: Frontier
   components:
@@ -411,6 +420,7 @@
 - type: entity
   parent: PiratePDA
   id: NFPirateCaptainPDA
+  abstract: true # LoneStar
   name: pirate captain PDA
   suffix: Frontier
   components:
@@ -425,6 +435,7 @@
 - type: entity
   parent: PiratePDA
   id: NFPirateFirstMatePDA
+  abstract: true # LoneStar
   name: pirate first mate PDA
   suffix: Frontier
   components:
@@ -435,6 +446,50 @@
       enum.PdaVisuals.PdaType:
         !type:String
         pda-pirate
+
+- type: entity
+  parent: PiratePDA
+  id: NFShantymanPDA
+  name: shantyman PDA
+  abstract: true # LoneStar
+  description: It's pirate party time!
+  suffix: Frontier
+  components:
+  - type: Pda
+    id: NFPirateIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-shantyman
+  - type: Instrument
+    allowPercussion: false
+    handheld: true
+    bank: 1
+    program: 2
+  - type: SwappableInstrument
+    instrumentList:
+      "Default": {2: 1}
+      "Accordion": {21: 0}
+      "Fiddle": {110: 0}
+      "Guitar": {24: 0}
+      "Lyre": {46: 0}
+
+- type: entity
+  parent: NFShantymanPDA
+  id: NFCaptainShantymanPDA
+  abstract: true # LoneStar
+  components:
+  - type: Pda
+    id: NFPirateCaptainIDCard
+
+- type: entity
+  parent: NFShantymanPDA
+  id: NFFirstMateShantymanPDA
+  abstract: true # LoneStar
+  components:
+  - type: Pda
+    id: NFPirateFirstMateIDCard
 
 - type: entity
   parent: PassengerPDA
@@ -474,7 +529,7 @@
         pda-janitor
 
 - type: entity
-  parent: [CMOPDA, BaseC4Contraband]
+  parent: [CMOPDA, BaseCommandContraband]
   id: DocPDA
   name: director of care PDA
   description: It smells like disinfectant.
@@ -508,7 +563,7 @@
     - AstroNavCartridge
     - LedgerCartridge
     - MedTekCartridge
-    - NanoChatCartridge # DeltaV
+    - NanoChatCartridge # LoneStar
 
 - type: entity
   parent: BasePDA
@@ -555,6 +610,6 @@
     - BountyContractsCartridge
     - AstroNavCartridge
     - LedgerCartridge
-    - NanoChatCartridge # DeltaV
-  - type: BlipCartridge
+    - NanoChatCartridge # LoneStar
+  - type: BlipCartridge # LoneStar
     defaultPreset: BlipPresetCommand

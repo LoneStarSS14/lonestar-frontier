@@ -25,6 +25,8 @@ spray-painter-selected-style = Selected style:
 
 spray-painter-selected-decals = Selected decal:
 spray-painter-use-custom-color = Use custom color
+# LoneStar: Eyedropper tooltip
+spray-painter-color-picker = Pick a color from a decal
 spray-painter-use-snap-to-tile = Snap to tile
 
 spray-painter-angle-rotation = Rotation:
@@ -97,7 +99,7 @@ spray-painter-style-airlockglass-virology = Virology
 spray-painter-style-locker-atmospherics = Atmospherics
 spray-painter-style-locker-basic = Basic
 spray-painter-style-locker-botanist = Botanist
-spray-painter-style-locker-brigmedic = Corpsman
+spray-painter-style-locker-brigmedic = Brigmedic
 spray-painter-style-locker-captain = Captain
 spray-painter-style-locker-ce = CE
 spray-painter-style-locker-chemical = Chemical

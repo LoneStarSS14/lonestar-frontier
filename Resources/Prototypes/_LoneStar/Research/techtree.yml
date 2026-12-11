@@ -1,0 +1,30 @@
+- type: technology
+  id: UniversalArmorPlatesT1
+  name: research-technology-universal-armorplates-1
+  entityIcon: ArmorPlateFiberglass
+  discipline: NFArsenalMercenary
+  tier: 1
+  cost: 10000
+  recipeUnlocks:
+  - ArmorPlatePaddingBasic
+  - ArmorPlateFiberglass
+  - ArmorPlateSteel
+  technologyPrerequisites:
+  - NFNonlethalAmmunition
+  position: 2, 45
+
+- type: technology
+  id: UniversalArmorPlatesT2
+  name: research-technology-universal-armorplates-2
+  entityIcon: ArmorPlatePlasteel
+  discipline: NFArsenalMercenary
+  tier: 2
+  cost: 25000
+  recipeUnlocks:
+  - ArmorPlatePaddingRiot
+  - ArmorPlatePaddingBallistic
+  - ArmorPlatePlasteel
+  - ArmorPlateHeatsink
+  technologyPrerequisites:
+  - UniversalArmorPlatesT1
+  position: 4, 45

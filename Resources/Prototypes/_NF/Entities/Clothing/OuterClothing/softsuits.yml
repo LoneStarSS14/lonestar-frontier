@@ -2,10 +2,12 @@
 - type: entity
   abstract: true
   parent:
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterStorageBase # Added pockets to make this suit somewhat viable alternative to hardsuits
   - ClothingOuterEVASuitBase
   - ClothingOuterHardsuitBase
   id: NFClothingOuterEVASuitBase
+  suffix: Frontier
   components:
   - type: ClothingSpeedModifier
     walkModifier: 0.95
@@ -51,6 +53,11 @@
   - type: Item # Coyote: Made it where they fit in like normal EVAs, despite having the stats of a hardsuit.
     shape:
     - 0,0,3,2
+  - type: Tag
+    tags:
+    - MonkeyWearable
+    - ScurretWearable
+    - CorgiWearable
 
 - type: entity
   parent: NFClothingOuterEVASuitBase
@@ -65,12 +72,17 @@
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadHelmetHardsuitFSB
     slot: head
+  - type: Tag
+    tags:
+    - MonkeyWearable
+    - ScurretWearable
+    - CorgiWearable
 
 - type: entity
   parent: NFClothingOuterEVASuitBase
   id: ClothingOuterEVASuitFsc
-  name: FST EVA suit
-  description: The standard issue EVA suit for Far Star Corporation vessels. It comes pre-loaded with elbow grease.
+  name: FSC EVA suit
+  description: The standard issue EVA suit for Far Star Commerce vessels. It comes pre-loaded with elbow grease.
   components:
   - type: Sprite
     sprite: _NF/Clothing/OuterClothing/Suits/fsc_voidsuit.rsi
@@ -79,3 +91,8 @@
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadHelmetHardsuitFSC
     slot: head
+  - type: Tag
+    tags:
+    - MonkeyWearable
+    - ScurretWearable
+    - CorgiWearable

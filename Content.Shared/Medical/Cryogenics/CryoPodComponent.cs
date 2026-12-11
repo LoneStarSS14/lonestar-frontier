@@ -1,3 +1,4 @@
+using System.Numerics;
 using Content.Shared.Atmos.Components;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.FixedPoint;
@@ -99,6 +100,14 @@ public sealed partial class CryoPodComponent : Component
     [ViewVariables]
     public ContainerSlot BodyContainer = default!;
 
+    // Frontier
+    /// <summary>
+    /// Tile offset to drop patients at
+    /// </summary>
+    [ViewVariables]
+    [DataField("dropOffset")]
+    public Vector2 DropOffset = new Vector2(0, -1);
+
     /// <summary>
     /// If true, the eject verb will not work on the pod and the user must use a crowbar to pry the pod open.
     /// </summary>
@@ -137,14 +146,14 @@ public enum CryoPodUiKey : byte
 public sealed class CryoPodUserMessage : BoundUserInterfaceMessage
 {
     public GasAnalyzerComponent.GasMixEntry GasMix;
-    public HealthAnalyzerUiState Health;
+    public HealthAnalyzerScannedUserMessage Health;
     public FixedPoint2? BeakerCapacity;
     public List<ReagentQuantity>? Beaker;
     public List<ReagentQuantity>? Injecting;
 
     public CryoPodUserMessage(
         GasAnalyzerComponent.GasMixEntry gasMix,
-        HealthAnalyzerUiState health,
+        HealthAnalyzerScannedUserMessage health,
         FixedPoint2? beakerCapacity,
         List<ReagentQuantity>? beaker,
         List<ReagentQuantity>? injecting)

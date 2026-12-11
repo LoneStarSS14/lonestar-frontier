@@ -1,0 +1,16 @@
+
+- type: reagent
+  id: Methanol
+  name: reagent-name-methanol
+  group: Pyrotechnic
+  desc: reagent-desc-methanol
+  physicalDesc: reagent-physical-desc-pungent
+  color: "#c4f5ff"
+  metabolisms:
+    Poison:
+      metabolismRate: 0.5
+      effects:
+      - !type:HealthChange
+        damage:
+          types: # methanol is bad for your health
+            Poison: 3

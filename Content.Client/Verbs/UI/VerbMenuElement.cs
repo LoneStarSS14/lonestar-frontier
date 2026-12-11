@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Client.ContextMenu.UI;
+using Content.Client.Message; // LoneStar
 using Content.Shared.Verbs;
 using Robust.Client.GameObjects;
 using Robust.Client.UserInterface.Controls;
@@ -38,7 +39,7 @@ namespace Content.Client.Verbs.UI
                 label.SetMessage(FormattedMessage.FromMarkupOrThrow(verb.Message ?? verb.Text));
                 */
                 var text = verb.Message ?? FormattedMessage.EscapeText(verb.Text);
-                label.SetMessage(FormattedMessage.FromMarkupOrThrow(text));
+                label.SetUserText(FormattedMessage.FromMarkupOrThrow(text)); // LoneStar
                 // Coyote End
                 var tooltip = new Tooltip();
                 tooltip.GetChild(0).Children.Clear();

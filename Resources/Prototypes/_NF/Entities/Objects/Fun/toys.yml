@@ -52,6 +52,18 @@
   - type: Sprite
     sprite: _NF/Objects/Fun/Plushies/lizard.rsi
     state: plushie_engineer
+  - type: Item
+    sprite: _NF/Objects/Fun/Plushies/lizard.rsi
+    heldPrefix: engineer
+  - type: Clothing
+    sprite: _NF/Objects/Fun/Plushies/lizard.rsi
+    slots:
+    - HEAD
+    quickEquip: false
+    clothingVisuals:
+      head:
+      - state: engineer-equipped-HELMET
+        offset: "0, 0.03"
   - type: FoodSequenceElement
     entries:
       CottonBurger: NFPlushieEngineer
@@ -134,7 +146,7 @@
     - Soap
   - type: Slippery
     slipData:
-      paralyzeTime: 0.7
+      knockdownTime: 0.7
       launchForwardsMultiplier: 0.5
   - type: StepTrigger
     intersectRatio: 0.2
@@ -954,6 +966,9 @@
     sound:
       path: /Audio/_NF/Voice/Goblin/goblin_cackle_2.ogg
   - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 1
     wideAnimationRotation: 180
     soundHit:
       path: /Audio/_NF/Voice/Goblin/goblin_scream_1.ogg
@@ -1038,7 +1053,7 @@
   description: Looks almost like the real thing! Ages 8 and up.
   components:
   - type: Sprite
-    sprite: Objects/Fun/toys.rsi
+    sprite: Objects/Fun/capgun.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -1053,12 +1068,12 @@
   description: Looks almost like the real thing! Ages 8 and up.
   components:
   - type: Sprite
-    sprite: Objects/Fun/toys.rsi
+    sprite: Objects/Fun/capgun.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
   - type: Item
-    sprite: Objects/Fun/toys.rsi
+    sprite: Objects/Fun/capgun.rsi
     heldPrefix: capgun
   - type: Contraband
     hideValues: true

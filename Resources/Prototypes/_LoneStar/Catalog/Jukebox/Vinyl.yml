@@ -1,0 +1,503 @@
+- type: jukebox
+  id: LSVinylClownAlwaysWins
+  name: NИTRODE - Clown Always Wins
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/bee/clownalwayswins.ogg
+
+- type: jukebox
+  id: LSVinylClownWmv
+  name: Admiral Hippie - Clown.wmv
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/bee/clownwmv.ogg
+
+- type: jukebox
+  id: LSVinylHonk
+  name: SlendyMawn - Honk!
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/bee/horn.ogg
+
+- type: jukebox
+  id: LSVinylLayEggIsTrue
+  name: Unknown - Lay Egg Is True
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/bee/lay_egg_is_true.ogg
+
+- type: jukebox
+  id: LSVinylChill1
+  name: Unknown - Chill 1
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/chill/chill_1.ogg
+
+- type: jukebox
+  id: LSVinylFloaty
+  name: Unknown - Floaty
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/chill/floaty.ogg
+
+- type: jukebox
+  id: LSVinylLateNightRadio
+  name: Kevin MacLeod - Late Night Radio
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/chill/LateNightRadio.ogg
+
+- type: jukebox
+  id: LSVinylOhNoEvilStar
+  name: Unknown - Oh No Evil Star
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/chill/oh_no_evil_star.ogg
+
+- type: jukebox
+  id: LSVinylPlanets
+  name: Unknown - Planets
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/chill/planets.ogg
+
+- type: jukebox
+  id: LSVinylWaystations
+  name: Unknown - Waystations
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/chill/waystations.ogg
+
+- type: jukebox
+  id: LSVinylBachCelloSuite
+  name: PM Music - Bach Cello Suite
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/Bach-Cello-Suite-PM-Music.ogg
+
+- type: jukebox
+  id: LSVinylBumblebee
+  name: Nikolai Rimsky-Korsakov - Bumblebee # Not author but original composer
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/bumblebee.ogg
+
+- type: jukebox
+  id: LSVinylChill3
+  name: Unknown - Chill 3
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/chill_3.ogg
+
+- type: jukebox
+  id: LSVinylFlowerDuet
+  name: PM Music - The Flower Duet
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/The-Flower-Duet-PM-Music.ogg
+
+- type: jukebox
+  id: LSVinylRideOfTheValkyries
+  name: PM Music - Ride of the Valkyries
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/Ride-of-the-Valkyries-PM-Music.ogg
+
+- type: jukebox
+  id: LSVinylRomeoAndJuliet
+  name: PM Music - Romeo and Juliet
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/Romeo-and-Juliet-PM-Music.ogg
+
+- type: jukebox
+  id: LSVinylRussianDance
+  name: PM Music - Russian Dance
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/Russian-Dance-PM-Music.ogg
+
+- type: jukebox
+  id: LSVinylWinterVivaldi
+  name: Vivaldi - Winter
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/classical/Winter-Vivaldi-PM-Music.ogg
+
+- type: jukebox
+  id: LSVinylBurnTheWorldWaltz
+  name: Kevin MacLeod - Burn the World Waltz
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/metal/BurnTheWorldWaltz.ogg
+
+- type: jukebox
+  id: LSVinylFeralAngelWaltz
+  name: Kevin MacLeod - Feral Angel Waltz
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/metal/FeralAngelWaltz.ogg
+
+- type: jukebox
+  id: LSVinylGiga
+  name: LFM - Giga
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/metal/giga.ogg
+
+- type: jukebox
+  id: LSVinylMaxi
+  name: LFM - Maxi
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/metal/maxi.ogg
+
+- type: jukebox
+  id: LSVinylXtra
+  name: LFM - Xtra
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/metal/xtra.ogg
+
+- type: jukebox
+  id: LSVinylAdventure3
+  name: Unknown - Adventure 3
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/party/adventure_3.ogg
+
+- type: jukebox
+  id: LSVinylAdventure4
+  name: Unknown - Adventure 4
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/party/adventure_4.ogg
+
+- type: jukebox
+  id: LSVinylAdventure5
+  name: Unknown - Adventure 5
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/party/adventure_5.ogg
+
+- type: jukebox
+  id: LSVinylFunkadelic
+  name: LFM - Funkadelic
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/party/funkadelic.ogg
+
+- type: jukebox
+  id: LSVinylHighTechnologicBeat
+  name: LFM - High Technologic Beat
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/party/high_technologic_beat.ogg
+
+- type: jukebox
+  id: LSVinylSpaceRadiation
+  name: Outer - Space Radiation
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/party/space_radiation.ogg
+
+- type: jukebox
+  id: LSVinylButtris
+  name: Noah Buttes - Buttris
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/buttris.ogg
+
+- type: jukebox
+  id: LSVinylCoreOfPoo
+  name: Unknown - Core of Poo
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/core_of_poo.ogg
+
+- type: jukebox
+  id: LSVinylDiscoPoo
+  name: Unknown - Disco Poo
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/disco_poo.ogg
+
+- type: jukebox
+  id: LSVinylEggshell
+  name: Unknown - Eggshell
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/eggshell.ogg
+
+- type: jukebox
+  id: LSVinylFartElise
+  name: Unknown - Fart Elise
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/fart_elise.ogg
+
+- type: jukebox
+  id: LSVinylHonkmas
+  name: Noah Buttes - Honkmas
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/honkmas.ogg
+
+- type: jukebox
+  id: LSVinylPeakAsshole
+  name: lucifermkshelter - Peak Asshole
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/peakasshole.ogg
+
+- type: jukebox
+  id: LSVinylPoo
+  name: Unknown - Poo
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/poo.ogg
+
+- type: jukebox
+  id: LSVinylUguu
+  name: Unknown - Uguu
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/uguu.ogg
+
+- type: jukebox
+  id: LSVinylWarriorsHonk
+  name: Unknown - Warriors Honk
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/warriors_honk.ogg
+
+- type: jukebox
+  id: LSVinylWeAreNumberTwo
+  name: Unknown - We Are Number Two
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/crap/we_are_number_two.ogg
+
+- type: jukebox
+  id: LSVinylBanjo
+  name: Tum Tum Philips - Banjo 1
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/western/Banjo1.ogg
+
+- type: jukebox
+  id: LSVinylCorncob
+  name: Kevin MacLeod - Corncob
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/western/Corncob.ogg
+
+- type: jukebox
+  id: LSVinylDawsonsChristian
+  name: Vic Tyler - Dawson's Christian
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/western/dawsonschristian.ogg
+
+- type: jukebox
+  id: LSVinylNightInVenice
+  name: Kevin MacLeod - Night in Venice
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/jazz/NightInVenice.ogg
+
+- type: jukebox
+  id: LSVinylSpaceJazz
+  name: Kevin MacLeod - Space Jazz
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/jazz/SpaceJazz.ogg
+
+- type: jukebox
+  id: LSVinylBoogieParty
+  name: Kevin MacLeod - Boogie Party
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/punk/BoogieParty.ogg
+
+- type: jukebox
+  id: LSVinylAirportLounge
+  name: Kevin MacLeod - Airport Lounge
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/AirportLounge.ogg
+
+- type: jukebox
+  id: LSVinylChollima
+  name: Pochonbo Electronic Ensemble - Chollima
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/chollima.ogg
+
+- type: jukebox
+  id: LSVinylDanceOnASpaceVolcano
+  name: Unknown - Dance on a Space Volcano
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/dance_on_a_space_volcano.ogg
+
+- type: jukebox
+  id: LSVinylDeadlyRoulette
+  name: Kevin MacLeod - Deadly Roulette
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/DeadlyRoulette.ogg
+
+- type: jukebox
+  id: LSVinylEveryoneIsSoAlive
+  name: LFM - Everyone Is So Alive
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/everyone_is_so_alive.ogg
+
+- type: jukebox
+  id: LSVinylGroovy
+  name: LFM - Groovy
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/groovy.ogg
+
+- type: jukebox
+  id: LSVinylKeyLime
+  name: Unknown - Key Lime
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/key_lime.ogg
+
+- type: jukebox
+  id: LSVinylLunch
+  name: LFM - Lunch
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/lunch.ogg
+
+- type: jukebox
+  id: LSVinylUpbeat1
+  name: Unknown - Upbeat 1
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/upbeat_1.ogg
+
+- type: jukebox
+  id: LSVinylUpbeat2
+  name: Unknown - Upbeat 2
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/upbeat_2.ogg
+
+- type: jukebox
+  id: LSVinylVibingOverVenus
+  name: Kevin MacLeod - Vibing Over Venus
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/corporate/VibingOverVenus.ogg
+
+- type: jukebox
+  id: LSVinylDistantStar
+  name: Thundermine - Distant Star
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/delta/distant_star.ogg
+
+- type: jukebox
+  id: LSVinylEphedrineOverdose
+  name: mrjajkes - Ephedrine Overdose
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/delta/EphedrineOverdose.ogg
+
+- type: jukebox
+  id: LSVinylItFeelsGoodToBeAliveToo
+  name: LFM - It Feels Good to Be Alive Too
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/delta/it_feels_good_to_be_alive_too.ogg
+
+- type: jukebox
+  id: LSVinylLaw2OpenArmory
+  name: mrjajkes - LAW 2 OPEN ARMORY
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/delta/LAW2OPENARMORY.ogg
+
+- type: jukebox
+  id: LSVinylTraitorousIntent
+  name: mrjajkes - Traitorous Intent
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/delta/TraitorousIntent.ogg
+
+- type: jukebox
+  id: LSVinylAbsconditus
+  name: ZhayTee - Absconditus
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/space/absconditus.ogg
+
+- type: jukebox
+  id: LSVinylAlsoSprachZarathustra
+  name: PM Music - Also Sprach Zarathustra
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/space/Also-Sprach-Zarathustra-PM-Music.ogg
+
+- type: jukebox
+  id: LSVinylAtlas
+  name: Unknown - Atlas
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/space/atlas.ogg
+
+- type: jukebox
+  id: LSVinylAtomicAmnesiaMmx
+  name: Philip Dyer - Atomic Amnesia MMX
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/space/atomicamnesiammx.ogg
+
+- type: jukebox
+  id: LSVinylCometHaley
+  name: Stellardrone - Comet Haley
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/space/comet_haley.ogg
+
+- type: jukebox
+  id: LSVinylMonument
+  name: Six Umbrellas - Monument
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/space/monument.ogg
+
+- type: jukebox
+  id: LSVinylAnonymous
+  name: Anonymous420 - Anonymous
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/dream/anonymous.ogg
+
+- type: jukebox
+  id: LSVinylBeaches
+  name: Unknown - Beaches
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/dream/beaches.ogg
+
+- type: jukebox
+  id: LSVinylBiodome
+  name: Unknown - Biodome
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/dream/biodome.ogg
+
+- type: jukebox
+  id: LSVinylBlackWingInterface
+  name: Unknown - Black Wing Interface
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/dream/black_wing_interface.ogg
+
+- type: jukebox
+  id: LSVinylMesmerizingGalaxyLoop
+  name: Kevin MacLeod - Mesmerizing Galaxy Loop
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/dream/MesmerizingGalaxyLoop.ogg
+
+- type: jukebox
+  id: LSVinylRepose
+  name: Unknown - Repose
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/dream/repose.ogg
+
+- type: jukebox
+  id: LSVinylSpaceGardener
+  name: Unknown - Space Gardener
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/dream/space_gardener.ogg
+
+- type: jukebox
+  id: LSVinylNukiesTrap
+  name: mrjajkes - NUKIES TRAP
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/bloodred/NUKIES_TRAP.ogg
+
+- type: jukebox
+  id: LSVinylRunningOutCover
+  name: mrjajkes - Running Out Cover
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/bloodred/RunningOutCover.ogg
+
+- type: jukebox
+  id: LSVinylViolet
+  name: mrjajkes - Violet
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/bloodred/violet.ogg
+
+- type: jukebox
+  id: LSVinylGetThatAntag
+  name: mrjajkes - Get That Antag!
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/golden/GetThatAntag!.ogg
+
+- type: jukebox
+  id: LSVinylRedSun
+  name: Bluecometdude - Red Sun in the Sky
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/golden/redsun.ogg
+
+- type: jukebox
+  id: LSVinylSneedsFeedAndSeed
+  name: Burgerchild - Sneed's Feed and Seed
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/golden/sneedsfeedandseed.ogg
+
+- type: jukebox
+  id: LSVinylTheFutureSoon
+  name: Jonathan Coulton - The Future Soon
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/golden/the_future_soon.ogg
+
+- type: jukebox
+  id: LSVinylChristmasSong
+  name: Noah Buttes - Christmas Song
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/christmas/christmassong.ogg
+
+- type: jukebox
+  id: LSVinylJingleBells
+  name: Kevin MacLeod - Jingle Bells
+  path:
+    path: /Audio/_LoneStar/Music/vinyl-songs/christmas/JingleBells.ogg

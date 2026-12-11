@@ -155,6 +155,7 @@
     - CSFolderStatic # Coyote: - folders and clipboard
     - LSAccessibilityFlarePack #LoneStar accessibility flares
     - LSChemistryStatic # LoneStar
+
   - type: EmagLatheRecipes
     emagStaticPacks:
     - NfsdAmmoStatic # Frontier: SecurityAmmoStatic<NfsdAmmoStatic

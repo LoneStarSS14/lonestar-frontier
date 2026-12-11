@@ -60,7 +60,11 @@
             - material: Cable
               amount: 2
               doAfter: 1
-            - material: Manipulator
-              amount: 2
+            - machinePart: Capacitor # LoneStar: use existing machinePart serializer
+              amount: 2 # Frontier
+              name: machine-part-name-capacitor
+              icon:
+                sprite: _NF/Objects/Misc/stock_parts.rsi
+                state: capacitor
     - node: potatoaichip
       entity: PotatoAIChip

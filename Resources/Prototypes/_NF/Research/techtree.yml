@@ -200,9 +200,11 @@
   cost: 20000
   recipeUnlocks:
   - ClothingBackpackHolding
-  - ClothingBackpackSatchelHolding
-  - ClothingBackpackDuffelHolding
-  - ClothingBackpackMessengerHolding
+  # LoneStar start
+  # - ClothingBackpackSatchelHolding
+  # - ClothingBackpackDuffelHolding
+  # - ClothingBackpackMessengerHolding
+  # LoneStar end
   - ConstructionBagOfHolding
   technologyPrerequisites:
   - NFMiscellaneousItemsOrganization
@@ -425,6 +427,7 @@
   - ClothingOuterHardsuitCap
   - ClothingOuterHardsuitEngineeringWhite # CE
   - ClothingOuterHardsuitLuxury
+
   technologyPrerequisites:
   - NFHardsuitsField # LoneStar, merged Field&Engineering
   position: 3, 8 # LoneStar, merged Field&Engineering
@@ -605,7 +608,6 @@
   - ElectrolysisUnitMachineCircuitboard
   - CentrifugeMachineCircuitboard
   - DefibrillatorCompact
-  - JetInjector # Coyote: - Port in Jet Injectors from Den
   technologyPrerequisites:
   - NFBasicMedicine
   position: 2, 11
@@ -662,9 +664,7 @@
   cost: 5000
   recipeUnlocks:
   - NFClothingShoesBootsMoon
-  # Begin DeltaV Additions -- CS: Add Holographic Hoverbeds to the same research as moon boots. Seems fitting...?
-  - HoverBedHoloSpawnFolded
-  # End DeltaV Additions
+  - HoverBedHoloSpawnFolded # LoneStar
   technologyPrerequisites:
   - NFBasicMagnetsTech
   position: 0, 14
@@ -1065,6 +1065,7 @@
   cost: 2500
   recipeUnlocks:
   - PlantAnalyzer
+  - NFCookingBag
   position: 0, 24
 
 - type: technology
@@ -1259,6 +1260,7 @@
   recipeUnlocks:
   - SolarControlComputerCircuitboard
   - SolarTrackerElectronics
+  - SolarAssemblyFlatpack
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
   - NFAdvancedPowercells
@@ -1316,18 +1318,19 @@
   - NFTrashPowerGeneration
   position: 2, 28
 
-#- type: technology
-#  id: NFParticleDecelerator
-#  name: nf-research-technology-portable-particle-emission
-#  entityIcon: NFWeaponParticleDecelerator
-#  discipline: NFEngineering
-#  tier: 1
-#  cost: 10000
-#  recipeUnlocks:
-#  - NFWeaponParticleDecelerator
-#  technologyPrerequisites:
-#  - NFEmitter
-#  position: 2, 30
+- type: technology
+  abstract: true # LoneStar
+  id: NFParticleDecelerator
+  name: nf-research-technology-portable-particle-emission
+  entityIcon: NFWeaponParticleDecelerator
+  discipline: NFEngineering
+  tier: 1
+  cost: 10000
+  recipeUnlocks:
+  - NFWeaponParticleDecelerator
+  technologyPrerequisites:
+  - NFEmitter
+  position: 2, 30
 
 - type: technology
   id: NFPowerGeneration
@@ -1404,25 +1407,25 @@
   tier: 1
   cost: 5000
   recipeUnlocks:
-  - SlowWeakThrusterMachineCircuitboard
-  - SlowStrongThrusterMachineCircuitboard
-  - SmallThrusterMachineCircuitboard
   - ThrusterMachineCircuitboard
   - GyroscopeMachineCircuitboard
-  - SmallGyroscopeMachineCircuitboard
+  - SlowWeakThrusterMachineCircuitboard # LoneStar
+  - SlowStrongThrusterMachineCircuitboard # LoneStar
+  - SmallThrusterMachineCircuitboard # LoneStar
+  - SmallGyroscopeMachineCircuitboard # LoneStar
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
   - NFSpaceScanning
   position: 1, 32
 
-- type: technology
+- type: technology # LoneStar TODO: I think someone hijacked this and didnt do it properly. look into this later.
   id: NFShuttlecraftThrustSmall
   name: nf-research-technology-shuttlecraft-thrust-small
   entityIcon: SmallThruster
   discipline: NFEngineering
   tier: 1
-  cost: 5000
-  recipeUnlocks:
+  cost: 5000 # LoneStar
+  recipeUnlocks: # LoneStar
   - FastWeakThrusterMachineCircuitboard
   - FastStrongThrusterMachineCircuitboard
   - FasterWeakThrusterMachineCircuitboard
@@ -1430,8 +1433,8 @@
   - NFShuttlecraftThrust
   position: 2, 32
 
-# Wayfarer Autopilot: begin
-- type: technology
+# Wayfarer Autopilot: start
+- type: technology # LoneStar TODO: Move this out.
   id: WFAutopilotServer
   name: wf-research-technology-autopilot-server
   entityIcon: AutopilotServer
@@ -1483,7 +1486,6 @@
   recipeUnlocks:
   - GasMiningDrillMachineCircuitboard
   - GaslockFrameMachineCircuitboard
-#  - GaslockBigFrameMachineCircuitboard
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
   - NFAtmosphericTech
@@ -1558,19 +1560,6 @@
   position: 1, 36
 
 - type: technology
-  id: NFArsenalNfsdPropulsion
-  name: nf-research-technology-security-personal-propulsion
-  entityIcon: JetpackNfsd
-  discipline: NFArsenalNfsd
-  tier: 1
-  cost: 1000
-  recipeUnlocks:
-  - JetpackNfsd
-  technologyPrerequisites:
-  - NFArsenalMercenaryPropulsion
-  position: 1, 37
-
-- type: technology
   id: NFAdvancedPersonalPropulsion
   name: nf-research-technology-advanced-personal-propulsion
   entityIcon: JetpackVoid
@@ -1584,18 +1573,20 @@
   - NFPersonalPropulsion
   position: 2, 36
 
-# region Salvage
-
 - type: technology
-  id: NFIndustrialOreProcessor
-  name: nf-research-technology-salvage-equipment
-  entityIcon: OreProcessorIndustrial
+  id: NFBootBasedPropulsion
+  name: nf-research-technology-boot-based-propulsion
+  entityIcon: NFClothingShoesBootsJetpack
   discipline: NFSalvage
-  tier: 1
+  secondaryDiscipline: NFEngineering
+  tier: 2
   cost: 2500
   recipeUnlocks:
-  - OreProcessorIndustrialMachineCircuitboard
-  position: 0, 38
+  - NFClothingShoesBootsJetpack
+  technologyPrerequisites:
+  - NFAdvancedPersonalPropulsion
+  position: 2, 35
+# region Salvage
 
 - type: technology
   id: NFSalvageGrapplingEquipment
@@ -1603,12 +1594,10 @@
   entityIcon: WeaponGrapplingGun
   discipline: NFSalvage
   tier: 1
-  cost: 2500
+  cost: 1000
   recipeUnlocks:
   - WeaponGrapplingGun
-  technologyPrerequisites:
-  - NFIndustrialOreProcessor
-  position: 0, 39
+  position: 0, 38
 
 - type: technology
   id: NFExcavation
@@ -1621,8 +1610,35 @@
   - MiningDrill
   - MineralScannerEmpty
   technologyPrerequisites:
-  - NFIndustrialOreProcessor
+  - NFSalvageGrapplingEquipment
   position: 1, 38
+
+- type: technology
+  id: NFOreProcessor
+  name: nf-research-technology-ore-processing
+  entityIcon: OreProcessor
+  discipline: NFSalvage
+  tier: 1
+  cost: 2000
+  recipeUnlocks:
+  - OreProcessorMachineCircuitboard
+  prerequisiteLineType: Diagonal
+  technologyPrerequisites:
+  - NFExcavation
+  position: 2, 37
+
+- type: technology
+  id: NFIndustrialOreProcessor
+  name: nf-research-technology-industrial-ore-processing
+  entityIcon: OreProcessorIndustrial
+  discipline: NFSalvage
+  tier: 1
+  cost: 5000
+  recipeUnlocks:
+  - OreProcessorIndustrialMachineCircuitboard
+  technologyPrerequisites:
+  - NFOreProcessor
+  position: 3, 37
 
 - type: technology
   id: NFSalvageWeapons
@@ -1638,7 +1654,7 @@
   - WeaponCrusherDagger
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
-  - NFIndustrialOreProcessor
+  - NFSalvageGrapplingEquipment
   position: 1, 39
 
 - type: technology
@@ -1647,7 +1663,7 @@
   entityIcon: MiningDrillDiamond
   discipline: NFSalvage
   tier: 1
-  cost: 2500
+  cost: 5000
   recipeUnlocks:
   - MiningDrillDiamond
   - AdvancedMineralScannerEmpty
@@ -1661,7 +1677,7 @@
   entityIcon: WeaponCrusherGlaive
   discipline: NFSalvage
   tier: 1
-  cost: 2500
+  cost: 5000
   recipeUnlocks:
   - WeaponCrusherGlaive
   technologyPrerequisites:
@@ -1674,10 +1690,10 @@
   entityIcon: OreBagOfHolding
   discipline: NFSalvage
   tier: 1
-  cost: 5000
+  cost: 7500
   recipeUnlocks:
   - OreBagOfHolding
-  - BorgModuleAdvancedMining
+  - BorgModuleAdvancedMining # LoneStar
   technologyPrerequisites:
   - NFMassExcavation
   position: 3, 38
@@ -1688,7 +1704,7 @@
   entityIcon: NFWeaponPkaCannon
   discipline: NFSalvage
   tier: 1
-  cost: 5000
+  cost: 7500
   recipeUnlocks:
   - NFWeaponPkaCannon
   technologyPrerequisites:
@@ -1736,13 +1752,13 @@
   - NFAmmunitionBoxRifle20
   - NFAmmunitionBoxRifle30
   - NFAmmunitionBoxPistol35
-  - CSAmmunitionBoxPistol40
   - NFAmmunitionBoxPistol45
   - NFSpeedLoaderPistol35Empty
   - NFSpeedLoaderPistol45Empty
   - NFMagazineClipRifle20Empty
   - MagazineLightRifleLowCapacityEmpty
   - NFMagazinePistol35Empty
+  - CSAmmunitionBoxPistol40 # LoneStar
   position: 0, 43
 
 - type: technology
@@ -1759,7 +1775,7 @@
   - ClothingOuterCoatBHTrench
   - PinpointerUniversalNF
   - ClothingEyesHudBountyHunter
-  - ClothingEyesHudBountyHunterPatch
+  - ClothingEyesHudBountyHunterPatch # LoneStar
   - NFForensicPad
   - FlashlightSecliteNF
   technologyPrerequisites:
@@ -1775,14 +1791,14 @@
   cost: 2500
   recipeUnlocks:
   - NFAmmunitionBoxPistol35Overpressure
-  - CSAmmunitionBoxPistol40Overpressure
   - NFAmmunitionBoxPistol45Overpressure
   - NFMagazineHighCapacityPistol35Empty
   - NFMagazineSubMachineGun35Empty
   - NFMagazineSubMachineGunTopMounted35Empty
-  - CSMagazinePistol40Empty
-  - CSMagazineSubMachineGun40Empty
   - NFMagazinePistol45Empty
+  - CSAmmunitionBoxPistol40Overpressure # LoneStar
+  - CSMagazinePistol40Empty # LoneStar
+  - CSMagazineSubMachineGun40Empty # LoneStar
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
   - NFBasicAmmunitionProduction
@@ -1800,9 +1816,9 @@
   - NFAmmunitionBoxRifle20Rubber
   - NFAmmunitionBoxRifle30Rubber
   - NFAmmunitionBoxPistol35Rubber
-  - CSAmmunitionBoxPistol40Rubber
   - NFAmmunitionBoxPistol45Rubber
   - NFAmmunitionBoxShellShotgunTranquilizer
+  - CSAmmunitionBoxPistol40Rubber # LoneStar
   technologyPrerequisites:
   - NFBasicAmmunitionProduction
   position: 1, 45
@@ -1906,7 +1922,7 @@
   id: NFSpecialMeans
   name: nf-research-technology-special-means
   entityIcon: ClothingBackpackElectropack
-  discipline: NFArsenalNfsd
+  discipline: NFArsenalMercenary
   tier: 1
   cost: 5000
   recipeUnlocks:
@@ -1919,15 +1935,15 @@
 - type: technology
   id: NFBulkAmmo
   name: nf-research-technology-ammo-bulk
-  entityIcon: NFAmmunitionBoxBigRifle20
+  entityIcon: NFAmmunitionBoxBigPistol45
   discipline: NFArsenalMercenary
   tier: 1
   cost: 10000
   recipeUnlocks:
   - NFAmmunitionBoxBigPistol35
   - NFAmmunitionBoxBigPistol35Overpressure
-  - CSAmmunitionBoxBigPistol40
-  - CSAmmunitionBoxBigPistol40Overpressure
+  - CSAmmunitionBoxBigPistol40 # LoneStar
+  - CSAmmunitionBoxBigPistol40Overpressure # LoneStar
   - NFAmmunitionBoxBigPistol45
   - NFAmmunitionBoxBigPistol45Overpressure
   - NFAmmunitionBoxBigRifle20
@@ -1944,7 +1960,7 @@
   id: NFBasicShuttleArmament
   name: nf-research-technology-basic-shuttle-armament
   entityIcon: PowerCageRecharger
-  discipline: NFArsenalNfsd
+  discipline: NFArsenalMercenary
   tier: 1
   cost: 10000
   recipeUnlocks:

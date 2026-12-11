@@ -99,3 +99,33 @@
   name: Brett Van Donsel - Rattlesnake Railroad
   path:
     path: /Audio/_NF/Jukebox/rattlesnake railroad.ogg
+
+- type: jukebox
+  id: thewizard
+  name: Chris Remo - The Wizard
+  path:
+    path: /Audio/_NF/Jukebox/the_wizard_MONO.ogg
+
+- type: jukebox
+  id: blatantlynuclear
+  name: mrjajkes - Blatantly Nuclear # LoneStar
+  path:
+    path: /Audio/_NF/Jukebox/blatantly_nuclear_mono.ogg
+
+- type: jukebox
+  id: runningout
+  name: Bolgarich - Running Out # LoneStar
+  path:
+    path: /Audio/_NF/Jukebox/running_out_mono.ogg
+
+- type: jukebox
+  id: countdown
+  name: qwertyquerty - Countdown # LoneStar
+  path:
+    path: /Audio/_NF/Jukebox/countdown_mono.ogg
+
+- type: jukebox
+  id: soundstation14
+  name: Donchan - Sound Station 14 # LoneStar
+  path:
+    path: /Audio/_NF/Jukebox/sound_station_14_mono.ogg

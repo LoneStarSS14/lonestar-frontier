@@ -35,6 +35,8 @@
         - Gauze
         - Bottle
         - IpcTopical # LoneStar
+        # Frontier: whitelist empty medipen in medical bag
+        - NFEmptyMedipen
   - type: Dumpable
   - type: MagnetPickup
     magnetEnabled: false

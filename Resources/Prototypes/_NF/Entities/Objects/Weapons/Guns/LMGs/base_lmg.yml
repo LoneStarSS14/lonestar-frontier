@@ -1,9 +1,9 @@
 #region base
 - type: entity
-  id: NFBaseWeaponFrameLightMachineGun
-  parent: [ NFBaseWeaponEncumbranceLMG, NFBaseItemWeaponGunMagazineFed ] # Lonestar
-  suffix: Frontier
   abstract: true
+  parent: [ NFBaseWeaponEncumbranceLMG, NFBaseGunMeleeAttackHigh, NFBaseItemWeaponGunMagazineFed ] # Lonestar
+  id: NFBaseWeaponFrameLightMachineGun
+  suffix: Frontier
   components:
   - type: Wieldable
     unwieldOnUse: false
@@ -32,9 +32,9 @@
 
 #region manufacturer
 - type: entity
-  id: NFBaseWeaponFrameLightMachineGunGorlex
-  parent: [ BaseC4Contraband, NFBaseWeaponFrameLightMachineGun ] # Coyote: BaseC3SyndicateContraband < BaseC4Contraband
   abstract: true
+  parent: [ BaseC4Contraband, NFBaseWeaponFrameLightMachineGun ] # Coyote: BaseC3SyndicateContraband < BaseC4Contraband
+  id: NFBaseWeaponFrameLightMachineGunGorlex
   components:
   - type: Gun
     # Lonestar changes start
@@ -48,8 +48,8 @@
 
 #region chamber
 - type: entity
-  id: NFBaseWeaponLightMachineGunChamber20
   abstract: true
+  id: NFBaseWeaponLightMachineGunChamber20
   components:
   - type: Gun
     examineCaliber: gun-examine-caliber-20

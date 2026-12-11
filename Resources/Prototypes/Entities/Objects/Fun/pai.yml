@@ -9,7 +9,7 @@
   - type: Instrument
     allowPercussion: false
     handheld: false
-    bank: 1
+    bank: 100 # Defined in space-station-14.sf2
     program: 2
   - type: UserInterface
     interfaces:
@@ -93,6 +93,12 @@
       components:
         - SecretStash
         - WrappedParcel
+  - type: Vocal
+    sounds:
+      Unsexed: UnisexSilicon
+  - type: Tag
+    tags:
+    - SiliconEmotes
 
 - type: entity
   parent: [ PersonalAI, BaseC1Contraband] # Frontier: BaseSyndicateContraband<BaseC4Contraband
@@ -127,6 +133,11 @@
           Off: { state: syndicate-pai-off-overlay }
           Searching: { state: syndicate-pai-searching-overlay }
           On: { state: syndicate-pai-on-overlay }
+  - type: StaticPrice
+    price: 500
+  - type: Vocal
+    sounds:
+      Unsexed: UnisexSiliconSyndicate
 
 - type: entity
   parent: PersonalAI

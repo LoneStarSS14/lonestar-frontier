@@ -1,7 +1,7 @@
 - type: listing
-  id: UplinkPirateHardsuit
-  name:  uplink-pirate-hardsuit-name
-  description: uplink-pirate-hardsuit-desc
+  id: UplinkPirateEVASuit
+  name:  uplink-pirate-EVA-name
+  description: uplink-pirate-EVA-desc
   productEntity: ClothingOuterEVASuitPirate
   icon: { sprite: Clothing/OuterClothing/Hardsuits/pirateeva.rsi, state: icon }
   cost:
@@ -15,9 +15,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateHardsuitCaptain
@@ -36,9 +35,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateHardsuitElite
@@ -57,9 +55,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateCaptainCrateFilled
@@ -78,9 +75,24 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
+
+- type: listing
+  id: UplinkPirateWoodenKegRum
+  name:  uplink-pirate-wooden-keg-rum-name
+  description: uplink-pirate-wooden-keg-rum-desc
+  productEntity: WoodenKegRum
+  icon: { sprite: _DV/Objects/Storage/keg.rsi, state: base }
+  cost:
+    Doubloon: 1
+  categories:
+    - UplinkPirateUtility
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink
 
 - type: listing
   id: UplinkPirateCrateFilled
@@ -99,9 +111,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateSatchelFilled
@@ -120,9 +131,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateMagboots
@@ -141,9 +151,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateHoverbike
@@ -162,9 +171,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateBlunderbuss
@@ -183,9 +191,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateRevolver
@@ -204,9 +211,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateRomulan
@@ -241,9 +247,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkFlintlock
@@ -278,9 +283,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateAnchor
@@ -299,9 +303,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateRedGrenade
@@ -320,9 +323,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateGreenGrenade
@@ -341,9 +343,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateGrayGrenade
@@ -362,9 +363,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateShotgunAmmo
@@ -431,9 +431,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateNFCannonBallEmp
@@ -452,9 +451,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateGrapeshot
@@ -473,9 +471,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateGlassshot
@@ -494,9 +491,8 @@
           - PirateUplink
     - !type:BuyerJobCondition # Coyote
       whitelist:
-      - NFPirate
-      - NFPirateFirstMate
-      - NFPirateCaptain
+      - LSFreelancerPirate # LoneStar
+      - LSMasterAtArms # LoneStar
 
 - type: listing
   id: UplinkPirateAccessConfigurator
@@ -546,37 +542,39 @@
   categories:
   - UplinkPirateUtility
 
-#- type: listing
-#  id: UplinkPirateIonizedBluespaceDustBag
-#  name: uplink-pirate-ionized-dust-bag-name
-#  description: uplink-pirate-ionized-dust-bag-desc
-#  productEntity: IonizedBluespaceDustBag
-#  icon: { sprite: _NF/Objects/Specific/Pirate/bluespace_dust.rsi, state: icon }
-#  cost:
-#    Doubloon: 2
-#  conditions:
-#    - !type:StoreWhitelistCondition
-#      whitelist:
-#        tags:
-#          - PirateUplink
-#  categories:
-#  - UplinkPirateUtility
-#
-#- type: listing
-#  id: UplinkPiratePinpointerScanner
-#  name: uplink-pirate-pinpointer-target-scanner-name
-#  description: uplink-pirate-pinpointer-target-scanner-desc
-#  productEntity: PinpointerScanner
-#  icon: { sprite: _NF/Objects/Specific/Pirate/pinpointer_scanner.rsi, state: icon }
-#  cost:
-#    Doubloon: 2
-#  conditions:
-#    - !type:StoreWhitelistCondition
-#      whitelist:
-#        tags:
-#          - PirateUplink
-#  categories:
-#  - UplinkPirateUtility
+- type: listing
+  abstract: true # LoneStar
+  id: UplinkPirateIonizedBluespaceDustBag
+  name: uplink-pirate-ionized-dust-bag-name
+  description: uplink-pirate-ionized-dust-bag-desc
+  productEntity: IonizedBluespaceDustBag
+  icon: { sprite: _NF/Objects/Specific/Pirate/bluespace_dust.rsi, state: icon }
+  cost:
+    Doubloon: 2
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink
+  categories:
+  - UplinkPirateUtility
+
+- type: listing
+  abstract: true # LoneStar
+  id: UplinkPiratePinpointerScanner
+  name: uplink-pirate-pinpointer-target-scanner-name
+  description: uplink-pirate-pinpointer-target-scanner-desc
+  productEntity: PinpointerScanner
+  icon: { sprite: _NF/Objects/Specific/Pirate/pinpointer_scanner.rsi, state: icon }
+  cost:
+    Doubloon: 2
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink
+  categories:
+  - UplinkPirateUtility
 
 - type: listing
   id: UplinkPiratePirateStitcher
@@ -609,9 +607,8 @@
           - PirateUplink
     - !type:BuyerJobCondition
       whitelist:
-        - NFPirate
-        - NFPirateFirstMate
-        - NFPirateCaptain
+        - LSFreelancerPirate # LoneStar
+        - LSMasterAtArms # LoneStar
   categories:
   - UplinkPirateUtility
 
@@ -628,11 +625,6 @@
       whitelist:
         tags:
           - PirateUplink
-    - !type:BuyerJobCondition # Coyote
-      whitelist:
-        - NFPirate
-        - NFPirateFirstMate
-        - NFPirateCaptain
   categories:
   - UplinkPirateUtility
 
@@ -651,19 +643,3 @@
       whitelist:
         tags:
           - PirateUplink
-
-#- type: listing # Coyote
-#  id: UplinkTeleCrystal
-#  name:  uplink-Telecrystal
-#  description: uplink-Telecrystal-desc
-#  productEntity: Telecrystal1
-#  icon: { sprite: Objects/Specific/Syndicate/telecrystal.rsi, state: telecrystal }
-#  cost:
-#    Doubloon: 3
-#  categories:
-#    - UplinkPirateUtility
-#  conditions:
-#    - !type:StoreWhitelistCondition
-#       whitelist:
-#          tags:
-#            - PirateUplink

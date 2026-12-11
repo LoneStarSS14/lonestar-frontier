@@ -437,8 +437,8 @@
 - type: entity
   parent: UniformPrinterFlatpack
   id: ComputerWithdrawBankATMFlatpack
-  name: withdraw only atm flatpack
-  description: A flatpack used for constructing an atm. Best not to think about it.
+  name: withdraw-only bank ATM flatpack
+  description: A flatpack used for constructing an ATM. Best not to think about it.
   components:
   - type: Flatpack
     entity: ComputerWithdrawBankATM
@@ -552,6 +552,18 @@
   components:
   - type: Flatpack
     entity: OreProcessor
+  - type: Sprite
+    layers:
+    - state: supply_lathe
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: CivilianOreProcessorFlatpack
+  name: civilian ore processor flatpack
+  description: A flatpack used for constructing a civilian ore processor.
+  components:
+  - type: Flatpack
+    entity: OreProcessorCivilian
   - type: Sprite
     layers:
     - state: supply_lathe

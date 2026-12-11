@@ -27,3 +27,9 @@
 
 - type: Tag
   id: Scroll
+
+- type: Tag # Armor plates that provide base armor values to coats etc.
+  id: ArmorPlateArmor
+
+- type: Tag # Armor plates that break and act as buffer HP.
+  id: ArmorPlateBreakable

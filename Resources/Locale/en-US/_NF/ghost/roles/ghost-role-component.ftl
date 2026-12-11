@@ -28,6 +28,9 @@ ghost-role-information-cappy-description = Stop resisting! Certified in lethal-f
 ghost-role-information-elcapo-name = El Capo
 ghost-role-information-elcapo-description = Found himself in jail after years of cat crimes.
 
+ghost-role-information-curie-name = Curie
+ghost-role-information-curie-description = Walking goo, in the shape of a cat.
+
 ghost-role-information-crispy-name = Crispy
 ghost-role-information-crispy-description = Mistakes were made.
 
@@ -96,4 +99,9 @@ ghost-role-information-flarpy-rules = You are an old [color={role-type-pirate-co
 
 ghost-role-information-narpy-name = Narpy
 ghost-role-information-narpy-description = A cute LSRD cat here to run evil finances and foster evil friendship.
+
+ghost-role-information-greenhornpai-rules = You are a [color=fuchsia][bold]{greenhornpai-system-role-name}[/bold][/color]. Guide your master the best you can.
+                                        You don't remember any of your previous life, and you don't remember anything you learned as a ghost.
+                                        You are allowed to remember knowledge about the game in general, such as how to cook, how to use objects, etc.
+                                        You are absolutely [color=red]NOT[/color] allowed to remember, say, the name, appearance, etc. of your previous character.
 

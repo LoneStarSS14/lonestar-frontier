@@ -1,0 +1,192 @@
+#region Corners
+- type: tile
+  id: LatticeCornerNE
+  parent: Lattice
+  name: lattice corner NE
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/north-east.png
+  vertices: ["1, 0", "1, 1", "0, 1"]
+
+- type: tile
+  id: LatticeCornerNW
+  parent: Lattice
+  name: lattice corner NW
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/north-west.png
+  vertices: ["0, 0", "1, 1", "0, 1"]
+
+- type: tile
+  id: LatticeCornerSE
+  parent: Lattice
+  name: lattice corner SE
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/south-east.png
+  vertices: ["0, 0", "1, 0", "1, 1"]
+
+- type: tile
+  id: LatticeCornerSW
+  parent: Lattice
+  name: lattice corner SW
+  sprite: /Textures/_Mono/Tiles/Lattice/Corner/south-west.png
+  vertices: ["0, 0", "1, 0", "0, 1"]
+#endregion
+
+#region Beams
+- type: tile
+  id: LatticeHalfV
+  parent: Lattice
+  name: lattice beam NS
+  sprite: /Textures/_Mono/Tiles/Lattice/Beam/vertical.png
+  vertices: ['0.25, 0', '0.75, 0', '0.75, 1', '0.25, 1']
+
+- type: tile
+  id: LatticeHalfH
+  parent: Lattice
+  name: lattice beam EW
+  sprite: /Textures/_Mono/Tiles/Lattice/Beam/horizontal.png
+  vertices: ['0, 0.25', '0, 0.75', '1, 0.75', '1, 0.25']
+#endregion
+
+#region Wedge
+- type: tile
+  id: LatticeWedgeN
+  parent: Lattice
+  name: lattice wedge N
+  sprite: /Textures/_Mono/Tiles/Lattice/Wedge/north.png
+  vertices: ['0, 1', '1, 1', '0.5, 0.5']
+
+- type: tile
+  id: LatticeWedgeE
+  parent: Lattice
+  name: lattice wedge E
+  sprite: /Textures/_Mono/Tiles/Lattice/Wedge/east.png
+  vertices: ['1, 1', '1, 0', '0.5, 0.5']
+
+- type: tile
+  id: LatticeWedgeS
+  parent: Lattice
+  name: lattice wedge S
+  sprite: /Textures/_Mono/Tiles/Lattice/Wedge/south.png
+  vertices: ['1, 0', '0, 0', '0.5, 0.5']
+
+- type: tile
+  id: LatticeWedgeW
+  parent: Lattice
+  name: lattice wedge W
+  sprite: /Textures/_Mono/Tiles/Lattice/Wedge/west.png
+  vertices: ['0, 0', '0, 1', '0.5, 0.5']
+#endregion
+
+#region Slope / 'HalfTilt'
+#region Lower
+- type: tile
+  id: LatticeHalfTiltNESLower
+  parent: Lattice
+  name: lattice half-tilt NE-S lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-east_south_lower.png
+  vertices: ['0, 1', '1, 1', '1, 0', '0.5, 0']
+
+- type: tile
+  id: LatticeHalfTiltSEWLower
+  parent: Lattice
+  name: lattice half-tilt SE-W lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-east_west_lower.png
+  vertices: ['1, 1', '1, 0', '0, 0', '0, 0.5']
+
+- type: tile
+  id: LatticeHalfTiltSWNLower
+  parent: Lattice
+  name: lattice half-tilt SW-N lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-west_north_lower.png
+  vertices: ['1, 0', '0, 0', '0, 1', '0.5, 1']
+
+- type: tile
+  id: LatticeHalfTiltNWELower
+  parent: Lattice
+  name: lattice half-tilt NW-E lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-west_east_lower.png
+  vertices: ['0, 0', '0, 1', '1, 1', '1, 0.5']
+
+- type: tile
+  id: LatticeHalfTiltNEWLower
+  parent: Lattice
+  name: lattice half-tilt NE-W lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-east_west_lower.png
+  vertices: ['0, 1', '1, 1', '1, 0', '0, 0.5']
+
+- type: tile
+  id: LatticeHalfTiltSENLower
+  parent: Lattice
+  name: lattice half-tilt SE-N lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-east_north_lower.png
+  vertices: ['1, 1', '1, 0', '0, 0', '0.5, 1']
+
+- type: tile
+  id: LatticeHalfTiltSWELower
+  parent: Lattice
+  name: lattice half-tilt SW-E lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-west_east_lower.png
+  vertices: ['1, 0', '0, 0', '0, 1', '1, 0.5']
+
+- type: tile
+  id: LatticeHalfTiltNWSLower
+  parent: Lattice
+  name: lattice half-tilt NW-S lower
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-west_south_lower.png
+  vertices: ['0, 0', '0, 1', '1, 1', '0.5, 0']
+#endregion
+#region Upper
+- type: tile
+  id: LatticeHalfTiltNESUpper
+  parent: Lattice
+  name: lattice half-tilt NE-S upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-east_south_upper.png
+  vertices: ['0.5, 1', '1, 1', '1, 0']
+
+- type: tile
+  id: LatticeHalfTiltSEWUpper
+  parent: Lattice
+  name: lattice half-tilt SE-W upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-east_west_upper.png
+  vertices: ['1, 0.5', '1, 0', '0, 0']
+
+- type: tile
+  id: LatticeHalfTiltSWNUpper
+  parent: Lattice
+  name: lattice half-tilt SW-N upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-west_north_upper.png
+  vertices: ['0.5, 0', '0, 0', '0, 1']
+
+- type: tile
+  id: LatticeHalfTiltNWEUpper
+  parent: Lattice
+  name: lattice half-tilt NW-E upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-west_east_upper.png
+  vertices: ['0, 0.5', '0, 1', '1, 1']
+
+- type: tile
+  id: LatticeHalfTiltNEWUpper
+  parent: Lattice
+  name: lattice half-tilt NE-W upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-east_west_upper.png
+  vertices: ['0, 1', '1, 1', '1, 0.5']
+
+- type: tile
+  id: LatticeHalfTiltSENUpper
+  parent: Lattice
+  name: lattice half-tilt SE-N upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-east_north_upper.png
+  vertices: ['1, 1', '1, 0', '0.5, 0']
+
+- type: tile
+  id: LatticeHalfTiltSWEUpper
+  parent: Lattice
+  name: lattice half-tilt SW-E upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/south-west_east_upper.png
+  vertices: ['1, 0', '0, 0', '0, 0.5']
+
+- type: tile
+  id: LatticeHalfTiltNWSUpper
+  parent: Lattice
+  name: lattice half-tilt NW-S upper
+  sprite: /Textures/_Mono/Tiles/Lattice/HalfTilt/north-west_south_upper.png
+  vertices: ['0, 0', '0, 1', '0.5, 1']
+#endregion
+#endregion

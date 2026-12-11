@@ -1,3 +1,5 @@
+## LoneStar: All whitelisted true->false
+
 - type: ghostRole
   id: BabyDragon
   name: ghost-role-information-baby-dragon-name
@@ -41,6 +43,14 @@
   whitelisted: false
 
 - type: ghostRole
+  id: CatCurie
+  name: ghost-role-information-curie-name
+  description: ghost-role-information-curie-description
+  rules: ghost-role-information-emotional-support-rules
+  entityPrototype: MobCatCurie
+  whitelisted: false
+
+- type: ghostRole
   id: CatMistake
   name: ghost-role-information-mistake-name
   description: ghost-role-information-mistake-description
@@ -79,3 +89,11 @@
   rules: ghost-role-information-nonantagonist-rules
   entityPrototype: NFMobHumanBuddy
   whitelisted: false
+
+- type: ghostRole
+  id: WhitelistToggleableGhostRole
+  name: dummy
+  description: dummy
+  rules: dummy
+  entityPrototype: GreenhornPAI
+  whitelisted: true # Used for whitelist purpose only

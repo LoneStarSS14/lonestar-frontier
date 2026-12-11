@@ -1,0 +1,39 @@
+- type: entity # This is for CLOTHING without inherent resistance that can use indestructable armor plates.
+  abstract: true
+  id: ArmorPlatePaddingBase
+  components:
+  - type: ArmorPlateHolder
+  - type: ItemSlots
+    slots:
+      armor_plate:
+        name: clothing-plate_slot
+        insertVerbText: clothing-plate_slot-insert-verb
+        ejectVerbText: clothing-plate_slot-eject-verb
+        whitelist:
+          tags:
+          - ArmorPlateArmor
+          - ArmorPlateBreakable
+        insertOnInteract: true
+        ejectSound:
+          path: /Audio/_DEN/Weapons/pistol_unholster.ogg # TODO
+        insertSound:
+          path: /Audio/_DEN/Weapons/pistol_holster.ogg # TODO
+
+- type: entity # This is for ARMOR with inherent resistance.
+  abstract: true
+  id: ArmorPlateBreakableBase
+  components:
+  - type: ItemSlots
+    slots:
+      armor_plate:
+        name: clothing-plate_slot
+        insertVerbText: clothing-plate_slot-insert-verb
+        ejectVerbText: clothing-plate_slot-eject-verb
+        whitelist:
+          tags:
+          - ArmorPlateBreakable
+        insertOnInteract: true
+        ejectSound:
+          path: /Audio/_DEN/Weapons/pistol_unholster.ogg # TODO
+        insertSound:
+          path: /Audio/_DEN/Weapons/pistol_holster.ogg # TODO

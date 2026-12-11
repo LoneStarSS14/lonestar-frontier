@@ -7,7 +7,7 @@ using Content.Shared.Inventory;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Movement.Systems;
 using Content.Shared.Popups;
-using Content.Shared.Storage;
+using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Verbs;
 using Robust.Shared.Containers;
 using Robust.Shared.Timing;
@@ -28,6 +28,7 @@ public sealed class SharedArmorPlateSystem : EntitySystem
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;
+    [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
 
     public override void Initialize()
     {
@@ -97,7 +98,6 @@ public sealed class SharedArmorPlateSystem : EntitySystem
         Entity<ArmorPlateItemComponent> plate,
         FixedPoint2 absorbed,
         FixedPoint2 plateDamage)
-
     {
         var damageSpec = new DamageSpecifier();
         damageSpec.DamageDict.Add("Blunt", plateDamage);
@@ -110,7 +110,7 @@ public sealed class SharedArmorPlateSystem : EntitySystem
 
     private void OnPlateInserted(Entity<ArmorPlateHolderComponent> ent, ref EntInsertedIntoContainerMessage args)
     {
-        if (args.Container.ID != StorageComponent.ContainerId)
+        if (args.Container.ID != "armor_plate")
             return;
 
         var insertedEntity = args.Entity;
@@ -119,16 +119,12 @@ public sealed class SharedArmorPlateSystem : EntitySystem
             return;
 
         var holder = ent.Comp;
-
-        if (holder.ActivePlate == null)
-        {
-            SetActivePlate(ent, insertedEntity, plateComp, holder);
-        }
+        SetActivePlate(ent, insertedEntity, plateComp, holder);
     }
 
     private void OnPlateRemoved(Entity<ArmorPlateHolderComponent> ent, ref EntRemovedFromContainerMessage args)
     {
-        if (args.Container.ID != StorageComponent.ContainerId)
+        if (args.Container.ID != "armor_plate")
             return;
 
         var removedEntity = args.Entity;
@@ -138,67 +134,45 @@ public sealed class SharedArmorPlateSystem : EntitySystem
             return;
 
         ClearActivePlate(ent, holder);
-
-        if (TryComp<StorageComponent>(ent, out var storage))
-        {
-            foreach (var item in storage.Container.ContainedEntities)
-            {
-                if (TryComp<ArmorPlateItemComponent>(item, out var plateComp))
-                {
-                    SetActivePlate(ent, item, plateComp, holder);
-                    break;
-                }
-            }
-        }
     }
 
     private void OnExamined(Entity<ArmorPlateHolderComponent> ent, ref ExaminedEvent args)
     {
-        var holder = ent.Comp;
-
-        if (!TryComp<StorageComponent>(ent, out _))
+        if (!_itemSlots.TryGetSlot(ent, "armor_plate", out var slot)) // Cant support plates
         {
-            args.PushMarkup(Loc.GetString("armor-plate-examine-no-storage"));
+            DebugTools.Assert(false, $"Entity {ent} has ArmorPlateHolderComponent but is missing 'armor_plate' ItemSlot");
+            args.PushMarkup(Loc.GetString("armor-plate-holder-examine-no-storage"));
             return;
         }
 
-        if (holder.ActivePlate == null)
+        if (!slot.HasItem) // No plate inserted
         {
-            args.PushMarkup(Loc.GetString("armor-plate-examine-no-plate"));
+            args.PushMarkup(Loc.GetString("armor-plate-holder-examine-no-plate"));
             return;
         }
 
-        var plateName = MetaData(holder.ActivePlate.Value).EntityName;
+        var plateUid = slot.Item!.Value;
+        var plateName = MetaData(plateUid).EntityName;
 
-        if (!TryComp<ArmorPlateItemComponent>(holder.ActivePlate.Value, out var plateItem))
+        if (!TryComp<ArmorPlateItemComponent>(plateUid, out var plateComp)) // Something other than a plate
         {
-            args.PushMarkup(Loc.GetString("armor-plate-examine-with-plate-simple", ("plateName", plateName)));
+            args.PushMarkup(Loc.GetString("armor-plate-holder-examine-uncertain-item", ("plateName", plateName)));
             return;
         }
 
-        if (TryComp<DamageableComponent>(holder.ActivePlate.Value, out var damageable))
+        if (TryComp<DamageableComponent>(plateUid, out var damageable)) // Plates that are damagable
         {
-            var totalDamage = damageable.TotalDamage.Int();
-            var maxDurability = plateItem.MaxDurability;
+            var durabilityPercent = CalculateDurabilityPercent(damageable.TotalDamage.Int(), plateComp.MaxDurability);
+            var durabilityColor = GetDurabilityColor(durabilityPercent);
 
-            var durabilityPercent = ((maxDurability - totalDamage) / (float)maxDurability) * 100f;
-            durabilityPercent = Math.Clamp(durabilityPercent, 0f, 100f);
-
-            var durabilityColor = durabilityPercent switch
-            {
-                > 66f => "green",
-                >= 33f => "yellow",
-                _ => "red",
-            };
-
-            args.PushMarkup(Loc.GetString("armor-plate-examine-with-plate",
+            args.PushMarkup(Loc.GetString("armor-plate-holder-examine-damagable",
                 ("plateName", plateName),
                 ("percent", (int)durabilityPercent),
                 ("durabilityColor", durabilityColor)));
         }
-        else
+        else // Plates that are indestructable
         {
-            args.PushMarkup(Loc.GetString("armor-plate-examine-with-plate-simple", ("plateName", plateName)));
+            args.PushMarkup(Loc.GetString("armor-plate-holder-examine-indestructable", ("plateName", plateName)));
         }
     }
 
@@ -349,9 +323,19 @@ public sealed class SharedArmorPlateSystem : EntitySystem
 
         msg.PushNewline();
 
-        msg.AddMarkupOrThrow(Loc.GetString("armor-plate-initial-durability",
-            ("durability", plate.MaxDurability)
-        ));
+        if (plate.MaxDurability > 0)
+        {
+            msg.AddMarkupOrThrow(Loc.GetString(
+                "armor-plate-initial-damagable",
+                ("durability", plate.MaxDurability)
+            ));
+        }
+        else
+        {
+            msg.AddMarkupOrThrow(Loc.GetString(
+                "armor-plate-initial-indestructable"
+            ));
+        }
 
         var walkModifierCalc = MathF.Round((plate.WalkSpeedModifier - 1.0f) * 100f, 1);
         var sprintModifierCalc = MathF.Round((plate.SprintSpeedModifier - 1.0f) * 100f, 1);
@@ -384,15 +368,18 @@ public sealed class SharedArmorPlateSystem : EntitySystem
                 ("deltasign", deltaSign),
                 ("dmgType", dmgType),
                 ("ratioPercent", Math.Abs(ratioPercent)),
+                ("hasDurabilityDamage", multiplier != 0),
                 ("multiplier", multiplierStr)
             ));
         }
 
         msg.PushNewline();
-        var staminaPercent = MathF.Round(plate.StaminaDamageMultiplier * 100f, 1);
-        msg.AddMarkupOrThrow(Loc.GetString("armor-plate-stamina-value",
-            ("multiplier", staminaPercent)));
-
+        if (plate.StaminaDamageMultiplier != 0)
+        {
+            var staminaPercent = MathF.Round(plate.StaminaDamageMultiplier * 100f, 1);
+            msg.AddMarkupOrThrow(Loc.GetString("armor-plate-stamina-value",
+                ("multiplier", staminaPercent)));
+        }
         return msg;
     }
 
@@ -463,7 +450,8 @@ public sealed class SharedArmorPlateSystem : EntitySystem
         else
             RemComp<ArmorPlateProtectedComponent>(wearerUid);
     }
-    // Coyote
+
+    // LoneStar start
     private void OnPlateExamined(EntityUid uid, ArmorPlateItemComponent component, ExaminedEvent args)
     {
         if (!args.IsInDetailsRange)
@@ -471,22 +459,36 @@ public sealed class SharedArmorPlateSystem : EntitySystem
 
         if (TryComp<DamageableComponent>(uid, out var damageable))
         {
-            var totalDamage = damageable.TotalDamage.Int();
-            var maxDurability = component.MaxDurability;
-            var durabilityPercent = ((maxDurability - totalDamage) / (float)maxDurability) * 100f;
-            durabilityPercent = Math.Clamp(durabilityPercent, 0f, 100f);
+            var durabilityPercent = CalculateDurabilityPercent(damageable.TotalDamage.Int(), component.MaxDurability);
+            var durabilityColor = GetDurabilityColor(durabilityPercent);
 
-            var durabilityColor = durabilityPercent switch
-            {
-                > 66f => "green",
-                >= 33f => "yellow",
-                _ => "red",
-            };
-
-            args.PushMarkup(Loc.GetString("armor-plate-item-durability",
+            args.PushMarkup(Loc.GetString("armor-plate-item-examine-damagable",
                 ("percent", (int)durabilityPercent),
                 ("durabilityColor", durabilityColor)));
         }
+        else
+        {
+            args.PushMarkup(Loc.GetString("armor-plate-item-examine-indestructable"));
+        }
     }
-    // Coyote End
+
+    private static float CalculateDurabilityPercent(int totalDamage, int maxDurability)
+    {
+        if (maxDurability <= 0)
+            return 100f;
+
+        var durabilityPercent = (maxDurability - totalDamage) / (float)maxDurability * 100f;
+        return Math.Clamp(durabilityPercent, 0f, 100f);
+    }
+
+    private static string GetDurabilityColor(float durabilityPercent)
+    {
+        return durabilityPercent switch
+        {
+            > 66f => "green",
+            >= 33f => "yellow",
+            _ => "red",
+        };
+    }
+    // LoneStar end
 }

@@ -162,10 +162,20 @@
   id: NFPaperStampProtected
 
 - type: Tag
+  id: DemagImmune
+
+- type: Tag
   id: NFGlowshroomSpores
 
 - type: Tag
   id: NFHotdog
+
+- type: Tag
+  id: Sheathable
+
+# Frontier: whitelist empty medipen in medical bag
+- type: Tag
+  id: NFEmptyMedipen
 
 # region Blueprints
 

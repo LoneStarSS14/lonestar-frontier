@@ -331,7 +331,7 @@
         Piercing: 0.8
         Heat: 0.8
 
-#Hostile enviroment hardsuit
+#Hostile environment hardsuit
 - type: entity
   parent: NFClothingHeadHardsuitWithLightBase
   id: ClothingHeadHardsuitHostileEnvironment
@@ -382,7 +382,7 @@
   - type: PointLight
     enabled: true
     color: "#A60000"
-    energy: 5
+    soft: true
     castShadows: false
   - type: Armor
     modifiers:

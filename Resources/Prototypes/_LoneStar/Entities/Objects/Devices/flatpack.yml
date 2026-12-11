@@ -74,11 +74,24 @@
     shape:
     - 0,0,1,1
 
+#region Generic
 - type: entity
   parent: BaseFlatpack
-  id: PunkSmartFridgeFlatpack
+  id: BangWizFlatpack
   name: Bang Wiz vendomat flatpack
   description: A flatpack used for constructing a Bang Wiz gun fridge.
   components:
   - type: Flatpack
-    entity: LSPunkSmartFridge
+    entity: BangWiz
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: StationRecordsConsoleFlatpack
+  name: station records console flatpack
+  description: A flatpack used for constructing an station records console.
+  components:
+  - type: Flatpack
+    entity: ComputerStationRecords
+  - type: Sprite
+    layers:
+    - state: command_server

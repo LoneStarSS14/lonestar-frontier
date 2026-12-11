@@ -9,10 +9,10 @@
   - ShipyardAkupara
   - ShipyardAlbatross
   - ShipyardAmbition
+  - ShipyardAnchor
   - ShipyardApothecary
   - ShipyardBarge
   - ShipyardBaroness
-  - ShipyardBazaar
   - ShipyardBocadillo
   - ShipyardBodkin
   - ShipyardBookworm
@@ -35,12 +35,14 @@
   - ShipyardEagle
   - ShipyardGarden
   - ShipyardGasbender
+  - ShipyardGaslight
   - ShipyardGeode
   # - ShipyardGourd
   - ShipyardHammer
   - ShipyardHauler
   - ShipyardHarbormaster
   - ShipyardHonker
+  - ShipyardHound
   - ShipyardInvestigator
   - ShipyardIzakaya
   - ShipyardKestrel
@@ -68,6 +70,7 @@
   - ShipyardStronghold
   - ShipyardSurveyor
   - ShipyardTide
+  - ShipyardTyne
   - ShipyardVagabond
   - ShipyardVoltage
   - ShipyardVitalis
@@ -98,6 +101,11 @@
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Ambition.xml"
 
 - type: guideEntry
+  id: ShipyardAnchor
+  name: guide-entry-shipyard-anchor
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Anchor.xml"
+
+- type: guideEntry
   id: ShipyardApothecary
   name: guide-entry-shipyard-apothecary
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Apothecary.xml"
@@ -116,11 +124,6 @@
   id: ShipyardBaroness
   name: guide-entry-shipyard-baroness
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Baroness.xml"
-
-- type: guideEntry
-  id: ShipyardBazaar
-  name: guide-entry-shipyard-bazaar
-  text: "/ServerInfo/_NF/Guidebook/Shipyard/Bazaar.xml"
 
 - type: guideEntry
   id: ShipyardBocadillo
@@ -233,6 +236,11 @@
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Gasbender.xml"
 
 - type: guideEntry
+  id: ShipyardGaslight
+  name: guide-entry-shipyard-gaslight
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Gaslight.xml"
+
+- type: guideEntry
   id: ShipyardGeode
   name: guide-entry-shipyard-geode
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Geode.xml"
@@ -261,6 +269,11 @@
   id: ShipyardHonker
   name: guide-entry-shipyard-honker
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Honker.xml"
+
+- type: guideEntry
+  id: ShipyardHound
+  name: guide-entry-shipyard-hound
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Hound.xml"
 
 - type: guideEntry
   id: ShipyardInvestigator
@@ -407,6 +420,11 @@
   id: ShipyardTide
   name: guide-entry-shipyard-tide
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Tide.xml"
+
+- type: guideEntry
+  id: ShipyardTyne
+  name: guide-entry-shipyard-tyne
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Tyne.xml"
 
 - type: guideEntry
   id: ShipyardVitalis

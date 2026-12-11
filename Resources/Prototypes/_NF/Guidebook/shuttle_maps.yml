@@ -1,3 +1,6 @@
+## LoneStar, this files a bit messy from coyote not caring about namespacing.
+## look into re-importing and splitting out our entries
+
 - type: entity
   parent: PosterBase
   id: ShuttleMapAdder
@@ -22,14 +25,14 @@
 
 - type: entity
   parent: PosterBase
-  id: ShuttleMapAlbatross
-  name: "KAZ Albatross"
-  description: "Detailed map of a Albatross shuttle."
+  id: ShuttleMapAnchor
+  name: "KC Anchor"
+  description: "Detailed map of a Anchor shuttle."
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: albatross
+    state: anchor
 
 - type: entity
   parent: PosterBase
@@ -44,17 +47,6 @@
 
 - type: entity
   parent: PosterBase
-  id: ShuttleMapAegis
-  name: "FSA Aegis"
-  description: "Detailed map of a Aegis shuttle."
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Sprite
-    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: aegis
-
-- type: entity
-  parent: PosterBase
   id: ShuttleMapBarge
   name: "NC Barge"
   description: "Detailed map of a Barge shuttle."
@@ -66,14 +58,14 @@
 
 - type: entity
   parent: PosterBase
-  id: ShuttleMapBazaar
-  name: "SLI Bazaar"
-  description: "Detailed map of a Bazaar shuttle."
+  id: ShuttleMapBaroness
+  name: "BB Baroness"
+  description: "Detailed map of a Baroness shuttle."
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: bazaar
+    state: baroness
 
 - type: entity
   parent: PosterBase
@@ -85,6 +77,28 @@
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
     state: bocadillo
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapBodkin
+  name: "BB Bodkin"
+  description: "Detailed map of a Bodkin shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: bodkin
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapBookworm
+  name: "BB Bookworm"
+  description: "Detailed map of a Bookworm shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: bookworm
 
 - type: entity
   parent: PosterBase
@@ -198,17 +212,6 @@
 
 - type: entity
   parent: PosterBase
-  id: ShuttleMapDragonfly
-  name: "DYS Dragonfly"
-  description: "Detailed map of a Dragonfly shuttle."
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Sprite
-    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: dragonfly
-    
-- type: entity
-  parent: PosterBase
   id: ShuttleMapDragoon
   name: "FSA Dragoon"
   description: "Detailed map of a Dragoon shuttle."
@@ -242,6 +245,17 @@
 
 - type: entity
   parent: PosterBase
+  id: ShuttleMapFirefighter
+  name: "AC Firefighter"
+  description: "Detailed map of a Firefighter shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: firefighter
+
+- type: entity
+  parent: PosterBase
   id: ShuttleMapGarden
   name: "NT Garden"
   description: "Detailed map of a Garden shuttle."
@@ -261,6 +275,28 @@
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
     state: gasbender
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapGaslight
+  name: "FSC Gaslight"
+  description: "Detailed map of a Gaslight shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: gaslight
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapHammer
+  name: "BB Hammer"
+  description: "Detailed map of a Hammer shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: hammer
 
 - type: entity
   parent: PosterBase
@@ -297,6 +333,17 @@
 
 - type: entity
   parent: PosterBase
+  id: ShuttleMapHound
+  name: "CBC Hound"
+  description: "Detailed map of a Hound shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: hound
+
+- type: entity
+  parent: PosterBase
   id: ShuttleMapInvestigator
   name: "NR Investigator"
   description: "Detailed map of a Investigator shuttle."
@@ -309,7 +356,7 @@
 - type: entity
   parent: PosterBase
   id: ShuttleMapIzakaya
-  name: "SSS Izakaya"
+  name: "SSF Izakaya"
   description: "Detailed map of an Izakaya shuttle."
   categories: [ HideSpawnMenu ]
   components:
@@ -341,6 +388,17 @@
 
 - type: entity
   parent: PosterBase
+  id: ShuttleMapStringer
+  name: "LVHI Stringer"
+  description: "Detailed map of a Stringer shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: stringer
+
+- type: entity
+  parent: PosterBase
   id: ShuttleMapLegman
   name: "NC Legman"
   description: "Detailed map of a Legman shuttle."
@@ -349,17 +407,6 @@
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
     state: legman
-
-- type: entity
-  parent: PosterBase
-  id: ShuttleMapStronghold
-  name: "DBI Stronghold"
-  description: "Detailed map of a Stronghold shuttle."
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Sprite
-    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: stronghold    
 
 - type: entity
   parent: PosterBase
@@ -385,6 +432,17 @@
 
 - type: entity
   parent: PosterBase
+  id: ShuttleMapLyrae
+  name: "BB Lyrae"
+  description: "Detailed map of a Lyrae shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: lyrae
+
+- type: entity
+  parent: PosterBase
   id: ShuttleMapNightlight
   name: "FSB Nightlight"
   description: "Detailed map of a Nightlight shuttle."
@@ -404,17 +462,6 @@
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
     state: pathfinder
-
-- type: entity
-  parent: PosterBase
-  id: ShuttleMapPetrel
-  name: "KAZ Petrel"
-  description: "Detailed map of a Petrel shuttle."
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Sprite
-    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: petrel
 
 - type: entity
   parent: PosterBase
@@ -517,17 +564,6 @@
 
 - type: entity
   parent: PosterBase
-  id: ShuttleMapStringer
-  name: "NC Stringer"
-  description: "Detailed map of a Stringer shuttle."
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Sprite
-    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: stringer
-
-- type: entity
-  parent: PosterBase
   id: ShuttleMapSurveyor
   name: "FSB Surveyor"
   description: "Detailed map of a Surveyor shuttle."
@@ -550,6 +586,17 @@
 
 - type: entity
   parent: PosterBase
+  id: ShuttleMapTyne
+  name: "BB Tyne"
+  description: "Detailed map of a Tyne shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: tyne
+
+- type: entity
+  parent: PosterBase
   id: ShuttleMapVagabond
   name: "NT Vagabond"
   description: "Detailed map of a Vagabond shuttle."
@@ -561,14 +608,14 @@
 
 - type: entity
   parent: PosterBase
-  id: ShuttleMapVoltage
-  name: "CS Voltage"
-  description: "Detailed map of a Voltage shuttle."
+  id: ShuttleMapMcCargo
+  name: "DC McCargo"
+  description: "Detailed map of a McCargo shuttle."
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
-    state: voltage
+    state: mccargo
 
 - type: entity
   parent: PosterBase
@@ -580,3 +627,70 @@
   - type: Sprite
     sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
     state: nook
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapAlbatross
+  name: "KAZ Albatross"
+  description: "Detailed map of a Albatross shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: albatross
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapAegis
+  name: "FSA Aegis"
+  description: "Detailed map of a Aegis shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: aegis
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapDragonfly
+  name: "DYS Dragonfly"
+  description: "Detailed map of a Dragonfly shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: dragonfly
+
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapStronghold
+  name: "DBI Stronghold"
+  description: "Detailed map of a Stronghold shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: stronghold
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapPetrel
+  name: "KAZ Petrel"
+  description: "Detailed map of a Petrel shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: petrel
+
+- type: entity
+  parent: PosterBase
+  id: ShuttleMapVoltage
+  name: "CS Voltage"
+  description: "Detailed map of a Voltage shuttle."
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Guidebook/shuttle_maps/128x96.rsi
+    state: voltage

@@ -66,7 +66,7 @@
   abstract: true
   components:
   - type: Contraband
-    allowedDepartments: [ CentralCommand ]
+    allowedDepartments: [ Command ] # LoneStar
 
 - type: entity
   id: BaseCommandContraband

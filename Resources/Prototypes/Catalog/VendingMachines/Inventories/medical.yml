@@ -2,12 +2,18 @@
   id: NanoMedPlusInventory
   startingInventory:
     HandheldHealthAnalyzer: 3
-    Brutepack: 5
-    Ointment: 5
-    Bloodpack: 5
-    Gauze: 5 # Frontier
-    ChemistryBottleEpinephrine: 3
-    Syringe: 5
+    Brutepack: 6 # Frontier: 5<6
+    Ointment: 6 # Frontier: 5<6
+    Bloodpack: 6 # Frontier: 5<6
+    Gauze: 6 # Frontier: 5<6
+    ChemistryBottleEpinephrine: 6 # Frontier: 3<6
+    # ChemistryBottleDylovene: 6 # Frontier # LoneStar
+    # ChemistryBottleArithrazine: 6 # Frontier # LoneStar
+    # ChemistryBottleCryoxadone: 6 # Frontier # LoneStar
+    # ChemistryBottleStelloxadone: 6 # Frontier # LoneStar
+    # ChemistryBottlePhalanximine: 2 # Frontier # LoneStar
+    # ChemistryBottleEthylredoxrazine: 2 # Frontier # LoneStar
+    Syringe: 6 # Frontier: 5<6
     BoxBottle: 3
     ClothingEyesHudMedical: 2
     ClothingEyesEyepatchHudMedical: 2
@@ -15,6 +21,7 @@
     BalanceImplanter: 10 # LoneStar
     SadTromboneImplanter: 10 # Frontier
     BikeHornImplanter: 10 # Frontier
+    # WehImplanter: 10 # Frontier # LoneStar
     LightImplanter: 10 # Frontier
     BoxFolderMedicalDoctor: 4294967295 # Frontier - infinite
     MedTekCartridge: 3 # Frontier

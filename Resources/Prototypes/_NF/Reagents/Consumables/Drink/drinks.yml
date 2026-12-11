@@ -261,7 +261,6 @@
   metamorphicChangeColor: false
 
 # Nanocaf drinks
-
 - type: reagent
   parent: BaseDrink
   id: NFBaseDrinkNanocaf
@@ -316,7 +315,7 @@
   flavor: nanocoftea
   color: "#353E2E"
 
-  # Coffee drinks
+# Coffee drinks
 
 - type: reagent
   id: PumpkinSpiceLatte

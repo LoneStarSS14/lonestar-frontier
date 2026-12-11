@@ -1,7 +1,6 @@
 ﻿using Content.Shared.Movement.Components;
 using Content.Shared.Silicons.Borgs;
 using Content.Shared.Silicons.Borgs.Components;
-using Content.Shared.Standing;
 using Robust.Client.GameObjects;
 using Robust.Shared.Utility;
 
@@ -109,14 +108,6 @@ public sealed class BorgSwitchableTypeSystem : SharedBorgSwitchableTypeSystem
             {
                 RemComp<BorgVisualPoseComponent>(entity);
             }
-        }
-
-        if ((prototype.SpriteBodyRestState != null
-            || prototype.SpriteBodyLyingState != null
-            || prototype.SpriteBodyDeadState != null)
-            && !HasComp<LayingDownComponent>(entity))
-        {
-            EnsureComp<LayingDownComponent>(entity);
         }
 
         base.UpdateEntityAppearance(entity, prototype);

@@ -104,7 +104,6 @@
   - ClothingUniformJumpsuitMercenary
   - ClothingUniformJumpskirtMusician
   - ClothingUniformJumpsuitTshirtJeansPeach
-  - ClothingUniformJumpsuitChaplainPilgrimVest
   - ClothingUniformJumpskirtPinkStripedDress
   - ClothingUniformJumpsuitBartenderPurple
   - ClothingUniformJumpskirtPurpleElegantDress
@@ -228,6 +227,8 @@
   - ClothingOuterCoatPirate
   - ClothingOuterCoatGentle
   - ClothingOuterCoatPirateCaptain
+  - ClothingOuterCoatVictorian
+  - ClothingOuterCoatVictorianRed
   # Shoes
   - ClothingShoesBootsLaceup
   - ClothingShoesBootsPirateLuffy

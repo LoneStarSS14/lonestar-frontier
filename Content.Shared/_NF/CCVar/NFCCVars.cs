@@ -99,16 +99,18 @@ public sealed class NFCCVars
         CVarDef.Create("shuttle.shipyard", true, CVar.SERVERONLY);
 
     /// <summary>
-    /// Base sell rate (multiplier: 0.75 = 75%)
+    /// Base sell rate (multiplier: 0.95 = 95%)
     /// </summary>
     public static readonly CVarDef<float> ShipyardSellRate =
         CVarDef.Create("shuttle.shipyard_base_sell_rate", 0.95f, CVar.SERVERONLY);
+
 
     /// <summary>
     /// Whether bluespace docking (shuttle storage/retrieval) is enabled in shuttle records consoles.
     /// </summary>
     public static readonly CVarDef<bool> BluespaceDockingEnabled =
         CVarDef.Create("nf14.shuttle.bluespace_docking_enabled", true, CVar.SERVER | CVar.REPLICATED);
+
 
     /*
      * Salvage
@@ -313,11 +315,17 @@ public sealed class NFCCVars
     /// The maximum playtime, in minutes, for a new player radio message to be sent.
     /// </summary>
     public static readonly CVarDef<int> NewPlayerRadioGreetingMaxPlaytime =
-        CVarDef.Create("nf14.greeting.max_playtime", 180, CVar.REPLICATED); // Three hours
+        CVarDef.Create("nf14.greeting.max_playtime", 600, CVar.REPLICATED); // Ten hours
 
     /// <summary>
     /// The channel the radio message should be sent off on.
     /// </summary>
     public static readonly CVarDef<string> NewPlayerRadioGreetingChannel =
-        CVarDef.Create("nf14.greeting.channel", "Service", CVar.REPLICATED);
+        CVarDef.Create("nf14.greeting.channel", "Greeting", CVar.REPLICATED);
+
+    /// <summary>
+    /// A starter loadout prototype given to new players.
+    /// </summary>
+    public static readonly CVarDef<string> NewPlayerStarterLoadout =
+        CVarDef.Create("nf14.greeting.loadout", "NFGreenhornLoadout", CVar.REPLICATED);
 }
