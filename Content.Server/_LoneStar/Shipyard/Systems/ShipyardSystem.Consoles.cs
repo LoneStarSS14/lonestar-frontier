@@ -345,6 +345,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
             {
                 if (!success || shuttleUidOut is not { Valid: true } shuttleUid)
                 {
+                    ConsolePopup(player, Loc.GetString("shipyard-console-shipyardfull"));
                     RefundAndDeny();
                     return;
                 }

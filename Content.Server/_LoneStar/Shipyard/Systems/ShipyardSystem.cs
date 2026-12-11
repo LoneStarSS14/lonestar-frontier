@@ -524,23 +524,44 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
 
         _sawmill.Info($"Shuttle {shuttlePath} was purchased at {ToPrettyString(stationUid)} (queued dock)");
 
-        var queued = _docking.QueueDockingConfigSearch(
-            shuttleGrid.Value,
-            targetGrid.Value,
-            config =>
-            {
-                if (config == null || Deleted(shuttleGrid.Value))
+        // LoneStar start
+        const int maxDockAttempts = 3;
+        var dockAttempts = 0;
+
+        bool QueueDockingAttempt()
+        {
+            dockAttempts++;
+            var queued = _docking.QueueDockingConfigSearch(
+                shuttleGrid.Value,
+                targetGrid.Value,
+                config =>
                 {
-                    if (!Deleted(shuttleGrid.Value))
+                    if (config == null || Deleted(shuttleGrid.Value))
+                    {
+                        if (Deleted(shuttleGrid.Value))
+                        {
+                            onCompleted(false, null);
+                            return;
+                        }
+
+                        if (dockAttempts < maxDockAttempts && QueueDockingAttempt())
+                            return;
+
                         QueueDel(shuttleGrid.Value);
+                        onCompleted(false, null);
+                        return;
+                    }
 
-                    onCompleted(false, null);
-                    return;
-                }
+                    _shuttle.FTLDock((shuttleGrid.Value, Transform(shuttleGrid.Value)), config);
+                    onCompleted(true, shuttleGrid.Value);
+                },
+                randomizeCandidate: true);
 
-                _shuttle.FTLDock((shuttleGrid.Value, Transform(shuttleGrid.Value)), config);
-                onCompleted(true, shuttleGrid.Value);
-            });
+            return queued;
+        }
+
+        var queued = QueueDockingAttempt();
+        // LoneStar end
 
         if (!queued)
         {

@@ -32,6 +32,7 @@ public sealed partial class DockingSystem
         public int ValidPrimaryPairs;
         public int FinalValidationFailures;
         public string? FailureReason;
+        public bool RandomizeCandidate;
         public Dictionary<(Box2 Area, Angle Angle), DockingConfig> Candidates = new();
 
         // Live geometry used during validation.
@@ -63,7 +64,8 @@ public sealed partial class DockingSystem
         EntityUid targetGrid,
         Action<DockingConfig?> onCompleted,
         string? priorityTag = null,
-        DockType dockType = DockType.Airlock)
+        DockType dockType = DockType.Airlock,
+        bool randomizeCandidate = false)
     {
         if (!_xformQuery.TryGetComponent(targetGrid, out var targetGridXform) ||
             !_gridQuery.TryGetComponent(targetGrid, out var targetGridComp) ||
@@ -126,6 +128,7 @@ public sealed partial class DockingSystem
             AllGridDocks = gridDocks,
             ActiveGridDocks = activeGridDocks,
             MatchingPriorityDockCount = priorityGridDocks.Count,
+            RandomizeCandidate = randomizeCandidate,
             TargetGridEntity = (targetGrid, targetGridComp),
             TargetGridXform = targetGridXform,
             TargetGridAngle = _transform.GetWorldRotation(targetGridXform).Reduced(),
@@ -307,6 +310,19 @@ public sealed partial class DockingSystem
 
     private void ConsiderCandidate(PendingDockingSearch request, DockingConfig candidate)
     {
+        if (request.RandomizeCandidate)
+        {
+            if (request.Best == null || _random.Next(request.Candidates.Count) == 0)
+            {
+                request.Best = candidate;
+                request.BestPriority = IsConfigPriority(candidate, request.PriorityTag);
+                request.BestAngle = (float) Math.Abs(
+                    Angle.ShortestDistance(candidate.Angle.Reduced(), request.TargetGridAngle).Theta);
+            }
+
+            return;
+        }
+
         var candidatePriority = IsConfigPriority(candidate, request.PriorityTag);
         var candidateAngle = (float) Math.Abs(
             Angle.ShortestDistance(candidate.Angle.Reduced(), request.TargetGridAngle).Theta);
