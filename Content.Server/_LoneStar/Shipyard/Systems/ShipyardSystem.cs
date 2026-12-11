@@ -26,7 +26,7 @@ using Content.Server._NF.Station.Components;
 using Robust.Shared.EntitySerialization.Systems;
 using Robust.Shared.Utility;
 
-namespace Content.Server._NF.Shipyard.Systems;
+namespace Content.Server._LoneStar.Shipyard.Systems;
 
 public sealed partial class ShipyardSystem : SharedShipyardSystem
 {
@@ -165,13 +165,15 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
 
         _sawmill.Info($"Shuttle {shuttlePath} was purchased at {ToPrettyString(stationUid)} for {price:f2}");
         //can do TryFTLDock later instead if we need to keep the shipyard map paused
-        // LoneStar > A failed docking is a failed purchase; remove the spawned shuttle.
+        // LoneStar start
+        // A failed docking is a failed purchase; remove the spawned shuttle.
         if (!_shuttle.TryFTLDock(shuttleGrid.Value, shuttleComponent, targetGrid.Value))
         {
             QueueDel(shuttleGrid.Value);
             shuttleEntityUid = null;
             return false;
         }
+        // LoneStar end
 
         shuttleEntityUid = shuttleGrid;
         return true;

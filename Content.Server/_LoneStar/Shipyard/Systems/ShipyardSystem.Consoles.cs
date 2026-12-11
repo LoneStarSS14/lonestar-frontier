@@ -46,7 +46,7 @@ using Robust.Shared.Timing;
 using Content.Server._NF.GC.Components;
 using Content.Server._Mono.Shipyard;
 
-namespace Content.Server._NF.Shipyard.Systems;
+namespace Content.Server._LoneStar.Shipyard.Systems;
 
 public sealed partial class ShipyardSystem : SharedShipyardSystem
 {
@@ -191,6 +191,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
             }
         }
 
+        // LoneStar start
         void RefundAndDeny()
         {
             if (HasComp<PendingShipyardPurchaseComponent>(player))
@@ -354,6 +355,7 @@ public sealed partial class ShipyardSystem : SharedShipyardSystem
             RefundAndDeny();
         }
         return;
+        // LoneStar end
     }
 
     private void TryParseShuttleName(ShuttleDeedComponent deed, string name)

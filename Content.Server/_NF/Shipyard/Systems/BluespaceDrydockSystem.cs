@@ -9,6 +9,7 @@ using Content.Server.Power.Generator;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
 using Content.Server.Light.Components;
+using Content.Server._LoneStar.Shipyard.Systems; // LoneStar
 using Content.Shared._NF.Shipyard.Components;
 using Content.Shared._NF.Shipyard.Events;
 using Content.Shared._NF.Shipyard.BUI;

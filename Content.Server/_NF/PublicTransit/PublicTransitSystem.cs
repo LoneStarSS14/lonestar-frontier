@@ -466,7 +466,8 @@ public sealed class PublicTransitSystem : EntitySystem
             if (!TryGetNextStop(route, comp.CurrentGrid, out var nextGrid))
                 continue; // NOTE: this bus is dead, should we despawn it?
 
-            // LoneStar > Update route state and send departure messages only after queued FTL starts.
+            // LoneStar start
+            // Update route state and send departure messages only after queued FTL starts.
             var hyperspaceTime = MathF.Max(0.0f, (float)route.Prototype.TravelTime.TotalSeconds - _shuttles.DefaultStartupTime);
             _shuttles.QueueFTLToDock(uid, nextGrid.Value, startupTime: _shuttles.DefaultStartupTime, hyperspaceTime: hyperspaceTime, priorityTag: comp.DockTag,
                 onCompleted: started =>
@@ -491,6 +492,7 @@ public sealed class PublicTransitSystem : EntitySystem
                             ignoreActionBlocker: true);
                     }
                 });
+            // LoneStar end
         }
     }
 
@@ -640,7 +642,8 @@ public sealed class PublicTransitSystem : EntitySystem
                 var extraTime = (relativeIndex - relativePosition) * routeHopTime;
 
                 // We set up a default in case the second time we call it fails for some reason
-                // LoneStar > Defer current-grid updates until the asynchronous dock request succeeds.
+                // LoneStar start
+                // Defer current-grid updates until the asynchronous dock request succeeds.
                 var nextGrid = route.GridStops.GetValueAtIndex((int)relativeIndex);
                 _shuttles.QueueFTLToDock(shuttleEnt, nextGrid, hyperspaceTime: (float)initialHyperspaceTime.TotalSeconds, priorityTag: transitComp.DockTag,
                     onCompleted: started =>
@@ -652,6 +655,7 @@ public sealed class PublicTransitSystem : EntitySystem
                         }
                     });
                 transitComp.NextTransfer = _timing.CurTime + route.Prototype.WaitTime + extraTime + initialHyperspaceTime;
+                // LoneStar end
 
                 // Set up the screen text on the bus
                 var netComp = EnsureComp<DeviceNetworkComponent>(shuttleEnt);

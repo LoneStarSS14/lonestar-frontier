@@ -1,6 +1,7 @@
 using System.Linq;
 using Content.Server._NF.Bank;
 using Content.Server._NF.Shipyard.Systems;
+using Content.Server._LoneStar.Shipyard.Systems; // LoneStar
 using Content.Server.Cargo.Components;
 using Content.Shared._NF.Bank.BUI;
 using Content.Shared._NF.ShuttleRecords;

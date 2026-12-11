@@ -329,7 +329,8 @@ public sealed partial class ShuttleSystem
         StartFTLToDock(shuttleUid, component, target, startupTime.Value, hyperspaceTime.Value, priorityTag, config);
     }
 
-    // LoneStar > Prevent duplicate queued transit requests while the docking search runs.
+    // LoneStar start
+    // Prevent duplicate queued transit requests while the docking search runs.
     private readonly HashSet<EntityUid> _pendingDockingFtl = new();
 
     public bool QueueFTLToDock(
@@ -385,6 +386,8 @@ public sealed partial class ShuttleSystem
 
         return queued;
     }
+
+    // LoneStar end
 
     private bool StartFTLToDock(
         EntityUid shuttleUid,
