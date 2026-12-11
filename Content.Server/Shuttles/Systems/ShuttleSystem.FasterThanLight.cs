@@ -389,6 +389,7 @@ public sealed partial class ShuttleSystem
 
     // LoneStar end
 
+    // LoneStar start
     private bool StartFTLToDock(
         EntityUid shuttleUid,
         ShuttleComponent component,
@@ -428,6 +429,7 @@ public sealed partial class ShuttleSystem
         }
         return true;
     }
+    // LoneStar end
 
     private bool TrySetupFTL(EntityUid uid, ShuttleComponent shuttle, [NotNullWhen(true)] out FTLComponent? component)
     {
