@@ -1,6 +1,7 @@
 - type: entity
   id: Jukebox
   name: jukebox
+  suffix: Empty # LoneStar
   parent: [ BaseMachinePowered, ConstructibleMachine ]
   description: A machine capable of playing a wide variety of tunes. Enjoyment not guaranteed.
   components:
@@ -31,6 +32,8 @@
           type: JukeboxBoundUserInterface
         enum.WiresUiKey.Key:
           type: WiresBoundUserInterface
+        enum.StorageUiKey.Key: # Frontier
+          type: StorageBoundUserInterface # Frontier
   - type: WiresPanel
   - type: Wires
     boardName: wires-board-name-jukebox
@@ -64,3 +67,31 @@
         layer:
         - MachineLayer
         density: 200
+  # Frontier: Music Discs
+  - type: ContainerContainer
+    containers:
+      machine_board: !type:Container
+      machine_parts: !type:Container
+      storagebase: !type:Container
+  - type: Storage
+    maxItemSize: Normal
+    grid:
+    - 0,0,7,5
+    openOnActivate: false
+    whitelist:
+      components:
+      - JukeboxContainer
+    # LoneStar start
+    storageOpenSound: /Audio/Items/toolbox_open.ogg
+    storageCloseSound: /Audio/Items/toolbox_close.ogg
+    storageInsertSound: /Audio/Machines/terminal_insert_disc.ogg
+    storageRemoveSound: /Audio/Machines/terminal_insert_disc.ogg
+    # LoneStar end
+  # - type: StorageFill # LoneStar
+  #   contents:
+  #   - id: NanotrasenRecord
+  - type: EmptyOnMachineDeconstruct
+    containers:
+      - storagebase
+  - type: Dumpable # LoneStar
+  # End Frontier: Music Discs

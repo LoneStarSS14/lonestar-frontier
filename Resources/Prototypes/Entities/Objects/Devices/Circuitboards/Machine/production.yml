@@ -1491,7 +1491,7 @@
   - type: Sprite
     state: service
   - type: MachineBoard
-    prototype: Jukebox
+    prototype: Jukebox # Frontier Jukebox>JukeboxEmpty # LoneStar, na.
     stackRequirements:
       WoodPlank: 5
       Steel: 2

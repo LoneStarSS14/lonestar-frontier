@@ -200,9 +200,11 @@
   cost: 20000
   recipeUnlocks:
   - ClothingBackpackHolding
-  - ClothingBackpackSatchelHolding
-  - ClothingBackpackDuffelHolding
-  - ClothingBackpackMessengerHolding
+  # LoneStar start
+  # - ClothingBackpackSatchelHolding
+  # - ClothingBackpackDuffelHolding
+  # - ClothingBackpackMessengerHolding
+  # LoneStar end
   - ConstructionBagOfHolding
   technologyPrerequisites:
   - NFMiscellaneousItemsOrganization
@@ -1063,6 +1065,7 @@
   cost: 2500
   recipeUnlocks:
   - PlantAnalyzer
+  - NFCookingBag
   position: 0, 24
 
 - type: technology
@@ -1257,6 +1260,7 @@
   recipeUnlocks:
   - SolarControlComputerCircuitboard
   - SolarTrackerElectronics
+  - SolarAssemblyFlatpack
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
   - NFAdvancedPowercells
@@ -1556,19 +1560,6 @@
   position: 1, 36
 
 - type: technology
-  id: NFArsenalNfsdPropulsion
-  name: nf-research-technology-security-personal-propulsion
-  entityIcon: JetpackNfsd
-  discipline: NFArsenalNfsd
-  tier: 1
-  cost: 1000
-  recipeUnlocks:
-  - JetpackNfsd
-  technologyPrerequisites:
-  - NFArsenalMercenaryPropulsion
-  position: 1, 37
-
-- type: technology
   id: NFAdvancedPersonalPropulsion
   name: nf-research-technology-advanced-personal-propulsion
   entityIcon: JetpackVoid
@@ -1582,18 +1573,20 @@
   - NFPersonalPropulsion
   position: 2, 36
 
-# region Salvage
-
 - type: technology
-  id: NFIndustrialOreProcessor
-  name: nf-research-technology-salvage-equipment
-  entityIcon: OreProcessorIndustrial
+  id: NFBootBasedPropulsion
+  name: nf-research-technology-boot-based-propulsion
+  entityIcon: NFClothingShoesBootsJetpack
   discipline: NFSalvage
-  tier: 1
+  secondaryDiscipline: NFEngineering
+  tier: 2
   cost: 2500
   recipeUnlocks:
-  - OreProcessorIndustrialMachineCircuitboard
-  position: 0, 38
+  - NFClothingShoesBootsJetpack
+  technologyPrerequisites:
+  - NFAdvancedPersonalPropulsion
+  position: 2, 35
+# region Salvage
 
 - type: technology
   id: NFSalvageGrapplingEquipment
@@ -1601,12 +1594,10 @@
   entityIcon: WeaponGrapplingGun
   discipline: NFSalvage
   tier: 1
-  cost: 2500
+  cost: 1000
   recipeUnlocks:
   - WeaponGrapplingGun
-  technologyPrerequisites:
-  - NFIndustrialOreProcessor
-  position: 0, 39
+  position: 0, 38
 
 - type: technology
   id: NFExcavation
@@ -1619,8 +1610,35 @@
   - MiningDrill
   - MineralScannerEmpty
   technologyPrerequisites:
-  - NFIndustrialOreProcessor
+  - NFSalvageGrapplingEquipment
   position: 1, 38
+
+- type: technology
+  id: NFOreProcessor
+  name: nf-research-technology-ore-processing
+  entityIcon: OreProcessor
+  discipline: NFSalvage
+  tier: 1
+  cost: 2000
+  recipeUnlocks:
+  - OreProcessorMachineCircuitboard
+  prerequisiteLineType: Diagonal
+  technologyPrerequisites:
+  - NFExcavation
+  position: 2, 37
+
+- type: technology
+  id: NFIndustrialOreProcessor
+  name: nf-research-technology-industrial-ore-processing
+  entityIcon: OreProcessorIndustrial
+  discipline: NFSalvage
+  tier: 1
+  cost: 5000
+  recipeUnlocks:
+  - OreProcessorIndustrialMachineCircuitboard
+  technologyPrerequisites:
+  - NFOreProcessor
+  position: 3, 37
 
 - type: technology
   id: NFSalvageWeapons
@@ -1636,7 +1654,7 @@
   - WeaponCrusherDagger
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
-  - NFIndustrialOreProcessor
+  - NFSalvageGrapplingEquipment
   position: 1, 39
 
 - type: technology
@@ -1645,7 +1663,7 @@
   entityIcon: MiningDrillDiamond
   discipline: NFSalvage
   tier: 1
-  cost: 2500
+  cost: 5000
   recipeUnlocks:
   - MiningDrillDiamond
   - AdvancedMineralScannerEmpty
@@ -1659,7 +1677,7 @@
   entityIcon: WeaponCrusherGlaive
   discipline: NFSalvage
   tier: 1
-  cost: 2500
+  cost: 5000
   recipeUnlocks:
   - WeaponCrusherGlaive
   technologyPrerequisites:
@@ -1672,7 +1690,7 @@
   entityIcon: OreBagOfHolding
   discipline: NFSalvage
   tier: 1
-  cost: 5000
+  cost: 7500
   recipeUnlocks:
   - OreBagOfHolding
   - BorgModuleAdvancedMining # LoneStar
@@ -1686,7 +1704,7 @@
   entityIcon: NFWeaponPkaCannon
   discipline: NFSalvage
   tier: 1
-  cost: 5000
+  cost: 7500
   recipeUnlocks:
   - NFWeaponPkaCannon
   technologyPrerequisites:
@@ -1904,7 +1922,7 @@
   id: NFSpecialMeans
   name: nf-research-technology-special-means
   entityIcon: ClothingBackpackElectropack
-  discipline: NFArsenalNfsd
+  discipline: NFArsenalMercenary
   tier: 1
   cost: 5000
   recipeUnlocks:
@@ -1942,7 +1960,7 @@
   id: NFBasicShuttleArmament
   name: nf-research-technology-basic-shuttle-armament
   entityIcon: PowerCageRecharger
-  discipline: NFArsenalNfsd
+  discipline: NFArsenalMercenary
   tier: 1
   cost: 10000
   recipeUnlocks:

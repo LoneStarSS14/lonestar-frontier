@@ -51,6 +51,7 @@
   - type: MothFood # Frontier
   - type: PirateBountyItem
     id: Plushie
+  - type: NFPlushie # Frontier
 
 - type: entity
   parent: BasePlushie

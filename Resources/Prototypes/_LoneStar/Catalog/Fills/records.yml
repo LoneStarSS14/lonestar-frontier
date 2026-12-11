@@ -1,0 +1,64 @@
+
+- type: entityTable # Starting fill for jukeboxes
+  id: LSJukeboxRecordFill
+  table: !type:AllSelector
+    children:
+    - !type:UniqueGroupSelector
+      count: 3
+      children:
+      - id: LSRecordWestern
+      - id: LSRecordPirate
+      - id: LSRecordJazz
+      - id: LSRecordPunk
+      - id: LSRecordCorporate
+      - id: LSRecordDelta
+      - id: LSRecordSpace
+      - id: LSRecordDream
+      - id: LSRecordBee
+      - id: LSRecordChill
+      - id: LSRecordClassical
+      - id: LSRecordMetal
+      - id: LSRecordParty
+    - id: LSRecordChristmas
+      conditions:
+      - !type:HolidayCondition
+        holiday: FestiveSeason
+
+- type: entityTable
+  id: LSRecordTable
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      weight: 19
+      tableId: LSRecordTableCommon
+    - !type:NestedSelector
+      weight: 1
+      tableId: LSRecordTableRare
+
+- type: entityTable
+  id: LSRecordTableCommon
+  table: !type:GroupSelector
+    children:
+    - id: LSRecordWestern
+    - id: LSRecordPirate
+    - id: LSRecordJazz
+    - id: LSRecordPunk
+    - id: LSRecordCorporate
+    - id: LSRecordDelta
+    - id: LSRecordSpace
+    - id: LSRecordDream
+    - id: LSRecordBee
+    - id: LSRecordChill
+    - id: LSRecordClassical
+    - id: LSRecordMetal
+    - id: LSRecordParty
+    - id: LSRecordRusty # Only from random, its just fart noises.
+
+- type: entityTable
+  id: LSRecordTableRare
+  table: !type:GroupSelector
+    children:
+    - id: LSRecordGolden
+    - id: LSRecordBloodRed
+    - id: LSRecordWizard
+    - id: LSRecordChristmas

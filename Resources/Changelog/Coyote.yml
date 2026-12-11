@@ -5075,3 +5075,38 @@ Entries:
   id: 541
   time: '2026-12-02T14:03:30.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/346
+- author: archee1
+  changes:
+    - type: Fix
+      message: Carbosulfonate is now named correctly
+  id: 542
+  time: '2026-12-09T16:15:33.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/366
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        RTG now emit extra power for each other adjacent RTG, with a fixed
+        amount of heat emitted while doing so.
+    - type: Tweak
+      message: >-
+        RTG produce 7.5kw down from 8kw, with B-RTGs matching to 15kw down from
+        16kw.
+    - type: Tweak
+      message: RTG now require a regular atmosphere to function properly.
+    - type: Tweak
+      message: RTG now have an indicator light to reflect its current state.
+    - type: Tweak
+      message: >-
+        Broken RTG no longer lose power output but emit more heat and have a
+        higher adjacency bonus.
+  id: 543
+  time: '2026-12-10T06:31:23.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/367
+- author: archee1
+  changes:
+    - type: Tweak
+      message: SMES textures have been changed.
+  id: 544
+  time: '2026-12-10T15:49:41.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/368

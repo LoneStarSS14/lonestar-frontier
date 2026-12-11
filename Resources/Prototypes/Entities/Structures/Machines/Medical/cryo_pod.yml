@@ -114,6 +114,8 @@
   - type: CryoPodAir
   - type: ContainerTemperatureDamageThresholds
     coldDamageThreshold: 10
+  - type: Climbable  # Frontier
+    vaultable: false # Frontier
   - type: GuideHelp
     guides:
     - Cryogenics

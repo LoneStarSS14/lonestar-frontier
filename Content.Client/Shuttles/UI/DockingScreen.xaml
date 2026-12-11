@@ -11,13 +11,12 @@
                        VerticalExpand="True"
                        HorizontalExpand="True"
                        Margin="5 4 10 5"/> <!-- Frontier: use NF variant -->
-    <controls:BoxContainer Name="RightDisplayDock"
-                           VerticalAlignment="Top"
-                           MinWidth="256"
-                           MaxWidth="256"
-                           Align="Center"
-                           Margin="5 0 5 5"
-                           Orientation="Vertical">
+    <controls:ScrollContainer HScrollEnabled="False" VerticalExpand="True" MinWidth="256" MaxWidth="256" Margin="5 0 5 5">
+      <controls:BoxContainer Name="RightDisplayDock"
+                             VerticalAlignment="Top"
+                             HorizontalExpand="True"
+                             Align="Center"
+                             Orientation="Vertical">
         <controls1:StripeBack MinSize="48 48">
             <controls:Label Name="DockingPortsLabel" Text="{controls:Loc 'shuttle-console-docks-label'}" HorizontalAlignment="Center"/>
         </controls1:StripeBack>
@@ -26,5 +25,6 @@
                                   ReturnMeasure="True">
             <controls:BoxContainer Name="DockPorts" Orientation="Vertical"/>
         </controls:ScrollContainer>
-    </controls:BoxContainer>
+      </controls:BoxContainer>
+    </controls:ScrollContainer>
 </controls:BoxContainer>

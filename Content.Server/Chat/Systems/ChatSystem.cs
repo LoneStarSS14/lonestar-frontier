@@ -776,7 +776,7 @@ public sealed partial class ChatSystem : SharedChatSystem
 
             if (customEmote)
             {
-                var ev = new NFEntityEmotedEvent(source, action);
+                var ev = new NFEntityEmotedEvent(action);
                 RaiseLocalEvent(source, ev, true);
             }
         }
@@ -1403,23 +1403,6 @@ public sealed class EntitySpokeEvent : EntityEventArgs
         ObfuscatedMessage = obfuscatedMessage;
     }
 }
-
-// Frontier: emote event
-/// <summary>
-///     Raised on an entity when it sends a custom emote (one with a message but no sound).
-/// </summary>
-public sealed class NFEntityEmotedEvent : EntityEventArgs
-{
-    public readonly EntityUid Source;
-    public readonly string Emote;
-
-    public NFEntityEmotedEvent(EntityUid source, string emote)
-    {
-        Source = source;
-        Emote = emote;
-    }
-}
-// End Frontier
 
 /// <summary>
 ///     Raised on an entity when it sends a public emote message.

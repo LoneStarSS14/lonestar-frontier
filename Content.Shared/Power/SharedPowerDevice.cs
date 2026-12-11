@@ -7,6 +7,14 @@ namespace Content.Shared.Power
     {
         VisualState,
         Powered,
-        BatteryPowered
+        BatteryPowered,
+        SupplierEnabled // LoneStar
     }
+    // LoneStar start
+    [Serializable, NetSerializable]
+    public enum PowerSupplierVisualLayers : byte
+    {
+        Enabled
+    }
+    // LoneStar end
 }

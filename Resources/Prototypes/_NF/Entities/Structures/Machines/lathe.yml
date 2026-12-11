@@ -307,6 +307,7 @@
     - NfsdTargetsStatic
     - CSMagazineStatic
     - NfsdBoardsStatic
+    - NfsdReportingStatic
   - type: BlueprintReceiver
     whitelist:
       tags:
@@ -671,6 +672,22 @@
   - type: Lathe
     staticPacks:
     - NFPirateClothing
+
+- type: entity
+  parent: OreProcessor
+  id: OreProcessorCivilian
+  name: civilian ore processor
+  description: A stand alone ore processor designed to operate independently of shuttle infrastructure. Time to live off the grid!
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Machines/civilian_ore_processor.rsi
+  - type: Machine
+    board: OreProcessorCivilianCircuitboard
+  - type: Lathe
+    materialUseMultiplier: 1 # LoneStar
+    timeMultiplier: 1.5
+    staticPacks:
+    - CivilianOreSmelting
 
 - type: entity
   id: PirateTechFab

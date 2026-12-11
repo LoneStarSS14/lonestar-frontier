@@ -34,6 +34,8 @@
     offset: 0.25
     table: !type:AllSelector
       children:
+      - id: ArmorPlatePlastitanium # Armor
+        prob: 0.2
       - !type:GroupSelector # Scrap
         children:
         - id: ScrapOreRandomLow
@@ -64,6 +66,8 @@
     offset: 0.25
     table: !type:AllSelector
       children:
+      - id: ArmorPlatePlastitanium # Armor
+        prob: 0.5
       - !type:GroupSelector # Scrap
         children:
         - id: ScrapOreRandomReduced
@@ -94,6 +98,8 @@
     offset: 0.25
     table: !type:AllSelector
       children:
+      - id: ArmorPlatePlastitanium # Armor
+        prob: 0.75
       - !type:GroupSelector # Scrap
         children:
         - id: ScrapOreRandom
@@ -129,6 +135,8 @@
           weight: 0.3
         - id: SpawnDungeonLootMeleeT4
           weight: 0.3
+      - id: ArmorPlatePlastitanium # Armor
+        prob: 0.8
       - !type:GroupSelector # Scrap
         children:
         - id: ScrapOreRandom

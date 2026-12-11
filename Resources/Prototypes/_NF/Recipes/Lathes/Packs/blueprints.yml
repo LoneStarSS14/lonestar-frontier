@@ -86,6 +86,7 @@
   - PortableGeneratorJrPacmanMachineCircuitboard
   - SolarControlComputerCircuitboard
   - SolarTrackerElectronics
+  - SolarAssemblyFlatpack
   - EmitterCircuitboard
   # AtmosphericTech
   - ThermomachineFreezerMachineCircuitBoard
@@ -241,6 +242,7 @@
   - JetpackSecurity
   # AdvancedPersonalPropulsion
   - JetpackVoid
+  - NFClothingShoesBootsJetpack
   # HardsuitsExperimentalIndustrial
   - ClothingOuterHardsuitMaximPrototype
 
@@ -255,8 +257,6 @@
   # NFBasicShuttleArmament
   - NFGrenadeFlash
   - NFGrenadeEMP
-  # PersonalPropulsion
-  - JetpackNfsd
   - ImpCoffeeMachineCircuitboard # LoneStar
 
 # region Salvage
@@ -279,6 +279,7 @@
   - JetpackCaptain
   # AdvancedPersonalPropulsion
   - JetpackVoid
+  - NFClothingShoesBootsJetpack
   # BluespaceGasTanks
   - BluespaceAirTank
   - SmallBluespaceAirTank
@@ -286,6 +287,7 @@
   - MiningDrill
   - WeaponGrapplingGun
   - MineralScannerEmpty
+  - OreProcessorMachineCircuitboard
   - OreProcessorIndustrialMachineCircuitboard
   - ClothingMaskWeldingGas
   # SpaceScanning
@@ -410,6 +412,7 @@
   - BoozeDispenserMachineCircuitboard
   - SodaDispenserMachineCircuitboard
   - ImpCoffeeMachineCircuitboard
+  - NFCookingBag
   # MiscellaneousItemsOrganization
   - NFPouchUtility
   - NFPouchEngineering
@@ -541,9 +544,13 @@
   - CSMagazinePistol40Empty
   - CSMagazineSubMachineGun40Empty
   # Monolith
-  - ArmorPlateMedium
-  - ArmorPlateTactical
-  - ArmorPlateRefractive
+  - ArmorPlateFiberglass
+  - ArmorPlateSteel
+  - ArmorPlatePlasteel
+  - ArmorPlateHeatsink
+  - ArmorPlatePaddingBasic
+  - ArmorPlatePaddingRiot
+  - ArmorPlatePaddingBallistic
 
 # region Engineering & Science
 - type: latheRecipePack

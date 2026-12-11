@@ -417,7 +417,7 @@ namespace Content.Server.Light.EntitySystems
             if (args.DamageIncreased)
             {
                 // Eventually, this logic should all be done by this (or some other) system, not a component.
-                TryDestroyBulb(uid, component);
+                TryDestroyBulb(uid, component, rewardFixing: true); // LoneStar
             }
         }
 
@@ -553,7 +553,8 @@ namespace Content.Server.Light.EntitySystems
             {
                 if (TryDestroyBulb(
                         uid,
-                        component))
+                        component,
+                        rewardFixing: true)) // LoneStar
                     args.Affected = true;
             }
             // End Frontier: break lights probabilistically

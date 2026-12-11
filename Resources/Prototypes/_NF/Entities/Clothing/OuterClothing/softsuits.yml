@@ -2,6 +2,7 @@
 - type: entity
   abstract: true
   parent:
+  - ArmorPlateBreakableBase # LoneStar
   - ClothingOuterStorageBase # Added pockets to make this suit somewhat viable alternative to hardsuits
   - ClothingOuterEVASuitBase
   - ClothingOuterHardsuitBase
@@ -52,6 +53,11 @@
   - type: Item # Coyote: Made it where they fit in like normal EVAs, despite having the stats of a hardsuit.
     shape:
     - 0,0,3,2
+  - type: Tag
+    tags:
+    - MonkeyWearable
+    - ScurretWearable
+    - CorgiWearable
 
 - type: entity
   parent: NFClothingOuterEVASuitBase
@@ -66,6 +72,11 @@
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadHelmetHardsuitFSB
     slot: head
+  - type: Tag
+    tags:
+    - MonkeyWearable
+    - ScurretWearable
+    - CorgiWearable
 
 - type: entity
   parent: NFClothingOuterEVASuitBase
@@ -80,3 +91,8 @@
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadHelmetHardsuitFSC
     slot: head
+  - type: Tag
+    tags:
+    - MonkeyWearable
+    - ScurretWearable
+    - CorgiWearable

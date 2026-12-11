@@ -1,0 +1,77 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "made by Archee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "icon_vinyl"
+        },
+        {
+            "name": "icon_golden"
+        },
+        {
+            "name": "icon_cookie"
+        },
+        {
+            "name": "label_bloodred"
+        },
+        {
+            "name": "label_christmas"
+        },
+        {
+            "name": "label_corporate"
+        },
+        {
+            "name": "label_delta"
+        },
+        {
+            "name": "label_golden"
+        },
+        {
+            "name": "label_jazz"
+        },
+        {
+            "name": "label_pirate"
+        },
+        {
+            "name": "label_punk"
+        },
+        {
+            "name": "label_space"
+        },
+        {
+            "name": "label_western"
+        },
+        {
+            "name": "label_wizard-unshaded"
+        },
+        {
+            "name": "label_wizard"
+        },
+        {
+            "name": "label_dream"
+        },
+        {
+            "name": "label_bee"
+        },
+        {
+            "name": "label_classical"
+        },
+        {
+            "name": "label_metal"
+        },
+        {
+            "name": "label_party"
+        },
+        {
+            "name": "label_rusty"
+        },
+        {
+            "name": "label_chill"
+        }
+    ]
+}

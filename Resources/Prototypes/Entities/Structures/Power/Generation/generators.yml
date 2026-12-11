@@ -2,6 +2,7 @@
 
 - type: entity
   abstract: true
+  parent: BaseMachine
   id: BaseGenerator
   description: A high efficiency thermoelectric generator.
   name: generator
@@ -12,10 +13,6 @@
     range: 5
     sound:
       path: /Audio/Ambience/Objects/engine_hum.ogg
-  - type: Clickable
-  - type: InteractionOutline
-  - type: Physics
-    bodyType: Static
   - type: Fixtures
     fixtures:
       fix1:
@@ -27,9 +24,6 @@
         - MachineMask
         layer:
         - MachineLayer
-  - type: Transform
-    anchored: true
-    noRot: true
   - type: Sprite
     sprite: Structures/Power/power.rsi
     state: generator
@@ -49,8 +43,7 @@
     supplyRate: 3000
     supplyRampRate: 500
     supplyRampTolerance: 500
-  - type: Anchorable
-  - type: Pullable
+  - type: Anchorable # Reduces anchor time to 1 second
   - type: Damageable
     damageContainer: StructuralInorganic
     damageModifierSet: Metallic
@@ -223,16 +216,43 @@
   parent: BaseGenerator
   id: GeneratorRTG
   name: RTG
-  description: A Radioisotope Thermoelectric Generator for long term power.
-  suffix: 8kW
+  description: A Radioisotope Thermoelectric Generator, it creates power through the stirling cycle using air from its environment. # LoneStar
+  suffix: 7.5kW # LoneStar
   components:
+  # LoneStar start
   - type: PowerSupplier
-    supplyRate: 8000 # supposed to be low power at no fuel cost to power derelicts
+    supplyRate: 7500
+  - type: PowerSupplierAdjacencyBonus
+    heatPerSecond: 1000
+    factor: 0.2
+    groups:
+    - RTG
+  - type: AtmosphericPowerSupplier
+    minTemperature: 0
+    maxTemperature: 353
+    minPressure: 25
+    maxPressure: 300
   - type: Sprite
-    sprite: Structures/Power/Generation/rtg.rsi
-    state: rtg
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi
+    layers:
+    - state: rtg
+    - map: [ "enum.PowerSupplierVisualLayers.Enabled" ]
+      state: rtg-on
+      shader: unshaded
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.SupplierEnabled:
+        enum.PowerSupplierVisualLayers.Enabled:
+          True: { state: rtg-on }
+          False: { state: rtg-off }
+      enum.AnchorVisuals.Anchored:
+        enum.PowerSupplierVisualLayers.Enabled:
+          True: { visible: true }
+          False: { visible: false }
+  - type: Appearance
+  # LoneStar end
   - type: PowerMonitoringDevice
-    sprite: Structures/Power/Generation/rtg.rsi
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi
     state: rtg
   - type: RadiationSource # ideally only when opened.
     intensity: 0.4
@@ -275,18 +295,26 @@
   parent: GeneratorRTG
   id: GeneratorRTGDamaged
   name: damaged RTG
-  description: A Radioisotope Thermoelectric Generator for long term power. This one has damaged shielding.
-  suffix: 8kW
+  description: A Radioisotope Thermoelectric Generator, this one is leaking more heat and is lacks shielding. # LoneStar
+  suffix: 7.5kW # LoneStar
   components:
-  - type: PowerSupplier
-    supplyRate: 5000
+  # LoneStar start
+  - type: PowerSupplierAdjacencyBonus
+    heatPerSecond: 2500
+    factor: 0.3
+  - type: AtmosphericPowerSupplier
+    maxTemperature: 393
   - type: Sprite
-    sprite: Structures/Power/Generation/rtg.rsi
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi # LoneStar
     layers:
-      - state: rtg_damaged
-      - state: rtg_glow
+    - state: rtg_damaged
+    - map: [ "enum.PowerSupplierVisualLayers.Enabled" ]
+      state: rtg-on
+      shader: unshaded
+    - state: rtg_glow
+  # LoneStar end
   - type: PowerMonitoringDevice
-    sprite: Structures/Power/Generation/rtg.rsi
+    sprite: _LoneStar/Structures/Power/Generation/rtg.rsi # LoneStar
     state: rtg_damaged
   - type: RadiationSource # ideally only when opened.
     intensity: 2

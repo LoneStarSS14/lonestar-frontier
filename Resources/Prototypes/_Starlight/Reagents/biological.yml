@@ -31,16 +31,3 @@
   color: "#1c1624"
   recognizable: true
   physicalDesc: reagent-physical-desc-unidentifiable
-  # Wayfarer: Remove this
-  # metabolisms:
-  #   Poison:
-  #     effects:
-  #     - !type:ModifyStatusEffect
-  #       conditions:
-  #       - !type:ReagentCondition
-  #         reagent: DarkBlood
-  #         min: 10
-  #       effectProto: StatusEffectTheDark
-  #       type: Add
-  #       time: 5
-  # End Wayfarer

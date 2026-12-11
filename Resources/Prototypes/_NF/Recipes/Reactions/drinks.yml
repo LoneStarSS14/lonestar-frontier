@@ -79,7 +79,6 @@
   products:
     Eggnog: 4
 
-# Alcoholic Drinks
 - type: reaction
   id: GinAndSonic
   requiredMixerCategories:

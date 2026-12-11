@@ -125,3 +125,8 @@
     - id: Multitool
     - id: GasAnalyzer
     - id: trayScanner
+
+- type: entity
+  parent: [ TrashBagBlue, StorageFillGenericTrashItems ]
+  id: NFTrashBagBlueFilledTrash
+  suffix: Filled, Trash
