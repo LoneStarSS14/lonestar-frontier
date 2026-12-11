@@ -589,7 +589,8 @@ public sealed partial class ShuttleSystem
         else if (HasComp<MapGridComponent>(target.EntityId) &&
                  !HasComp<MapComponent>(target.EntityId))
         {
-            // LoneStar > Keep the route's priority tag during arrival-time dock validation.
+            // LoneStar start
+            // Keep the route's priority tag during arrival-time dock validation.
             var config = _dockSystem.GetDockingConfigAt(
                 uid,
                 target.EntityId,
@@ -608,6 +609,7 @@ public sealed partial class ShuttleSystem
 
                 TryFTLProximity(uid, target.EntityId);
             }
+            // LoneStar end
             else
             {
                 FTLDock((uid, xform), config);
