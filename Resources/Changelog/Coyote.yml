@@ -5117,3 +5117,14 @@ Entries:
   id: 545
   time: '2026-12-11T03:05:02.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/369
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        Infernal cores now gain 0.66x extra power from adjacency and heat rooms
+        immensely
+    - type: Fix
+      message: RTGs now properly do not emit heat when isolated
+  id: 546
+  time: '2026-12-12T19:38:58.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/372
