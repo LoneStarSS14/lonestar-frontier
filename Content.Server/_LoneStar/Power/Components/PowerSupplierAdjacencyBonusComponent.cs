@@ -16,7 +16,7 @@ public sealed partial class PowerSupplierAdjacencyBonusComponent : Component
     public float Factor;
 
     /// <summary>
-    /// Thermal energy emitted into the containing atmosphere each second, in joules.
+    /// Thermal energy emitted into the containing atmosphere each second while influencing entities, in joules.
     /// </summary>
     [DataField]
     public float HeatPerSecond;
