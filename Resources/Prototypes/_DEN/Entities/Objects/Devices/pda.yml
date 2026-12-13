@@ -26,7 +26,6 @@
   - type: Item # I gave them custom sprites so they don't need the color codes that I added later
     sprite: _DEN/Objects/Devices/pda.rsi
     heldPrefix: mantis
-    equippedPrefix: mantis
   - type: Sprite
     sprite: _DEN/Objects/Devices/pda.rsi
     layers:
