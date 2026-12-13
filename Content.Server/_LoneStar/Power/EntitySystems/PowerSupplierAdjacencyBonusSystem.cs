@@ -102,28 +102,8 @@ public sealed class PowerSupplierAdjacencyBonusSystem : EntitySystem
             }
         }
 
-        entity.Comp.InfluencedEntities.Clear();
         foreach (var nearby in toRefresh)
             Refresh(nearby);
-
-        if (TryComp<TransformComponent>(entity, out transform) && transform.Anchored)
-        {
-            foreach (var nearby in toRefresh)
-            {
-                if (nearby == entity.Owner ||
-                    !TryComp<PowerSupplierAdjacencyBonusComponent>(nearby, out var nearbyBonus) ||
-                    !TryComp<TransformComponent>(nearby, out var nearbyTransform) ||
-                    !AreCardinallyAdjacent(
-                        (entity, Transform(entity)),
-                        (nearby, nearbyTransform)) ||
-                    !HaveMatchingGroup(entity.Comp, nearbyBonus))
-                {
-                    continue;
-                }
-
-                entity.Comp.InfluencedEntities.Add(nearby);
-            }
-        }
     }
 
     private void OnExamined(Entity<PowerSupplierAdjacencyBonusComponent> entity, ref ExaminedEvent args)
@@ -177,6 +157,7 @@ public sealed class PowerSupplierAdjacencyBonusSystem : EntitySystem
         }
 
         bonus.ReceivingFactor = 1f;
+        bonus.InfluencedEntities.Clear();
         if (transform.GridUid is not { } grid ||
             !transform.Anchored ||
             !HasComp<BroadphaseComponent>(grid))
@@ -204,6 +185,7 @@ public sealed class PowerSupplierAdjacencyBonusSystem : EntitySystem
                 }
 
                 bonus.ReceivingFactor += otherBonus.Factor;
+                bonus.InfluencedEntities.Add(other);
             }
         }
 
@@ -251,7 +233,8 @@ public sealed class PowerSupplierAdjacencyBonusSystem : EntitySystem
         float frameTime)
     {
         var enabled = !TryComp<PowerSupplierComponent>(entity, out var supplier) || supplier.Enabled;
-        entity.Comp.ActiveHeating = enabled && transform.Anchored && entity.Comp.HeatPerSecond != 0f;
+        entity.Comp.ActiveHeating = enabled && transform.Anchored &&
+                                    entity.Comp.InfluencedEntities.Count > 0 && entity.Comp.HeatPerSecond != 0f;
         if (!entity.Comp.ActiveHeating)
             return;
 
