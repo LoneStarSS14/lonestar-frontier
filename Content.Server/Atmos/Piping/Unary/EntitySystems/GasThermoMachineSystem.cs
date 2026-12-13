@@ -39,11 +39,11 @@ namespace Content.Server.Atmos.Piping.Unary.EntitySystems
         private void OnThermoMachineUpdated(EntityUid uid, GasThermoMachineComponent thermoMachine, ref AtmosDeviceUpdateEvent args)
         {
             thermoMachine.LastEnergyDelta = 0f;
-            if (!TryComp<ApcPowerReceiverComponent>(uid, out var receiver))
+            if (!TryComp<ApcPowerReceiverComponent>(uid, out var receiver)) //Lonestar start, move check component before is powered.
                 return;
 
             receiver.Load = thermoMachine.HeatCapacity;
-            if (!_power.IsPowered(uid))
+            if (!_power.IsPowered(uid)) //Lonestar end
                 return;
 
             GetHeatExchangeGasMixture(uid, thermoMachine, out var heatExchangeGasMixture);
