@@ -5128,3 +5128,22 @@ Entries:
   id: 546
   time: '2026-12-12T19:38:58.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/372
+- author: archee1
+  changes:
+    - type: Tweak
+      message: >-
+        Brute and Burn medipens now use Salicylic acid & Oxandrolone
+        respectively.
+    - type: Fix
+      message: >-
+        Styptic Powder and its similar contact spray chems now properly effect
+        all species.
+    - type: Tweak
+      message: >-
+        Plastic now gives back an equivalent amount of chemicals that it takes
+        to produce via chemicals.
+    - type: Tweak
+      message: Microplastics can be centrifuged for carbon and sulfuric acid.
+  id: 547
+  time: '2026-12-13T03:33:15.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/373
