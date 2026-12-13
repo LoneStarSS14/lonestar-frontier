@@ -11,11 +11,40 @@ namespace Content.IntegrationTests.Tests
     {
         [TestPrototypes]
         private const string Prototypes = @"
+# LoneStar: Keep this test independent of the human inventory template.
+- type: inventoryTemplate
+  id: HumanUniformSlotsTest
+  slots:
+  - name: jumpsuit
+    slotFlags: INNERCLOTHING
+    uiWindowPos: 0,0
+    strippingWindowPos: 0,0
+    displayName: Jumpsuit
+  - name: id
+    slotFlags: IDCARD
+    uiWindowPos: 1,0
+    strippingWindowPos: 1,0
+    displayName: ID
+    dependsOn: jumpsuit
+  - name: pocket1
+    slotFlags: POCKET
+    uiWindowPos: 2,0
+    strippingWindowPos: 2,0
+    displayName: Pocket 1
+    dependsOn: jumpsuit
+  - name: pocket2
+    slotFlags: POCKET
+    uiWindowPos: 3,0
+    strippingWindowPos: 3,0
+    displayName: Pocket 2
+    dependsOn: jumpsuit
+
 - type: entity
   name: HumanUniformDummy
   id: HumanUniformDummy
   components:
   - type: Inventory
+    templateId: HumanUniformSlotsTest # LoneStar
   - type: ContainerContainer
 
 - type: entity
