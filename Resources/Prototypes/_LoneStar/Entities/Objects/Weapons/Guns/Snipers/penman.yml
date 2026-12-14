@@ -31,4 +31,4 @@
   - type: CursorOffsetRequiresWield
   - type: EyeCursorOffset
     maxOffset: 10
-    pvsIncrease: 1
+    pvsIncrease: 2
