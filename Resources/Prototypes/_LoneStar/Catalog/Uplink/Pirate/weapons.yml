@@ -18,3 +18,19 @@
       - LSMasterAtArms
       - LSFreelancerPirate
       - LSSmuggler
+
+- type: listing
+  id: LSUplinkFreelancerPk7
+  name: uplink-freelancer-pk7-name
+  description: uplink-freelancer-pk7-desc
+  productEntity: LSWeaponPistolPk7
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/Pistols/pk7.rsi, state: icon }
+  cost:
+    Doubloon: 6
+  categories:
+    - UplinkPirateWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink

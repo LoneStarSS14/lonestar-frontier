@@ -9,3 +9,40 @@
     sprite: _LoneStar/Objects/Weapons/Guns/Pistols/lsrdmk22.rsi
   - type: Clothing
     sprite: _LoneStar/Objects/Weapons/Guns/Pistols/lsrdmk22.rsi
+
+- type: entity
+  id: LSWeaponPistolPk7
+  parent: NFBaseWeaponFramePistolCybersun
+  name: Pk7 Sage
+  description: |-
+    Steelbolts breakout into the pistol market, an ammo fabricator for .35 pistol crammed where the magazine should have gone.
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Weapons/Guns/Pistols/pk7.rsi
+    layers:
+    - state: icon
+      map: ["enum.GunVisualLayers.Base"]
+  - type: Clothing
+    sprite: _RMC14/Objects/Weapons/Guns/Pistols/pk7.rsi
+    quickEquip: false
+  - type: NFWeaponDetails
+    manufacturer: weapon-details-manufacturer-steelbolt-tool-forge
+  - type: Gun
+    fireRate: 5
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/mk58.ogg
+  - type: ProjectileBatteryAmmoProvider
+    proto: LSCartridgePk7
+    fireCost: 1
+  - type: Battery
+    maxCharge: 12
+    startingCharge: 12
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 0.67
+    autoRechargePause: true
+    autoRechargePauseTime: 6
+  - type: Tag
+    tags:
+    - Sidearm
+    - RechargerBlacklist

@@ -1,6 +1,0 @@
-- type: entity
-  id: LSCartridgeVasquez
-  parent: CSBaseCartridgePistol40
-  components:
-  - type: CartridgeAmmo
-    deleteOnSpawn: true
