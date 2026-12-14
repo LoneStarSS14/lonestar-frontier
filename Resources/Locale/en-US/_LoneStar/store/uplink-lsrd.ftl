@@ -34,3 +34,6 @@ uplink-lsrd-idonn-desc = A 30 shot energy machine pistol, incapable of a non-let
 
 uplink-lsrd-pendle-name = Pendle, Marksman Rifle
 uplink-lsrd-pendle-desc = A .30 marksman's rifle. It has a high-tech scope that lets you see incredibly far away, its somewhat difficult to control.
+
+uplink-lsrd-agwydon-name = Agwydon, portable LMG
+uplink-lsrd-agwydon-desc = A .30 LMG designed to be more carraible than its competition. Its lightweight frame makes it somewhat difficult to hold steady.

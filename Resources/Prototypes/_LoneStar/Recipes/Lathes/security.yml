@@ -15,6 +15,13 @@
     Plastic: 40
 
 - type: latheRecipe
+  parent: BaseEmptyMagazineRecipe
+  id: LSMagazineDrumRifle30Empty
+  result: LSMagazineDrumRifle30Empty
+  materials:
+    Steel: 40
+
+- type: latheRecipe
   id: LSWeaponComboLaserPistol
   result: LSWeaponComboLaserPistol
   parent: BaseWeaponRecipeLong

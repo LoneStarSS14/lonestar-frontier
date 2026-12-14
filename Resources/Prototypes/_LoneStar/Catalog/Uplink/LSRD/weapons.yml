@@ -29,3 +29,19 @@
       whitelist:
         tags:
           - SecurityUplink
+
+- type: listing
+  id: LSUplinkLsrdAgwydon
+  name: uplink-lsrd-agwydon-name
+  description: uplink-lsrd-agwydon-desc
+  productEntity: LSWeaponLightMachineGunAgwydon
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/LMGs/mar50.rsi, state: icon }
+  cost:
+    FrontierUplinkCoin: 18
+  categories:
+  - UplinkSecurityWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink

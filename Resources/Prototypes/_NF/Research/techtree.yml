@@ -1882,6 +1882,7 @@
   - NFMagazineRifle30Empty
   - NFMagazineDrumRifle20Empty
   - LSMagazineBoxRifle20Empty # LoneStar
+  - LSMagazineDrumRifle30Empty # LoneStar
   - NFMagazineShotgunDrumEmpty # LoneStar
   - MagazineAsmgtUniversalEmpty
   technologyPrerequisites:
