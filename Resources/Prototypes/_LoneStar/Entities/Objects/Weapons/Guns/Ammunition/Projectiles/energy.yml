@@ -10,10 +10,10 @@
       types:
         Heat: 7.5
         Blunt: 7.5
-    falloffStartMeters: 6
-    falloffPercentPerMeter: 5
+    falloffStartMeters: 3
+    falloffPercentPerMeter: 7.5
     falloffMinDamage:
       types:
-        Heat: 5
+        Heat: 7.5
   - type: StaminaDamageOnCollide
     damage: 9

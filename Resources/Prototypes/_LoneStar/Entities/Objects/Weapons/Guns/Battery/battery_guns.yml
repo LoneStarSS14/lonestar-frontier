@@ -177,8 +177,8 @@
 
 # Idonn
 - type: entity
-  id: LSWeaponEnergyMachinePistol
-  parent: [ BaseC2ContrabandUnredeemable, NFBaseWeaponFrameEnergyPistolNanotrasen ]
+  id: LSWeaponEnergyIdonn
+  parent: [ BaseC4Contraband, NFBaseWeaponFrameEnergyPistolNanotrasen ]
   name: idonn e-pistol
   description: |-
     A freshly assembled Idonn energy machine pistol, fresh out of a backwater TSF steelwork.
