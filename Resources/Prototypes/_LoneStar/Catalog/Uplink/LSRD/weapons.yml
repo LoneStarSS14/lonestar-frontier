@@ -1,0 +1,15 @@
+- type: listing
+  id: LSUplinkLsrdIdonn
+  name: uplink-lsrd-idonn-name
+  description: uplink-lsrd-idonn-desc
+  productEntity: LSWeaponEnergyIdonn
+  icon: { sprite: _LoneStar/Objects/Weapons/Guns/Battery/idonn.rsi, state: icon }
+  cost:
+    FrontierUplinkCoin: 6
+  categories:
+  - UplinkSecurityWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink

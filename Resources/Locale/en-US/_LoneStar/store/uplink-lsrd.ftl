@@ -28,3 +28,6 @@ uplink-security-lizitarRuby-desc = {lizitar-base} This one is ruby... although i
 
 uplink-security-ratvarian-spear-name = Ratvarian Spear
 uplink-security-ratvarian-spear-desc = Made of fine quality brass!
+
+uplink-lsrd-idonn-name = Idonn, E-Machine Pistol
+uplink-lsrd-idonn-desc = A 30 shot energy machine pistol, incapable of a non-lethal mode, deals blunt and heat. can fit in holsters despite its awkward shape.
