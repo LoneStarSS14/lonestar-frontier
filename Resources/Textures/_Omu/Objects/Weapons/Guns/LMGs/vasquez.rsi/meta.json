@@ -1,11 +1,11 @@
 {
-  "version": 1,
-  "license": "CC-BY-3.0",
-  "copyright": "Created by PickelSilly",
-  "size": {
-    "x": 32,
-    "y": 32
-  },
+    "version": 1,
+    "license": "CC-BY-3.0",
+    "copyright": "Created by PickelSilly, Edited by Archee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
     "states": [
         {
             "name": "icon"
@@ -17,10 +17,22 @@
             "name": "mag-0"
         },
         {
-            "name": "mag-1"
+            "name": "mag-1",
+            "delays": [
+                [
+                    0.3,
+                    0.3
+                ]
+            ]
         },
         {
-            "name": "mag-2"
+            "name": "mag-2",
+            "delays": [
+                [
+                    0.7,
+                    0.3
+                ]
+            ]
         },
         {
             "name": "mag-3"

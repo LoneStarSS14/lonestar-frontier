@@ -1,0 +1,52 @@
+- type: entity
+  id: LSWeaponLightMachineGunVasquez
+  name: Vasquez
+  parent: NFBaseWeaponFrameLightMachineGunGorlex
+  description: An expendable light machine gun intended for crowd control and suppressive fire. Pre-loaded with 160 rounds; a red label reads "throw when empty".
+  components:
+  - type: Sprite
+    sprite: _Omu/Objects/Weapons/Guns/LMGs/vasquez.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+        shader: unshaded
+  - type: Clothing
+    sprite: _Omu/Objects/Weapons/Guns/LMGs/vasquez.rsi
+  - type: MagazineVisuals
+    magState: mag
+    steps: 4
+    zeroVisible: true
+  - type: SpeedModifiedOnWield
+    walkModifier: 0.85
+    sprintModifier: 0.66
+  - type: Gun
+    examineCaliber: gun-examine-caliber-40
+    fireRate: 7
+    minAngle: 2
+    maxAngle: 35
+    angleIncrease: -2.35
+    angleDecay: -5
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/lmg.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: BallisticAmmoProvider
+    proto: LSCartridgeVasquez
+    capacity: 160
+    whitelist: null
+    cycleable: false
+    mayTransfer: false
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Prying
+  - type: Tool
+    qualities:
+      - Prying
+    useSound:
+      path: /Audio/Items/crowbar.ogg
