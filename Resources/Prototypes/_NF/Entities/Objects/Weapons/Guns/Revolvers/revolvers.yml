@@ -9,7 +9,7 @@
   - type: Sprite
     sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/inspector.rsi
   - type: Clothing
-    sprite: _GoobstationObjects/Weapons/Guns/Revolvers/inspector.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/inspector.rsi
 
 - type: entity
   id: NFWeaponRevolverWard45
