@@ -13,3 +13,19 @@
       whitelist:
         tags:
           - SecurityUplink
+
+- type: listing
+  id: LSUplinkLsrdPendle
+  name: uplink-lsrd-pendle-name
+  description: uplink-lsrd-pendle-desc
+  productEntity: LSWeaponSniperPendle
+  icon: { sprite: _Omu/Objects/Weapons/Guns/Snipers/penman.rsi, state: icon }
+  cost:
+    FrontierUplinkCoin: 18
+  categories:
+  - UplinkSecurityWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink

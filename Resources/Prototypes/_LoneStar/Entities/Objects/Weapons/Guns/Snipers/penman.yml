@@ -1,0 +1,34 @@
+#region LoneStar
+- type: entity
+  id: LSWeaponSniperPendle
+  parent:
+  - BaseC4Contraband
+  - NFBaseGunMeleeAttackHigh
+  - NFBaseItemWeaponGunMagazineFed
+  - NFBaseWeaponRifleAssaultChamber30
+  - NFBaseWeaponEncumbranceSniper
+  - NFBaseWeaponFrameRifleFrontierGunsmith
+  name: Pendle
+  description: A true marksman's sniper, for taking out targets through cover. Shots penetrate through some structures.
+  components:
+  - type: Sprite
+    sprite: _Omu/Objects/Weapons/Guns/Snipers/penman.rsi
+  - type: Clothing
+    sprite: _Omu/Objects/Weapons/Guns/Snipers/penman.rsi
+  - type: SpeedModifiedOnWield
+    walkModifier: 0.90
+    sprintModifier: 0.70
+  - type: Gun
+    projectileSpeed: 45
+    minAngle: 1
+    maxAngle: 9
+    angleIncrease: 6
+    angleDecay: 15
+    fireRate: 2.8
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+  - type: CursorOffsetRequiresWield
+  - type: EyeCursorOffset
+    maxOffset: 10
+    pvsIncrease: 1
