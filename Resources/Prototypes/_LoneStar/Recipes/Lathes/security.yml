@@ -22,6 +22,13 @@
     Steel: 40
 
 - type: latheRecipe
+  parent: BaseEmptyMagazineRecipe
+  id: LSMagazineShotgunBigEmpty
+  result: LSMagazineShotgunBigEmpty
+  materials:
+    Steel: 40
+
+- type: latheRecipe
   id: LSWeaponComboLaserPistol
   result: LSWeaponComboLaserPistol
   parent: BaseWeaponRecipeLong

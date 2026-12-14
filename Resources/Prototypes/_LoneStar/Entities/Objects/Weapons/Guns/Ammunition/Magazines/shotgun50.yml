@@ -1,0 +1,38 @@
+- type: entity
+  id: LSBaseMagazineShotgunBig
+  name: 12-round drum magazine (.50 shells)
+  parent: NFBaseMagazineShotgunDrum
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+    - MagazineShotgun
+    - LSMagazineShotgunBig
+  - type: BallisticAmmoProvider
+    capacity: 12
+  - type: Sprite
+    sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/xm51.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    steps: 1
+
+- type: entity
+  id: LSMagazineShotgunBigEmpty
+  name: 12-round drum magazine (.50 shells, any)
+  parent: LSBaseMagazineShotgunBig
+  suffix: empty
+  components:
+  - type: BallisticAmmoProvider
+    proto: null
+
+- type: entity
+  id: LSMagazineShotgunBig
+  name: 12-round drum magazine (.50 shells, buckshot)
+  parent: LSBaseMagazineShotgunBig
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFShellShotgunBuckshot

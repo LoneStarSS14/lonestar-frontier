@@ -1884,6 +1884,7 @@
   - LSMagazineBoxRifle20Empty # LoneStar
   - LSMagazineDrumRifle30Empty # LoneStar
   - NFMagazineShotgunDrumEmpty # LoneStar
+  - LSMagazineShotgunBigEmpty # LoneStar
   - MagazineAsmgtUniversalEmpty
   technologyPrerequisites:
   - NFImprovedPistolAmmo
