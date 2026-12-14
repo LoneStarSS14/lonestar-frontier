@@ -97,3 +97,7 @@ JukeboxWallmount: JukeboxWallmountFilled
 JukeboxPOI: JukeboxFilled
 Jukebox: JukeboxFilled
 JukeboxEmpty: Jukebox
+
+## Thermomachine - 12/14/26 - Always enabled anyweys, no need for 2 version.
+GasThermoMachineFreezerEnabled: GasThermoMachineFreezer
+GasThermoMachineHeaterEnabled: GasThermoMachineHeater
