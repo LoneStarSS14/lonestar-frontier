@@ -110,6 +110,13 @@
         whitelist:
           tags:
             - LSMagazineDrumRifle30
+      gun_chamber:
+        name: Chamber
+        startingItem: NFCartridgeRifle30
+        priority: 1
+        whitelist:
+          tags:
+            - NFCartridgeRifle30
   - type: Prying
   - type: Tool
     qualities:

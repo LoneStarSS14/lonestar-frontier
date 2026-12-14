@@ -13,7 +13,7 @@
   - type: Clothing
     sprite: _RMC14/Objects/Weapons/Guns/Shotguns/xm51_cmb.rsi
   - type: GunSpreadModifier
-    spread: 1.4
+    spread: 1.25
   - type: Gun
     fireRate: 2
     burstFireRate: 2.5

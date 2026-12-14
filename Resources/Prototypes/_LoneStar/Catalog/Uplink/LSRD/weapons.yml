@@ -21,7 +21,7 @@
   productEntity: LSWeaponSniperPendle
   icon: { sprite: _Omu/Objects/Weapons/Guns/Snipers/penman.rsi, state: icon }
   cost:
-    FrontierUplinkCoin: 18
+    FrontierUplinkCoin: 14
   categories:
   - UplinkSecurityWeapons
   conditions:

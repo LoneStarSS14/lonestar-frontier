@@ -13,11 +13,6 @@
       whitelist:
         tags:
           - PirateUplink
-    - !type:BuyerJobCondition
-      whitelist:
-      - LSMasterAtArms
-      - LSFreelancerPirate
-      - LSSmuggler
 
 - type: listing
   id: LSUplinkFreelancerPk7
@@ -36,23 +31,17 @@
           - PirateUplink
 
 - type: listing
-  id: LSUplinkFreelancerMagazineShotgunBig
-  name: uplink-security-ls-shotgun-big-magazine-name
-  description: uplink-security-ls-shotgun-big-magazine-desc
-  productEntity: LSMagazineShotgunBig
-  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/xm51.rsi, state: base }
+  id: LSUplinkFreelancerAgniis
+  name: uplink-freelancer-agniis-name
+  description: uplink-freelancer-agniis-desc
+  productEntity: LSWeaponShotgunAgniis
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/Shotguns/xm51_cmb.rsi, state: icon }
   cost:
-    Doubloon: 2
+    Doubloon: 15
   categories:
-    - UplinkPirateAmmo
-
-- type: listing
-  id: LSUplinkFreelancerMagazineShotgunBigOverpressure
-  name: uplink-security-ls-shotgun-big-magazine-overpressure-name
-  description: uplink-security-ls-shotgun-big-magazine-overpressure-desc
-  productEntity: LSMagazineShotgunBig
-  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/xm51.rsi, state: base }
-  cost:
-    Doubloon: 3
-  categories:
-    - UplinkPirateAmmo
+    - UplinkPirateWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink

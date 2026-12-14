@@ -64,20 +64,20 @@
     slots:
       gun_magazine:
         name: Magazine
-        startingItem: LSMagazineDrumRifle30
+        startingItem: NFMagazineBoxRifle20
         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
         priority: 2
         whitelist:
           tags:
-            - LSMagazineDrumRifle30
+            - NFMagazineBoxRifle20
       gun_chamber:
         name: Chamber
-        startingItem: NFCartridgeRifle30
+        startingItem: NFCartridgeRifle20
         priority: 1
         whitelist:
           tags:
-            - NFCartridgeRifle30
+            - NFCartridgeRifle20
   - type: ContainerContainer
     containers:
       gun_magazine: !type:ContainerSlot
