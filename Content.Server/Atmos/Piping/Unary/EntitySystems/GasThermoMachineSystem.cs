@@ -39,11 +39,11 @@ namespace Content.Server.Atmos.Piping.Unary.EntitySystems
         private void OnThermoMachineUpdated(EntityUid uid, GasThermoMachineComponent thermoMachine, ref AtmosDeviceUpdateEvent args)
         {
             thermoMachine.LastEnergyDelta = 0f;
-            if (!TryComp<ApcPowerReceiverComponent>(uid, out var receiver))
+            if (!TryComp<ApcPowerReceiverComponent>(uid, out var receiver)) //Lonestar start, move check component before is powered.
                 return;
 
             receiver.Load = thermoMachine.HeatCapacity;
-            if (!_power.IsPowered(uid))
+            if (!_power.IsPowered(uid)) //Lonestar end
                 return;
 
             GetHeatExchangeGasMixture(uid, thermoMachine, out var heatExchangeGasMixture);
@@ -100,7 +100,7 @@ namespace Content.Server.Atmos.Piping.Unary.EntitySystems
                 if (dQLeak != 0f && _atmosphereSystem.GetContainingMixture(uid, args.Grid, args.Map, excite: true) is { } containingMixture)
                     _atmosphereSystem.AddHeat(containingMixture, dQLeak);
             }
-
+// receiver.Load = thermoMachine.HeatCapacity;// * scale; // we're not ready for dynamic load yet, see note above //Lonestar comment out, moved to higher in the block.
         }
 
         /// <summary>
