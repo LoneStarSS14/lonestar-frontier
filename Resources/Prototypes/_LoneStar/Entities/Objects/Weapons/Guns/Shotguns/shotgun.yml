@@ -12,6 +12,8 @@
     sprite: _RMC14/Objects/Weapons/Guns/Shotguns/xm51_cmb.rsi
   - type: Clothing
     sprite: _RMC14/Objects/Weapons/Guns/Shotguns/xm51_cmb.rsi
+  - type: NFWeaponDetails
+    manufacturer: weapon-details-manufacturer-arcadia-industries
   - type: GunSpreadModifier
     spread: 1.25
   - type: Gun
@@ -23,8 +25,6 @@
     availableModes:
     - SemiAuto
     - Burst
-  - type: NFWeaponDetails
-    manufacturer: weapon-details-manufacturer-arcadia-industries
   - type: ItemSlots
     slots:
       gun_magazine:
@@ -37,3 +37,9 @@
         whitelistFailPopup: gun-magazine-whitelist-fail
         insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
+  - type: Prying
+  - type: Tool
+    qualities:
+      - Prying
+    useSound:
+      path: /Audio/Items/crowbar.ogg

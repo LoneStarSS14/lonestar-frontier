@@ -76,6 +76,8 @@
     - 0,0,4,2
   - type: Clothing
     sprite: _RMC14/Objects/Weapons/Guns/LMGs/mar50.rsi
+  - type: NFWeaponDetails
+    manufacturer: weapon-details-manufacturer-frontier-gunsmith-consortium
   - type: MagazineVisuals
     magState: mag
     steps: 1
@@ -118,9 +120,3 @@
         whitelist:
           tags:
             - NFCartridgeRifle30
-  - type: Prying
-  - type: Tool
-    qualities:
-      - Prying
-    useSound:
-      path: /Audio/Items/crowbar.ogg

@@ -46,3 +46,9 @@
     tags:
     - Sidearm
     - RechargerBlacklist
+  - type: Prying
+  - type: Tool
+    qualities:
+      - Prying
+    useSound:
+      path: /Audio/Items/crowbar.ogg
