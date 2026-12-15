@@ -7,7 +7,7 @@
   description: An expendable light machine gun intended for crowd control and suppressive fire. Pre-loaded with 160 rounds; a red label reads "throw when empty".
   components:
   - type: Sprite
-    sprite: _Lonestar/Objects/Weapons/Guns/LMGs/czernica.rsi
+    sprite: _LoneStar/Objects/Weapons/Guns/LMGs/czernica.rsi
     layers:
       - state: base
         map: ["enum.GunVisualLayers.Base"]
@@ -15,7 +15,7 @@
         map: ["enum.GunVisualLayers.Mag"]
         shader: unshaded
   - type: Clothing
-    sprite: _Lonestar/Objects/Weapons/Guns/LMGs/czernica.rsi
+    sprite: _LoneStar/Objects/Weapons/Guns/LMGs/czernica.rsi
   - type: NFWeaponDetails
     manufacturer: weapon-details-manufacturer-steelbolt-tool-forge
   - type: MagazineVisuals
