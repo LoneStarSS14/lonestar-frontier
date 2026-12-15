@@ -5179,3 +5179,28 @@ Entries:
   id: 549
   time: '2026-12-15T20:14:47.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/375
+- author: archee1
+  changes:
+    - type: Add
+      message: Rules are now in the guidebook.
+    - type: Tweak
+      message: >-
+        Server rules have been modified slightly from those stated on discord,
+        however intent is preserved throughout most.
+    - type: Add
+      message: Station guards now have an SOP
+    - type: Add
+      message: >-
+        SOP now feature 'restriction' sections which are the exact things your
+        job needs to treat as rules.
+    - type: Tweak
+      message: >-
+        Smuggling as a crime is now "Deliberate transit of contraband into or
+        out of the sector's controlled space."
+    - type: Tweak
+      message: >-
+        Possession as a crime is now "Carrying an item considered illegal while
+        on a ColComm-managed POI."
+  id: 550
+  time: '2026-12-15T20:20:17.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/365
