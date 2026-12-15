@@ -8,7 +8,7 @@
   - NFBaseWeaponRifleAssaultChamber30
   - NFBaseWeaponEncumbranceSniper
   - NFBaseWeaponFrameRifleFrontierGunsmith
-  name: Pendle
+  name: pendle
   description: A true marksman's sniper, for taking out targets through cover. Shots penetrate through some structures.
   components:
   - type: Sprite

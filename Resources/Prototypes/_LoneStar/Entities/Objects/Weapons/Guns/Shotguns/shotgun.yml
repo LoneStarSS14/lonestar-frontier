@@ -4,7 +4,7 @@
   - BaseC4Contraband
   - NFBaseWeaponShotgunChamber50Magazine
   - NFBaseWeaponFrameShotgunWieldable
-  name: Agniis
+  name: agniis
   description: |-
     A cancelled shotgun developed by arcadia sold to the freelancers guild, features a unique 12 round magazine and burst fire mode.
   components:

@@ -1,7 +1,7 @@
 - type: entity
   id: WeaponPistolLSRDmk22
   parent: [ NFBaseWeaponPistolChamber45, NFBaseWeaponFramePistolNanotrasen ]
-  name: Mk22 "Colt"
+  name: mk22 "Colt"
   description: |-
     A Noble and Trusty Handgun seen in service with the Solarian Marines for over two hundred years. This weapon was adopted by the LSRD recently after a surplus of Mk22s were provided to Civilian Enforcement Agencies.
   components:
@@ -13,7 +13,7 @@
 - type: entity
   id: LSWeaponPistolPk7
   parent: NFBaseWeaponFramePistolCybersun
-  name: Pk7 Sage
+  name: pk7 sage
   description: |-
     Steelbolts breakout into the pistol market, an ammo fabricator for .35 pistol crammed where the magazine should have gone.
   components:
