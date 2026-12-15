@@ -7,7 +7,7 @@
     deleteOnSpawn: true
 
 - type: entity
-  id: LSCartridgePk7
+  id: LSCartridgeRudzik
   parent: NFBaseCartridgePistol35
   categories: [ HideSpawnMenu ]
   components:

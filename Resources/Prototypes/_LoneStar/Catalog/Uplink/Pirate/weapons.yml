@@ -15,11 +15,11 @@
           - PirateUplink
 
 - type: listing
-  id: LSUplinkFreelancerPk7
-  name: uplink-freelancer-pk7-name
-  description: uplink-freelancer-pk7-desc
-  productEntity: LSWeaponPistolPk7
-  icon: { sprite: _LoneStar/Objects/Weapons/Guns/Pistols/pk7.rsi, state: icon }
+  id: LSUplinkFreelancerRudzik
+  name: uplink-freelancer-rudzik-name
+  description: uplink-freelancer-rudzik-desc
+  productEntity: LSWeaponPistolRudzik
+  icon: { sprite: _LoneStar/Objects/Weapons/Guns/Pistols/rudzik.rsi, state: icon }
   cost:
     Doubloon: 6
   categories:
