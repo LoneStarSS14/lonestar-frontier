@@ -1,5 +1,5 @@
 - type: entity
-  id: LSCartridgeVasquez
+  id: LSCartridgeCzernica
   parent: CSBaseCartridgePistol40
   categories: [ HideSpawnMenu ]
   components:

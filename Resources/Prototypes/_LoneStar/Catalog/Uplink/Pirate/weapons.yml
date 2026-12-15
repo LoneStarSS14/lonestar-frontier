@@ -1,9 +1,9 @@
 - type: listing
-  id: LSUplinkFreelancerVasquez
-  name: uplink-freelancer-vasquez-name
-  description: uplink-freelancer-vasquez-desc
-  productEntity: LSWeaponLightMachineGunVasquez
-  icon: { sprite: _Omu/Objects/Weapons/Guns/LMGs/vasquez.rsi, state: icon }
+  id: LSUplinkFreelancerCzernica
+  name: uplink-freelancer-czernica-name
+  description: uplink-freelancer-czernica-desc
+  productEntity: LSWeaponLightMachineGunCzernica
+  icon: { sprite: _Lonestar/Objects/Weapons/Guns/LMGs/czernica.rsi, state: icon }
   cost:
     Doubloon: 15
   categories:
@@ -19,7 +19,7 @@
   name: uplink-freelancer-pk7-name
   description: uplink-freelancer-pk7-desc
   productEntity: LSWeaponPistolPk7
-  icon: { sprite: _RMC14/Objects/Weapons/Guns/Pistols/pk7.rsi, state: icon }
+  icon: { sprite: _LoneStar/Objects/Weapons/Guns/Pistols/pk7.rsi, state: icon }
   cost:
     Doubloon: 6
   categories:
