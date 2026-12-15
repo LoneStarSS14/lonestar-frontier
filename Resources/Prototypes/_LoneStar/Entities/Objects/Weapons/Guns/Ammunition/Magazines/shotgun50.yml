@@ -50,7 +50,7 @@
       map: ["enum.GunVisualLayers.Base"]
     - state: decal-01
       color: "#ff8d00"
-    - state: mag-5
+    - state: mag-4
       map: ["enum.GunVisualLayers.Mag"]
   - type: Item
     inhandVisuals:
