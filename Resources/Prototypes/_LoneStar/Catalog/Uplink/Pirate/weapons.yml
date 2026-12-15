@@ -3,7 +3,7 @@
   name: uplink-freelancer-czernica-name
   description: uplink-freelancer-czernica-desc
   productEntity: LSWeaponLightMachineGunCzernica
-  icon: { sprite: _Lonestar/Objects/Weapons/Guns/LMGs/czernica.rsi, state: icon }
+  icon: { sprite: _LoneStar/Objects/Weapons/Guns/LMGs/czernica.rsi, state: icon }
   cost:
     Doubloon: 15
   categories:
