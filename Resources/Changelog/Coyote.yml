@@ -5164,3 +5164,18 @@ Entries:
   id: 548
   time: '2026-12-13T03:34:03.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/374
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        6 new guns split between LSRD and Freelancers as unique findables, of
+        them; 2 LMGs 2 Pistols, 1 Shotgun, 1 Rifle
+    - type: Tweak
+      message: Replaced revolver textures with goob's sprites.
+    - type: Tweak
+      message: >-
+        Reverted the L6 to 6 firerate down from 8 and made it slightly heavier
+        to wield.
+  id: 549
+  time: '2026-12-15T20:14:47.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/375
