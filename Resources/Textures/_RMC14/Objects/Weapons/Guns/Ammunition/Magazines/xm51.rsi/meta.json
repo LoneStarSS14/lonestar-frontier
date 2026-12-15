@@ -14,6 +14,12 @@
             "name": "decal-01"
         },
         {
+            "name": "icon"
+        },
+        {
+            "name": "icon-overpressure"
+        },
+        {
             "name": "inhand-left-mag",
             "directions": 4
         },

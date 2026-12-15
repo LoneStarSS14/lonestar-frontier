@@ -11,10 +11,13 @@
             "name": "base"
         },
         {
-            "name": "mag-1"
+            "name": "decal-01"
         },
         {
-            "name": "decal-01"
+            "name": "icon"
+        },
+        {
+            "name": "icon-overpressure"
         },
         {
             "name": "inhand-left-mag",
@@ -31,6 +34,9 @@
         {
             "name": "inhand-right-stripe",
             "directions": 4
+        },
+        {
+            "name": "mag-1"
         }
     ]
 }

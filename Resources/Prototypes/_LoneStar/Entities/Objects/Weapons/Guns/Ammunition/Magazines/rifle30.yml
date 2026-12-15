@@ -26,7 +26,7 @@
     - state: mag-1
       map: ["enum.GunVisualLayers.Mag"]
   - type: MagazineVisuals
-    steps: 1
+    steps: 2
 
 #region .30 drum
 - type: entity

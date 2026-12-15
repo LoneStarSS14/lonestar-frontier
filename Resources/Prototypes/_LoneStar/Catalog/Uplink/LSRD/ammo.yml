@@ -1,9 +1,10 @@
+
 - type: listing
   id: UplinkSecurityLSMagazineDrumRifle30
   name: uplink-security-ls-rifle30-drum-name
   description: uplink-security-ls-rifle30-drum-desc
   productEntity: LSMagazineDrumRifle30
-  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/mar50.rsi, state: base }
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/mar50.rsi, state: icon }
   cost:
     FrontierUplinkCoin: 2
   categories:
@@ -19,7 +20,7 @@
   name: uplink-security-ls-rifle30-overpressure-drum-name
   description: uplink-security-ls-rifle30-overpressure-drum-desc
   productEntity: LSMagazineDrumRifle30Overpressure
-  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/mar50.rsi, state: base }
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/mar50.rsi, state: icon-overpressure }
   cost:
     FrontierUplinkCoin: 3
   categories:
