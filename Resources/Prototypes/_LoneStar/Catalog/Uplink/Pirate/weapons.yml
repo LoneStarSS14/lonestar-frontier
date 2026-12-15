@@ -1,0 +1,47 @@
+- type: listing
+  id: LSUplinkFreelancerCzernica
+  name: uplink-freelancer-czernica-name
+  description: uplink-freelancer-czernica-desc
+  productEntity: LSWeaponLightMachineGunCzernica
+  icon: { sprite: _LoneStar/Objects/Weapons/Guns/LMGs/czernica.rsi, state: icon }
+  cost:
+    Doubloon: 15
+  categories:
+    - UplinkPirateWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink
+
+- type: listing
+  id: LSUplinkFreelancerRudzik
+  name: uplink-freelancer-rudzik-name
+  description: uplink-freelancer-rudzik-desc
+  productEntity: LSWeaponPistolRudzik
+  icon: { sprite: _LoneStar/Objects/Weapons/Guns/Pistols/rudzik.rsi, state: icon }
+  cost:
+    Doubloon: 6
+  categories:
+    - UplinkPirateWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink
+
+- type: listing
+  id: LSUplinkFreelancerAgniis
+  name: uplink-freelancer-agniis-name
+  description: uplink-freelancer-agniis-desc
+  productEntity: LSWeaponShotgunAgniis
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/Shotguns/xm51_cmb.rsi, state: icon }
+  cost:
+    Doubloon: 15
+  categories:
+    - UplinkPirateWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink

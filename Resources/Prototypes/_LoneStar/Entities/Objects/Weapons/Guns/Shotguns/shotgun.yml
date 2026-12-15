@@ -1,0 +1,45 @@
+- type: entity
+  id: LSWeaponShotgunAgniis
+  parent:
+  - BaseC4Contraband
+  - NFBaseWeaponShotgunChamber50Magazine
+  - NFBaseWeaponFrameShotgunWieldable
+  name: agniis
+  description: |-
+    A cancelled shotgun developed by arcadia sold to the freelancers guild, features a unique 12 round magazine and burst fire mode.
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Weapons/Guns/Shotguns/xm51_cmb.rsi
+  - type: Clothing
+    sprite: _RMC14/Objects/Weapons/Guns/Shotguns/xm51_cmb.rsi
+  - type: NFWeaponDetails
+    manufacturer: weapon-details-manufacturer-arcadia-industries
+  - type: GunSpreadModifier
+    spread: 1.25
+  - type: Gun
+    fireRate: 2
+    burstFireRate: 2.5
+    shotsPerBurst: 3
+    burstCooldown: 0.25
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    - Burst
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: LSMagazineShotgunBig
+        priority: 2
+        whitelist:
+          tags:
+          - LSMagazineShotgunBig
+        whitelistFailPopup: gun-magazine-whitelist-fail
+        insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
+  - type: Prying
+  - type: Tool
+    qualities:
+      - Prying
+    useSound:
+      path: /Audio/Items/crowbar.ogg
