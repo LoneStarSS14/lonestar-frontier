@@ -60551,9 +60551,6 @@ entities:
     - type: Transform
       pos: -37.5,-5.5
       parent: 1
-    - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 42
     - type: AtmosPipeColor
@@ -61623,9 +61620,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: -36.5,-5.5
       parent: 1
-    - type: DeviceNetwork
-      configurators:
-      - invalid
       deviceLists:
       - 42
     - type: AtmosPipeColor
