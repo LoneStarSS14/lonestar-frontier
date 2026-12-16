@@ -53,3 +53,38 @@
   parent: [ClothingOuterStorageFoldableBaseOpened, ClothingOuterCoatLabLongPink]
   id: ClothingOuterCoatLabLongPinkOpened
   name: pink long lab coat
+
+# staging
+- type: entity
+  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableMono ]
+  id: ClothingOuterCoatBlazer
+  name: blazer
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Clothing/OuterClothing/Coats/blazer.rsi
+  - type: Clothing
+    sprite: _LoneStar/Clothing/OuterClothing/Coats/blazer.rsi
+
+- type: entity
+  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableMono ]
+  id: ClothingOuterCoatSuitJacket
+  name: suit jacket
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Clothing/OuterClothing/Coats/suitjacket.rsi
+  - type: Clothing
+    sprite: _LoneStar/Clothing/OuterClothing/Coats/suitjacket.rsi
+
+- type: entity
+  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableDualColor ]
+  id: ClothingOuterCoatFancyCoat
+  name: fancy coat
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Clothing/OuterClothing/Coats/fancycoat.rsi
+  - type: Clothing
+    sprite: _LoneStar/Clothing/OuterClothing/Coats/fancycoat.rsi
+  - type: ColorableClothing
+    mappedColors:
+      Primary: NTInteriorDesign
+      Secondary: NTInteriorDesign

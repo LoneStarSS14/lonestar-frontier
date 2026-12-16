@@ -1,0 +1,35 @@
+- type: entity
+  id: LSGenericInhandsMonoBase
+  components:
+  - type: Item
+    sprite: _LoneStar/Clothing/generic-inhands.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left-primary
+        map: [ "hl-color" ]
+        color: "#F8F6F3"
+      right:
+      - state: inhand-right-primary
+        map: [ "hr-color" ]
+        color: "#F8F6F3"
+
+- type: entity
+  id: LSGenericInhandsDualBase
+  components:
+  - type: Item
+    sprite: _LoneStar/Clothing/generic-inhands.rsi
+    inhandVisuals:
+      left:
+      - state: inhand-left-primary
+        map: [ "hl-primary" ]
+        color: "#F8F6F3"
+      - state: inhand-left-secondary
+        map: [ "hl-secondary" ]
+        color: "#4B4F55"
+      right:
+      - state: inhand-right-primary
+        map: [ "hr-primary" ]
+        color: "#F8F6F3"
+      - state: inhand-right-secondary
+        map: [ "hr-secondary" ]
+        color: "#4B4F55"
