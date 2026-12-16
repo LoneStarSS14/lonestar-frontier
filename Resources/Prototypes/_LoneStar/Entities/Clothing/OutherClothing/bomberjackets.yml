@@ -1,28 +1,40 @@
+# TODO: add custom foldable system for clothing that can swap sprite paths instead of layers.
 - type: entity
-  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableMonoInhand ]
-  id: ClothingOuterCoatBomberColorable
+  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableMono ]
+  id: IMPClothingOuterCoatBomber
   name: bomber jacket
-  description: A lightweight bomber jacket, worn with the sleeves pushed up.
   components:
   - type: Sprite
-    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber_white.rsi
-    layers: # TODO: add support for sprite+clothing mappings to keep layers sync'd and revert this to icons. 
-    - state: equipped-OUTERCLOTHING
-      map: [ "outerclothing-equipped" ]
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber.rsi
   - type: Clothing
-    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber_white.rsi
-    clothingVisuals:
-      outerClothing:
-      - state: equipped-OUTERCLOTHING
-        map: [ "outerclothing-equipped" ]
-  - type: ColorableClothing
-    available:
-      - outerclothing-equipped:
-          equipped-OUTERCLOTHING: Base
-          equipped-OUTERCLOTHING-open: Base
-          equipped-OUTERCLOTHING-loose: Base
-          equipped-OUTERCLOTHING-loose-open: Base
-        hl-color:
-          inhand-left: Base
-        hr-color:
-          inhand-right: Base
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber.rsi
+
+- type: entity
+  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableMono ]
+  id: IMPClothingOuterCoatBomberOpen
+  name: bomber jacket (open)
+  components:
+  - type: Sprite
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber-open.rsi
+  - type: Clothing
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber-open.rsi
+
+- type: entity
+  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableMono ]
+  id: IMPClothingOuterCoatLooseJacket
+  name: loose jacket
+  components:
+  - type: Sprite
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber-slack.rsi
+  - type: Clothing
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber-slack.rsi
+
+- type: entity
+  parent: [ ClothingOuterStorageBase, ClothingOuterClothingColorableMono ]
+  id: IMPClothingOuterCoatLooseJacketOpen
+  name: loose jacket (open)
+  components:
+  - type: Sprite
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber-slack-open.rsi
+  - type: Clothing
+    sprite: _Impstation/Clothing/OuterClothing/BomberJackets/bomber-slack-open.rsi
