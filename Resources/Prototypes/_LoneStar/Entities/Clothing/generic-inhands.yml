@@ -1,5 +1,6 @@
 - type: entity
   id: LSGenericInhandsMonoBase
+  abstract: true
   components:
   - type: Item
     sprite: _LoneStar/Clothing/generic-inhands.rsi
@@ -15,6 +16,7 @@
 
 - type: entity
   id: LSGenericInhandsDualBase
+  abstract: true
   components:
   - type: Item
     sprite: _LoneStar/Clothing/generic-inhands.rsi
