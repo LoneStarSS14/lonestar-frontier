@@ -5217,3 +5217,10 @@ Entries:
   id: 551
   time: '2026-12-16T03:37:37.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/376
+- author: Wolfhauler
+  changes:
+    - type: Fix
+      message: Thermomachines using 1kw instead of intended clamp on heat capacity
+  id: 552
+  time: '2026-12-16T04:32:55.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/371
