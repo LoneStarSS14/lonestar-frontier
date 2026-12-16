@@ -1881,9 +1881,12 @@
   - NFMagazineRifle20Empty
   - NFMagazineRifle30Empty
   - NFMagazineDrumRifle20Empty
-  - LSMagazineBoxRifle20Empty # LoneStar
-  - NFMagazineShotgunDrumEmpty # LoneStar
   - MagazineAsmgtUniversalEmpty
+  # LoneStar v
+  - LSMagazineBoxRifle20Empty
+  - NFMagazineShotgunDrumEmpty
+  - LSMagazineDrumRifle30Empty
+  - LSMagazineShotgunBigEmpty
   technologyPrerequisites:
   - NFImprovedPistolAmmo
   position: 2, 44

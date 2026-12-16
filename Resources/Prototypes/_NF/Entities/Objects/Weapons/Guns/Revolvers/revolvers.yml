@@ -7,9 +7,9 @@
     A detective's best friend. On the handle is a label that says 'for authorized use only.'
   components:
   - type: Sprite
-    sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/inspector.rsi
   - type: Clothing
-    sprite: Objects/Weapons/Guns/Revolvers/inspector.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/inspector.rsi
 
 - type: entity
   id: NFWeaponRevolverWard45
@@ -19,9 +19,9 @@
     The iconic sidearm of the dreaded death squads. On the handle is a label that says 'for authorized use only.'
   components:
   - type: Sprite
-    sprite: Objects/Weapons/Guns/Revolvers/mateba.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/mateba.rsi
   - type: Clothing
-    sprite: Objects/Weapons/Guns/Revolvers/mateba.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/mateba.rsi
   - type: Gun
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/mateba.ogg
@@ -34,7 +34,7 @@
     A rare, civilian grade custom-built revolver. Use when there is no time for Voight-Kampff test.
   components:
   - type: Sprite
-    sprite: Objects/Weapons/Guns/Revolvers/deckard.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/deckard.rsi
     layers:
     - state: base
       map: ["enum.GunVisualLayers.Base"]
@@ -42,7 +42,7 @@
       map: ["enum.GunVisualLayers.MagUnshaded"]
       shader: unshaded
   - type: Clothing
-    sprite: Objects/Weapons/Guns/Revolvers/deckard.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/deckard.rsi
   - type: RevolverAmmoProvider
     capacity: 5
     chambers: [ True, True, True, True, True ]
@@ -60,9 +60,9 @@
     An illegal revolver favoured by Syndicate agents.
   components:
   - type: Sprite
-    sprite: Objects/Weapons/Guns/Revolvers/python.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/python.rsi
   - type: Clothing
-    sprite: Objects/Weapons/Guns/Revolvers/python.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/python.rsi
 
 - type: entity
   id: NFWeaponRevolverPirate
@@ -72,9 +72,9 @@
     An odd, illegal, old-looking revolver, favoured by pirate crews.
   components:
   - type: Sprite
-    sprite: Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi
   - type: Clothing
-    sprite: Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi
+    sprite: _Goobstation/Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi
 
 - type: entity
   id: NFWeaponPistolFlintlock

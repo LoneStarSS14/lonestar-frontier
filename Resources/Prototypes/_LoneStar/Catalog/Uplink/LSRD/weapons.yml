@@ -1,0 +1,47 @@
+- type: listing
+  id: LSUplinkLsrdIdonn
+  name: uplink-lsrd-idonn-name
+  description: uplink-lsrd-idonn-desc
+  productEntity: LSWeaponEnergyIdonn
+  icon: { sprite: _LoneStar/Objects/Weapons/Guns/Battery/idonn.rsi, state: icon }
+  cost:
+    FrontierUplinkCoin: 6
+  categories:
+  - UplinkSecurityWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink
+
+- type: listing
+  id: LSUplinkLsrdPendle
+  name: uplink-lsrd-pendle-name
+  description: uplink-lsrd-pendle-desc
+  productEntity: LSWeaponSniperPendle
+  icon: { sprite: _Omu/Objects/Weapons/Guns/Snipers/penman.rsi, state: icon }
+  cost:
+    FrontierUplinkCoin: 14
+  categories:
+  - UplinkSecurityWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink
+
+- type: listing
+  id: LSUplinkLsrdAgwydon
+  name: uplink-lsrd-agwydon-name
+  description: uplink-lsrd-agwydon-desc
+  productEntity: LSWeaponLightMachineGunAgwydon
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/LMGs/mar50.rsi, state: icon }
+  cost:
+    FrontierUplinkCoin: 18
+  categories:
+  - UplinkSecurityWeapons
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - SecurityUplink

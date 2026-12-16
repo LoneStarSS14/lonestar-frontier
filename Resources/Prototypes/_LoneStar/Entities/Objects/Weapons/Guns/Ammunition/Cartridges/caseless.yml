@@ -1,0 +1,15 @@
+- type: entity
+  id: LSCartridgeCzernica
+  parent: CSBaseCartridgePistol40
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: CartridgeAmmo
+    deleteOnSpawn: true
+
+- type: entity
+  id: LSCartridgeRudzik
+  parent: NFBaseCartridgePistol35
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: CartridgeAmmo
+    deleteOnSpawn: true

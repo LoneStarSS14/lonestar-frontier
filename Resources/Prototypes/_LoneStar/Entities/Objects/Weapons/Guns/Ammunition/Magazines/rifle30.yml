@@ -1,0 +1,183 @@
+
+- type: entity
+  parent: NFBaseMagazineRifle30
+  id: LSBaseMagazineDrumRifle30
+  name: drum magazine (.30 rifle)
+  abstract: true
+  components:
+  - type: Tag
+    tags:
+      - LSMagazineDrumRifle30
+  - type: Item
+    shape:
+    - 0,0,1,1
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      right:
+      - state: inhand-right-mag
+  - type: BallisticAmmoProvider
+    capacity: 60
+  - type: Sprite
+    sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/mar50.rsi
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: MagazineVisuals
+    steps: 2
+
+#region .30 drum
+- type: entity
+  id: LSMagazineDrumRifle30Empty
+  name: drum magazine (.30 rifle, any)
+  parent: LSBaseMagazineDrumRifle30
+  suffix: empty
+  components:
+  - type: BallisticAmmoProvider
+    proto: null
+
+- type: entity
+  id: LSMagazineDrumRifle30
+  name: drum magazine (.30 rifle)
+  parent: LSBaseMagazineDrumRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30
+
+- type: entity
+  id: LSMagazineDrumRifle30Overpressure
+  name: drum magazine (.30 rifle, overpressure)
+  parent: LSBaseMagazineDrumRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30Overpressure
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: decal-01
+      color: "#ff8d00"
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#ff8d00"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#ff8d00"
+
+- type: entity
+  id: LSMagazineDrumRifle30Incendiary
+  name: drum magazine (.30 rifle, incendiary)
+  parent:
+  - LSBaseMagazineDrumRifle30
+  - BaseC2Contraband
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30Incendiary
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: decal-01
+      color: "#ff0000"
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#ff0000"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#ff0000"
+
+- type: entity
+  id: LSMagazineDrumRifle30Uranium
+  name: drum magazine (.30 rifle, uranium)
+  parent:
+  - LSBaseMagazineDrumRifle30
+  - BaseC4Contraband
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30Uranium
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: decal-01
+      color: "#00ff00"
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#00ff00"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#00ff00"
+
+- type: entity
+  id: LSMagazineDrumRifle30Practice
+  name: drum magazine (.30 rifle, practice)
+  parent:
+  - LSBaseMagazineDrumRifle30
+  - BaseC4Contraband
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30Practice
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: decal-01
+      color: "#dddddd"
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#dddddd"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#dddddd"
+
+- type: entity
+  id: LSMagazineDrumRifle30Rubber
+  name: drum magazine (.30 rifle, rubber)
+  parent: LSBaseMagazineDrumRifle30
+  components:
+  - type: BallisticAmmoProvider
+    proto: NFCartridgeRifle30Rubber
+  - type: Sprite
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: decal-01
+      color: "#00b0ff"
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left-mag
+      - state: inhand-left-stripe
+        color: "#00b0ff"
+      right:
+      - state: inhand-right-mag
+      - state: inhand-right-stripe
+        color: "#00b0ff"

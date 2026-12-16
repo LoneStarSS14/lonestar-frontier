@@ -36,8 +36,12 @@
   solids:
     BlankMediPen: 1
   reagents:
-    Bicaridine: 15
+    # LoneStar start
+    SalicylicAcid: 10
+    Bicaridine: 5
     TranexamicAcid: 5
+    Saline: 5
+    # LoneStar end
   recipeType: MedicalAssembler
 
 - type: microwaveMealRecipe
@@ -49,8 +53,11 @@
   solids:
     BlankMediPen: 1
   reagents:
-    Dermaline: 10
+    # LoneStar start
+    Oxandrolone: 10
     Leporazine: 10
+    Inaprovaline: 5
+    # LoneStar end
   recipeType: MedicalAssembler
 
 - type: microwaveMealRecipe
