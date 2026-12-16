@@ -5204,3 +5204,16 @@ Entries:
   id: 550
   time: '2026-12-15T20:20:17.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/365
+- author: archee1
+  changes:
+    - type: Add
+      message: 3 new jackets and 1 maid headband, all in the autodrobe.
+    - type: Tweak
+      message: >-
+        The bomber jacket is now split into 4 items found at the clothesmate,
+        instead of the autodrobe.
+    - type: Tweak
+      message: Colored hats and outerwear now use a generic inhand sprite
+  id: 551
+  time: '2026-12-16T03:37:37.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/376
