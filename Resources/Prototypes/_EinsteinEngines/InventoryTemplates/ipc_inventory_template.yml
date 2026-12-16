@@ -101,7 +101,7 @@
       stripTime: 6
       uiWindowPos: 2,1
       strippingWindowPos: 2,4
-      dependsOn: jumpsuit
+      # dependsOn: jumpsuit # LoneStar
       displayName: ID
     - name: belt
       slotTexture: belt
@@ -128,6 +128,6 @@
       stripTime: 6
       uiWindowPos: 2,0
       strippingWindowPos: 2,3
-      dependsOn: jumpsuit
+      # dependsOn: jumpsuit # LoneStar
       displayName: Wallet
     # End Frontier: wallet slot

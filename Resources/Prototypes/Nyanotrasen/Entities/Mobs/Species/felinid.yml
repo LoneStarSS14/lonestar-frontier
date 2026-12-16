@@ -85,6 +85,7 @@
     groups:
       Flammable: [ Touch ]
       Extinguish: [ Touch ]
+      Acidic: [ Touch, Ingestion ] # LoneStar
     reactions:
     - reagents: [ Water, SpaceCleaner ]
       methods: [ Touch ]

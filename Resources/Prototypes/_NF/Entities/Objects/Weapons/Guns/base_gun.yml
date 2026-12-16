@@ -166,8 +166,8 @@
     - Back
     - suitStorage
   - type: SpeedModifiedOnWield
-    walkModifier: 0.9
-    sprintModifier: 0.83
+    walkModifier: 0.77
+    sprintModifier: 0.66
 
 #region Crossbows
 - type: entity

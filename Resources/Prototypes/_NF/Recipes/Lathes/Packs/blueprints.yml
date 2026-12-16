@@ -504,6 +504,8 @@
   - NFMagazineDrumRifle20Empty
   - LSMagazineBoxRifle20Empty # LoneStar
   - NFMagazineShotgunDrumEmpty # LoneStar
+  - LSMagazineDrumRifle30Empty # LoneStar
+  - LSMagazineShotgunBigEmpty # LoneStar
   - MagazineAsmgtUniversalEmpty
   # BulkRifleAmmo
   - NFAmmunitionBoxBigPistol35

@@ -1,0 +1,6 @@
+
+- type: loadout
+  id: ClothingBackpackMessengerInvisible
+  price: 0
+  equipment:
+    back: ClothingBackpackMessengerInvisible

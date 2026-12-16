@@ -9,6 +9,7 @@
     ClothingBackpackSatchel: 4294967295
     ClothingBackpackMessenger: 4294967295
     ClothingBackpackSatchelLeather: 4294967295
+    ClothingBackpackMessengerInvisible: 4294967295 # LoneStar
     ClothingWalletLeatherBrown: 4294967295
     ClothingWalletLeatherBlack: 4294967295
     ClothingHeadHatBeret: 4294967295
@@ -111,6 +112,13 @@
     ClothingUniformloinclothWhite: 4294967295
     ClothingOuterBeltedWear: 4294967295
     ClothingOuterTransparentOuterwear: 4294967295
+    ClothingOuterCoatBlazer: 4294967295
+    ClothingOuterCoatSuitJacket: 4294967295
+    ClothingOuterCoatFancyCoat: 4294967295
+    IMPClothingOuterCoatBomber: 4294967295 # LoneStar TODO: add custom foldable system for clothing that can swap sprite paths instead of layers.
+    IMPClothingOuterCoatBomberOpen: 4294967295
+    IMPClothingOuterCoatLooseJacket: 4294967295
+    IMPClothingOuterCoatLooseJacketOpen: 4294967295
     # Starlight
     ClothingShoesHighheelShoes: 4294967295
     ClothingUniformJumpskirtGothic: 4294967295
@@ -151,6 +159,7 @@
     ClothingHandsGlovesColorableCotton: 4294967295
     ClothingHandsGlovesLongColorableCotton: 4294967295
     ClothingHeadHatMaidHeadband: 4294967295
+    ClothingHeadHatMaidHeadbandAlt: 4294967295
     ClothingUniformJumpskirtMaidVictorian: 4294967295
     ClothingUniformJumpskirtMaidPoofy: 4294967295
     ClothingUniformJumpskirtMaidVintage: 4294967295

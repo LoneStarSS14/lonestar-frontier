@@ -308,6 +308,7 @@
   - ContractorClothingBackpackDuffelMime
   - ContractorClothingBackpackSatchelMime
   - ContractorClothingBackpackMessengerMime
+  - ClothingBackpackMessengerInvisible # LoneStar
   fallbacks:
   - ContractorClothingBackpack
 

@@ -3,6 +3,7 @@
 - type: entity # for sprites with a single colored layer
   abstract: true
   id: ClothingOuterClothingColorableMono
+  parent: LSGenericInhandsMonoBase
   suffix: Colorable
   components:
   - type: Sprite
@@ -20,43 +21,21 @@
           icon: Base
         outerclothing-equipped:
           equipped-OUTERCLOTHING: Base
-    mappedColors:
-      Base: NTInteriorDesign
-  - type: Tag
-    tags:
-    - ClothMade
-    - Recyclable
-
-- type: entity # for sprites with a single colored layer, supporting inhands
-  abstract: true
-  parent: ClothingOuterClothingColorableMono
-  id: ClothingOuterClothingColorableMonoInhand
-  suffix: Colorable
-  components:
-  - type: Item
-    inhandVisuals:
-      left:
-      - state: inhand-left
-        map: [ "hl-color" ]
-      right:
-      - state: inhand-right
-        map: [ "hr-color" ]
-  - type: ColorableClothing
-    available:
-      - outerclothing-icon:
-          icon: Base
-        outerclothing-equipped:
-          equipped-OUTERCLOTHING: Base
         hl-color:
           inhand-left-color: Base
         hr-color:
           inhand-right-color: Base
     mappedColors:
       Base: NTInteriorDesign
+  - type: Tag
+    tags:
+    - ClothMade
+    - Recyclable
 
 - type: entity # for sprites with a set layer, and a single colored layer
   abstract: true
   id: ClothingOuterClothingColorableBaseColor
+  parent: LSGenericInhandsMonoBase
   suffix: Colorable
   components:
   - type: Sprite
@@ -76,70 +55,54 @@
           icon-color: Base
         outerclothing-equipped:
           equipped-OUTERCLOTHING-color: Base
-    mappedColors:
-      Base: NTInteriorDesign
-  - type: Tag
-    tags:
-    - ClothMade
-    - Recyclable
-
-- type: entity # for sprites with a set layer, and a single colored layer, supporting inhands
-  abstract: true
-  parent: ClothingOuterClothingColorableBaseColor
-  id: ClothingOuterClothingColorableBaseColorInhand
-  suffix: Colorable
-  components:
-  - type: Item
-    inhandVisuals:
-      left:
-      - state: inhand-left
-      - state: inhand-left-color
-        map: [ "hl-color" ]
-      right:
-      - state: inhand-right
-      - state: inhand-right-color
-        map: [ "hr-color" ]
-  - type: ColorableClothing
-    available:
-      - outerclothing-icon:
-          icon-color: Base
-        outerclothing-equipped:
-          equipped-OUTERCLOTHING-color: Base
         hl-color:
           inhand-left-color: Base
         hr-color:
           inhand-right-color: Base
     mappedColors:
       Base: NTInteriorDesign
+  - type: Tag
+    tags:
+    - ClothMade
+    - Recyclable
 
 - type: entity # for sprites with a 2 colored layers
   abstract: true
   id: ClothingOuterClothingColorableDualColor
+  parent: LSGenericInhandsDualBase
   suffix: Colorable
   components:
   - type: Sprite
     layers:
-    - state: icon
+    - state: icon-primary
       map: [ "outerclothing-icon-primary" ]
-    - state: icon-color
+    - state: icon-secondary
       map: [ "outerclothing-icon-secondary" ]
   - type: Clothing
     clothingVisuals:
       outerClothing:
-      - state: equipped-OUTERCLOTHING
+      - state: equipped-OUTERCLOTHING-primary
         map: [ "outerclothing-equipped-primary" ]
-      - state: equipped-OUTERCLOTHING-color
+      - state: equipped-OUTERCLOTHING-secondary
         map: [ "outerclothing-equipped-secondary" ]
   - type: ColorableClothing
     available:
       - outerclothing-icon-primary:
-          icon: Primary
+          icon-primary: Primary
         outerclothing-icon-secondary:
-          icon-color: Secondary
+          icon-secondary: Secondary
         outerclothing-equipped-primary:
-          equipped-OUTERCLOTHING: Primary
+          equipped-OUTERCLOTHING-primary: Primary
         outerclothing-equipped-secondary:
-          equipped-OUTERCLOTHING-color: Secondary
+          equipped-OUTERCLOTHING-secondary: Secondary
+        hl-primary:
+          inhand-left-primary: Primary
+        hl-secondary:
+          inhand-left-secondary: Secondary
+        hr-primary:
+          inhand-right-primary: Primary
+        hr-secondary:
+          inhand-right-secondary: Secondary
     mappedColors:
       Primary: LSSilks
       Secondary: NTInteriorDesign
@@ -147,43 +110,3 @@
     tags:
     - ClothMade
     - Recyclable
-
-- type: entity # for sprites with a 2 colored layers, supporting inhands
-  abstract: true
-  parent: ClothingOuterClothingColorableDualColor
-  id: ClothingOuterClothingColorableDualColorInhand
-  suffix: Colorable
-  components:
-  - type: Item
-    inhandVisuals:
-      left:
-      - state: inhand-left
-        map: [ "hl-primary" ]
-      - state: inhand-left-color
-        map: [ "hl-secondary" ]
-      right:
-      - state: inhand-right
-        map: [ "hr-primary" ]
-      - state: inhand-right-color
-        map: [ "hr-secondary" ]
-  - type: ColorableClothing
-    available:
-      - outerclothing-icon-primary:
-          icon: Primary
-        outerclothing-icon-secondary:
-          icon-color: Secondary
-        outerclothing-equipped-primary:
-          equipped-OUTERCLOTHING: Primary
-        outerclothing-equipped-secondary:
-          equipped-OUTERCLOTHING-color: Secondary
-        hl-primary:
-          inhand-left: Primary
-        hl-secondary:
-          inhand-left-color: Secondary
-        hr-primary:
-          inhand-right: Primary
-        hr-secondary:
-          inhand-right-color: Secondary
-    mappedColors:
-      Primary: LSSilks
-      Secondary: NTInteriorDesign

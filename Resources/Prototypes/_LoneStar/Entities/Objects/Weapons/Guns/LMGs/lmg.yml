@@ -1,0 +1,122 @@
+- type: entity
+  id: LSWeaponLightMachineGunCzernica
+  name: czernica
+  parent:
+  - BaseC4Contraband
+  - NFBaseWeaponFrameLightMachineGunGorlex
+  description: An expendable light machine gun intended for crowd control and suppressive fire. Pre-loaded with 160 rounds; a red label reads "throw when empty".
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Weapons/Guns/LMGs/czernica.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+        shader: unshaded
+  - type: Clothing
+    sprite: _LoneStar/Objects/Weapons/Guns/LMGs/czernica.rsi
+  - type: NFWeaponDetails
+    manufacturer: weapon-details-manufacturer-steelbolt-tool-forge
+  - type: MagazineVisuals
+    magState: mag
+    steps: 4
+    zeroVisible: true
+  - type: SpeedModifiedOnWield
+    walkModifier: 0.85
+    sprintModifier: 0.66
+  - type: Gun
+    examineCaliber: gun-examine-caliber-40
+    fireRate: 7
+    minAngle: 2
+    maxAngle: 35
+    angleIncrease: -2.35
+    angleDecay: -5
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/lmg.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: BallisticAmmoProvider
+    proto: LSCartridgeCzernica
+    capacity: 160
+    whitelist: null
+    cycleable: false
+    mayTransfer: false
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+  - type: Prying
+  - type: Tool
+    qualities:
+      - Prying
+    useSound:
+      path: /Audio/Items/crowbar.ogg
+
+- type: entity
+  id: LSWeaponLightMachineGunAgwydon
+  name: agwydon
+  parent:
+  - BaseC4Contraband
+  - NFBaseWeaponLightMachineGunChamber20
+  - NFBaseWeaponFrameLightMachineGun
+  description: A relatively naked looking LMG, sacrifces magazine capacity to keep its frame small though this makes it harder to control.
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Weapons/Guns/LMGs/mar50.rsi
+    layers:
+      - state: base
+        map: ["enum.GunVisualLayers.Base"]
+      - state: mag-0
+        map: ["enum.GunVisualLayers.Mag"]
+  - type: Item
+    shape:
+    - 0,0,4,2
+  - type: Clothing
+    sprite: _RMC14/Objects/Weapons/Guns/LMGs/mar50.rsi
+  - type: NFWeaponDetails
+    manufacturer: weapon-details-manufacturer-frontier-gunsmith-consortium
+  - type: MagazineVisuals
+    magState: mag
+    steps: 1
+    zeroVisible: true
+  - type: SpeedModifiedOnWield
+    walkModifier: 0.9
+    sprintModifier: 0.8
+  - type: Gun
+    minAngle: 3.5
+    maxAngle: 22.5
+    angleIncrease: 2.2
+    angleDecay: 9
+    fireRate: 5
+    burstFireRate: 6
+    shotsPerBurst: 5
+    burstCooldown: 0.25
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
+    - Burst
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/lmg.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: LSMagazineDrumRifle30
+        insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - LSMagazineDrumRifle30
+      gun_chamber:
+        name: Chamber
+        startingItem: NFCartridgeRifle30
+        priority: 1
+        whitelist:
+          tags:
+            - NFCartridgeRifle30

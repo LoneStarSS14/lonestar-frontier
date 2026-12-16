@@ -245,7 +245,7 @@
   name: brute auto-injector
   parent: ChemicalMedipen
   id: BruteAutoInjector
-  description: A rapid dose of bicaridine and tranexamic acid, intended for combat applications.
+  description: A rapid dose of salicylic acid, bicaridine, and tranexamic acid, intended for combat applications. # LoneStar
   components:
   - type: Item
     inhandVisuals:
@@ -276,18 +276,24 @@
   - type: SolutionContainerManager
     solutions:
       pen:
-        maxVol: 20
+        # LoneStar start
+        maxVol: 25
         reagents:
+        - ReagentId: SalicylicAcid
+          Quantity: 10
         - ReagentId: Bicaridine
-          Quantity: 15
+          Quantity: 5
         - ReagentId: TranexamicAcid
           Quantity: 5
+        - ReagentId: Saline
+          Quantity: 5
+        # LoneStar end
 
 - type: entity
   name: burn auto-injector
   parent: ChemicalMedipen
   id: BurnAutoInjector
-  description: A rapid dose of dermaline and leporazine, intended for combat applications.
+  description: A rapid dose of oxandrolone, leporazine, and inaprovaline, intended for combat applications. # LoneStar
   components:
   - type: Item
     inhandVisuals:
@@ -318,12 +324,16 @@
   - type: SolutionContainerManager
     solutions:
       pen:
-        maxVol: 20
+        # LoneStar start
+        maxVol: 25
         reagents:
-        - ReagentId: Dermaline
+        - ReagentId: Oxandrolone
           Quantity: 10
         - ReagentId: Leporazine
           Quantity: 10
+        - ReagentId: Inaprovaline
+          Quantity: 5
+        # LoneStar end
 
 - type: entity
   name: rad auto-injector

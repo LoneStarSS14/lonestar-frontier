@@ -1,0 +1,11 @@
+
+- type: reaction
+  id: ReverseMicroplastics
+  requiredMixerCategories:
+  - Centrifuge
+  reactants:
+    Microplastics:
+      amount: 5
+  products:
+    SulfuricAcid: 2
+    Carbon: 3
