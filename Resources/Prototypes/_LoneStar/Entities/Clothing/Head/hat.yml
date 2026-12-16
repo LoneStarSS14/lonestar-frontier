@@ -42,3 +42,17 @@
   - type: ColorableClothing
     mappedColors:
       Base: LSSilks
+
+- type: entity
+  parent: [ ClothingHeadBase, ClothingHeadColorableDualColor ]
+  id: ClothingHeadHatMaidHeadbandAlt
+  name: maid headband
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Clothing/Head/Hat/maid-headband-alt.rsi
+  - type: Clothing
+    sprite: _LoneStar/Clothing/Head/Hat/maid-headband-alt.rsi
+  - type: ColorableClothing
+    mappedColors:
+      Primary: LSSilks
+      Secondary: LSSilks

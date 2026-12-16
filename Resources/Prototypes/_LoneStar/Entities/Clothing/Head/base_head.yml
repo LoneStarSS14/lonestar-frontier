@@ -3,6 +3,7 @@
 - type: entity # for sprites with a single colored layer
   abstract: true
   id: ClothingHeadColorableMono
+  parent: LSGenericInhandsMonoBase
   suffix: Colorable
   components:
   - type: Sprite
@@ -20,6 +21,10 @@
           icon: Base
         head-equipped:
           equipped-HELMET: Base
+        hl-color:
+          inhand-left: Base
+        hr-color:
+          inhand-right: Base
     mappedColors:
       Base: NTInteriorDesign
   - type: Tag
@@ -27,37 +32,10 @@
     - ClothMade
     - Recyclable
 
-- type: entity # for sprites with a set layer, and a single colored layer, supporting inhands
-  abstract: true
-  parent: ClothingHeadColorableMono
-  id: ClothingHeadColorableMonoInhand
-  suffix: Colorable
-  components:
-  - type: Item
-    inhandVisuals:
-      left:
-      - state: inhand-left
-        map: [ "hl-color" ]
-      right:
-      - state: inhand-right
-        map: [ "hr-color" ]
-  - type: ColorableClothing
-    available:
-      - head-icon:
-          icon: Base
-        head-equipped:
-          equipped-HELMET: Base
-        hl-color:
-          inhand-left: Base
-        hr-color:
-          inhand-right: Base
-    mappedColors:
-      Base: NTInteriorDesign
-
 - type: entity # for sprites with a set layer, and a single colored layer
   abstract: true
-  parent: ClothingHeadColorableMono
   id: ClothingHeadColorableBaseColor
+  parent: LSGenericInhandsMonoBase
   suffix: Colorable
   components:
   - type: Sprite
@@ -77,6 +55,10 @@
           icon-color: Base
         head-equipped:
           equipped-HELMET-color: Base
+        hl-color:
+          inhand-left-color: Base
+        hr-color:
+          inhand-right-color: Base
     mappedColors:
       Base: NTInteriorDesign
   - type: Tag
@@ -84,38 +66,10 @@
     - ClothMade
     - Recyclable
 
-- type: entity # for sprites with a set layer, and a single colored layer, supporting inhands
-  abstract: true
-  parent: ClothingHeadColorableBaseColor
-  id: ClothingHeadColorableBaseColorInhand
-  suffix: Colorable
-  components:
-  - type: Item
-    inhandVisuals:
-      left:
-      - state: inhand-left
-      - state: inhand-left-color
-        map: [ "hl-color" ]
-      right:
-      - state: inhand-right
-      - state: inhand-right-color
-        map: [ "hr-color" ]
-  - type: ColorableClothing
-    available:
-      - head-icon:
-          icon-color: Base
-        head-equipped:
-          equipped-HELMET-color: Base
-        hl-color:
-          inhand-left-color: Base
-        hr-color:
-          inhand-right-color: Base
-    mappedColors:
-      Base: NTInteriorDesign
-
 - type: entity # for sprites with a 2 colored layers
   abstract: true
   id: ClothingHeadColorableDualColor
+  parent: LSGenericInhandsDualBase
   suffix: Colorable
   components:
   - type: Sprite
@@ -141,42 +95,6 @@
           equipped-HELMET-primary: Primary
         head-equipped-secondary:
           equipped-HELMET-secondary: Secondary
-    mappedColors:
-      Primary: LSSilks
-      Secondary: NTInteriorDesign
-  - type: Tag
-    tags:
-    - ClothMade
-    - Recyclable
-
-- type: entity # for sprites with a 2 colored layers, supporting inhands
-  abstract: true
-  parent: ClothingHeadColorableDualColor
-  id: ClothingHeadColorableDualColorInhand
-  suffix: Colorable
-  components:
-  - type: Item
-    inhandVisuals:
-      left:
-      - state: inhand-left-primary
-        map: [ "hl-primary" ]
-      - state: inhand-left-secondary
-        map: [ "hl-secondary" ]
-      right:
-      - state: inhand-right-primary
-        map: [ "hr-primary" ]
-      - state: inhand-right-secondary
-        map: [ "hr-secondary" ]
-  - type: ColorableClothing
-    available:
-      - head-icon-primary:
-          icon-primary: Primary
-        head-icon-secondary:
-          icon-secondary: Secondary
-        head-equipped-primary:
-          equipped-HELMET-primary: Primary
-        head-equipped-secondary:
-          equipped-HELMET-secondary: Secondary
         hl-primary:
           inhand-left-primary: Primary
         hl-secondary:
@@ -188,3 +106,7 @@
     mappedColors:
       Primary: LSSilks
       Secondary: NTInteriorDesign
+  - type: Tag
+    tags:
+    - ClothMade
+    - Recyclable
