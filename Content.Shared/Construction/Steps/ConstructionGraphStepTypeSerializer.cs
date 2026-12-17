@@ -19,9 +19,16 @@ namespace Content.Shared.Construction.Steps
             //Frontier
             if (node.Has("part"))
             {
-                return typeof(MachinePartConstructionGraphStep);
+                return typeof(MachinePartStackConstructionGraphStep); // LoneStar
             }
             //End Frontier
+
+            // LoneStar start
+            if (node.Has("machinePart"))
+            {
+                return typeof(MachinePartConstructionGraphStep);
+            }
+            // LoneStar end
 
             if (node.Has("tool"))
             {

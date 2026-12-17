@@ -207,7 +207,7 @@ namespace Content.Server.Construction
                         break;
 
                     //Frontier : duplicated code to handle initial construction using machine part stacks instead of material ones
-                    case MachinePartConstructionGraphStep machinePartStep:
+                    case MachinePartStackConstructionGraphStep machinePartStep: // LoneStar
                         foreach (var entity in EnumerateNearby(user))
                         {
                             if (!machinePartStep.EntityValid(entity, out var stack))
