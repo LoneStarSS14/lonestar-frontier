@@ -5,10 +5,7 @@
     - id: NFBlueprintWeaponLaserCannon
     - id: NFBlueprintWeaponXrayCannon
     - id: NFBlueprintWeaponTemperatureGun
-      orGroup: Blueprints
     - id: FloofBlueprintWeaponLaserPrototypePulseRifle # Floof - Adding the Prototype Pulse Rifle Blueprint to the loot pool
-      prob: 0.2
-      orGroup: Blueprints
 
 - type: entity
   abstract: true
