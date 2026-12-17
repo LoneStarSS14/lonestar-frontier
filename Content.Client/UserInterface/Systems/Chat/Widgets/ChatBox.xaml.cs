@@ -90,6 +90,8 @@ public partial class ChatBox : UIWidget
     {
         if (focused != _focused)
         {
+            if (focused) // LoneStar
+                _controller.CurrentChannel = SelectedChannel; // LoneStar
             _controller.NotifyChatFocus(focused);
             _focused = focused;
         }
@@ -456,9 +458,7 @@ public partial class ChatBox : UIWidget
 
     private int GetLineBreaks()
     {
-        // Warn typing indicator about focus
-        _controller.CurrentChannel = SelectedChannel; // DeltaV - Alt Chat Indicators
-        _controller.NotifyChatFocus(true);
+        return GetLineBreaks(out var _);
     }
 
     private int GetLineBreaks(out int cursorLine)
