@@ -1,20 +1,16 @@
 using System.Linq;
 using System.Threading;
 using Content.Server.Salvage.Expeditions;
-using Content.Server.Salvage.Expeditions.Structure;
 using Content.Shared.CCVar;
 using Content.Shared.Popups;
 using Content.Shared.Examine;
-using Content.Shared.Random.Helpers;
 using Content.Shared.Salvage.Expeditions;
 using Content.Shared.Shuttles.Components;
-using Robust.Shared.Audio;
 using Robust.Shared.CPUJob.JobQueues;
 using Robust.Shared.CPUJob.JobQueues.Queues;
 using Robust.Shared.GameStates;
 using Robust.Shared.Map;
 using Content.Server._NF.Salvage.Expeditions; // _CS
-using Content.Server.Station.Components; // _CS
 using Content.Shared.Procedural; // _CS
 using Content.Shared.Salvage; // _CS
 using Robust.Shared.Prototypes; // _CS
@@ -22,6 +18,7 @@ using Content.Shared._NF.CCVar; // _CS
 using Robust.Shared.Configuration;
 using Content.Shared.Ghost;
 using System.Numerics; // _CS
+using Content.Shared.Station.Components; // Frontier
 
 namespace Content.Server.Salvage;
 
@@ -61,7 +58,7 @@ public sealed partial class SalvageSystem
         SubscribeLocalEvent<SalvageExpeditionComponent, ComponentGetState>(OnExpeditionGetState);
         SubscribeLocalEvent<SalvageExpeditionComponent, EntityTerminatingEvent>(OnMapTerminating); // _CS
 
-        SubscribeLocalEvent<SalvageStructureComponent, ExaminedEvent>(OnStructureExamine);
+        SubscribeLocalEvent<SalvageStructureComponent, ExaminedEvent>(OnStructureExamine); // Frontier
 
         _cooldown = _cfgManager.GetCVar(CCVars.SalvageExpeditionCooldown);
         Subs.CVar(_cfgManager, CCVars.SalvageExpeditionCooldown, SetCooldownChange);
@@ -385,6 +382,7 @@ public sealed partial class SalvageSystem
         _salvageQueue.EnqueueJob(job);
     }
 
+    // Frontier: Restore salvage structure examine, exped job handling, ghost reparenting
     private void OnStructureExamine(EntityUid uid, SalvageStructureComponent component, ExaminedEvent args)
     {
         args.PushMarkup(Loc.GetString("salvage-expedition-structure-examine"));

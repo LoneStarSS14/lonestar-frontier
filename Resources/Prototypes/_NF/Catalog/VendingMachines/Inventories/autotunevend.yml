@@ -1,48 +1,64 @@
+## LoneStar, made all entries infinite.
+
 - type: vendingMachineInventory
   id: AutoTuneVendInventory
   startingInventory:
-    TrumpetInstrument: 2
-    TromboneInstrument: 2
-    FrenchHornInstrument: 2
-    SaxophoneInstrument: 2
-    EuphoniumInstrument: 2
-    AcousticGuitarInstrument: 2
-    ElectricGuitarInstrument: 2
-    BassGuitarInstrument: 2
-    RockGuitarInstrument: 2
-    BanjoInstrument: 2
-    ViolinInstrument: 2
-    CelloInstrument: 2
-    ViolaInstrument: 2
-    RecorderInstrument: 2
-    BagpipeInstrument: 2
-    ClarinetInstrument: 2
-    FluteInstrument: 2
-    HarmonicaInstrument: 2
-    OcarinaInstrument: 2
-    PanFluteInstrument: 2
-    SynthesizerInstrument: 2
-    AccordionInstrument: 2
-    KalimbaInstrument: 2
-    WoodblockInstrument: 2
-    GlockenspielInstrument: 2
-    BikeHornInstrument: 1 # Not actully bad as you might think
-    MusicBoxInstrument: 1
-    XylophoneInstrument: 1
-    MicrophoneInstrument: 1
-    MusicalLungInstrument: 1 # This actully sound ok somehow
-    TubaInstrumentFlatpack: 1
-    HarpInstrumentFlatpack: 1
-    ContrabassInstrumentFlatpack: 1
-    VibraphoneInstrumentFlatpack: 1
-    MarimbaInstrumentFlatpack: 1
-    TomDrumsInstrumentFlatpack: 1
-    TimpaniInstrumentFlatpack: 1
-    TaikoInstrumentFlatpack: 1
-    MinimoogInstrumentFlatpack: 1
-    ChurchOrganInstrumentFlatpack: 1
-    PianoInstrumentFlatpack: 1
-    UprightPianoInstrumentFlatpack: 1
+    TrumpetInstrument: 4294967295
+    TromboneInstrument: 4294967295
+    FrenchHornInstrument: 4294967295
+    SaxophoneInstrument: 4294967295
+    EuphoniumInstrument: 4294967295
+    AcousticGuitarInstrument: 4294967295
+    ElectricGuitarInstrument: 4294967295
+    BassGuitarInstrument: 4294967295
+    RockGuitarInstrument: 4294967295
+    BanjoInstrument: 4294967295
+    ViolinInstrument: 4294967295
+    CelloInstrument: 4294967295
+    ViolaInstrument: 4294967295
+    RecorderInstrument: 4294967295
+    BagpipeInstrument: 4294967295
+    ClarinetInstrument: 4294967295
+    FluteInstrument: 4294967295
+    HarmonicaInstrument: 4294967295
+    OcarinaInstrument: 4294967295
+    PanFluteInstrument: 4294967295
+    SynthesizerInstrument: 4294967295
+    AccordionInstrument: 4294967295
+    KalimbaInstrument: 4294967295
+    WoodblockInstrument: 4294967295
+    GlockenspielInstrument: 4294967295
+    BikeHornInstrument: 4294967295
+    MusicBoxInstrument: 4294967295
+    XylophoneInstrument: 4294967295
+    MicrophoneInstrument: 4294967295
+    MusicalLungInstrument: 4294967295
+    TubaInstrumentFlatpack: 4294967295
+    HarpInstrumentFlatpack: 4294967295
+    ContrabassInstrumentFlatpack: 4294967295
+    VibraphoneInstrumentFlatpack: 4294967295
+    MarimbaInstrumentFlatpack: 4294967295
+    TomDrumsInstrumentFlatpack: 4294967295
+    TimpaniInstrumentFlatpack: 4294967295
+    TaikoInstrumentFlatpack: 4294967295
+    MinimoogInstrumentFlatpack: 4294967295
+    ChurchOrganInstrumentFlatpack: 4294967295
+    PianoInstrumentFlatpack: 4294967295
+    UprightPianoInstrumentFlatpack: 4294967295
+    LSRecordCorporate: 4294967295
+    LSRecordDelta: 4294967295
+    LSRecordSpace: 4294967295
+    LSRecordWestern: 4294967295
+    LSRecordJazz: 4294967295
+    LSRecordPirate: 4294967295
+    LSRecordPunk: 4294967295
+    LSRecordDream: 4294967295
+    LSRecordBee: 4294967295
+    LSRecordChill: 4294967295
+    LSRecordClassical: 4294967295
+    LSRecordMetal: 4294967295
+    LSRecordParty: 4294967295
+    LSRecordGolden: 4294967295
   contrabandInventory:
 #    SeashellInstrument: 1 This is actully just static noises
 #    ReverseCymbalsInstrument: 1 Sounds bad
@@ -50,7 +66,8 @@
 #    HelicopterInstrument: 1 Sounds bad
 #    BirdToyInstrument: 1 Sounds bad
 #    GunpetInstrument: 1 Sounds bad
-    Rickenbacker4003Instrument: 1
+    Rickenbacker4003Instrument: 4294967295
+    LSRecordBloodRed: 4294967295 # LoneStar
   emaggedInventory:
-#    SuperSynthesizerInstrument: 1 # Can crash the server with some MIDI
+    # SuperSynthesizerInstrument: 1 # LoneStar
     Rickenbacker4001Instrument: 1

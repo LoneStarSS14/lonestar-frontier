@@ -8,7 +8,7 @@
 
 - type: entity
   name: large plate
-  parent: BaseItem
+  parent: [ BaseItem, BaseArmorPlateBreakable ] # LoneStar
   id: FoodPlate
   description: A large plate, excellent for bread.
   components:
@@ -55,6 +55,17 @@
   - type: Tag
     tags:
     - Trash
+    - ArmorPlateArmor # LoneStar
+    - ArmorPlateBreakable # LoneStar
+  # LoneStar start
+  - type: ArmorPlateItem
+    maxDurability: 5
+    staminaDamageMultiplier: 2.0
+    absorptionRatios:
+      Blunt: 0.75
+      Slash: 0.75
+      Piercing: 0.75
+  # LoneStar end
   - type: PhysicalComposition
     materialComposition:
       Glass: 60
@@ -128,6 +139,15 @@
   - type: StaticPrice # Frontier
     price: 3 # Frontier
   - type: NFCookware # Frontier
+  # LoneStar start
+  - type: ArmorPlateItem
+    maxDurability: 5
+    staminaDamageMultiplier: 2.0
+    absorptionRatios:
+      Blunt: 0.5
+      Slash: 0.5
+      Piercing: 0.5
+  # LoneStar end
 
 - type: entity
   parent: FoodPlateTrash

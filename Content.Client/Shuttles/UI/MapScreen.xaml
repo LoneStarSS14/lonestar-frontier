@@ -11,13 +11,12 @@
                              HorizontalExpand="True"
                              VerticalExpand="True"
                              VerticalAlignment="Stretch"/>
-            <controls:BoxContainer Name="RightDisplayMap"
+            <controls:ScrollContainer VerticalExpand="True" MinWidth="256" MaxWidth="256" HScrollEnabled="False" Margin="5 0 5 5">
+              <controls:BoxContainer Name="RightDisplayMap"
                           VerticalAlignment="Top"
-                          MinWidth="256"
-                          MaxWidth="256"
-                          Margin="5 0 5 5"
                           Orientation="Vertical"
-                          VerticalExpand="True">
+                          VerticalExpand="True"
+                          HorizontalExpand="True">
                 <controls1:StripeBack
                     MinSize="48 48">
                     <controls:Label Name="MapDisplayLabel" Text="{controls:Loc 'shuttle-console-ftl-label'}"
@@ -62,6 +61,7 @@
                                   Orientation="Vertical"
                                   VerticalExpand="True"/>
                 </controls:ScrollContainer>
-            </controls:BoxContainer>
-        </controls:BoxContainer>
+              </controls:BoxContainer>
+              </controls:BoxContainer>
+            </controls:ScrollContainer>
 </controls:BoxContainer>

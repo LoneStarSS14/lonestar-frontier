@@ -4,8 +4,8 @@ namespace Content.Server._NF.Salvage;
 ///     This component is attached to grids when a salvage mob is
 ///     spawned on them.
 ///     This attachment is done by SalvageMobRestrictionsSystem.
-///     *Simply put, when this component is removed, the mobs die.*
-///     *This applies even if the mobs are off-grid at the time.*
+///     Mobs still on the linked grid are destroyed when this component is removed. // LoneStar
+///     Mobs that have left it are released from grid cleanup. // LoneStar
 /// </summary>
 [RegisterComponent]
 public sealed partial class SalvageMobRestrictionsGridComponent : Component

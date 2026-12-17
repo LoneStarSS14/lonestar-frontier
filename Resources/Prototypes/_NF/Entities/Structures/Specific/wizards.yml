@@ -56,9 +56,21 @@
     supplyRate: 6666
     supplyRampRate: 666
     supplyRampTolerance: 666
-  - type: GeneratorExhaustGas
-    gasType: WaterVapor
-    moleRatio: 0.35
+  # LoneStar start
+  # - type: GeneratorExhaustGas # Hey frontier, this doesnt do anything.
+  #   gasType: WaterVapor
+  #   moleRatio: 0.35
+  - type: PowerSupplierAdjacencyBonus
+    heatPerSecond: 6666
+    factor: 0.66
+    groups:
+    - InfernalCore
+  - type: AtmosphericPowerSupplier
+    minTemperature: 0
+    maxTemperature: 666
+    minPressure: 66
+    maxPressure: 666
+  # LoneStar end
   - type: RadiationSource
     intensity: 1
   - type: Sprite
@@ -125,6 +137,8 @@
           type: JukeboxBoundUserInterface
         enum.WiresUiKey.Key:
           type: WiresBoundUserInterface
+        enum.StorageUiKey.Key:
+          type: StorageBoundUserInterface
   - type: Damageable
     damageContainer: StructuralInorganic
     damageModifierSet: Metallic
@@ -141,6 +155,21 @@
         layer:
         - MachineLayer
         density: 200
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+  - type: Storage
+    maxItemSize: Normal
+    grid:
+    - 0,0,7,5
+    openOnActivate: false
+    whitelist:
+      components:
+      - JukeboxContainer
+  - type: StorageFill
+    contents:
+    - id: LSRecordWizard # LoneStar
+
 
 #region Inf. canisters
 - type: entity

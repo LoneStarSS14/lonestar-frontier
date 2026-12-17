@@ -5075,3 +5075,159 @@ Entries:
   id: 541
   time: '2026-12-02T14:03:30.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/346
+- author: archee1
+  changes:
+    - type: Fix
+      message: Carbosulfonate is now named correctly
+  id: 542
+  time: '2026-12-09T16:15:33.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/366
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        RTG now emit extra power for each other adjacent RTG, with a fixed
+        amount of heat emitted while doing so.
+    - type: Tweak
+      message: >-
+        RTG produce 7.5kw down from 8kw, with B-RTGs matching to 15kw down from
+        16kw.
+    - type: Tweak
+      message: RTG now require a regular atmosphere to function properly.
+    - type: Tweak
+      message: RTG now have an indicator light to reflect its current state.
+    - type: Tweak
+      message: >-
+        Broken RTG no longer lose power output but emit more heat and have a
+        higher adjacency bonus.
+  id: 543
+  time: '2026-12-10T06:31:23.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/367
+- author: archee1
+  changes:
+    - type: Tweak
+      message: SMES textures have been changed.
+  id: 544
+  time: '2026-12-10T15:49:41.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/368
+- author: archee1
+  changes:
+    - type: Fix
+      message: Removing armor plates by verb-menu now displays text.
+  id: 545
+  time: '2026-12-11T03:05:02.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/369
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        Infernal cores now gain 0.66x extra power from adjacency and heat rooms
+        immensely
+    - type: Fix
+      message: RTGs now properly do not emit heat when isolated
+  id: 546
+  time: '2026-12-12T19:38:58.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/372
+- author: archee1
+  changes:
+    - type: Tweak
+      message: >-
+        Brute and Burn medipens now use Salicylic acid & Oxandrolone
+        respectively.
+    - type: Fix
+      message: >-
+        Styptic Powder and its similar contact spray chems now properly effect
+        all species.
+    - type: Tweak
+      message: >-
+        Plastic now gives back an equivalent amount of chemicals that it takes
+        to produce via chemicals.
+    - type: Tweak
+      message: Microplastics can be centrifuged for carbon and sulfuric acid.
+  id: 547
+  time: '2026-12-13T03:33:15.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/373
+- author: archee1
+  changes:
+    - type: Tweak
+      message: >-
+        PDAs and Wallets no longer need a jumpsuit to be equipped, and do not
+        drop from switching jumpsuits.
+    - type: Tweak
+      message: PDAs are now invisible when worn on the player in all situations.
+    - type: Add
+      message: >-
+        A new invisible messenger bag can now be found via loadout or the
+        clothesmate.
+    - type: Tweak
+      message: Dressers are now sized 10x6. (up from 8x5)
+  id: 548
+  time: '2026-12-13T03:34:03.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/374
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        6 new guns split between LSRD and Freelancers as unique findables, of
+        them; 2 LMGs 2 Pistols, 1 Shotgun, 1 Rifle
+    - type: Tweak
+      message: Replaced revolver textures with goob's sprites.
+    - type: Tweak
+      message: >-
+        Reverted the L6 to 6 firerate down from 8 and made it slightly heavier
+        to wield.
+  id: 549
+  time: '2026-12-15T20:14:47.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/375
+- author: archee1
+  changes:
+    - type: Add
+      message: Rules are now in the guidebook.
+    - type: Tweak
+      message: >-
+        Server rules have been modified slightly from those stated on discord,
+        however intent is preserved throughout most.
+    - type: Add
+      message: Station guards now have an SOP
+    - type: Add
+      message: >-
+        SOP now feature 'restriction' sections which are the exact things your
+        job needs to treat as rules.
+    - type: Tweak
+      message: >-
+        Smuggling as a crime is now "Deliberate transit of contraband into or
+        out of the sector's controlled space."
+    - type: Tweak
+      message: >-
+        Possession as a crime is now "Carrying an item considered illegal while
+        on a ColComm-managed POI."
+  id: 550
+  time: '2026-12-15T20:20:17.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/365
+- author: archee1
+  changes:
+    - type: Add
+      message: 3 new jackets and 1 maid headband, all in the autodrobe.
+    - type: Tweak
+      message: >-
+        The bomber jacket is now split into 4 items found at the clothesmate,
+        instead of the autodrobe.
+    - type: Tweak
+      message: Colored hats and outerwear now use a generic inhand sprite
+  id: 551
+  time: '2026-12-16T03:37:37.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/376
+- author: Wolfhauler
+  changes:
+    - type: Fix
+      message: Thermomachines using 1kw instead of intended clamp on heat capacity
+  id: 552
+  time: '2026-12-16T04:32:55.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/371
+- author: archee1
+  changes:
+    - type: Add
+      message: Upstreaming of another frontier upstreaming PR
+  id: 553
+  time: '2026-12-17T03:40:29.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/370

@@ -1,0 +1,32 @@
+
+- type: listing
+  id: LSUplinkFreelancerMagazineShotgunBig
+  name: uplink-security-ls-shotgun-big-magazine-name
+  description: uplink-security-ls-shotgun-big-magazine-desc
+  productEntity: LSMagazineShotgunBig
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/xm51.rsi, state: icon }
+  cost:
+    Doubloon: 2
+  categories:
+    - UplinkPirateAmmo
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink
+
+- type: listing
+  id: LSUplinkFreelancerMagazineShotgunBigOverpressure
+  name: uplink-security-ls-shotgun-big-magazine-overpressure-name
+  description: uplink-security-ls-shotgun-big-magazine-overpressure-desc
+  productEntity: LSMagazineShotgunBigOverpressure
+  icon: { sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Magazines/xm51.rsi, state: icon-overpressure }
+  cost:
+    Doubloon: 3
+  categories:
+    - UplinkPirateAmmo
+  conditions:
+    - !type:StoreWhitelistCondition
+      whitelist:
+        tags:
+          - PirateUplink

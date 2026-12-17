@@ -7,6 +7,14 @@
   - type: Implanter
     implant: MedicalTrackingImplant
 
+- type: entity 
+  id: WehImplanter
+  name: weh implanter
+  parent: BaseImplantOnlyImplanter
+  components:
+    - type: Implanter
+      implant: WehImplant
+
 - type: entity
   id: FreelanceTrackingImplanter
   name: freelance tracking implanter
@@ -16,6 +24,14 @@
   components:
   - type: Implanter
     implant: FreelanceTrackingImplant
+
+- type: entity
+  id: NFSDTrackingImplanter
+  name: nfsd tracking implanter
+  parent: TrackingImplanter
+  components:
+  - type: Implanter
+    implant: NFSDTrackingImplant
 
 - type: entity
   id: DeathAcidifierImplanterNF

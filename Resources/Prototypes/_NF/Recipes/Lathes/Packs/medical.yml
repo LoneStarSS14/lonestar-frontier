@@ -12,6 +12,11 @@
   - CraftMedicalBag
   - CraftClothingEyesHudMedical
   - CraftClothingEyesEyepatchHudMedical
+  # LoneStar
+  - MedicalSprayBottleStypticPowder
+  - MedicalSprayBottleSilverSulfadiazine
+  - MedicalSprayBottleSynthcells
+  - MedicalSprayBottleSynthflesh
 
 - type: latheRecipePack
   id: NFTopicalsStatic
@@ -32,6 +37,7 @@
   - ClothingHandsGlovesLatex
   - ClothingHandsGlovesNitrile
   - ClothingMaskSterile
+  - NFClothingNeckCardMedic
 
 - type: latheRecipePack
   id: NFChemistryBasicStatic

@@ -1,7 +1,7 @@
 #region WizDen
 - type: entity
   id: NFWeaponRifleBarlowsBolt
-  parent: [ BaseC1Contraband, NFBaseWeaponRifleChamber30, NFBaseWeaponFrameRifleSteelbolt, BaseGunMelee ]
+  parent: [ BaseC1Contraband, NFBaseGunMeleeAttackBayonet, NFBaseWeaponRifleChamber30, NFBaseWeaponFrameRifleSteelbolt ]
   name: Barlows bolt-action rifle # Renamed: real brand name
   description: A weapon for hunting, or endless trench warfare. Equipped with bayonet.
   components:
@@ -15,7 +15,7 @@
 - type: entity
   id: NFWeaponRifleMusket
   # _CS Start: Align musket with the 30-caliber chamber parent used by steelbolt bolt-action balance.
-  parent: [ BaseC1Contraband, NFBaseWeaponRifleChamber30, NFBaseWeaponFrameRifleSteelbolt, BaseGunMelee ]
+  parent: [ BaseC1Contraband, NFBaseGunMeleeAttackBayonet, NFBaseWeaponRifleChamber30, NFBaseWeaponFrameRifleSteelbolt ]
   # _CS End: Align musket with the 30-caliber chamber parent used by steelbolt bolt-action balance.
   name: musket
   description: This should've been in a museum long before you were born.
@@ -83,7 +83,7 @@
 
 - type: entity
   id: NFWeaponRifleSVS
-  parent: [ BaseC1Contraband, BaseGunMelee, NFBaseItemWeaponGunMagazineFed, NFBaseWeaponRifleAssaultChamber30LowCapacity, NFBaseWeaponFrameRifleFrontierGunsmith ]
+  parent: [ BaseC1Contraband, NFBaseGunMeleeAttackBayonet, NFBaseItemWeaponGunMagazineFed, NFBaseWeaponRifleAssaultChamber30LowCapacity, NFBaseWeaponFrameRifleFrontierGunsmith ]
   name: SVS-42
   description: Originally designed by Samonov, this old surplus battle rifle looks like it's seen a few wars. Equipped with bayonet.
   components:

@@ -52,6 +52,18 @@
   - type: Sprite
     sprite: _NF/Objects/Fun/Plushies/lizard.rsi
     state: plushie_engineer
+  - type: Item
+    sprite: _NF/Objects/Fun/Plushies/lizard.rsi
+    heldPrefix: engineer
+  - type: Clothing
+    sprite: _NF/Objects/Fun/Plushies/lizard.rsi
+    slots:
+    - HEAD
+    quickEquip: false
+    clothingVisuals:
+      head:
+      - state: engineer-equipped-HELMET
+        offset: "0, 0.03"
   - type: FoodSequenceElement
     entries:
       CottonBurger: NFPlushieEngineer
@@ -68,6 +80,18 @@
   - type: FoodSequenceElement
     entries:
       CottonBurger: NFPlushieConstruction
+
+- type: entity
+  abstract: true # LoneStar
+  parent: [PlushieLizard, BaseHandheldInstrument]
+  id: NFPlushieLizardMusician #Weh!
+  name: squeaky lizard plushie
+  components:
+  - type: Instrument
+    program: 1
+    bank: 101
+  - type: StaticPrice
+    price: 400
 
 - type: entity
   parent: PlushieLizard
@@ -528,9 +552,9 @@
   description: You look at the cute moth plushie with your eyes, and it stares back at you with its evil eyes. It is a plushie, but it is also very evil.
   components:
   - type: Sprite
-    sprite: _LoneStar/Objects/Fun/evilmoffplushie.rsi 
+    sprite: _LoneStar/Objects/Fun/evilmoffplushie.rsi
     state: evilmoffplushie
-  - type: EmitSoundOnUse 
+  - type: EmitSoundOnUse
     sound:
       path: /Audio/Voice/Moth/moth_chitter.ogg
   - type: EmitSoundOnLand
@@ -551,7 +575,7 @@
   - type: Food
     requiresSpecialDigestion: true
     useSound:
-      path: /Audio/Voice/Moth/moth_chitter.ogg 
+      path: /Audio/Voice/Moth/moth_chitter.ogg
   - type: FoodSequenceElement
     entries:
       CottonBurger: PlushieYarrMoth # lone star: End
@@ -954,6 +978,9 @@
     sound:
       path: /Audio/_NF/Voice/Goblin/goblin_cackle_2.ogg
   - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 1
     wideAnimationRotation: 180
     soundHit:
       path: /Audio/_NF/Voice/Goblin/goblin_scream_1.ogg

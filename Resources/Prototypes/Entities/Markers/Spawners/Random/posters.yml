@@ -125,6 +125,7 @@
       - NFPosterContrabandCloudWatchers
       - NFPosterContrabandGoblinLeague
       - NFPosterContrabandEms
+      - NFPosterContrabandSsfLogo
       # End Frontier
     chance: 1
 

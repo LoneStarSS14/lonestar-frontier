@@ -1,0 +1,34 @@
+
+- type: reagent
+  id: Rhymatine
+  name: reagent-name-rhymatine
+  group: Medicine
+  desc: reagent-desc-rhymatine
+  physicalDesc: reagent-physical-desc-translucent
+  flavor: medicine
+  worksOnTheDead: true
+  color: "#03fc9d"
+  metabolisms:
+    Medicine:
+      metabolismRate: 0.75
+      effects:
+      - !type:HealthChange
+        damage:
+          types:
+            Cellular: -2.5
+            Shock: 1.25
+            Cold: 1.25
+      - !type:HealthChange
+        conditions:
+        - !type:ReagentThreshold
+          min: 10
+        damage:
+          types:
+            Asphyxiation: 3 # 6 # Omu, un-nerfed this does ~7.5 vital/s or 15 total in overdose
+            Cold: 3 # 6 # Omu, post-nerf it does about 4-ish vital/s due to asphyx recovery
+          groups:
+            Brute: 0.5
+      - !type:Jitter
+        conditions:
+        - !type:ReagentThreshold
+          min: 10

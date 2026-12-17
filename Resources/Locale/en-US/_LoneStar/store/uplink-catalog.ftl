@@ -52,3 +52,6 @@ uplink-chemicalcrated-desc = A chemical crate containing the D group of chemical
 
 uplink-rifle-barlows-name = Barlows
 uplink-rifle-barlows-desc = An old rifle made for hunting or trench warfare. Grab your free sample. Now go do a crime!
+
+uplink-armor-plate-padding-elite-name = Armor Padding (Elite)
+uplink-armor-plate-padding-elite-desc = A high-grade armor padding designed to mimic the resistances of the elite web vest. While having some short comings compared to its inspiration it can fit in most non-armored outerwear and some softsuits/EVA.

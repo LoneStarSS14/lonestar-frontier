@@ -6,7 +6,7 @@ using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Audio.Components;
-using Robust.Shared.Input;
+// using Robust.Shared.Input; // LoneStar
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 using FancyWindow = Content.Client.UserInterface.Controls.FancyWindow;
@@ -31,11 +31,10 @@ public sealed partial class JukeboxMenu : FancyWindow
     public event Action? OnStopPressed;
     public event Action<JukeboxPlaybackMode>? OnModeChanged; // Frontier
     public event Action<ProtoId<JukeboxPrototype>>? OnSongSelected;
-    public event Action<float>? SetTime;
+    // public event Action<float>? SetTime; // LoneStar
 
     private EntityUid? _audio;
-
-    private float _lockTimer;
+    // private float _lockTimer; // LoneStar
 
     public JukeboxMenu()
     {
@@ -62,9 +61,10 @@ public sealed partial class JukeboxMenu : FancyWindow
         {
             OnStopPressed?.Invoke();
         };
-        PlaybackSlider.OnReleased += PlaybackSliderKeyUp;
+        PlaybackSlider.Disabled = true; // LoneStar
 
         // Frontier: Shuffle & Repeat
+        // LoneStar start; Jukebox UX
         ShuffleButton.OnToggled += args =>
         {
             RepeatButton.Pressed = false;
@@ -75,6 +75,7 @@ public sealed partial class JukeboxMenu : FancyWindow
             ShuffleButton.Pressed = false;
             OnModeChanged?.Invoke(RepeatButton.Pressed ? JukeboxPlaybackMode.Repeat : JukeboxPlaybackMode.Single);
         };
+        // LoneStar end
         // End Frontier: Shuffle & Repeat
 
         SetPlayPauseButton(_audioSystem.IsPlaying(_audio), force: true);
@@ -90,27 +91,29 @@ public sealed partial class JukeboxMenu : FancyWindow
         _audio = audio;
     }
 
-    private void PlaybackSliderKeyUp(Slider args)
-    {
-        SetTime?.Invoke(PlaybackSlider.Value);
-        _lockTimer = 0.5f;
-    }
+    // private void PlaybackSliderKeyUp(Slider args) // LoneStar
+    // {
+    //     SetTime?.Invoke(PlaybackSlider.Value);
+    //     _lockTimer = 0.5f;
+    // }
 
     /// <summary>
     /// Re-populates the list of jukebox prototypes available.
     /// </summary>
-    public void Populate(IEnumerable<JukeboxPrototype> jukeboxProtos)
+    // LoneStar start; Jukebox UX
+    public void Populate(IEnumerable<(string RecordName, IEnumerable<JukeboxPrototype> Tracks)> records)
     {
         MusicList.Clear();
 
-        var jukeboxProtoList = jukeboxProtos.ToList(); // Frontier: Sort the jukebox list
-        jukeboxProtoList.Sort((p1, p2) => p1.Name.CompareTo(p2.Name)); // Frontier
-
-        foreach (var entry in jukeboxProtoList) // Frontier: jukeboxProtoList<jukeboxProtos
+        foreach (var (recordName, tracks) in records)
         {
-            MusicList.AddItem(entry.Name, metadata: entry.ID);
+            MusicList.AddItem($"— {recordName} —", selectable: false);
+
+            foreach (var track in tracks.OrderBy(track => track.Name))
+                MusicList.AddItem(track.Name, metadata: track.ID);
         }
     }
+    // LoneStar end
 
     public void SetPlayPauseButton(bool playing, bool force = false)
     {
@@ -139,12 +142,12 @@ public sealed partial class JukeboxMenu : FancyWindow
     {
         base.FrameUpdate(args);
 
-        if (_lockTimer > 0f)
-        {
-            _lockTimer -= args.DeltaSeconds;
-        }
+        // if (_lockTimer > 0f) // LoneStar
+        // {
+        //     _lockTimer -= args.DeltaSeconds;
+        // }
 
-        PlaybackSlider.Disabled = _lockTimer > 0f;
+        // PlaybackSlider.Disabled = _lockTimer > 0f;
 
         if (_entManager.TryGetComponent(_audio, out AudioComponent? audio))
         {
@@ -155,9 +158,8 @@ public sealed partial class JukeboxMenu : FancyWindow
             DurationLabel.Text = $"00:00 / 00:00";
         }
 
-        if (PlaybackSlider.Grabbed)
-            return;
-
+        // if (PlaybackSlider.Grabbed) // LoneStar
+        //     return;
         if (audio != null || _entManager.TryGetComponent(_audio, out audio))
         {
             PlaybackSlider.SetValueWithoutEvent(audio.PlaybackPosition);

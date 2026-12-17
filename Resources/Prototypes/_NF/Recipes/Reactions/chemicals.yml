@@ -1,5 +1,5 @@
 - type: reaction
-  id : SalicylicAcid
+  id : Carbosulfonate # LoneStar
   reactants:
     Phenol:
       amount: 1
@@ -12,4 +12,4 @@
     Oxygen:
       amount: 1
   products:
-    SalicylicAcid: 5
+    Carbosulfonate: 5 # LoneStar

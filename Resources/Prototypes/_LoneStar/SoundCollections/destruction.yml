@@ -1,0 +1,9 @@
+- type: soundCollection
+  id: CeramicBreak
+  files:
+  - /Audio/_LoneStar/Effects/ceramic_break-01.ogg
+  - /Audio/_LoneStar/Effects/ceramic_break-02.ogg
+  - /Audio/_LoneStar/Effects/ceramic_break-03.ogg
+  - /Audio/_LoneStar/Effects/ceramic_break-04.ogg
+  - /Audio/_LoneStar/Effects/ceramic_break-05.ogg
+  - /Audio/_LoneStar/Effects/ceramic_break-06.ogg

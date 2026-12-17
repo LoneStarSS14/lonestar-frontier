@@ -1,5 +1,7 @@
 - type: entity
-  parent: ClothingOuterBase
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterBase
   id: ClothingOuterArmorGladiator
   name: gladiator armor
   description: A good old set of boiled leather armor fit with buckles, belts, and a decorated pauldron. Are you not entertained?
@@ -16,7 +18,9 @@
         Piercing: 0.8
 
 - type: entity
-  parent: ClothingOuterBase
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterBase
   id: ClothingOuterArmorKendoBogu
   name: bogu
   description: A set of armor used in Kendo. It covers the waist, torso, and hands.
@@ -35,7 +39,9 @@
     sprintModifier: 0.85
 
 - type: entity
-  parent: [ClothingOuterBase, NotContraband] # Frontier: added BaseC2Contraband
+  parent:
+  - ArmorPlateBreakableBase # LoneStar
+  - ClothingOuterBase
   id: ClothingOuterArmorTouseiGusoku
   name: tousei-gusoku
   description: A modern replica of a Ni-mai-do Gusoku armor set.

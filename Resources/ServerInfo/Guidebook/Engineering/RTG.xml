@@ -7,28 +7,36 @@
 
   A Radioisotope Thermoelectric Generator (RTG) is a passive power source that generates power from the decay of radioactive isotopes.
 
-  They require no maintenance and are a reliable source of power, making them ideal for powering essential systems that need to be online at all times, like Telecoms, the AI, or the Crew Monitoring Server.
+  In isolation they require no maintenance and are a reliable source of power, making them ideal for powering essential systems that need to be online at all times.
 
-  RTGs always generate [color=orange][protodata="GeneratorRTG" comp="PowerSupplier" member="MaxSupply" format="N0"/] W[/color] of power and must be connected to an [color=orange]HV power[/color] [textlink="network" link="VoltageNetworks"] to function.
+  RTGs always generate at least [color=orange][protodata="GeneratorRTG" comp="PowerSupplier" member="MaxSupply" format="N0"/]w[/color] of power and must be connected to an [color=orange]HV power[/color] [textlink="network" link="VoltageNetworks"] to function.
 
-  However, they're only accessible through salvage finding one on an expedition. Should they bring some in, make sure to thank them!
+  However, they're only accessible through salvaging facilities.
+
+  RTG emit a small amount of radiation in close proximity, however short exposure to them is generally ignorable.
+
+  When positioned adjacent to other RTG, they will emit heat into their surroundings at a fixed rate.
+
+  If it becomes too hot, or the pressure is not stable, RTG will stop functioning
+
+  For each adjacent RTG the amount of power they produce is amplified.
 
   ## Bluespace Radioisotope Thermoelectric Generator RTG (B-RTG)
   <Box>
-    <GuideEntityEmbed Entity="GeneratorCoolRTG" Caption="B-RTG" />
+    <GuideEntityEmbed Entity="GeneratorRTGBluespace" Caption="B-RTG" />
     <GuideEntityEmbed Entity="VendingMachineExpeditionaryFlatpackVend" Caption="Expeditionary FlatpackVend" />
   </Box>
-  The B-RTG works the same way as a standard RTG, Only that it provides up to [color=orange][protodata="GeneratorCoolRTG" comp="PowerSupplier" member="MaxSupply" format="N0"/] W[/color] of power.
+  The B-RTG works the same way as a standard RTG, Only that it provides [color=orange][protodata="GeneratorRTGBluespace" comp="PowerSupplier" member="MaxSupply" format="N0"/]w[/color] of power.
 
   Pruchasable only through a Expeditionary FlatpackVend, it provides a exclusive, high-priced but reliable source of power for long shifts.
 
   ## RTG Damage
   <Box>
-    <GuideEntityEmbed Entity="GeneratorRTGDamaged" Caption="Damaged RTG" />
+    <GuideEntityEmbed Entity="GeneratorRTGDamaged"/>
+    <GuideEntityEmbed Entity="GeneratorRTGBluespaceDamaged"/>
   </Box>
   If RTGs take enough damage, they can become damaged RTGs.
-  Damaged RTGs behave just like regular ones, but they're [color=yellow]radioactive[/color].
+  Damaged RTGs behave just like regular ones, however they emite [color=yellow]radiation[/color] in a wider area.
 
-  That means they're more dangerous, but on the bright side, you can put radiation collectors next to them to turn that radiation into more power.
-  This is usually more worthwhile, considering the power is still free, so long as you can find a safe spot to put the RTG(s) in.
+  Once damaged, RTGs emit more power and heat from their adjacency bonus and can continue to funciton at a higher temperature.
 </Document>

@@ -1,7 +1,7 @@
 - type: entity
   id: WeaponPistolLSRDmk22
   parent: [ NFBaseWeaponPistolChamber45, NFBaseWeaponFramePistolNanotrasen ]
-  name: Mk22 "Colt"
+  name: mk22 "Colt"
   description: |-
     A Noble and Trusty Handgun seen in service with the Solarian Marines for over two hundred years. This weapon was adopted by the LSRD recently after a surplus of Mk22s were provided to Civilian Enforcement Agencies.
   components:
@@ -9,3 +9,53 @@
     sprite: _LoneStar/Objects/Weapons/Guns/Pistols/lsrdmk22.rsi
   - type: Clothing
     sprite: _LoneStar/Objects/Weapons/Guns/Pistols/lsrdmk22.rsi
+
+- type: entity
+  id: LSWeaponPistolRudzik
+  parent: NFBaseWeaponFramePistolCybersun
+  name: rudzik
+  description: |-
+    Steelbolts breakout into the pistol market, an ammo fabricator for .35 pistol crammed where the magazine should have gone.
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Weapons/Guns/Pistols/rudzik.rsi
+    layers:
+    - state: icon
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-1
+      map: ["enum.GunVisualLayers.Mag"]
+      shader: unshaded
+  - type: Clothing
+    sprite: _LoneStar/Objects/Weapons/Guns/Pistols/rudzik.rsi
+    quickEquip: false
+  - type: NFWeaponDetails
+    manufacturer: weapon-details-manufacturer-steelbolt-tool-forge
+  - type: Gun
+    fireRate: 5
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/mk58.ogg
+  - type: ProjectileBatteryAmmoProvider
+    proto: LSCartridgeRudzik
+    fireCost: 1
+  - type: MagazineVisuals
+    magState: mag
+    steps: 3
+    zeroVisible: true
+  - type: Battery
+    maxCharge: 16
+    startingCharge: 16
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 0.67
+    autoRechargePause: true
+    autoRechargePauseTime: 6
+  - type: Tag
+    tags:
+    - Sidearm
+    - RechargerBlacklist
+  - type: Prying
+  - type: Tool
+    qualities:
+      - Prying
+    useSound:
+      path: /Audio/Items/crowbar.ogg

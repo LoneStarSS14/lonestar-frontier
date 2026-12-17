@@ -9,7 +9,6 @@ using Content.Server.Chat.Managers;
 using Content.Server.GameTicking;
 using Content.Server.Speech.EntitySystems;
 using Content.Server.Speech.Prototypes;
-using Content.Server.Station.Components;
 using Content.Server.Station.Systems;
 using Content.Shared._CS;
 using Content.Shared._CS.RolePlayIncentiveShared;
@@ -26,6 +25,7 @@ using Content.Shared.Players;
 using Content.Shared.Players.RateLimiting;
 using Content.Shared.Radio;
 using Content.Shared.Silicons.StationAi; //Required for supermatter yelling
+using Content.Shared.Station.Components;
 using Content.Shared.Whitelist;
 using Robust.Server.Player;
 using Robust.Shared.Audio;
@@ -88,7 +88,6 @@ public sealed partial class ChatSystem : SharedChatSystem
     public const bool SubtleLOOCGoesThroughWalls = false; // Subtle LOOC is not important, it is a secret, also pref-asking
 
     private static readonly ResolvedPathSpecifier DefaultAnnouncementResolvedSound = new(DefaultAnnouncementSound);
-
 
     private bool _loocEnabled = true;
     private bool _deadLoocEnabled;
@@ -776,7 +775,7 @@ public sealed partial class ChatSystem : SharedChatSystem
 
             if (customEmote)
             {
-                var ev = new NFEntityEmotedEvent(source, action);
+                var ev = new NFEntityEmotedEvent(action);
                 RaiseLocalEvent(source, ev, true);
             }
         }
@@ -1403,23 +1402,6 @@ public sealed class EntitySpokeEvent : EntityEventArgs
         ObfuscatedMessage = obfuscatedMessage;
     }
 }
-
-// Frontier: emote event
-/// <summary>
-///     Raised on an entity when it sends a custom emote (one with a message but no sound).
-/// </summary>
-public sealed class NFEntityEmotedEvent : EntityEventArgs
-{
-    public readonly EntityUid Source;
-    public readonly string Emote;
-
-    public NFEntityEmotedEvent(EntityUid source, string emote)
-    {
-        Source = source;
-        Emote = emote;
-    }
-}
-// End Frontier
 
 /// <summary>
 ///     Raised on an entity when it sends a public emote message.

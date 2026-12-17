@@ -24,6 +24,8 @@
     NFShieldReflective: 3
     IonizedBluespaceDustBag: 3 # Lonestar
     PinpointerScanner: 3 # Lonestar
+    NFBaseClothingNeckHolsterThigh: 3
+    NFBaseClothingNeckSheathThigh: 3
 # Mercenary
     ClothingHeadBandMercenary: 3
     ClothingHeadHatBeretMercenary: 3
@@ -32,6 +34,7 @@
     ClothingUniformJumpskirtMercenary: 3
     ClothingOuterVestWebMercenary: 3
     ClothingOuterEVASuitMercenary: 4
+    ClothingNeckBodyCameraOff: 3
     ClothingBeltMercenaryWebbing: 3
     ClothingShoesBootsMercenary: 3
     ClothingOuterBioArmoredMercenary: 3
@@ -114,6 +117,8 @@
     NFShieldReflective: 4294967295
     IonizedBluespaceDustBag: 4294967295 # Lonestar
     PinpointerScanner: 4294967295 # Lonestar
+    NFBaseClothingNeckHolsterThigh: 4294967295
+    NFBaseClothingNeckSheathThigh: 4294967295
 # Mercenary
     ClothingHeadBandMercenary: 4294967295
     ClothingHeadHatBeretMercenary: 4294967295
@@ -124,12 +129,13 @@
     ClothingUniformJumpskirtMercenary: 4294967295
     ClothingOuterVestWebMercenary: 4294967295
     ClothingOuterEVASuitMercenary: 4294967295
+    ClothingNeckBodyCameraOff: 4294967295
     ClothingBeltMercenaryWebbing: 4294967295
     ClothingShoesBootsMercenary: 4294967295
     ClothingOuterBioArmoredMercenary: 4294967295
     ClothingHeadHatHoodBioArmoredMercenray: 4294967295
     ClothingBackpackMercenary: 4294967295
-    ClothingBackpackDuffelMercenary: 429496729
+    ClothingBackpackDuffelMercenary: 4294967295
     ClothingBackpackSatchelMercenary: 4294967295
     ClothingBackpackMessengerMercenary: 4294967295
 # Private Security

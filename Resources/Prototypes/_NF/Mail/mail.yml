@@ -1029,7 +1029,7 @@
     - id: FoodBakedCannoli
       amount: 2
       orGroup: Food
-    - id: FoodDonutJellySlugcat
+    - id: FoodDonutJellyScurret
       amount: 2
       orGroup: Food
     - id: FoodMealMint # unlucky
@@ -1246,6 +1246,16 @@
   - type: Mail
     contents:
     - id: WeaponVulpCannon
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: BaseMailLarge
+  id: MailNFPlushieCannon
+  suffix: plushie cannon
+  components:
+  - type: Mail
+    contents:
+    - id: WeaponPlushieCannon
 
 - type: entity
   categories: [ HideSpawnMenu ]

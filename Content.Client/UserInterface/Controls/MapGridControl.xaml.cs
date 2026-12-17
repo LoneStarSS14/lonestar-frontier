@@ -70,12 +70,19 @@ public partial class MapGridControl : LayoutContainer
 
     public Vector2 MaxRadarRangeVector => new Vector2(MaxRadarRange, MaxRadarRange);
 
-    protected Vector2 MidPointVector => new Vector2(PixelWidth / 2f, PixelHeight / 2f);
-
-    protected int MidPoint => Math.Min(PixelWidth, PixelHeight) / 2;
+    // Frontier: scale maps against both control axes rather than the shortest square.
+    protected Vector2i MidPoint => PixelSize / 2;
+    protected Vector2 MidPointVector => new(MidPoint.X, MidPoint.Y);
     protected int SizeFull => (int) ((UIDisplayRadius + MinimapMargin) * 2 * UIScale);
-    protected int ScaledMinimapRadius => Math.Max(0, MidPoint - (int)(MinimapMargin * UIScale));
-    protected float MinimapScale => WorldRange != 0 ? ScaledMinimapRadius / WorldRange : 0f;
+    protected int ScaledMinimapRadius => (int) (UIDisplayRadius * UIScale);
+    protected float MinimapScale => WorldRange != 0 ? (ScaledMinimapRadius / WorldRange) * MapScalingFactor : 0f;
+
+    public bool RescaleMap = true;
+
+    protected float MapScalingFactor => RescaleMap ? Math.Max(PixelSize.X, PixelSize.Y) / (float)SizeFull : 1.0f;
+
+    public Vector2 ScaledWorldRange => (WorldRangeVector * PixelSize) / ((float)SizeFull * (RescaleMap ? MapScalingFactor : 1.0f));
+    // End Frontier
 
     public event Action<float>? WorldRangeChanged;
 
@@ -85,7 +92,6 @@ public partial class MapGridControl : LayoutContainer
     {
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
-        MinSize = new Vector2(SizeFull, SizeFull);
         RectClipContent = true;
         MouseFilter = MouseFilterMode.Stop;
         ActualRadarRange = WorldRange;
@@ -134,7 +140,7 @@ public partial class MapGridControl : LayoutContainer
             return;
 
         Recentering = false;
-        Offset -= new Vector2(args.Relative.X, -args.Relative.Y) / MidPoint * WorldRange;
+        Offset -= new Vector2(args.Relative.X, -args.Relative.Y) / MidPointVector * WorldRange;
     }
 
     protected override void MouseWheel(GUIMouseWheelEventArgs args)

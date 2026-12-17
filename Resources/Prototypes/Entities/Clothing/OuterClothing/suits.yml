@@ -208,6 +208,20 @@
         whitelist:
           tags:
             - PowerCell
+      # LoneStar start
+      armor_plate:
+        name: clothing-plate_slot
+        insertVerbText: clothing-plate_slot-insert-verb
+        ejectVerbText: clothing-plate_slot-eject-verb
+        whitelist:
+          tags:
+          - ArmorPlateBreakable
+        insertOnInteract: true
+        ejectSound:
+          path: /Audio/_DEN/Weapons/pistol_unholster.ogg
+        insertSound:
+          path: /Audio/_DEN/Weapons/pistol_holster.ogg
+      # LoneStar end
   - type: HideClothingLayerClothing # Goob
     hiddenSlots:
     - jumpsuit

@@ -1,4 +1,5 @@
-- type: entity
+- type: entity # LoneStar, migrated to Jukebox
+  abstract: true # LoneStar
   id: JukeboxPOI
   suffix: POI
   parent: [ BaseStructureDisableToolUse, Jukebox ]
@@ -8,7 +9,7 @@
 
 - type: entity
   id: JukeboxWallmount
-  suffix: Wallmount
+  suffix: Empty, Wallmount # LoneStar
   parent: [ BaseStructureWallmount, Jukebox ]
   components:
   - type: Sprite
@@ -21,10 +22,20 @@
   - type: Jukebox
     audioOffset: 0, -1 # Oriented facing south - extend audio south out of the wall.
 
-- type: entity
+- type: entity # LoneStar, migrated to JukeboxWallmount
+  abstract: true # LoneStar
   id: JukeboxWallmountShip
   suffix: Wallmount, Ship
   parent: [ BaseStructureDisableToolUse, JukeboxWallmount ]
   components:
   - type: Machine
     board: Null
+
+- type: entity # LoneStar, migrated to Jukebox
+  abstract: true # LoneStar
+  id: JukeboxEmpty
+  suffix: Empty
+  parent: Jukebox
+  components:
+  - type: StorageFill
+    contents: []

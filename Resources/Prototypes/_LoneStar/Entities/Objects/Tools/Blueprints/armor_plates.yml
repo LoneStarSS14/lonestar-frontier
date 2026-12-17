@@ -1,0 +1,53 @@
+#
+- type: entity
+  abstract: true
+  id: LSBaseBlueprintRecipeArmorPlates
+  categories: [ HideSpawnMenu ]
+  name: blueprint (armor plates)
+  description: A blueprint with a schematic for basic armor plates. It can be inserted into a protolathe or techfab.
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - ArmorPlateDurathread
+    - ArmorPlateFiberglass
+    - ArmorPlateSteel
+
+- type: entity
+  categories: [ HideSpawnMenu]
+  id: LSBlueprintRogueSiliconArmorPlates
+  parent: [ LSBaseBlueprintRecipeArmorPlates, NFBaseBlueprintExpeditionRogueSilicon ]
+
+#
+- type: entity
+  abstract: true
+  id: LSBaseBlueprintRecipeArmorPlatesHightier
+  categories: [ HideSpawnMenu ]
+  name: blueprint (adv. armor plates)
+  description: A blueprint with a schematic for advanced armor plates. It can be inserted into a protolathe or techfab.
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - ArmorPlatePlasteel
+    - ArmorPlateHeatsink
+
+- type: entity
+  categories: [ HideSpawnMenu]
+  id: LSBlueprintRogueSiliconArmorPlatesHightier
+  parent: [ LSBaseBlueprintRecipeArmorPlatesHightier, NFBaseBlueprintExpeditionRogueSilicon ]
+
+#
+- type: entity
+  abstract: true
+  id: LSBaseBlueprintRecipeArmorPlatePlastitanium
+  categories: [ HideSpawnMenu ]
+  name: blueprint (plastitanium armor plate)
+  description: A blueprint with a schematic for plastitanium armor plates. It can be inserted into a protolathe or techfab.
+  components:
+  - type: Blueprint
+    providedRecipes:
+    - ArmorPlatePlastitanium
+
+- type: entity
+  categories: [ HideSpawnMenu]
+  id: LSBlueprintRogueSiliconArmorPlatePlastitanium
+  parent: [ LSBaseBlueprintRecipeArmorPlatePlastitanium, NFBaseBlueprintExpeditionRogueSilicon ]

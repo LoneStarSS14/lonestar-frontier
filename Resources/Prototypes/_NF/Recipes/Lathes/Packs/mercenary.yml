@@ -28,6 +28,8 @@
   - ClothingMaskGasSecurity
   - ClothingBeltBandolier
   - ClothingShoesToelessJackboots # LoneStar
+  - NFBaseClothingNeckHolsterThigh
+  - NFBaseClothingNeckSheathThigh
 
 - type: latheRecipePack
   id: NFMercenaryStorageStatic
@@ -116,8 +118,7 @@
   - ClothingEyesHudBountyHunter
   - BolaNF
   - NFHandcuffs
-  - ArmorPlateLight # Mono
-  - ArmorPlateSteel # Mono
+  - ArmorPlateDurathread # Mono
 
 - type: latheRecipePack
   id: NFMercenaryArchetypeMeleeStatic

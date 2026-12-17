@@ -157,6 +157,7 @@ namespace Content.Server.Power.EntitySystems
         {
             _powerNetConnector.BaseNetConnectorInit(component);
             AllocSupply(component.NetworkSupply);
+            _appearance.SetData(uid, PowerDeviceVisuals.SupplierEnabled, component.Enabled); // LoneStar
         }
 
         private void PowerSupplierShutdown(EntityUid uid, PowerSupplierComponent component, ComponentShutdown args)
@@ -296,7 +297,19 @@ namespace Content.Server.Power.EntitySystems
             UpdateApcPowerReceiver(frameTime);
             UpdatePowerConsumer();
             UpdateNetworkBattery();
+            UpdatePowerSupplier(); // LoneStar
         }
+        // LoneStar start
+        private void UpdatePowerSupplier()
+        {
+            // LoneStar start
+            var query = EntityQueryEnumerator<PowerSupplierComponent>();
+            while (query.MoveNext(out var uid, out var supplier))
+            {
+                _appearance.SetData(uid, PowerDeviceVisuals.SupplierEnabled, supplier.Enabled);
+            }
+        }
+        // LoneStar end
 
         private void ReconnectNetworks()
         {

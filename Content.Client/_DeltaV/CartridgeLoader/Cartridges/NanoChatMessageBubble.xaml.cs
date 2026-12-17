@@ -31,7 +31,7 @@ public sealed partial class NanoChatMessageBubble : BoxContainer
         style.BorderColor = BorderColor;
 
         // Set message content
-        MessageText.Text = message.Content;
+        MessageText.SetMessage(message.Content); // LoneStar
         MessageText.Modulate = TextColor;
 
         // Show delivery failed text if needed (only for own messages)

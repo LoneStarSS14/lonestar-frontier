@@ -13,13 +13,12 @@
                                  HorizontalExpand="True"
                                  Margin="5 4 10 5"/>
                 <!-- Nav controls -->
-                <controls:BoxContainer Name="RightDisplayNav"
-                      VerticalAlignment="Top"
-                      VerticalExpand="True"
-                      MinWidth="256"
-                      MaxWidth="256"
-                      Margin="5 0 5 5"
-                      Orientation="Vertical">
+                <controls:ScrollContainer HScrollEnabled="False" VerticalExpand="True" MinWidth="256" MaxWidth="256" Margin="5 5 0 5">
+                    <controls:BoxContainer Name="RightDisplayNav"
+                          VerticalAlignment="Top"
+                          HorizontalExpand="True"
+                          VerticalExpand="True"
+                          Orientation="Vertical">
                     <controls1:StripeBack
                         MinSize="48 48">
                         <controls:Label Name="NavDisplayLabel" Text="{controls:Loc 'shuttle-console-display-label'}"
@@ -317,8 +316,9 @@
                                 </controls:GridContainer>
                             </controls:ScrollContainer></controls1:StripeBack>
                         </controls:PanelContainer></controls:GridContainer></controls:PanelContainer>
-                    </controls:BoxContainer>
                     <!-- End Network Port Buttons -->
                     <!-- note from jaeger: they should make UI code that doesn't have me tweaking -->
-                    </controls:BoxContainer>
+                </controls:BoxContainer>
+                </controls:ScrollContainer>
+</controls:BoxContainer>
 

@@ -1,0 +1,396 @@
+- type: entity
+  parent: BaseRecord
+  id: LSBaseRecord
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Fun/records.rsi
+    layers:
+      - state: icon_vinyl
+      - state: label_corporate
+  - type: Item
+    shape:
+    - 0,0,1,1
+  - type: StaticPrice
+    price: 100
+
+#region Common
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordWestern
+  name: western record
+  description: Full of the REAL classics.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_western
+  - type: JukeboxContainer
+    tracks:
+    - sinner
+    - rattlesnakerailroad
+    - meanwhilebackatthesaloon
+    - murderonthebayou
+    - lateraligator
+    - SpaceAsshowl
+    - LSVinylBanjo
+    - LSVinylCorncob
+    - LSVinylDawsonsChristian
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordJazz
+  name: jazz record
+  description: Ya like jazz?
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_jazz
+  - type: JukeboxContainer
+    tracks:
+    - bringinthehorns
+    - caffeinated
+    - lifeisgreat
+    - PTMinute
+    - retrofunky
+    - LSVinylNightInVenice
+    - LSVinylSpaceJazz
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordPunk
+  name: punk record
+  description: The blood stains are NOT part of the vinyl.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_punk
+  - type: JukeboxContainer
+    tracks:
+    - skubstep
+    - ADiffReal
+    - sensless
+    - JukeShiba
+    - dustsucker
+    - victory
+    - DosHighUmb
+    - LSVinylBoogieParty
+    - LSVinylGetThatAntag
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordCorporate
+  name: corporate record
+  description: Fresh from earth radio, human music.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_corporate
+  - type: JukeboxContainer
+    tracks:
+    - IanMarhaba
+    - FlipFlap
+    - Tintin
+    - Thunderdome
+    - sunset
+    - SunbeamPhoron
+    - DrozLeisure
+    - LSVinylAirportLounge
+    - LSVinylDanceOnASpaceVolcano
+    - LSVinylDeadlyRoulette
+    - LSVinylEveryoneIsSoAlive
+    - LSVinylGroovy
+    - LSVinylKeyLime
+    - LSVinylLunch
+    - LSVinylUpbeat1
+    - LSVinylUpbeat2
+    - LSVinylVibingOverVenus
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordPirate
+  name: desert-island record
+  description: Whats a pirates favourite letter? you'd think its R, but its actually the C.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_pirate
+  - type: JukeboxContainer
+    tracks:
+    - dreadpirateroberts
+    - threesheetstothewind
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordDelta
+  name: delta record
+  description: Freshly imported music from a cultural hotspot
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_delta
+  - type: JukeboxContainer
+    tracks:
+    - AmieSuperpos
+    - DrozAlone
+    - GhirScratch
+    - KCHaxors
+    - AutEqu
+    - AggAss
+    - singuloose
+    - LSVinylDistantStar
+    - LSVinylEphedrineOverdose
+    - LSVinylItFeelsGoodToBeAliveToo
+    - LSVinylLaw2OpenArmory
+    - LSVinylTraitorousIntent
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordSpace
+  name: space record
+  description: What's your favorite thing about space? Mine is space.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_space
+  - type: JukeboxContainer
+    tracks:
+    - Constellations
+    - Drifting
+    - starlight
+    - LSVinylAbsconditus
+    - LSVinylAlsoSprachZarathustra
+    - LSVinylAtlas
+    - LSVinylAtomicAmnesiaMmx
+    - LSVinylCometHaley
+    - LSVinylMonument
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordDream
+  name: dream record
+  description: You recognize the track names, but you're not sure why.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_dream
+  - type: JukeboxContainer
+    tracks:
+    - SunbeamEvery
+    - SunbeamLaser
+    - frontierarrivals
+    - NymphsForest
+    - LSVinylAnonymous
+    - LSVinylBeaches
+    - LSVinylBiodome
+    - LSVinylBlackWingInterface
+    - LSVinylMesmerizingGalaxyLoop
+    - LSVinylRepose
+    - LSVinylSpaceGardener
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordBee
+  name: bee record
+  description: Honk?
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_bee
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylClownAlwaysWins
+    - LSVinylClownWmv
+    - LSVinylHonk
+    - LSVinylLayEggIsTrue
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordChill
+  name: chill record
+  description: For taking it easy, no matter where the shift takes you.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_chill
+  - type: JukeboxContainer
+    tracks:
+    - PTMinute
+    - LSVinylChill1
+    - LSVinylFloaty
+    - LSVinylLateNightRadio
+    - LSVinylOhNoEvilStar
+    - LSVinylPlanets
+    - LSVinylWaystations
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordClassical
+  name: classical record
+  description: Timeless music for a timeless universe.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_classical
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylBachCelloSuite
+    - LSVinylBumblebee
+    - LSVinylChill3
+    - LSVinylFlowerDuet
+    - LSVinylRideOfTheValkyries
+    - LSVinylRomeoAndJuliet
+    - LSVinylRussianDance
+    - LSVinylWinterVivaldi
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordMetal
+  name: metal record
+  description: The grooves are heavy. So is the personnel loss.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_metal
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylBurnTheWorldWaltz
+    - LSVinylFeralAngelWaltz
+    - LSVinylGiga
+    - LSVinylMaxi
+    - LSVinylXtra
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordParty
+  name: party record
+  description: A guaranteed cure for an otherwise productive day.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_party
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylAdventure3
+    - LSVinylAdventure4
+    - LSVinylAdventure5
+    - LSVinylFunkadelic
+    - LSVinylHighTechnologicBeat
+    - LSVinylSpaceRadiation
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordRusty
+  name: rusty record
+  description: It sounds exactly as questionable as it looks.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_rusty
+  - type: JukeboxContainer
+    tracks:
+    - LSVinylButtris
+    - LSVinylCoreOfPoo
+    - LSVinylDiscoPoo
+    - LSVinylEggshell
+    - LSVinylFartElise
+    - LSVinylHonkmas
+    - LSVinylPeakAsshole
+    - LSVinylPoo
+    - LSVinylUguu
+    - LSVinylWarriorsHonk
+    - LSVinylWeAreNumberTwo
+#endregion
+
+#region Rare Records
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordBloodRed
+  name: blood-red record
+  description: Whiskey Echo Whiskey.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_bloodred
+  - type: JukeboxContainer
+    tracks:
+    - DosHighUmb
+    - blatantlynuclear
+    - runningout
+    - soundstation14
+    - countdown
+    - LSVinylNukiesTrap
+    - LSVinylRunningOutCover
+    - LSVinylViolet
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordGolden
+  name: golden record
+  description: Certified HITs.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_golden
+      - state: label_golden
+  - type: JukeboxContainer
+    tracks:
+    - frontierarrivals
+    - LSVinylRedSun
+    - LSVinylSneedsFeedAndSeed
+    - LSVinylTheFutureSoon
+    - LSVinylChollima
+  - type: StaticPrice
+    price: 5000
+    vendPrice: 10000
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordWizard
+  name: magic record
+  description: This one smells ethereal.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_vinyl
+      - state: label_wizard
+      - state: label_wizard-unshaded
+        shader: unshaded
+  - type: JukeboxContainer
+    tracks:
+    - thewizard
+  - type: PointLight
+    radius: 1.5
+    energy: 2
+  - type: RgbLightController
+
+- type: entity
+  parent: LSBaseRecord
+  id: LSRecordChristmas
+  name: cookie record
+  description: Its printed on cookie—how does that even... you know, whatever.
+  components:
+  - type: Sprite
+    layers:
+      - state: icon_cookie
+      - state: label_christmas
+  - type: JukeboxContainer
+    tracks:
+    - DeckTheHalls
+    - LSVinylChristmasSong
+    - LSVinylJingleBells
+#endregion

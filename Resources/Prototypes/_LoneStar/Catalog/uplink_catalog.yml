@@ -1,4 +1,4 @@
-# Ammo 
+# Ammo
 
 - type: listing
   id: UplinkNF20IncendiaryAmmo
@@ -65,3 +65,14 @@
     Telecrystal: 2
   categories:
   - UplinkAmmo
+
+- type: listing
+  id: UplinkArmorPlatePaddingElite
+  name:  uplink-armor-plate-padding-elite-name
+  description: uplink-armor-plate-padding-elite-desc
+  icon: { sprite: _LoneStar/Objects/Shields/armor_plate.rsi, state: padding-elite }
+  productEntity: ArmorPlatePaddingElite
+  cost:
+    Telecrystal: 5
+  categories:
+  - UplinkWearables

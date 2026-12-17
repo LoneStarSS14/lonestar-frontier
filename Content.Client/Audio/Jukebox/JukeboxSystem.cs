@@ -1,6 +1,8 @@
+// LoneStar: heavily modified to update jukebox UI and visuals as records are inserted or removed.
 using Content.Shared.Audio.Jukebox;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
+using Robust.Shared.Containers; // LoneStar
 using Robust.Shared.Prototypes;
 
 namespace Content.Client.Audio.Jukebox;
@@ -20,6 +22,8 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         SubscribeLocalEvent<JukeboxComponent, AppearanceChangeEvent>(OnAppearanceChange);
         SubscribeLocalEvent<JukeboxComponent, AnimationCompletedEvent>(OnAnimationCompleted);
         SubscribeLocalEvent<JukeboxComponent, AfterAutoHandleStateEvent>(OnJukeboxAfterState);
+        SubscribeLocalEvent<JukeboxComponent, EntInsertedIntoContainerMessage>(OnMusicChanged); // LoneStar
+        SubscribeLocalEvent<JukeboxComponent, EntRemovedFromContainerMessage>(OnMusicChanged); // LoneStar
 
         _protoManager.PrototypesReloaded += OnProtoReload;
     }
@@ -143,4 +147,22 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
         _sprite.LayerSetAutoAnimated(sprite.AsNullable(), layer, true);
         _sprite.LayerSetRsiState(sprite.AsNullable(), layer, state);
     }
+
+    // LoneStar start; Jukebox UX
+    private void OnMusicChanged(Entity<JukeboxComponent> ent, ref EntInsertedIntoContainerMessage args)
+    {
+        PopulateMusic(ent);
+    }
+
+    private void OnMusicChanged(Entity<JukeboxComponent> ent, ref EntRemovedFromContainerMessage args)
+    {
+        PopulateMusic(ent);
+    }
+
+    private void PopulateMusic(Entity<JukeboxComponent> ent)
+    {
+        if (_uiSystem.TryGetOpenUi<JukeboxBoundUserInterface>(ent.Owner, JukeboxUiKey.Key, out var bui))
+            bui.PopulateMusic();
+    }
+    // LoneStar end
 }

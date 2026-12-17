@@ -752,7 +752,9 @@
     price: 80 # Frontier
 
 - type: entity
-  parent: ClothingOuterStorageFoldableBase
+  parent:
+  - ArmorPlateBreakableBase
+  - ClothingOuterStorageFoldableBase
   id: ClothingOuterSecurityFullCoat
   name: Security Full Coat
   description: A rather heavy looking coat. This one is adorned with gold.
@@ -771,7 +773,9 @@
         Caustic: 0.9
 
 - type: entity
-  parent: [ClothingOuterStorageFoldableBaseOpened, ClothingOuterSecurityFullCoat]
+  parent:
+  - ClothingOuterSecurityFullCoat
+  - ClothingOuterStorageFoldableBaseOpened
   id: ClothingOuterSecurityFullCoatOpened
   name: Security Full Coat
 
@@ -822,7 +826,9 @@
     price: 80 # Frontier
 
 - type: entity
-  parent: ClothingOuterStorageFoldableBase
+  parent:
+  - ArmorPlateBreakableBase
+  - ClothingOuterStorageFoldableBase
   id: ClothingOuterHoSFullCoat
   name: Head of Security Full Coat
   description: A rather heavy looking coat. This one is adorned with gold.

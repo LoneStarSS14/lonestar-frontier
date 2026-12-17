@@ -1,0 +1,54 @@
+- type: entity
+  parent: CrateMilitaryEquipment
+  id: CratePlateDurathread
+  name: light armor plate crate
+  description: Contains 3 durathread armor plates.
+  components:
+  - type: StorageFill
+    contents:
+    - id: ArmorPlateDurathread
+      amount: 3
+
+- type: entity
+  parent: CrateMilitaryEquipment
+  id: CratePlateFiberglass
+  name: fiberglass armor plate crate
+  description: Contains 3 fiberglass armor plates.
+  components:
+  - type: StorageFill
+    contents:
+    - id: ArmorPlateFiberglass
+      amount: 3
+
+- type: entity
+  parent: CrateMilitaryEquipment
+  id: CratePlateTactical
+  name: tactical armor plate crate
+  description: Contains 3 plasteel armor plates.
+  components:
+  - type: StorageFill
+    contents:
+    - id: ArmorPlatePlasteel
+      amount: 3
+
+- type: entity
+  parent: CrateMilitaryEquipment
+  id: CrateArmorPlateSteel
+  name: steel armor plate crate
+  description: Contains 3 steel armor plates.
+  components:
+  - type: StorageFill
+    contents:
+    - id: ArmorPlateSteel
+      amount: 3
+
+- type: entity
+  parent: CrateMilitaryEquipment
+  id: CrateArmorPlateHeatsink
+  name: heatsink armor plate crate
+  description: Contains 3 heatsink armor plates.
+  components:
+  - type: StorageFill
+    contents:
+    - id: ArmorPlateHeatsink
+      amount: 3

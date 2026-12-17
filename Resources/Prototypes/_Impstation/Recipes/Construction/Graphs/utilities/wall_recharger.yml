@@ -90,7 +90,7 @@
   - node: wall_recharger
     entity: WallWeaponCapacitorRecharger
     edges:
-    - to: wires
+    - to: wires_mv #Frontier, let's give back MV wires too
       conditions:
       - !type:ContainerNotEmpty
         container: machine_board
@@ -99,5 +99,5 @@
         pickup: true
         emptyAtUser: true
       steps:
-      - tool: Screwing
+      - tool: Prying #Frontier, consistency
         doAfter: 2

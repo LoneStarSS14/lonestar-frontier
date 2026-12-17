@@ -1,0 +1,94 @@
+- type: latheRecipe
+  abstract: true
+  id: BaseArmorPlate
+  completetime: 5
+  categories:
+  - ArmorNF
+
+#region Armor padding
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlatePaddingBasic
+  result: ArmorPlatePaddingBasic
+  materials:
+    Durathread: 400
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlatePaddingElite
+  result: ArmorPlatePaddingElite
+  materials:
+    Durathread: 800
+    Plasteel: 800
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlatePaddingRiot
+  result: ArmorPlatePaddingRiot
+  materials:
+    Durathread: 800
+    Plasteel: 400
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlatePaddingBallistic
+  result: ArmorPlatePaddingBallistic
+  materials:
+    Durathread: 600
+    Plasteel: 600
+
+#endregion
+
+#region Armor plates
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlateDurathread
+  result: ArmorPlateDurathread
+  materials:
+    Durathread: 600
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlateFiberglass
+  result: ArmorPlateFiberglass
+  materials:
+    Glass: 300
+    Steel: 150
+    Durathread: 600
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlatePlasteel
+  result: ArmorPlatePlasteel
+  materials:
+    Durathread: 600
+    Plastic: 600
+    Plasteel: 1200
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlatePlastitanium
+  result: ArmorPlatePlastitanium
+  materials:
+    Silver: 600
+    Diamond: 100
+    Bluespace: 200
+    Plasteel: 1500
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlateSteel
+  result: ArmorPlateSteel
+  materials:
+    Steel: 800
+
+- type: latheRecipe
+  parent: BaseArmorPlate
+  id: ArmorPlateHeatsink
+  result: ArmorPlateHeatsink
+  materials:
+    Durathread: 400
+    Brass: 1000
+    PlasmaGlass: 1000
+#endregion

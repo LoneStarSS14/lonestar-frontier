@@ -7,16 +7,16 @@
   description: A bluespace-leveraged energy storage (BLES) unit.
   components:
   - type: Sprite
-    sprite: _NF/Structures/Power/bles.rsi
+    sprite: _LoneStar/Structures/Power/bles.rsi # LoneSTar
     offset: 0,0.5
     snapCardinals: false
     noRot: true
     drawdepth: Mobs
     layers:
       - state: bles
-      - state: bles-unlit
-        shader: unshaded
-      - state: bles-glass
+      # - state: bles-unlit # LoneStar
+      #   shader: unshaded
+      # - state: bles-glass
       - map: ["enum.SmesVisualLayers.Charge"]
         state: "bles-og1" # -og0 does not exist
         shader: unshaded
@@ -67,3 +67,6 @@
         - LargeMobMask
         layer:
         - WallLayer
+  - type: PowerMonitoringDevice # LoneStar
+    sprite: _LoneStar/Structures/Power/smes.rsi
+    state: bles-static

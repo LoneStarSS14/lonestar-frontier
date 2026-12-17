@@ -6,8 +6,15 @@
     Bloodpack: 6 # Frontier: 3<6
     Gauze: 6 # Frontier
     ChemistryBottleEpinephrine: 6 # Frontier: 3<6
+    # ChemistryBottleDylovene: 6 # Frontier # LoneStar
+    # ChemistryBottleArithrazine: 6 # Frontier # LoneStar
+    # ChemistryBottleCryoxadone: 6 # Frontier # LoneStar
+    # ChemistryBottleStelloxadone: 6 # Frontier # LoneStar
+    # ChemistryBottlePhalanximine: 2 # Frontier # LoneStar
+    # ChemistryBottleEthylredoxrazine: 2 # Frontier # LoneStar
     Syringe: 6 # Frontier: 3<6
     BoxFolderMedicalDoctor: 1 #Frontier
     MedTekCartridge: 1 # Frontier
+    ClothingEyesHudMedical: 1 # Frontier
   contrabandInventory:
     PowerCellSmall: 2

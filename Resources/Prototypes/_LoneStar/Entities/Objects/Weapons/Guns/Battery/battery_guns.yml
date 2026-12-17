@@ -174,3 +174,59 @@
           Disabler: { state: mode-disabler }
           Lethal: { state: mode-lethal }
           Flare: { state: mode-flare }
+
+# Idonn
+- type: entity
+  id: LSWeaponEnergyIdonn
+  parent: [ BaseC4Contraband, NFBaseWeaponFrameEnergyPistolNanotrasen ]
+  name: idonn e-pistol
+  description: |-
+    A freshly assembled Idonn energy machine pistol, fresh out of a backwater TSF steelwork.
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Weapons/Guns/Battery/idonn.rsi
+  - type: Clothing
+    sprite: _LoneStar/Objects/Weapons/Guns/Battery/idonn.rsi
+  - type: Item
+    shape:
+    - 0,0,2,1
+  - type: Tag
+    tags:
+    - Sidearm
+  - type: MagazineVisuals
+    magState: mag
+    steps: 5
+    zeroVisible: true
+  - type: Appearance
+  - type: Gun
+    examineCaliber: gun-examine-energybolt-low
+    soundGunshot:
+      path: /Audio/_DV/Weapons/Guns/Gunshots/laser.ogg
+    projectileSpeed: 30
+    minAngle: 2.5
+    maxAngle: 15
+    angleIncrease: 3.2
+    angleDecay: 6
+    fireRate: 5.5
+    selectedMode: Burst
+    availableModes:
+    - Burst
+    - SemiAuto
+    shotsPerBurst: 3
+    burstFireRate: 6.6
+    burstCooldown: 0.25
+  - type: Battery
+    maxCharge: 1500
+    startingCharge: 1500
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 100
+    autoRechargePause: true
+    autoRechargePauseTime: 45
+  - type: ProjectileBatteryAmmoProvider
+    proto: LSIdonnProjectile
+    fireCost: 50
+  - type: MeleeWeapon
+    animation: WeaponArcThrust
+    angle: 0
+    wideAnimationRotation: -90

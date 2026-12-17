@@ -1,3 +1,4 @@
+using Content.Client.Message; // LoneStar
 using Content.Client.UserInterface.Controls;
 using Content.Shared.Floofstation.FSCVars; // Flooftier
 using Content.Shared.Consent;
@@ -126,7 +127,7 @@ public sealed partial class ConsentWindow : FancyWindow
             previewMessage.AddText(Loc.GetString("consent-examine-not-set"));
         }
 
-        PreviewText.SetMessage(previewMessage);
+        PreviewText.SetUserText(previewMessage, allowExternalLinks: true); // LoneStar
     }
 
     private void AddConsentEntry(ConsentTogglePrototype prototype)

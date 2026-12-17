@@ -3,7 +3,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Message;
 
-public static class RichTextLabelExt
+public static partial class RichTextLabelExt // LoneStar
 {
 
 

@@ -56,7 +56,7 @@
   examineText: contraband-examine-text-Class4General
 
 - type: contrabandSeverity
-  id: NotContraband # end my stpid puppy life
+  id: NotContraband
   examineText: contraband-examine-text-Class4General
 
 # Not necessarily contraband, but items of interest to pirates.

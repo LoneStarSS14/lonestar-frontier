@@ -1005,3 +1005,18 @@
     - MetalBarrelBlack
     - ChemicalBarrelExplosiveEmpty
     offset: 0.1 # Little offset, it's free-standing
+
+- type: entity
+  name: jukebox record spawner
+  id: NFJukeboxRecordSpawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _NF/Objects/Fun/records.rsi
+      state: baserecord
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: LSRecordTable
+    offset: 0.0

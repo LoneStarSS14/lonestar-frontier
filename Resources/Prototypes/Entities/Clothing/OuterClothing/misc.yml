@@ -73,7 +73,7 @@
     sprite: Clothing/OuterClothing/Misc/chef.rsi
 
 - type: entity
-  parent: ClothingOuterStorageBase # Coyote: ClothingOuterbase < ClothingOuterStorageBase
+  parent: ClothingOuterStorageBase # Coyote
   id: ClothingOuterHoodieBlack
   name: black hoodie
   description: Oh my God, it's a black hoodie!
@@ -84,7 +84,7 @@
     sprite: Clothing/OuterClothing/Misc/black_hoodie.rsi
 
 - type: entity
-  parent: ClothingOuterStorageBase # Coyote: ClothingOuterbase < ClothingOuterStorageBase
+  parent: ClothingOuterStorageBase # Coyote
   id: ClothingOuterHoodieGrey
   name: grey hoodie
   description: A grey hoodie.
@@ -307,7 +307,7 @@
     sprite: _DV/Clothing/OuterClothing/Misc/hospitalgown.rsi # DeltaV - Resprite
 
 - type: entity
-  parent: ClothingOuterStorageBase # Coyote: ClothingOuterbase < ClothingOuterStorageBase
+  parent: ClothingOuterStorageBase # Coyote
   id: ClothingOuterFlannelRed
   name: red flannel jacket
   description: An old fashioned red flannel jacket for space autumn.
@@ -343,7 +343,7 @@
     coolingCoefficient: 0.3
 
 - type: entity
-  parent: ClothingOuterStorageBase # Coyote: ClothingOuterbase < ClothingOuterStorageBase
+  parent: ClothingOuterStorageBase # Coyote
   id: ClothingOuterFlannelBlue
   name: blue flannel jacket
   description: An old fashioned blue flannel jacket for space autumn.
@@ -379,7 +379,7 @@
     coolingCoefficient: 0.3
 
 - type: entity
-  parent: ClothingOuterStorageBase # Coyote: ClothingOuterbase < ClothingOuterStorageBase
+  parent: ClothingOuterStorageBase # Coyote
   id: ClothingOuterFlannelGreen
   name: green flannel jacket
   description: An old fashioned green flannel jacket for space autumn.

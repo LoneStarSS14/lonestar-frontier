@@ -81,7 +81,7 @@ public sealed partial class ArticleEditorPanel : Control
 
         TextEditPanel.Visible = !_preview;
         PreviewPanel.Visible = _preview;
-        PreviewLabel.SetMarkupPermissive(Rope.Collapse(ContentField.TextRope));
+        PreviewLabel.SetUserText(FormattedMessage.FromMarkupPermissive(Rope.Collapse(ContentField.TextRope))); // LoneStar
     }
 
     private void OnCancel(BaseButton.ButtonEventArgs eventArgs)

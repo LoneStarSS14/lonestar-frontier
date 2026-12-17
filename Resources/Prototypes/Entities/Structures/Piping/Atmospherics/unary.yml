@@ -308,7 +308,7 @@
 
 - type: entity
   parent: GasThermoMachineFreezer
-  id: GasThermoMachineFreezerEnabled
+  id: GasThermoMachineFreezerEnabled # Lonestar : Migrated > GasThermoMachineFreezer due to not working / no use.
   suffix: Enabled
   components:
   - type: GasThermoMachine
@@ -353,7 +353,7 @@
 
 - type: entity
   parent: GasThermoMachineHeater
-  id: GasThermoMachineHeaterEnabled
+  id: GasThermoMachineHeaterEnabled # Lonestar : Migrated > GasThermoMachineHeater doto not working / no use.
   suffix: Enabled
   components:
   - type: GasThermoMachine

@@ -55,6 +55,17 @@ public sealed partial class JukeboxComponent : Component
     [DataField]
     public Vector2 AudioOffset = Vector2.Zero;
     // End Frontier
+
+    // LoneStar start; jukebox UX
+    [ViewVariables]
+    public EntityUid? PlayingRecord;
+
+    [ViewVariables]
+    public bool PendingTrackStart;
+
+    [ViewVariables]
+    public float TrackStartTimeRemaining;
+    // LoneStar end
 }
 
 [Serializable, NetSerializable]
@@ -72,11 +83,13 @@ public sealed class JukeboxSelectedMessage(ProtoId<JukeboxPrototype> songId) : B
     public ProtoId<JukeboxPrototype> SongId { get; } = songId;
 }
 
-[Serializable, NetSerializable]
-public sealed class JukeboxSetTimeMessage(float songTime) : BoundUserInterfaceMessage
-{
-    public float SongTime { get; } = songTime;
-}
+// LoneStar start; jukebox UX
+// [Serializable, NetSerializable]
+// public sealed class JukeboxSetTimeMessage(float songTime) : BoundUserInterfaceMessage
+// {
+//     public float SongTime { get; } = songTime;
+// }
+// LoneStar end
 
 // Frontier: Shuffle & Repeat
 [Serializable, NetSerializable]

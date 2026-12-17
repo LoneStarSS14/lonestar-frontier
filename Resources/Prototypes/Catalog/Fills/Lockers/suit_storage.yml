@@ -104,7 +104,7 @@
     - id: NitrogenTankFilled # Lonestar
     # - id: NFTankO2N2EqualFilled # Lonestar: Kill
     - id: ClothingOuterEVASuitPrisoner # Frontier ClothingOuterHardsuitEVAPrisoner<ClothingOuterEVASuitPrisoner
-    - id: ClothingHeadHelmetEVALarge
+    # - id: ClothingHeadHelmetEVALarge # Frontier : Commented Out the EVA helmet
     - id: ClothingMaskBreath
 
 #Syndicate EVA

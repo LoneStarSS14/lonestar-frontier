@@ -1,3 +1,5 @@
+## LoneStar, entries modified moderately.
+
 - type: vendingMachineInventory
   id: WinterDrobeInventory
   startingInventory:
@@ -25,6 +27,8 @@
     ClothingHeadHatSantahat: 4294967295
     ClothingHeadHatXmasCrown: 4294967295
     ClothingHeadHatFuzzyEarmuffs: 4294967295
+  contrabandInventory:
+    LSRecordChristmas: 4294967295
   emaggedInventory:
     ClothingNeckScarfStripedSyndieGreen: 4294967295
     ClothingNeckScarfStripedSyndieRed: 4294967295

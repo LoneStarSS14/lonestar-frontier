@@ -85,6 +85,7 @@
     groups:
       Flammable: [ Touch ]
       Extinguish: [ Touch ]
+      Acidic: [ Touch, Ingestion ] # LoneStar
     reactions:
     - reagents: [ Water, SpaceCleaner ]
       methods: [ Touch ]
@@ -99,6 +100,8 @@
   - type: NoShoesSilentFootsteps
   - type: TallWhitelist # Frontier
     scale: 1 # Frontier
+    density: 185 # Frontier
+    cosmeticOnly: false # Frontier
   - type: Inventory # Frontier
     speciesId: felinid # Frontier
 

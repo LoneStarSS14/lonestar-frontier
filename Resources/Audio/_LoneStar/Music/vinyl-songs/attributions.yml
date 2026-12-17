@@ -1,0 +1,163 @@
+## section 1
+- files:
+  - "corporate/AirportLounge.ogg"
+  - "punk/BoogieParty.ogg"
+  - "western/Corncob.ogg"
+  - "corporate/DeadlyRoulette.ogg"
+  - "christmas/JingleBells.ogg"
+  - "chill/LateNightRadio.ogg"
+  - "dream/MesmerizingGalaxyLoop.ogg"
+  - "jazz/SpaceJazz.ogg"
+  - "corporate/VibingOverVenus.ogg"
+  - "jazz/NightInVenice.ogg"
+  - "metal/BurnTheWorldWaltz.ogg"
+  - "metal/FeralAngelWaltz.ogg"
+  license: "CC-BY-4.0"
+  copyright: "music by kevin macleod"
+  source: "https://incompetech.com/music/royalty-free/music.html"
+
+- files: ["crap/peakasshole.ogg"]
+  license: "CC-BY-SA-4.0"
+  copyright: "made by lucifermkshelter (discord)"
+  source: "https://github.com/LuciferEOS"
+
+- files:
+  - "golden/GetThatAntag!.ogg"
+  - "delta/LAW2OPENARMORY.ogg"
+  - "delta/EphedrineOverdose.ogg"
+  - "bloodred/RunningOutCover.ogg"
+  - "delta/TraitorousIntent.ogg"
+  - "bloodred/violet.ogg"
+  - "bloodred/NUKIES_TRAP.ogg"
+  license: "CC-BY-3.0"
+  copyright: "made by mrjajkes"
+  source: "https://www.youtube.com/@mrjajkes"
+
+## section 2
+- files:
+  - "party/adventure_3.ogg"
+  - "party/adventure_4.ogg"
+  - "party/adventure_5.ogg"
+  - "dream/anonymous.ogg"
+  - "space/atlas.ogg"
+  - "western/Banjo1.ogg"
+  - "dream/beaches.ogg"
+  - "dream/biodome.ogg"
+  - "dream/black_wing_interface.ogg"
+  - "classical/bumblebee.ogg"
+  - "crap/buttris.ogg"
+  - "chill/chill_1.ogg"
+  - "classical/chill_3.ogg"
+  - "christmas/christmassong.ogg"
+  - "crap/core_of_poo.ogg"
+  - "corporate/dance_on_a_space_volcano.ogg"
+  - "crap/disco_poo.ogg"
+  - "delta/distant_star.ogg"
+  - "crap/eggshell.ogg"
+  - "corporate/everyone_is_so_alive.ogg"
+  - "crap/fart_elise.ogg"
+  - "chill/floaty.ogg"
+  - "party/funkadelic.ogg"
+  - "metal/giga.ogg"
+  - "corporate/groovy.ogg"
+  - "party/high_technologic_beat.ogg"
+  - "crap/honkmas.ogg"
+  - "delta/it_feels_good_to_be_alive_too.ogg"
+  - "corporate/key_lime.ogg"
+  - "bee/lay_egg_is_true.ogg"
+  - "corporate/lunch.ogg"
+  - "metal/maxi.ogg"
+  - "chill/oh_no_evil_star.ogg"
+  - "chill/planets.ogg"
+  - "crap/poo.ogg"
+  - "dream/repose.ogg"
+  - "dream/space_gardener.ogg"
+  - "crap/uguu.ogg"
+  - "corporate/upbeat_1.ogg"
+  - "corporate/upbeat_2.ogg"
+  - "crap/warriors_honk.ogg"
+  - "chill/waystations.ogg"
+  - "crap/we_are_number_two.ogg"
+  - "metal/xtra.ogg"
+  license: "CC-BY-SA-4.0"
+  copyright: "Taken from goonstation"
+  source: "https://github.com/goonstation/goonstation/tree/master/sound/radio_station/music"
+
+## section 3
+- files:
+  - "classical/Ride-of-the-Valkyries-PM-Music.ogg"
+  - "classical/Romeo-and-Juliet-PM-Music.ogg"
+  - "space/Also-Sprach-Zarathustra-PM-Music.ogg"
+  - "classical/Russian-Dance-PM-Music.ogg"
+  - "classical/The-Flower-Duet-PM-Music.ogg"
+  - "classical/Winter-Vivaldi-PM-Music.ogg"
+  - "classical/Bach-Cello-Suite-PM-Music.ogg"
+  license: "CC-BY-3.0"
+  copyright: "copyright free music by pm music, funded by ludwig and jschlatt"
+  source: "https://pmmusic.pro/downloads/"
+
+## section 4
+- files: ["space/absconditus.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Absconditus by ZhayTee. Converted from MP3 to OGG."
+  source: "https://bandcamp.zhaytee.net/track/absconditus"
+
+- files: ["space/atomicamnesiammx.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Atomic Amnesia MMX by Philip Dyer. Converted from MP3 to OGG."
+  source: "https://soundcloud.com/3kliksphilip/atomic-amnesia-mmx-1"
+
+- files: ["space/comet_haley.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Comet Haley by Stellardrone. Converted from MP3 to OGG."
+  source: "https://stellardrone.bandcamp.com/track/comet-halley"
+
+- files: ["golden/sneedsfeedandseed.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Sneed's Feed and Seed by Burgerchild"
+  source: "https://soundcloud.com/burgerchild/sneeds-feed-and-seed-2022"
+
+- files: ["bee/clownwmv.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Clown.wmv by Admiral Hippie"
+  source: "https://www.youtube.com/watch?v=9whQIbNmu9s"
+
+- files: ["bee/clownalwayswins.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Clown Always Wins by NИTRODE"
+  source: "https://www.youtube.com/watch?v=UkN2DQYRooA"
+
+- files: ["bee/horn.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Honk! by SlendyMawn, Remastered by Scruq"
+  source: "https://www.youtube.com/watch?v=ujY7djCJVwQ"
+
+- files: ["western/dawsonschristian.ogg"]
+  license: "Custom"
+  copyright: "Dawson's Christian by Vic Tyler"
+  source: "https://archive.org/details/filk_carmen_mirandas_ghost"
+
+- files: ["party/space_radiation.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Space Radiation by Outer"
+  source: "https://soundcloud.com/user-957617053"
+
+- files: ["golden/redsun.ogg"]
+  license: "CC-BY-NC-SA-4.0"
+  copyright: "Bluecometdude"
+  source: "https://soundcloud.com/bluecometdude/red-sun-in-the-sky-hq-and-extended"
+
+- files: ["corporate/chollima.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Pochonbo Electronic Ensemble"
+  source: "https://goobstation.com"
+
+- files: ["space/monument.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "Monument by Six Umbrellas."
+  source: "https://sixumbrellas.bandcamp.com/album/the-psychedelic-and"
+
+- files: ["golden/the_future_soon.ogg"]
+  license: "CC-BY-NC-SA-3.0"
+  copyright: "The Future Soon by Jonathan Coulton"
+  source: "https://www.youtube.com/watch?v=l5PEz3kGbp4"

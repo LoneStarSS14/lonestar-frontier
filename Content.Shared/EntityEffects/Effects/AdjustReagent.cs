@@ -51,7 +51,7 @@ namespace Content.Shared.EntityEffects.Effects
                         if (proto.Metabolisms != null && proto.Metabolisms.ContainsKey(Group))
                         {
                             if (amount < 0)
-                                reagentArgs.Source.RemoveReagent(quant.Reagent, amount);
+                                reagentArgs.Source.RemoveReagent(quant.Reagent, -amount); // LoneStar
                             if (amount > 0)
                                 reagentArgs.Source.AddReagent(quant.Reagent, amount);
                         }

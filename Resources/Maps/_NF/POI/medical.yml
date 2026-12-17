@@ -2997,7 +2997,7 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 4.6206884,-25.626963
       parent: 1
-- proto: BoxFolderMedicalDoctor
+- proto: BoxFolderDoc
   entities:
   - uid: 167
     components:

@@ -221,7 +221,7 @@
         - type: ForceAnchor
         - type: DeletionCensusExempt
         paths:
-        - /Maps/_NF/Bluespace/wizardtower.yml
+        - /Maps/_LoneStar/Bluespace/wizardtower.yml # LoneStar
 
 - type: entity
   id: BluespaceBloodMoon

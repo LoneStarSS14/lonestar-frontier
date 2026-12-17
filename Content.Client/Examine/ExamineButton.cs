@@ -1,3 +1,4 @@
+using Content.Client.Message; // LoneStar
 using Content.Shared.Verbs;
 using Robust.Client.GameObjects;
 using Robust.Client.UserInterface.Controls;
@@ -42,7 +43,11 @@ public sealed class ExamineButton : ContainerButton
         TooltipSupplier = sender =>
         {
             var label = new RichTextLabel();
-            label.SetMessage(FormattedMessage.FromMarkupOrThrow(verb.Message ?? verb.Text));
+            // LoneStar start
+            label.SetUserText(verb.Message == null
+                ? FormattedMessage.FromUnformatted(verb.Text)
+                : FormattedMessage.FromMarkupPermissive(verb.Message));
+            // LoneStar end
 
             var tooltip = new Tooltip();
             tooltip.GetChild(0).Children.Clear();

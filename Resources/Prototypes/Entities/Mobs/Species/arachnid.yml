@@ -112,6 +112,7 @@
       - map: [ "enum.HumanoidVisualLayers.UndershirtOverclothes" ]
       - map: [ "enum.HumanoidVisualLayers.TailOversuit" ]
       - map: [ "neck" ]
+      - map: [ "enum.HumanoidVisualLayers.SnoutCover" ]
       - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
       - map: [ "enum.HumanoidVisualLayers.NeckFluff" ]
       - map: [ "maskalt" ] # LoneStar
@@ -135,7 +136,7 @@
     templateId: arachnid
     speciesId: arachnid
   - type: Carriable # Frontier: Carrying system from nyanotrasen.
-
+  - type: IgnoreSpiderWeb # Frontier: Makes spider webs Arachnid-craftable.
 
 - type: entity
   parent: BaseSpeciesDummy

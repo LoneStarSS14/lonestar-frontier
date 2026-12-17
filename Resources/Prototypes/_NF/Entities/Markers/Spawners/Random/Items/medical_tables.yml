@@ -587,6 +587,7 @@
       - id: LightImplanter
       - id: SadTromboneImplanter
       - id: BikeHornImplanter
+      - id: WehImplanter
       - id: TrackingImplanter
       - id: MindShieldImplanter
     # Uncommon
@@ -788,7 +789,6 @@
       children:
       - id: ClothingUniformJumpsuitMedicalDoctor
       - id: ClothingUniformJumpsuitMilitaryMedicalDoctor
-      - id: ClothingUniformJumpsuitParamedicNT
       - id: ClothingUniformJumpsuitParamedic
       - id: ClothingUniformJumpsuitMilitaryParamedic
       - id: ClothingUniformJumpsuitChemistry

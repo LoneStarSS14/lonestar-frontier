@@ -1,0 +1,6 @@
+- type: soundCollection
+  id: LSJukeboxRecordScratch
+  files:
+  - /Audio/_LoneStar/Structures/Jukebox/record_scratch_01.ogg
+  - /Audio/_LoneStar/Structures/Jukebox/record_scratch_02.ogg
+  - /Audio/_LoneStar/Structures/Jukebox/record_scratch_03.ogg

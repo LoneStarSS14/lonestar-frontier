@@ -1,0 +1,24 @@
+
+- type: latheRecipe
+  parent: SprayBottle
+  id: MedicalSprayBottleStypticPowder
+  result: MedicalSprayBottleStypticPowder
+  name: lathe-recipe-MedicalSprayBottleStypticPowder-name
+
+- type: latheRecipe
+  parent: SprayBottle
+  id: MedicalSprayBottleSilverSulfadiazine
+  result: MedicalSprayBottleSilverSulfadiazine
+  name: lathe-recipe-MedicalSprayBottleSilverSulfadiazine-name
+
+- type: latheRecipe
+  parent: SprayBottle
+  id: MedicalSprayBottleSynthcells
+  result: MedicalSprayBottleSynthcells
+  name: lathe-recipe-MedicalSprayBottleSynthcells-name
+
+- type: latheRecipe
+  parent: SprayBottle
+  id: MedicalSprayBottleSynthflesh
+  result: MedicalSprayBottleSynthflesh
+  name: lathe-recipe-MedicalSprayBottleSynthflesh-name

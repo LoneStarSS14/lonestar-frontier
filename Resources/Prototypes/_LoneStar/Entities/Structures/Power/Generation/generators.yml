@@ -1,0 +1,86 @@
+
+- type: entity
+  parent: GeneratorRTG
+  id: GeneratorRTGBluespace
+  name: B-RTG
+  description: A Bluespace Radioisotope Thermoelectric Generator for long term power.
+  suffix: 15kW
+  components:
+  - type: PowerSupplier
+    supplyRate: 15000
+  - type: Sprite
+    sprite: _LoneStar/Structures/Power/Generation/rtg-bluespace.rsi
+  - type: PowerMonitoringDevice
+    sprite: _LoneStar/Structures/Power/Generation/rtg-bluespace.rsi
+  - type: Destructible
+    thresholds:
+      - trigger:
+          !type:DamageTrigger
+          damage: 600
+        behaviors:
+          - !type:DoActsBehavior
+            acts: [ "Destruction" ]
+      - trigger:
+          !type:DamageTrigger
+          damage: 300
+        behaviors:
+          - !type:PlaySoundBehavior
+            sound:
+              collection: MetalBreak
+          - !type:SpawnEntitiesBehavior
+            spawn:
+              GeneratorRTGBluespaceDamaged:
+                min: 1
+                max: 1
+          - !type:DoActsBehavior
+            acts: [ "Destruction" ]
+
+- type: entity
+  parent: GeneratorRTGBluespace
+  id: GeneratorRTGBluespaceDamaged
+  name: damaged B-RTG
+  description: A Bluespace Radioisotope Thermoelectric Generator, this one is leaking more heat and is lacks shielding. # LoneStar
+  suffix: 15kW
+  components:
+  - type: PowerSupplierAdjacencyBonus
+    heatPerSecond: 2500
+    factor: 0.3
+  - type: AtmosphericPowerSupplier
+    maxTemperature: 393
+  - type: Sprite
+    layers:
+    - state: rtg_damaged
+    - map: [ "enum.PowerSupplierVisualLayers.Enabled" ]
+      state: rtg-on
+      shader: unshaded
+    - state: rtg_glow
+  - type: PowerMonitoringDevice
+    sprite: _LoneStar/Structures/Power/Generation/rtg-bluespace.rsi
+    state: rtg_damaged
+  - type: RadiationSource
+    intensity: 1
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+        - !type:DoActsBehavior
+          acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetPlasteel1:
+            min: 2
+            max: 4
+          SheetUranium1:
+            min: 2
+            max: 6
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]

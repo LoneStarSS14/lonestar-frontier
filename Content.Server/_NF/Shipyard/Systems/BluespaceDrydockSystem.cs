@@ -15,6 +15,9 @@ using Content.Shared._NF.Shipyard.BUI;
 using Content.Shared._NF.Shipyard;
 using Content.Shared.Access.Components;
 using Content.Shared.Cargo.Components;
+using Content.Shared.Light.Components;
+using Content.Shared.Station;
+using Content.Shared.Station.Components;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Power.Generator;
 using Content.Shared.Containers.ItemSlots;
@@ -311,7 +314,7 @@ public sealed class BluespaceDrydockSystem : EntitySystem
             return;
         }
 
-        var targetGrid = _station.GetLargestGrid(stationData);
+        var targetGrid = _station.GetLargestGrid((station, stationData));
         if (targetGrid == null)
         {
             ConsolePopup(player, "Station has no valid grid!");

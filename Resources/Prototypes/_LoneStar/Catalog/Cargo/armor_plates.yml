@@ -1,0 +1,10 @@
+- type: cargoProduct
+  id: ArmorPlateDurathread
+  icon:
+    sprite: _LoneStar/Objects/Shields/armor_plate.rsi
+    state: armor-durathread
+  product: CratePlateDurathread
+  cost: 3000
+  category: cargoproduct-category-name-armorplate
+  group: market
+

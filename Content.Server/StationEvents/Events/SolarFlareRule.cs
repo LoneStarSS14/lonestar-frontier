@@ -8,6 +8,7 @@ using Content.Shared.Radio.Components;
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
 using Content.Shared.GameTicking.Components;
+using Content.Shared.Light.Components;
 
 namespace Content.Server.StationEvents.Events;
 
@@ -49,7 +50,7 @@ public sealed class SolarFlareRule : StationEventSystem<SolarFlareRuleComponent>
                 // Frontier: shielded lights
                 var prob = component.LightBreakChancePerSecond * light.SolarFlareShieldingCoefficient;
                 if (RobustRandom.Prob(prob))
-                    _poweredLight.TryDestroyBulb(lightEnt, light);
+                    _poweredLight.TryDestroyBulb(lightEnt, light, rewardFixing: true); // LoneStar
                 // End Frontier: shielded lights
             }
             var airlockQuery = EntityQueryEnumerator<AirlockComponent, DoorComponent>();

@@ -1,0 +1,44 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Made by Archee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "padding-basic"
+        },
+        {
+            "name": "padding-elite"
+        },
+        {
+            "name": "padding-riot"
+        },
+        {
+            "name": "padding-ballistic"
+        },
+        {
+            "name": "armor-durathread"
+        },
+        {
+            "name": "armor-fiberglass"
+        },
+        {
+            "name": "armor-plasteel"
+        },
+        {
+            "name": "armor-plastitanium"
+        },
+        {
+            "name": "armor-plastitanium-unshaded"
+        },
+        {
+            "name": "armor-steel"
+        },
+        {
+            "name": "armor-heatsink"
+        }
+    ]
+}

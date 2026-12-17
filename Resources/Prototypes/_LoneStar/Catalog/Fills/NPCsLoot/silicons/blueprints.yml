@@ -51,6 +51,7 @@
     - id: NFBlueprintRogueSiliconPowerCellHyper
     - id: NFBlueprintRogueSiliconBluespaceBags
     - id: LSBlueprintRogueSiliconSyndicateJawsOfLife
+    - id: LSBlueprintRogueSiliconArmorPlatePlastitanium
 
 - type: entityTable
   id: LSTableSiliconsBlueprintT3
@@ -59,6 +60,7 @@
     - id: NFBlueprintRogueSiliconAdvancedTools
     - id: NFBlueprintOreBagOfHolding
     - id: NFBlueprintConstructionBagOfHolding
+    - id: LSBlueprintRogueSiliconArmorPlatesHightier
 
 - type: entityTable
   id: LSTableSiliconsBlueprintT2
@@ -73,6 +75,7 @@
     - id: LSBlueprintRogueSiliconJawsOfLife
     - id: LSBlueprintRogueSiliconWelderExperimental
     - id: LSBlueprintRogueSiliconPowerDrill
+    - id: LSBlueprintRogueSiliconArmorPlates
 
 - type: entityTable
   id: LSTableSiliconsBlueprintT1

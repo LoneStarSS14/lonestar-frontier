@@ -73,6 +73,8 @@
   loadouts:
   - EngineeringClothingOuterVestHazard
   - PlantManagerClothingOuterWinterCE
+  - PlantManagerClothingLongcoatCE
+
 
 - type: loadoutGroup
   id: EngineeringOuterClothing

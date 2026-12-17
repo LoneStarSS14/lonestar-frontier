@@ -1,7 +1,9 @@
 # Recolorable departmental base (parent in softsuits.yml)
 - type: entity
   abstract: true
-  parent: NFClothingOuterEVASuitBase
+  parent:
+  - ArmorPlatePaddingBase # LoneStar
+  - NFClothingOuterEVASuitBase
   id: NFDepartmentalEVASuit
   components:
   - type: MonkeyWearable

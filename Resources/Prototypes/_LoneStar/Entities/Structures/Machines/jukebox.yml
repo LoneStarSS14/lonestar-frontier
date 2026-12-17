@@ -1,0 +1,19 @@
+- type: entity
+  id: JukeboxFilled
+  suffix: Filled
+  parent: Jukebox
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:NestedSelector
+        tableId: LSJukeboxRecordFill
+
+- type: entity
+  id: JukeboxWallmountFilled
+  suffix: Filled
+  parent: JukeboxWallmount
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:NestedSelector
+        tableId: LSJukeboxRecordFill

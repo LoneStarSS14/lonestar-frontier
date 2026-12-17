@@ -1,0 +1,9 @@
+- files: ["starting_song.ogg"]
+  license: "CC-BY-3.0"
+  copyright: "freesound.org, makadunyiswe"
+  source: "https://freesound.org/people/makadunyiswe/sounds/593872/"
+
+- files: ["record_scratch_01.ogg","record_scratch_02.ogg","record_scratch_03.ogg"]
+  license: "CC0-1.0"
+  copyright: "freesound.org, filmsndfx"
+  source: "https://freesound.org/people/filmsndfx/sounds/369673/"

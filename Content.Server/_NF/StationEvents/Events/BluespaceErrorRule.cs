@@ -38,6 +38,7 @@ public sealed class BluespaceErrorRule : StationEventSystem<BluespaceErrorRuleCo
     [Dependency] private readonly ShuttleSystem _shuttle = default!;
     [Dependency] private readonly PricingSystem _pricing = default!;
     [Dependency] private readonly LinkedLifecycleGridSystem _linkedLifecycleGrid = default!;
+    [Dependency] private readonly SalvageMobRestrictionsSystem _mobRestrictions = default!; // LoneStar
     [Dependency] private readonly StationRenameWarpsSystems _renameWarps = default!;
     [Dependency] private readonly BankSystem _bank = default!;
     [Dependency] private readonly SharedSalvageSystem _salvage = default!;
@@ -224,32 +225,20 @@ public sealed class BluespaceErrorRule : StationEventSystem<BluespaceErrorRuleCo
 
             if (component.DeleteGridsOnEnd)
             {
-                // Handle mobrestrictions getting deleted
+                // LoneStar start
                 var query = AllEntityQuery<NFSalvageMobRestrictionsComponent>();
 
                 while (query.MoveNext(out var salvUid, out var salvMob))
                 {
-                    var transform = Transform(salvUid);
-                    if (transform.GridUid is { } mobGrid && HasComp<ShuttleComponent>(mobGrid))
-                    {
-                        RemComp<NFSalvageMobRestrictionsComponent>(salvUid);
+                    if (salvMob.LinkedGridEntity != gridUid)
                         continue;
-                    }
 
-                    if (!salvMob.DespawnIfOffLinkedGrid)
-                    {
-                        if (transform.GridUid != salvMob.LinkedGridEntity)
-                        {
-                            RemComp<NFSalvageMobRestrictionsComponent>(salvUid);
-                            continue;
-                        }
-                    }
-
-                    if (gridTransform.GridUid == salvMob.LinkedGridEntity)
-                    {
+                    if (Transform(salvUid).GridUid == gridUid)
                         QueueDel(salvUid);
-                    }
+                    else
+                        _mobRestrictions.ReleaseFromGrid(salvUid, salvMob);
                 }
+                // LoneStar end
 
                 var playerMobs = _linkedLifecycleGrid.GetEntitiesToReparent(gridUid);
                 foreach (var mob in playerMobs)
