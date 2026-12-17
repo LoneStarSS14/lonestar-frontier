@@ -1,0 +1,13 @@
+- type: entity
+  parent: NFClothingMessenger
+  id: ClothingBackpackMessengerInvisible
+  name: translucent messenger bag
+  description: A clear plastic messenger bag, dont think about why you can see through it but not see whats inside.
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Clothing/Back/Messenger/invisible.rsi
+    state: icon
+  - type: Clothing
+    sprite: _LoneStar/Clothing/Back/Messenger/invisible.rsi
+    clothingVisuals:
+      back: []

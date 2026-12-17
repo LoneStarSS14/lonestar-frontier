@@ -67,6 +67,9 @@
       program-container: !type:Container
   - type: ItemSlots
   - type: Clothing
+    clothingVisuals:
+      id: []
+      belt: []
     quickEquip: false
     slots:
     - idcard

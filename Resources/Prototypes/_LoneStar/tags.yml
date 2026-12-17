@@ -33,3 +33,9 @@
 
 - type: Tag # Armor plates that break and act as buffer HP.
   id: ArmorPlateBreakable
+
+- type: Tag # .30 Drum Magazines for slotting into guns etc.
+  id: LSMagazineDrumRifle30
+
+- type: Tag # Big 12slot .50 Magazine, whitelist for sloting into guns etc.
+  id: LSMagazineShotgunBig

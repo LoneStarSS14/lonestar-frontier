@@ -34,6 +34,7 @@
     groups:
       Flammable: [Touch]
       Extinguish: [Touch]
+      Acidic: [Touch, Ingestion] # LoneStar
   - type: NpcFactionMember
     factions:
     - Xeno
@@ -496,6 +497,7 @@
     groups:
       Flammable: [Touch]
       Extinguish: [Touch]
+      Acidic: [Touch, Ingestion] # LoneStar
   - type: NpcFactionMember
     factions:
     - Xeno

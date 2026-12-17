@@ -28,3 +28,12 @@ uplink-security-lizitarRuby-desc = {lizitar-base} This one is ruby... although i
 
 uplink-security-ratvarian-spear-name = Ratvarian Spear
 uplink-security-ratvarian-spear-desc = Made of fine quality brass!
+
+uplink-lsrd-idonn-name = Idonn, E-Machine Pistol
+uplink-lsrd-idonn-desc = A 30 shot energy machine pistol, incapable of a non-lethal mode, deals blunt and heat. can fit in holsters despite its awkward shape.
+
+uplink-lsrd-pendle-name = Pendle, Marksman Rifle
+uplink-lsrd-pendle-desc = A .30 marksman's rifle. It has a high-tech scope that lets you see incredibly far away, its somewhat difficult to control.
+
+uplink-lsrd-agwydon-name = Agwydon, portable LMG
+uplink-lsrd-agwydon-desc = A .30 LMG designed to be more carraible than its competition. Its lightweight frame makes it somewhat difficult to hold steady.

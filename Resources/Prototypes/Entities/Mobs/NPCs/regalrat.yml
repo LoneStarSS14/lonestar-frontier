@@ -17,6 +17,7 @@
     groups:
       Flammable: [Touch]
       Extinguish: [Touch]
+      Acidic: [Touch, Ingestion] # LoneStar
   - type: NpcFactionMember
     factions:
     - SimpleHostile
@@ -184,6 +185,7 @@
     groups:
       Flammable: [Touch]
       Extinguish: [Touch]
+      Acidic: [Touch, Ingestion] # LoneStar
   - type: NpcFactionMember
     factions:
     - SimpleHostile

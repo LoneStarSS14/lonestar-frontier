@@ -171,10 +171,10 @@
     solutions:
       plastic:
         reagents:
-        - ReagentId: Oil
-          Quantity: 1 # Frontier: 5<1 (consistency with plastic reaction)
-        - ReagentId: Phosphorus
-          Quantity: 1 # Frontier: 5<1 (consistency with plastic reaction)
+        - ReagentId: Ash
+          Quantity: 5
+        - ReagentId: Microplastics
+          Quantity: 5
         canReact: false
 
 - type: entity
