@@ -48,8 +48,10 @@ public sealed partial class CryoPodComponent : Component
     [DataField]
     public TimeSpan BeakerTransferTime = TimeSpan.FromSeconds(2);
 
-    [ViewVariables(VVAccess.ReadWrite)]
-    [DataField("nextInjectionTime", customTypeSerializer: typeof(TimeOffsetSerializer))]
+    /// <summary>
+    /// The timestamp for the next injection.
+    /// </summary>
+    [DataField(customTypeSerializer: typeof(TimeOffsetSerializer))]
     [AutoNetworkedField, AutoPausedField]
     public TimeSpan NextInjectionTime = TimeSpan.Zero;
 
@@ -71,7 +73,7 @@ public sealed partial class CryoPodComponent : Component
     /// How many units to transfer per injection from the beaker to the mob?
     /// </summary>
     [DataField]
-    public FixedPoint2 BeakerTransferAmount = .25f; // Frontier: 1<0.25 (applied per reagent)
+    public FixedPoint2 BeakerTransferAmount = .5f; // Frontier: 1<0.5 (applied per reagent)
 
     // Frontier: more efficient cryogenics (#1443)
     /// <summary>
@@ -81,20 +83,6 @@ public sealed partial class CryoPodComponent : Component
     [DataField("PotencyAmount")]
     public float PotencyMultiplier = 2f;
     // End Frontier
-
-
-    /// <summary>
-    /// How often the UI is updated.
-    /// </summary>
-    [DataField]
-    public TimeSpan UiUpdateInterval = TimeSpan.FromSeconds(1);
-
-    /// <summary>
-    /// The timestamp for the next UI update.
-    /// </summary>
-    [DataField(customTypeSerializer: typeof(TimeOffsetSerializer))]
-    [AutoNetworkedField, AutoPausedField]
-    public TimeSpan NextUiUpdateTime = TimeSpan.Zero;
 
     /// <summary>
     /// Delay applied when inserting a mob in the pod (in seconds).

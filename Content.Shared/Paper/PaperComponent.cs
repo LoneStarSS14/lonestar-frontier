@@ -81,19 +81,6 @@ public sealed partial class PaperComponent : Component
     }
     // End RMC14
 
-    // Coyote: Ports in fillable forms from RMC
-    [Serializable, NetSerializable]
-    public sealed class PaperSignatureRequestMessage : BoundUserInterfaceMessage
-    {
-        public readonly int SignatureIndex;
-
-        public PaperSignatureRequestMessage(int signatureIndex)
-        {
-            SignatureIndex = signatureIndex;
-        }
-    }
-    // Coyote End
-
     [Serializable, NetSerializable]
     public enum PaperUiKey
     {

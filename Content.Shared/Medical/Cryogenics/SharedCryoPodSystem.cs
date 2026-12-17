@@ -1,7 +1,6 @@
 using System.Linq;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Body.Components;
-using System.Linq;
 using Content.Shared.Body.Systems;
 using Content.Shared.Chemistry;
 using Content.Shared.Chemistry.Components;
@@ -23,8 +22,11 @@ using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Physics; // Frontier
 using Content.Shared.Popups;
+using Content.Shared.Power;
 using Content.Shared.Standing;
 using Content.Shared.Stunnable;
+using Content.Shared.Tools.Systems;
+using Content.Shared.UserInterface;
 using Content.Shared.Verbs;
 using Robust.Shared.Containers;
 using Robust.Shared.Map; // Frontier
@@ -32,7 +34,7 @@ using Robust.Shared.Serialization;
 using Robust.Shared.Timing;
 namespace Content.Shared.Medical.Cryogenics;
 
-public abstract partial class SharedCryoPodSystem: EntitySystem
+public abstract partial class SharedCryoPodSystem : EntitySystem
 {
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
     [Dependency] protected readonly IGameTiming Timing = default!;
@@ -58,10 +60,12 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
     private EntityQuery<FitsInDispenserComponent> _dispenserQuery;
     private EntityQuery<SolutionContainerManagerComponent> _solutionContainerQuery;
 
-    // Frontier: keep a list of cryogenics reagents. The pod will only filter these out from the provided solution.
+    // Frontier: keep a list of cryogenics reagents. The pod will only filter these out from the provided solution. TODO: Don't hardcode this
     private static readonly string[] CryogenicsReagents = ["Cryoxadone", "Aloxadone", "Doxarubixadone", "Opporozidone", "Necrosol", "Traumoxadone", "Stelloxadone"];
 
-    protected ISawmill Sawmill = default!;
+    [Dependency] private readonly SharedTransformSystem _transform = default!; // Frontier
+    [Dependency] private readonly SharedInteractionSystem _interaction = default!; // Frontier
+
     public override void Initialize()
     {
         base.Initialize();
@@ -248,12 +252,12 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
         args.Handled = true;
     }
 
-    protected void OnComponentInit(EntityUid uid, CryoPodComponent cryoPodComponent, ComponentInit args)
+    private void OnComponentInit(EntityUid uid, CryoPodComponent cryoPodComponent, ComponentInit args)
     {
         cryoPodComponent.BodyContainer = _container.EnsureContainer<ContainerSlot>(uid, CryoPodComponent.BodyContainerName);
     }
 
-    protected void UpdateAppearance(EntityUid uid, CryoPodComponent? cryoPod = null, AppearanceComponent? appearance = null)
+    private void UpdateAppearance(EntityUid uid, CryoPodComponent? cryoPod = null, AppearanceComponent? appearance = null)
     {
         if (!Resolve(uid, ref cryoPod))
             return;
@@ -299,7 +303,7 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         if (cryoPodComponent.Locked)
         {
-            _popup.PopupEntity(Loc.GetString("cryo-pod-locked"), uid, userId);
+            _popup.PopupClient(Loc.GetString("cryo-pod-locked"), uid, userId);
             return;
         }
 
@@ -314,14 +318,15 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
     /// <param name="uid">The cryopod entity</param>
     /// <param name="cryoPodComponent">Cryopod component of <see cref="uid"/></param>
     /// <returns>Ejected entity</returns>
-    public virtual EntityUid? EjectBody(EntityUid uid, CryoPodComponent? cryoPodComponent)
+    public EntityUid? EjectBody(EntityUid uid, CryoPodComponent? cryoPodComponent)
     {
         if (!Resolve(uid, ref cryoPodComponent))
             return null;
 
-        if (cryoPodComponent.BodyContainer.ContainedEntity is not {Valid: true} contained)
+        if (cryoPodComponent.BodyContainer.ContainedEntity is not { Valid: true } contained)
             return null;
 
+        // _container.Remove(contained, cryoPodComponent.BodyContainer); // Frontier
         // Frontier - smart drop spot
         var dropCoords = new EntityCoordinates(uid, cryoPodComponent.DropOffset);
 
@@ -357,15 +362,11 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         // Restore the correct position of the patient. Checking the components manually feels hacky, but I did not find a better way for now.
         if (HasComp<KnockedDownComponent>(contained) || _mobState.IsIncapacitated(contained))
-        {
             _standingState.Down(contained);
-        }
         else
-        {
             _standingState.Stand(contained);
-        }
 
-        // Frontier - merge note - remove the forceclimb statement
+        // _climb.ForciblySetClimbing(contained, uid); // Frontier
         UpdateAppearance(uid, cryoPodComponent);
         return contained;
     }
@@ -510,6 +511,7 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         cryoPodComponent.PermaLocked = true;
         cryoPodComponent.Locked = true;
+        Dirty(uid, cryoPodComponent);
         args.Handled = true;
     }
 
@@ -580,62 +582,9 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
     protected abstract void UpdateUi(Entity<CryoPodComponent> cryoPod);
 
-    private void OnSimpleUiMessage(Entity<CryoPodComponent> cryoPod, ref CryoPodSimpleUiMessage msg)
-    {
-        switch (msg.Type)
-        {
-            case CryoPodSimpleUiMessage.MessageType.EjectPatient:
-                TryEjectBody(cryoPod.Owner, msg.Actor, cryoPod.Comp);
-                break;
-            case CryoPodSimpleUiMessage.MessageType.EjectBeaker:
-                TryEjectBeaker(cryoPod, msg.Actor);
-                break;
-        }
-
-        UpdateUi(cryoPod);
-    }
-
-    private void OnInjectUiMessage(Entity<CryoPodComponent> cryoPod, ref CryoPodInjectUiMessage msg)
-    {
-        TryInject(cryoPod, msg.Quantity);
-        UpdateUi(cryoPod);
-    }
-
-    private void OnBoundUiOpened(Entity<CryoPodComponent> cryoPod, ref BoundUIOpenedEvent args)
-    {
-        UpdateUi(cryoPod);
-    }
-
-    private void OnEjected(Entity<CryoPodComponent> cryoPod, ref EntRemovedFromContainerMessage args)
-    {
-        if (args.Container.ID == CryoPodComponent.BodyContainerName)
-        {
-            ClearInjectionBuffer(cryoPod);
-        }
-
-        UpdateUi(cryoPod);
-    }
-
-    private void OnBodyInserted(Entity<CryoPodComponent> cryoPod, ref EntInsertedIntoContainerMessage args)
-    {
-        if (args.Container.ID == CryoPodComponent.BodyContainerName)
-        {
-            UI.CloseUi(cryoPod.Owner, CryoPodUiKey.Key, args.Entity);
-            ClearInjectionBuffer(cryoPod);
-        }
-
-        UpdateUi(cryoPod);
-    }
-
-    protected abstract void UpdateUi(Entity<CryoPodComponent> cryoPod);
+    [Serializable, NetSerializable]
+    public sealed partial class CryoPodPryFinished : SimpleDoAfterEvent;
 
     [Serializable, NetSerializable]
-    public sealed partial class CryoPodPryFinished : SimpleDoAfterEvent
-    {
-    }
-
-    [Serializable, NetSerializable]
-    public sealed partial class CryoPodDragFinished : SimpleDoAfterEvent
-    {
-    }
+    public sealed partial class CryoPodDragFinished : SimpleDoAfterEvent;
 }
