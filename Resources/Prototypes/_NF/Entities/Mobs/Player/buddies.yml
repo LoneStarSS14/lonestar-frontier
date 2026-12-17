@@ -11,10 +11,11 @@
     rules: ghost-role-information-nonantagonist-rules
     prototype: NFBuddy
   - type: ActiveListener
-  - type: Vocalizer
-  - type: RadioVocalizer
-  - type: ParrotListener
-  - type: ParrotMemory
+  - type: ParrotSpeech
+    maximumPhraseLength: 40
+    minimumWait: 30
+    maximumWait: 120
+    learnChance: 0.8
 
 - type: entity
   id: NFMobHumanBuddy

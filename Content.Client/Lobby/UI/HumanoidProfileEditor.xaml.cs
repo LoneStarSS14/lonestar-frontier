@@ -1294,9 +1294,7 @@ namespace Content.Client.Lobby.UI
 
             _loadoutWindow = new LoadoutWindow(Profile, roleLoadout, roleLoadoutProto, _playerManager.LocalSession, collection)
             {
-                Title = jobProto != null
-                    ? Loc.GetString("loadout-window-title-loadout", ("job", jobProto.LocalizedName))
-                    : "Loadout!",
+                Title = jobProto != null ? "Loadout: " + Loc.GetString(jobProto.Name) : "Loadout!",
             };
 
             // Refresh the buttons etc.

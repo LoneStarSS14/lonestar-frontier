@@ -19,5 +19,4 @@
       chemicalComposition:
         Silicon: 20
     - type: BindToStation # Frontier
-    - type: Circuitboard
 

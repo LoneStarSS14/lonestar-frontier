@@ -21,7 +21,6 @@
       chemicalComposition:
         Silicon: 20
     - type: BindToStation # Frontier
-    - type: Circuitboard
 
 - type: entity
   parent: BaseComputerCircuitboard
@@ -294,17 +293,6 @@
     prototype: ComputerSurveillanceWirelessCameraMonitor
   - type: ComputerTabletopBoard # Frontier
     prototype: ComputerTabletopSurveillanceWirelessCameraMonitor # Frontier
-
-- type: entity
-  parent: BaseComputerCircuitboard
-  id: XenoborgCameraMonitorCircuitboard
-  name: xenoborg camera monitor board
-  description: A computer printed circuit board for a xenoborg camera monitor.
-  components:
-  - type: Sprite
-    state: cpu_science
-  - type: ComputerBoard
-    prototype: ComputerSurveillanceWirelessXenoborgCameraMonitor
 
 - type: entity
   parent: BaseComputerCircuitboard
@@ -632,17 +620,6 @@
       state: cpu_science
     - type: ComputerBoard
       prototype: ComputerRoboticsControl
-
-- type: entity
-  parent: BaseComputerCircuitboard
-  id: ComputerXenoborgsControlCircuitboard
-  name: xenoborg control console board
-  description: A computer printed circuit board for a xenoborg control console.
-  components:
-    - type: Sprite
-      state: cpu_science
-    - type: ComputerBoard
-      prototype: ComputerXenoborgsControl
 
 - type: entity
   parent: BaseComputerCircuitboard

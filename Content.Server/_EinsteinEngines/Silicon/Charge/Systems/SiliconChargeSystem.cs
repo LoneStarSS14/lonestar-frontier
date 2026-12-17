@@ -1,6 +1,5 @@
 using Robust.Shared.Random;
 using Content.Shared._EinsteinEngines.Silicon.Components;
-using Content.Shared.Atmos.Components;
 using Content.Server.Power.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Server.Temperature.Components;

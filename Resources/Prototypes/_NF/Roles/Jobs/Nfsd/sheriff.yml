@@ -21,14 +21,13 @@
   - AllAccess
   special:
   - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, TrackingImplant, NFSDTrackingImplant ] # LoneStar
+    implants: [ MindShieldImplant, TrackingImplant ]
   - !type:AddRpiJobModifierSpecial
     modifiersToAdd:
     - rpiJobModifierSheriff
   - !type:AddComponentSpecial
     components:
     - type: CommandStaff
-    - type: PreventShipyardTitleOverwrite
     - type: IsLsrd # LoneStar
       worth: 5
   - !type:GiveItemOnHolidaySpecial

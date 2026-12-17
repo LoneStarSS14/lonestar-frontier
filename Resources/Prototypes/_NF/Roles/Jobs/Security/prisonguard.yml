@@ -24,7 +24,7 @@
   - Captain # Frontier
   special:
   - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, NFSDTrackingImplant ]
+    implants: [ MindShieldImplant, TrackingImplant ]
 
 - type: startingGear
   id: PrisonGuardGear

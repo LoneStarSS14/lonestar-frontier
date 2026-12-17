@@ -15,9 +15,8 @@
     - type: Stack
       count: 1
     - type: ConstructionMaterials # Frontier
-    - type: Tag
-      tags:
-      - ConstructionMaterial
+
+# Rating 1
 
 - type: entity
   id: MicroManipulatorStockPart

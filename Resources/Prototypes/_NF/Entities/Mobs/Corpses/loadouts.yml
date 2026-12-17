@@ -562,7 +562,7 @@
 - type: startingGear
   id: NFVisitorParamedic
   equipment:
-    jumpsuit: ClothingUniformJumpsuitParamedic
+    jumpsuit: ClothingUniformJumpsuitParamedicNT
     shoes: ClothingShoesSwat
     gloves: ClothingHandsGlovesLatex
     head: ClothingHeadHatParamedicsoft
