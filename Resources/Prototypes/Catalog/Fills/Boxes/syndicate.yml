@@ -88,9 +88,9 @@
       - state: france
   - type: StorageFill
     contents:
-      - id: WeaponCroissant
-        amount: 2
-      - id: WeaponBaguette
+      # - id: WeaponCroissant # LoneStar
+      #   amount: 2
+      # - id: WeaponBaguette
       - id: SyndicateMicrowaveMachineCircuitboard
       - id: PaperWrittenCombatBakeryKit
       - id: SyndicateElectricRangeMachineCircuitboard # Frontier
