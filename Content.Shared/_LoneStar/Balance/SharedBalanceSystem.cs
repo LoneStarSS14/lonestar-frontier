@@ -297,7 +297,7 @@ public abstract class SharedBalanceSystem : EntitySystem
 
         if (component.MaxDrunkDuration <= 0f
             || component.MaxDrunkMultiplier <= 1f
-            || !_statusEffects.TryGetTime(uid, SharedDrunkSystem.DrunkKey, out var drunkEffect)
+            || !_statusEffects.TryGetTime(uid, SharedDrunkSystem.Drunk, out var drunkEffect)
             || drunkEffect == null)
             return 1f;
 
