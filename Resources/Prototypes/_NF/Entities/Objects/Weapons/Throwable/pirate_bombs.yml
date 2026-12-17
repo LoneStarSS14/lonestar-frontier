@@ -6,7 +6,7 @@
   - type: RandomTimerTrigger
     min: 2
     max: 8
-  - type: TimerTrigger # todo: make it activate through welder/lighter/fire instead
+  - type: OnUseTimerTrigger # todo: make it activate through welder/lighter/fire instead
     delay: 5
     examinable: false
     initialBeepDelay: 0
@@ -37,8 +37,6 @@
     - state: icon
       map: ["enum.TriggerVisualLayers.Base"]
   - type: ExplodeOnTrigger
-    keysIn: # LoneStar
-    - timer
   - type: Explosive # Weak explosion with rad damage spread over a large radius.
     explosionType: Radioactive
     totalIntensity: 40
@@ -59,8 +57,6 @@
     - state: icon
       map: ["enum.TriggerVisualLayers.Base"]
   - type: ExplodeOnTrigger
-    keysIn: # LoneStar
-    - timer
   - type: Explosive # Weak explosion in a very small radius. Doesn't break underplating.
     explosionType: DemolitionCharge
     totalIntensity: 50
@@ -80,8 +76,6 @@
     - state: icon
       map: ["enum.TriggerVisualLayers.Base"]
   - type: SmokeOnTrigger
-    keysIn: # LoneStar
-    - timer
     duration: 10
     spreadAmount: 10
     smokePrototype: Smoke
@@ -92,9 +86,5 @@
       - ReagentId: Napalm
         Quantity: 8
   - type: DeleteOnTrigger
-    keysIn: # LoneStar
-    - timer
-  - type: EmitSoundOnTrigger
-    keysIn: # LoneStar
-    - timer
+  - type: SoundOnTrigger
     sound: /Audio/Items/smoke_grenade_smoke.ogg

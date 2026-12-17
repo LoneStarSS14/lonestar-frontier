@@ -1495,7 +1495,7 @@
     state: pda-seniorofficer
 
 - type: entity
-  parent: [BasePDA, SelectableLock]
+  parent: BasePDA
   id: ChameleonPDA
   name: resident PDA # Frontier passenger<resident
   description: Why isn't it gray?

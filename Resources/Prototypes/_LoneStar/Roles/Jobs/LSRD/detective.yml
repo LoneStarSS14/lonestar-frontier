@@ -32,7 +32,7 @@
     components:
     - type: IsLsrd
   - !type:AddImplantSpecial
-    implants: [ MindShieldImplant, NFSDTrackingImplant ]
+    implants: [ MindShieldImplant, TrackingImplant ]
   #RPI
   # TODO: Add rpis
 

@@ -1,4 +1,4 @@
-using Content.Shared.Roles.Components;
+using Content.Shared.Roles;
 
 namespace Content.Server._NF.Roles.Components;
 

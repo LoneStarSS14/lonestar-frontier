@@ -20,8 +20,9 @@
     damageRecovery:
       types:
         Asphyxiation: -1.0
-  - type: ScaleVisuals
-    scale: 1, 0.8
+  - type: Sprite
+    noRot: true
+    drawdepth: Mobs
   - type: Body
     prototype: Dwarf
     requiredLegs: 2
@@ -74,7 +75,7 @@
   id: MobDwarfDummy
   categories: [ HideSpawnMenu ]
   components:
-  - type: ScaleVisuals
+  - type: Sprite
     scale: 1, 0.8
   - type: Inventory
     femaleDisplacements:

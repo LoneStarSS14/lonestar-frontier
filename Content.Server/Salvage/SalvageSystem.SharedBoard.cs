@@ -6,7 +6,6 @@ using Content.Server._NF.Salvage.Expeditions;
 using Content.Server.Salvage.Expeditions;
 using Content.Server.Shuttles.Components;
 using Content.Server.Station.Components;
-using Content.Shared.Station.Components;
 using Content.Shared.Procedural;
 using Content.Shared.Salvage.Expeditions;
 using Robust.Shared.Map;
@@ -180,7 +179,7 @@ public sealed partial class SalvageSystem
             return false;
         }
 
-        var grid = _station.GetLargestGrid((station, stationData));
+        var grid = _station.GetLargestGrid(stationData);
         if (grid is not { Valid: true } shuttleGrid)
             return false;
 

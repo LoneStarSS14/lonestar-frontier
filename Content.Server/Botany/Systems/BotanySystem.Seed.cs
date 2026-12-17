@@ -1,4 +1,5 @@
 using Content.Server.Botany.Components;
+using Content.Server.Kitchen.Components;
 using Content.Server.Popups;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Botany;
@@ -18,7 +19,6 @@ using Content.Shared.Database;
 using Content.Server._NF.Contraband.Systems; // Frontier
 using Content.Server._CS.Helpers; // Coyote
 using Content.Shared._CS.AphroLacedVisibility; // Coyote
-using Content.Shared.Kitchen.Components;
 
 namespace Content.Server.Botany.Systems;
 

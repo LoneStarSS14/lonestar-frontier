@@ -19,6 +19,7 @@
     baseSprintSpeed : 4
   - type: StatusEffects
     allowed:
+    - Stutter
     - Electrocution
     - TemporaryBlindness
     - Pacified
@@ -80,6 +81,7 @@
     - NeedThirstDefault
   - type: StatusEffects
     allowed:
+    - Stutter
     - Electrocution
     - TemporaryBlindness
     - Pacified

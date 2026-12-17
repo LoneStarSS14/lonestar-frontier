@@ -9,7 +9,6 @@ using Content.Shared.Hands.Components;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Interaction;
 using Content.Shared.Kitchen;
-using Content.Shared.Kitchen.Components;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Nutrition.Components;
@@ -40,7 +39,7 @@ public sealed class SharpSystem : EntitySystem
     {
         base.Initialize();
 
-        SubscribeLocalEvent<SharpComponent, AfterInteractEvent>(OnAfterInteract, before: [typeof(IngestionSystem)]);
+        SubscribeLocalEvent<SharpComponent, AfterInteractEvent>(OnAfterInteract, before: [typeof(UtensilSystem)]);
         SubscribeLocalEvent<SharpComponent, SharpDoAfterEvent>(OnDoAfter);
 
         SubscribeLocalEvent<ButcherableComponent, GetVerbsEvent<InteractionVerb>>(OnGetInteractionVerbs);
@@ -119,18 +118,19 @@ public sealed class SharpSystem : EntitySystem
             popupEnt = Spawn(proto, coords.Offset(_robustRandom.NextVector2(0.25f)));
         }
 
+        var hasBody = TryComp<BodyComponent>(args.Args.Target.Value, out var body);
+
         // only show a big popup when butchering living things.
-        // Meant to differentiate cutting up clothes and cutting up your boss.
-        var popupType = HasComp<MobStateComponent>(args.Args.Target.Value)
-            ? PopupType.LargeCaution
-            : PopupType.Small;
+        var popupType = PopupType.Small;
+        if (hasBody)
+            popupType = PopupType.LargeCaution;
 
         _popupSystem.PopupEntity(Loc.GetString("butcherable-knife-butchered-success", ("target", args.Args.Target.Value), ("knife", Identity.Entity(uid, EntityManager))),
-            popupEnt,
-            args.Args.User,
-            popupType);
+            popupEnt, args.Args.User, popupType);
 
-        _bodySystem.GibBody(args.Args.Target.Value); // does nothing if ent can't be gibbed
+        if (hasBody)
+            _bodySystem.GibBody(args.Args.Target.Value, body: body);
+
         _destructibleSystem.DestroyEntity(args.Args.Target.Value);
 
         args.Handled = true;

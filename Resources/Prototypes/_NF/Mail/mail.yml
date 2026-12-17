@@ -1029,7 +1029,7 @@
     - id: FoodBakedCannoli
       amount: 2
       orGroup: Food
-    - id: FoodDonutJellyScurret
+    - id: FoodDonutJellySlugcat
       amount: 2
       orGroup: Food
     - id: FoodMealMint # unlucky

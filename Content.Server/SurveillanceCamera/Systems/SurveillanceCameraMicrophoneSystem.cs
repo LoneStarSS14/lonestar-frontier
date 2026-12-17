@@ -1,7 +1,8 @@
 using Content.Server.Chat.Systems;
 using Content.Server.Instruments;
-using Content.Shared.Speech;
-using Content.Shared.Speech.Components;
+using Content.Server.Speech;
+using Content.Server.Speech.Components;
+using Content.Shared.Chat;
 using Content.Shared.Whitelist;
 using Robust.Shared.Audio.Midi;
 using Robust.Shared.Player;
