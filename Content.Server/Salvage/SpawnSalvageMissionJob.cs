@@ -42,6 +42,7 @@ using Content.Server.Station.Components; // Frontier
 using Content.Shared._NF.Atmos.Components; // Frontier
 using Content.Shared.NPC.Prototypes; // CS
 using Content.Shared._NF.Radar; // CS
+using Content.Shared.Station.Components; // LoneStar
 
 namespace Content.Server.Salvage;
 
