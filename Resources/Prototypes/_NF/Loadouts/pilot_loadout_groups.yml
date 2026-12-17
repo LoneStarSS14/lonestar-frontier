@@ -67,6 +67,7 @@
   maxLimit: 1
   loadouts:
   - PilotClothingHeadsetAltPilotCommon
+  - PilotNFClothingWristsetPilotCommon
   subgroups:
   - ContractorEars
 

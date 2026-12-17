@@ -220,7 +220,7 @@ public sealed class HealthAnalyzerSystem : EntitySystem
     }
 
     /// <summary>
-    /// Creates a HealthAnalyzerUiState based on the current state of an entity.
+    /// Creates a HealthAnalyzerState based on the current state of an entity.
     /// </summary>
     /// <param name="target">The entity being scanned</param>
     /// <returns></returns>
@@ -242,9 +242,9 @@ public sealed class HealthAnalyzerSystem : EntitySystem
 
         if (TryComp<BloodstreamComponent>(entity, out var bloodstream) &&
             _solutionContainerSystem.ResolveSolution(entity, bloodstream.BloodSolutionName,
-                ref bloodstream.BloodSolution, out _))
+                ref bloodstream.BloodSolution, out var bloodSolution))
         {
-            bloodAmount = _bloodstreamSystem.GetBloodLevelPercentage((entity, bloodstream));
+            bloodAmount = _bloodstreamSystem.GetBloodLevelPercentage(entity); // Frontier TODO: Using BloodLevelPercentage instead of GetBloodLevel because we don't have upstream's shared bloodstream update (upstream's PR #38690). Replace this once said PR's merged in.
             bleeding = bloodstream.BleedAmount > 0;
         }
 
@@ -258,7 +258,7 @@ public sealed class HealthAnalyzerSystem : EntitySystem
 
         var printable = HasComp<HealthAnalyzerPrinterComponent>(healthAnalyzer); // Frontier
 
-        return new HealthAnalyzerUiState(
+        var state = new HealthAnalyzerUiState(
             GetNetEntity(entity),
             bodyTemperature,
             bloodAmount,
@@ -268,5 +268,9 @@ public sealed class HealthAnalyzerSystem : EntitySystem
             unclonable, // Frontier
             printable // Frontier
         );
+
+        _uiSystem.ServerSendUiMessage(healthAnalyzer, HealthAnalyzerUiKey.Key, new HealthAnalyzerScannedUserMessage(state));
+
+        return state;
     }
 }

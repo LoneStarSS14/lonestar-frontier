@@ -20,6 +20,7 @@
     TobaccoPouchBlueFilled: 2 # Frontier
     TobaccoPouchPurpleFilled: 2 # Frontier
   contrabandInventory:
+    CigPackFoolsSilver: 2 # Frontier
     TobaccoPouchRedFilled: 2 # Frontier
     CigarBluespace: 2 # Coyote: added
     GroundTobacco: 3

@@ -1,3 +1,4 @@
+using System.Linq;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Body.Components;
 using System.Linq;
@@ -29,10 +30,6 @@ using Robust.Shared.Containers;
 using Robust.Shared.Map; // Frontier
 using Robust.Shared.Serialization;
 using Robust.Shared.Timing;
-using Content.Shared.Tools.Systems;
-using Content.Shared.Power;
-using Content.Shared.UserInterface;
-
 namespace Content.Shared.Medical.Cryogenics;
 
 public abstract partial class SharedCryoPodSystem: EntitySystem
@@ -55,8 +52,6 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
     [Dependency] private readonly SharedToolSystem _tool = default!;
     [Dependency] protected readonly SharedUserInterfaceSystem UI = default!;
     [Dependency] private readonly StandingStateSystem _standingState = default!;
-    [Dependency] private readonly SharedInteractionSystem _interaction = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
 
     private EntityQuery<BloodstreamComponent> _bloodstreamQuery;
     private EntityQuery<ItemSlotsComponent> _itemSlotsQuery;
@@ -137,18 +132,16 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         // Frontier
         // Filter out a fixed amount of each reagent from the cryo pod's beaker
+        // var solutionToInject = _solutionContainer.SplitSolution(containerSolution.Value, cryoPod.BeakerTransferAmount);
         var solutionToInject = _solutionContainer.SplitSolutionPerReagentWithOnly(injectingSolution.Value, entity.Comp.BeakerTransferAmount, CryogenicsReagents);
 
         // For every .25 units used, .5 units per second are added to the body, making cryo-pod more efficient than injections.
         solutionToInject.ScaleSolution(entity.Comp.PotencyMultiplier);
         // End Frontier
 
-        // var solutionToInject =
-        //     _solutionContainer.SplitSolution(injectingSolution.Value, entity.Comp.BeakerTransferAmount);
-
         if (solutionToInject.Volume > 0)
         {
-            _bloodstream.TryAddToChemicals((patient.Value, bloodstream), solutionToInject);
+            _bloodstream.TryAddToChemicals((patient.Value, bloodstream), solutionToInject); // Frontier TODO: Using TryAddToChemicals instead of TryAddToBloodstream because we don't have upstream's shared bloodstream update (upstream's PR #38690). Replace this once said PR's merged in.
             _reactive.DoEntityReaction(patient.Value, solutionToInject, ReactionMethod.Injection);
         }
     }
@@ -187,7 +180,7 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
             return;
 
         var containedEntity = ent.Comp.BodyContainer.ContainedEntity;
-        if (containedEntity == null || containedEntity == args.User || !HasComp<ActiveCryoPodComponent>(ent))
+        if (containedEntity == args.User)
             args.Cancel();
     }
 
@@ -538,6 +531,54 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
         args.Handled = true;
     }
     // End Frontier: demag
+    private void OnSimpleUiMessage(Entity<CryoPodComponent> cryoPod, ref CryoPodSimpleUiMessage msg)
+    {
+        switch (msg.Type)
+        {
+            case CryoPodSimpleUiMessage.MessageType.EjectPatient:
+                TryEjectBody(cryoPod.Owner, msg.Actor, cryoPod.Comp);
+                break;
+            case CryoPodSimpleUiMessage.MessageType.EjectBeaker:
+                TryEjectBeaker(cryoPod, msg.Actor);
+                break;
+        }
+
+        UpdateUi(cryoPod);
+    }
+
+    private void OnInjectUiMessage(Entity<CryoPodComponent> cryoPod, ref CryoPodInjectUiMessage msg)
+    {
+        TryInject(cryoPod, msg.Quantity);
+        UpdateUi(cryoPod);
+    }
+
+    private void OnBoundUiOpened(Entity<CryoPodComponent> cryoPod, ref BoundUIOpenedEvent args)
+    {
+        UpdateUi(cryoPod);
+    }
+
+    private void OnEjected(Entity<CryoPodComponent> cryoPod, ref EntRemovedFromContainerMessage args)
+    {
+        if (args.Container.ID == CryoPodComponent.BodyContainerName)
+        {
+            ClearInjectionBuffer(cryoPod);
+        }
+
+        UpdateUi(cryoPod);
+    }
+
+    private void OnBodyInserted(Entity<CryoPodComponent> cryoPod, ref EntInsertedIntoContainerMessage args)
+    {
+        if (args.Container.ID == CryoPodComponent.BodyContainerName)
+        {
+            UI.CloseUi(cryoPod.Owner, CryoPodUiKey.Key, args.Entity);
+            ClearInjectionBuffer(cryoPod);
+        }
+
+        UpdateUi(cryoPod);
+    }
+
+    protected abstract void UpdateUi(Entity<CryoPodComponent> cryoPod);
 
     private void OnSimpleUiMessage(Entity<CryoPodComponent> cryoPod, ref CryoPodSimpleUiMessage msg)
     {

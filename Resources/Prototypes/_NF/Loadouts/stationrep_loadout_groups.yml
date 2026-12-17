@@ -55,6 +55,7 @@
   maxLimit: 1
   loadouts:
   - StationRepClothingHeadsetAltCentComCommon
+  - StationRepNFClothingWristsetSr
   subgroups:
   - MercenaryEars
   - PilotEars

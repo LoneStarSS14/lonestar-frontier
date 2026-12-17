@@ -1,4 +1,4 @@
-using System.Numerics;
+using System.Numerics; // Frontier
 using Content.Shared.Atmos.Components;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.FixedPoint;
@@ -45,14 +45,27 @@ public sealed partial class CryoPodComponent : Component
     /// How often are chemicals transferred from the beaker to the body?
     /// (injection interval)
     /// </summary>
-    [ViewVariables(VVAccess.ReadWrite)]
-    [DataField("beakerTransferTime")]
+    [DataField]
     public TimeSpan BeakerTransferTime = TimeSpan.FromSeconds(2);
 
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField("nextInjectionTime", customTypeSerializer: typeof(TimeOffsetSerializer))]
     [AutoNetworkedField, AutoPausedField]
     public TimeSpan NextInjectionTime = TimeSpan.Zero;
+
+
+    /// <summary>
+    /// How often the UI is updated.
+    /// </summary>
+    [DataField]
+    public TimeSpan UiUpdateInterval = TimeSpan.FromSeconds(1);
+
+    /// <summary>
+    /// The timestamp for the next UI update.
+    /// </summary>
+    [DataField(customTypeSerializer: typeof(TimeOffsetSerializer))]
+    [AutoNetworkedField, AutoPausedField]
+    public TimeSpan NextUiUpdateTime = TimeSpan.Zero;
 
     /// <summary>
     /// How many units to transfer per injection from the beaker to the mob?
@@ -145,14 +158,14 @@ public enum CryoPodUiKey : byte
 public sealed class CryoPodUserMessage : BoundUserInterfaceMessage
 {
     public GasAnalyzerComponent.GasMixEntry GasMix;
-    public HealthAnalyzerScannedUserMessage Health;
+    public HealthAnalyzerUiState Health;
     public FixedPoint2? BeakerCapacity;
     public List<ReagentQuantity>? Beaker;
     public List<ReagentQuantity>? Injecting;
 
     public CryoPodUserMessage(
         GasAnalyzerComponent.GasMixEntry gasMix,
-        HealthAnalyzerScannedUserMessage health,
+        HealthAnalyzerUiState health,
         FixedPoint2? beakerCapacity,
         List<ReagentQuantity>? beaker,
         List<ReagentQuantity>? injecting)

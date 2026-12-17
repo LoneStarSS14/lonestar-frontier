@@ -1,17 +1,25 @@
-- type: entity
-  parent: WeaponCaseShortDocuments
-  id: WeaponCaseShortDocumentsFilled
-  suffix: Dungeon, Blueprints
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: StorageFill
-    contents:
+- type: entityTable
+  id: TableStorageFillBlueprintsCase
+  table: !type:GroupSelector
+    children:
     - id: NFBlueprintWeaponLaserCannon
-      orGroup: Blueprints
     - id: NFBlueprintWeaponXrayCannon
-      orGroup: Blueprints
     - id: NFBlueprintWeaponTemperatureGun
       orGroup: Blueprints
     - id: FloofBlueprintWeaponLaserPrototypePulseRifle # Floof - Adding the Prototype Pulse Rifle Blueprint to the loot pool
       prob: 0.2
       orGroup: Blueprints
+
+- type: entity
+  abstract: true
+  id: StorageFillWeaponCaseShortDocuments
+  suffix: Blueprints, Random
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:NestedSelector
+        tableId: TableStorageFillBlueprintsCase
+
+- type: entity
+  parent: [ StorageFillWeaponCaseShortDocuments, WeaponCaseShortDocuments ]
+  id: WeaponCaseShortDocumentsFilled

@@ -29,10 +29,9 @@
     groups:
       vgroid: !type:DungeonSpawnGroup
         nameDataset: NamesBorer
-        # minCount: 1 # Coyote: make it vary from one
-        # maxCount: 2 # Coyote: to two instances
-        minimumDistance: 2500 # Coyote: 1500<2500
-        maximumDistance: 3500 # Coyote: 2500<3500
+        minimumDistance: 1500
+        maximumDistance: 3500
+        spawnBiasTarget: 'vgroid'
         addComponents: &dungeonComponents
         - type: Gravity
           enabled: true
@@ -60,10 +59,9 @@
     groups:
       vgroid: !type:DungeonSpawnGroup
         nameDataset: NamesBorer
-        # minCount: 1 # Coyote: make it vary from one
-        # maxCount: 2 # Coyote: to two instances
-        minimumDistance: 2500 # Coyote: 1500<2500
-        maximumDistance: 3500 # Coyote: 2500<3500
+        minimumDistance: 1500
+        maximumDistance: 3500
+        spawnBiasTarget: 'vgroid'
         addComponents: *dungeonComponents
         protos:
         - NFVGRoidSnow
@@ -77,10 +75,9 @@
     groups:
       vgroid: !type:DungeonSpawnGroup
         nameDataset: NamesBorer
-        # minCount: 1 # Coyote: make it vary from one
-        # maxCount: 2 # Coyote: to two instances
-        minimumDistance: 2500 # Coyote: 1500<2500
-        maximumDistance: 3500 # Coyote: 2500<3500
+        minimumDistance: 1500
+        maximumDistance: 3500
+        spawnBiasTarget: 'vgroid'
         addComponents: *dungeonComponents
         protos:
         - NFVGRoidCave
@@ -94,10 +91,9 @@
     groups:
       vgroid: !type:DungeonSpawnGroup
         nameDataset: NamesBorer
-        # minCount: 1 # Coyote: make it vary from one
-        # maxCount: 2 # Coyote: to two instances
-        minimumDistance: 2500 # Coyote: 1500<2500
-        maximumDistance: 3500 # Coyote: 2500<3500
+        minimumDistance: 1500
+        maximumDistance: 3500
+        spawnBiasTarget: 'vgroid'
         addComponents: *dungeonComponents
         protos:
         - NFVGRoidChromite
@@ -111,10 +107,9 @@
     groups:
       vgroid: !type:DungeonSpawnGroup
         nameDataset: NamesBorer
-        # minCount: 1 # Coyote: make it vary from one
-        # maxCount: 2 # Coyote: to two instances
-        minimumDistance: 2500 # Coyote: 1500<2500
-        maximumDistance: 3500 # Coyote: 2500<3500
+        minimumDistance: 1500
+        maximumDistance: 3500
+        spawnBiasTarget: 'vgroid'
         addComponents: *dungeonComponents
         protos:
         - NFVGRoidScrap
@@ -128,10 +123,9 @@
     groups:
       vgroid: !type:DungeonSpawnGroup
         nameDataset: NamesBorer
-        # minCount: 1 # Coyote: make it vary from one
-        # maxCount: 2 # Coyote: to two instances
-        minimumDistance: 2500 # Coyote: 1500<2500
-        maximumDistance: 3500 # Coyote: add: 2500<3500
+        minimumDistance: 1500
+        maximumDistance: 3500
+        spawnBiasTarget: 'vgroid'
         addComponents: *dungeonComponents
         protos:
         - NFVGRoidCaveZombie
