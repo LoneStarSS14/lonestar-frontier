@@ -30,7 +30,12 @@
     - back
     - suitStorage
   - type: Item
+    storedSprite:
+      state: storage
+      sprite: _LoneStar/Objects/Weapons/Melee/e_bat-storage.rsi
+    # storedOffset: 5,0
     sprite: _LoneStar/Objects/Weapons/Melee/e_bat-inhands.rsi
+    size: Large
     shape:
       - 0,0,0,3
   - type: ItemToggle
@@ -71,7 +76,6 @@
         Structural: 5
     soundHit:
       collection: MetalThud
-    size: Small
   - type: Reflect
     reflectProb: .4
     spread: 360
