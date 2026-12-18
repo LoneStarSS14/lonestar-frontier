@@ -7,16 +7,16 @@
     - type: Sprite
       sprite: Mobs/Species/Slime/organs.rsi
       state: brain-slime
+    # LoneStar start
     - type: Stomach
       specialDigestible:
-      # Frontier: general moth digestion # Coyote: edit, allows slimes to eat ClothMade and paper items.
         tags:
-          - ClothMade
-          - Paper
-        # - Pill
+        - ClothMade
+        - Paper
         components:
-          - MothFood
-      # End Frontier: general moth digestion
+        - MothFood
+      isSpecialDigestibleExclusive: false
+    # LoneStar end
     - type: Metabolizer
       maxReagents: 6
       metabolizerTypes: [ Slime, Animal, Goblin, Moth ] # Coyote: edit, makes slimes able to eat everything
