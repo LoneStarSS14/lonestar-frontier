@@ -5231,3 +5231,14 @@ Entries:
   id: 553
   time: '2026-12-17T03:40:29.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/370
+- author: archee1
+  changes:
+    - type: Fix
+      message: Slimes can eat food food again.
+    - type: Fix
+      message: >-
+        The store entries for the new freelancer guns are now correctly
+        displayed.
+  id: 554
+  time: '2026-12-18T18:13:56.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/380
