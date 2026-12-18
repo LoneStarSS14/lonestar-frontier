@@ -1,0 +1,38 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Made by Archee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "icon"
+        },
+        {
+            "name": "storage"
+        },
+        {
+            "name": "base"
+        },
+        {
+            "name": "on-unshaded"
+        },
+        {
+            "name": "on-color-unshaded",
+            "delays": [
+                [
+                    0.1,
+                    0.1
+                ]
+            ]
+        },
+        {
+            "name": "equipped-BACKPACK"
+        },
+        {
+            "name": "equipped-SUITSTORAGE"
+        }
+    ]
+}

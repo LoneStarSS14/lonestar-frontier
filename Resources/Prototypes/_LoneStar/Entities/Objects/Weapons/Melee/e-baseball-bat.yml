@@ -1,0 +1,77 @@
+
+- type: entity
+  name: energy bat
+  parent: [BaseMeleeWeaponEnergy, BaseC4Contraband]
+  id: EnergyBat
+  description: A layer made of pure, concentrated plasma envelops the bats exterior illuminating it, Aim for the moon.
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Objects/Weapons/Melee/e_bat.rsi
+    layers:
+      - state: base
+      - state: on-color-unshaded
+        color: "#FFFFFF"
+        visible: false
+        shader: unshaded
+        map: [ "enabled" ]
+  - type: ToggleableVisuals # Add support for multiple layers
+    spriteLayer: enabled
+    inhandVisuals:
+      left:
+      - state: inhand-left-blade
+        shader: unshaded
+      right:
+      - state: inhand-right-blade
+        shader: unshaded
+  - type: Clothing
+    sprite: _LoneStar/Objects/Weapons/Melee/e_bat.rsi
+    quickEquip: false
+    slots:
+    - back
+    - suitStorage
+  - type: Item
+    sprite: _LoneStar/Objects/Weapons/Melee/e_bat-inhands.rsi
+    shape:
+      - 0,0,0,3
+  - type: ItemToggle
+    onUse: false
+    onActivate: false
+    soundActivate:
+      path: /Audio/Weapons/ebladeon.ogg
+      params:
+        volume: 3
+    soundDeactivate:
+      path: /Audio/Weapons/ebladeoff.ogg
+      params:
+        volume: 3
+  - type: ItemToggleMeleeWeapon
+    activatedSoundOnSwing:
+      path: /Audio/Weapons/eblademiss.ogg
+      params:
+        volume: 3
+        variation: 0.250
+    activatedDamage:
+        types:
+            Blunt: 25
+            Heat: 25
+            Structural: 40
+  - type: ComponentToggler
+    components:
+    - type: DisarmMalus
+      malus: 0.7
+    - type: Execution
+      doAfterDuration: 4.0
+  - type: Wieldable
+    wieldSound: null # esword light sound instead
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Blunt: 15 # buffed most melee's damage by ~1.5x
+        Structural: 5
+    soundHit:
+      collection: MetalThud
+    size: Small
+  - type: Reflect
+    reflectProb: .4
+    spread: 360
