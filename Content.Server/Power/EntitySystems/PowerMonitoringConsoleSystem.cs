@@ -753,7 +753,7 @@ internal sealed partial class PowerMonitoringConsoleSystem : SharedPowerMonitori
             node.ReachableNodes.Count == 0)
         {
             // Make a child the new master of the collection if necessary
-            if (device.ChildDevices.TryFirstOrNull(out var kvp))
+            if (device.ChildDevices.TryFirstOrNull(child => !TerminatingOrDeleted(child.Key), out var kvp)) // LoneStar; Frontier #4950
             {
                 var newMaster = kvp.Value.Key;
                 var newMasterDevice = kvp.Value.Value;
@@ -763,6 +763,14 @@ internal sealed partial class PowerMonitoringConsoleSystem : SharedPowerMonitori
 
                 foreach ((var child, var childDevice) in device.ChildDevices)
                 {
+                    // LoneStar start
+                    if (TerminatingOrDeleted(child))
+                    {
+                        Log.Warning("Attempting to update node group in deleted child {0}", child);
+                        continue;
+                    }
+                    // LoneStar end
+
                     newMasterDevice.ChildDevices.Add(child, childDevice);
 
                     childDevice.CollectionMaster = newMaster;
