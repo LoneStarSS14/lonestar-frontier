@@ -18,11 +18,19 @@ public sealed partial class EnergySwordComponent : Component
     [DataField]
     public List<Color> ColorOptions = new()
     {
+        // LoneStar start
         Color.Tomato,
+        Color.VividGamboge,
+        Color.Gold,
+        Color.Chartreuse,
+        Color.SpringGreen,
+        Color.Turquoise,
         Color.DodgerBlue,
-        Color.Aqua,
-        Color.MediumSpringGreen,
-        Color.MediumOrchid
+        Color.MediumOrchid,
+        Color.HotPink,
+        Color.White,
+        Color.Black
+        // LoneStar end
     };
 
     /// <summary>
