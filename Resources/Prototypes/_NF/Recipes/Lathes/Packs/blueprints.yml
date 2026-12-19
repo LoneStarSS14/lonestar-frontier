@@ -202,6 +202,9 @@
   - ClothingOuterHardsuitResponseBlue
   # LoneStar v
   - LSSmartFridgeCircuitboard
+  # LoneStar below
+  # ProtectiveMedicalInformation
+  - NFClothingEyesGlassesMesonMedical
 
 # region Mercenary
 - type: latheRecipePack
