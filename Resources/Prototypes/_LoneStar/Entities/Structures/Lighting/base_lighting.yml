@@ -104,7 +104,7 @@
     bulb: Bulb
   - type: RotatingLight
   - type: PointLight
-    mask: /Textures/Effects/LightMasks/double_cone.png
+    lightMask: ConeDouble
     color: "#FFE4CE"
     energy: 5
     radius: 10

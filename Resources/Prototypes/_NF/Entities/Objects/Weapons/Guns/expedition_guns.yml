@@ -273,7 +273,7 @@
 
 - type: entity
   parent:
-  - BaseExpeditionWeaponTier2Syndicate
+  - BaseExpeditionWeaponTier4 # LoneStar
   - NFWeaponRifleAssaultEstoc
   categories: [ HideSpawnMenu ]
   id: NFWeaponRifleAssaultEstocExpedition
@@ -401,13 +401,6 @@
   id: NFWeaponShotgunBulldogExpedition
 
 ## Rifles
-- type: entity
-  parent:
-  - BaseExpeditionWeaponTier4
-  - NFWeaponRifleAssaultEstoc
-  categories: [ HideSpawnMenu ]
-  id: NFWeaponRifleAssaultEstocExpedition
-
 - type: entity
   parent:
   #- BaseC2Contraband # Coyote: change. Prevents different base contraband levels from fighting with each other.

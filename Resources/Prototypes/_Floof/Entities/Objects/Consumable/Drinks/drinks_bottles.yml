@@ -32,6 +32,11 @@
     currentLabel: eggnog
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/syndicate_eggnog_bottle.rsi
+    layers: # LoneStar
+    - state: icon_empty
+      map: ["enum.OpenableVisuals.Layer"]
+    - state: fill-3
+      map: ["enum.SolutionContainerLayers.Fill"]
   - type: Sealable
   - type: SolutionContainerVisuals
     maxFillLevels: 3
@@ -53,6 +58,11 @@
     currentLabel: syndicate eggnog
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/syndicate_eggnog_bottle.rsi
+    layers: # LoneStar
+    - state: icon_empty
+      map: ["enum.OpenableVisuals.Layer"]
+    - state: fill-3
+      map: ["enum.SolutionContainerLayers.Fill"]
   - type: Sealable
   - type: SolutionContainerVisuals
     maxFillLevels: 3

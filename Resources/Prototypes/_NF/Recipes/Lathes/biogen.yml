@@ -1000,6 +1000,7 @@
   result: PomegranateSeeds
   icon:
     sprite: _Floof/Objects/Specific/Hydroponics/pomegranate.rsi
+    state: seed # LoneStar
 
 - type: latheRecipe # LoneStar
   id: NFBioGenTobaccoSeeds

@@ -26,6 +26,7 @@ using Content.Shared.Clumsy;
 using Content.Shared.Clothing.Components;
 using Content.Shared.Cluwne;
 using Content.Shared.Damage;
+using Content.Shared.Damage.Systems; // LoneStar
 using Content.Shared.Database;
 using Content.Shared.Electrocution;
 using Content.Shared.Gravity;

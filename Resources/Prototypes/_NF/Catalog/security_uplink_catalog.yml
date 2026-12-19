@@ -333,27 +333,6 @@
     #     - Sheriff
 
 - type: listing
-  id: UplinkSecurityLake
-  name:  uplink-security-lake-name
-  description: uplink-security-lake-desc
-  productEntity: NFWeaponLauncherGrenadeNfsd
-  icon: { sprite: _NF/Objects/Weapons/Guns/Launchers/nfsd_lake.rsi, state: icon }
-  cost:
-    FrontierUplinkCoin: 2
-  categories:
-    - UplinkSecurityWeapons
-  conditions:
-    - !type:StoreWhitelistCondition
-      whitelist:
-        tags:
-          - SecurityUplink
-    - !type:BuyerJobCondition
-      whitelist:
-        - Bailiff
-        - SeniorOfficer
-        - Sheriff
-
-- type: listing
   id: UplinkSecurityDisablerSMG
   name:  uplink-security-disablersmg-name
   description: uplink-security-disablersmg-desc

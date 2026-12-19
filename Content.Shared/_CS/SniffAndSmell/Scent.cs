@@ -6,6 +6,7 @@ namespace Content.Shared._CS.SniffAndSmell;
 /// <summary>
 /// This defines a discrete scent that can be detected.
 /// </summary>
+// LoneStar: removed inert DataField attributes from this non-data-definition class.
 public sealed class Scent(
     ProtoId<ScentPrototype> scentProto,
     string scentGuid)
@@ -13,12 +14,10 @@ public sealed class Scent(
     /// <summary>
     /// The proto for this scent
     /// </summary>
-    [DataField]
     public ProtoId<ScentPrototype> ScentProto = scentProto;
 
     /// <summary>
     /// The unique-ish ID for this scent instance
     /// </summary>
-    [DataField]
     public string ScentInstanceId = scentGuid;
 }

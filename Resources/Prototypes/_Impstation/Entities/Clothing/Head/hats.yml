@@ -121,7 +121,7 @@
     energy: 2.5
     color: deepskyblue
     netsync: false
-    mask: /Textures/Effects/LightMasks/double_cone.png
+    lightMask: ConeDouble # LoneStar
   - type: RotatingLight
     speed: 360
   - type: PowerCellSlot
