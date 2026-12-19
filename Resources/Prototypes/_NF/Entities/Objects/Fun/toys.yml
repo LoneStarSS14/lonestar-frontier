@@ -728,7 +728,7 @@
   - type: MeleeWeapon
     soundHit:
       path: /Audio/Voice/Moth/moth_squeak.ogg
-  - type: Food
+  - type: Edible # LoneStar #4780
     requiresSpecialDigestion: true
     useSound:
       path: /Audio/Voice/Moth/moth_chitter.ogg

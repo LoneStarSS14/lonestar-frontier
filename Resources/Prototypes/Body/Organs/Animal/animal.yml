@@ -4,8 +4,7 @@
   abstract: true
   components:
   - type: Organ
-  - type: Food
-#    quality: Nasty # Frontier
+  - type: Edible # LoneStar #4780
   - type: Sprite
     sprite: Mobs/Species/Human/organs.rsi
   - type: StaticPrice
@@ -106,6 +105,11 @@
     solutions:
       stomach:
         maxVol: 30
+      food: # LoneStar #4780
+        maxVol: 5
+        reagents:
+        - ReagentId: UncookedAnimalProteins
+          Quantity: 5
   - type: Item
     size: Small
     heldPrefix: stomach

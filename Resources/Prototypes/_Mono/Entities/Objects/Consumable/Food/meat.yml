@@ -186,7 +186,7 @@
       - salty
       - resomi
   - type: Item
-  - type: Food
+  - type: Edible # LoneStar #4780
     trash:
       - BucketPaper
   - type: SolutionContainerManager
@@ -219,7 +219,7 @@
       - salty
       - meaty
   - type: Item
-  - type: Food
+  - type: Edible # LoneStar #4780
     trash:
       - BucketPaper
   - type: SolutionContainerManager

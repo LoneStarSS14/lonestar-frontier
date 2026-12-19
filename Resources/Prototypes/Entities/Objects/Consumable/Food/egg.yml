@@ -10,7 +10,7 @@
     tags:
       - Egg
       - Meat
-  - type: Edible
+  - type: Edible # LoneStar #4780
     trash:
     - Eggshells
   - type: Sprite
@@ -76,7 +76,7 @@
   id: Eggshells
   description: You're walkin' on 'em bud.
   components:
-  - type: Food
+  - type: Edible # LoneStar #4780
   - type: Sprite
     sprite: Objects/Consumable/Food/egg.rsi
     state: eggshells

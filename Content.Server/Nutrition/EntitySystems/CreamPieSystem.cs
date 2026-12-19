@@ -33,8 +33,8 @@ namespace Content.Server.Nutrition.EntitySystems
         {
             base.Initialize();
 
-            // activate BEFORE entity is deleted and trash is spawned
-            SubscribeLocalEvent<CreamPieComponent, ConsumeDoAfterEvent>(OnConsume, before: [typeof(FoodSystem)]);
+            // LoneStar #4780: Preserve cream-pie payload activation after FoodSystem removal.
+            SubscribeLocalEvent<CreamPieComponent, IngestedEvent>(OnConsume, after: [typeof(IngestionSystem)]);
             SubscribeLocalEvent<CreamPieComponent, SliceFoodEvent>(OnSlice);
 
             SubscribeLocalEvent<CreamPiedComponent, RejuvenateEvent>(OnRejuvenate);
@@ -59,7 +59,7 @@ namespace Content.Server.Nutrition.EntitySystems
             QueueDel(entity);
         }
 
-        private void OnConsume(Entity<CreamPieComponent> entity, ref ConsumeDoAfterEvent args)
+        private void OnConsume(Entity<CreamPieComponent> entity, ref IngestedEvent args)
         {
             ActivatePayload(entity);
         }

@@ -9,8 +9,7 @@
       - legs
       organs:
         lungs: OrganAnimalLungs
-        stomach: OrganAnimalRuminantStomach
-        stomach2: OrganAnimalRuminantStomach
+        stomach: OrganAnimalRuminantStomach # LoneStar #4780
         liver: OrganAnimalLiver
         heart: OrganAnimalHeart
         kidneys: OrganAnimalKidneys
