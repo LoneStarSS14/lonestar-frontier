@@ -6,7 +6,11 @@
   - NFClothingOuterEVASuitBase
   id: NFDepartmentalEVASuit
   components:
-  - type: MonkeyWearable
+  # LoneStar below
+  - type: Tag
+    tags:
+    - MonkeyWearable # Arcadia and LVHI bugged for monkeys
+    - ScurretWearable
   - type: Sprite
     sprite: _NF/Clothing/OuterClothing/Suits/eva_color.rsi
   - type: Clothing
