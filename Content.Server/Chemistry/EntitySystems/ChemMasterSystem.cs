@@ -207,9 +207,14 @@ namespace Content.Server.Chemistry.EntitySystems
                 return; // output can't fit pills
             }
 
-            // Ensure the number is valid.
-            if (message.Number == 0 || !_storageSystem.HasSpace((container, storage)))
+            // Ensure the number is valid. // LoneStar: Frontier PR #5048
+            if (message.Number == 0
+                || (storage.Grid.GetArea()
+                    - _storageSystem.GetCumulativeItemAreas((container, storage))
+                    < message.Number))
+            {
                 return;
+            }
 
             // Ensure the amount is valid.
             if (message.Dosage == 0 || message.Dosage > chemMaster.Comp.PillDosageLimit)

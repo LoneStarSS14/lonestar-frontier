@@ -18,6 +18,7 @@ namespace Content.Shared.Eui
             Id = buffer.ReadUInt32();
 
             var length = buffer.ReadVariableInt32();
+            buffer.AssertAtLeastSize(length); // LoneStar: Frontier PR #5048
             using var stream = new MemoryStream(length);
             buffer.ReadAlignedMemory(stream, length);
             State = ser.Deserialize<EuiStateBase>(stream);

@@ -14,6 +14,7 @@ namespace Content.Shared.Administration
         public override void ReadFromBuffer(NetIncomingMessage buffer, IRobustSerializer serializer)
         {
             var count = buffer.ReadVariableInt32();
+            buffer.AssertAtLeastSize(count * NetMessageExt.MinSizeOfString); // LoneStar: Frontier PR #5048
 
             AvailableCommands = new string[count];
 
