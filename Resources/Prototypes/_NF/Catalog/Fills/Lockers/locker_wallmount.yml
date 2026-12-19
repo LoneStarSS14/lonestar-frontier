@@ -84,6 +84,12 @@
   id: LockerWallEVAColorSrFilled
   suffix: Filled
 
+# LoneStar: Frontier PR #5026
+- type: entity
+  parent: [ LockerWallEVAColorCC, StorageFillEVASuitCC ]
+  id: LockerWallEVAColorCCFilled
+  suffix: Filled
+
 - type: entity
   parent: [ LockerWallEVAColorStc, StorageFillEVASuitStc ]
   id: LockerWallEVAColorStcFilled
