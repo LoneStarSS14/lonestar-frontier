@@ -58,8 +58,8 @@ public sealed partial class HumanoidAppearanceSystem : SharedHumanoidAppearanceS
 
         // Don't clamp height/width on client - the server already handles limits
         // Clamping here prevents temporary size effects (size gun, clothing, buffs) from displaying properly
-        var height = component.Height;
-        var width = component.Width;
+        var height = RoundVisualScale(component.Height, 100f); // LoneStar
+        var width = RoundVisualScale(component.Width, 100f); // LoneStar
 
         // Directly set sprite scale - this is the original approach that worked
         // Using SpriteSystem.SetScale() was causing issues with outline shader rendering
@@ -69,6 +69,19 @@ public sealed partial class HumanoidAppearanceSystem : SharedHumanoidAppearanceS
 
         sprite[sprite.LayerMapReserveBlank(HumanoidVisualLayers.Eyes)].Color = component.EyeColor;
     }
+
+    // LoneStar start, this can be removed with RT#7129
+    private static float RoundVisualScale(float scale, float interval)
+    {
+        // Preserve non-positive scales and avoid overflow when scaling up for rounding.
+        if (scale <= 0f || scale > float.MaxValue / interval)
+            return scale;
+
+        var rounded = MathF.Round(scale * interval, MidpointRounding.AwayFromZero) / interval;
+        // Keep tiny positive scales from becoming zero.
+        return rounded == 0f ? scale : rounded;
+    }
+    // LoneStar end
 
     private static bool IsHidden(HumanoidAppearanceComponent humanoid, HumanoidVisualLayers layer)
         => humanoid.HiddenLayers.ContainsKey(layer) || humanoid.PermanentlyHidden.Contains(layer);
@@ -551,7 +564,7 @@ public sealed partial class HumanoidAppearanceSystem : SharedHumanoidAppearanceS
         // Coyote Start
         float scale = 1.0f,
         Vector2? offset = null)
-        // Coyote End
+    // Coyote End
     {
         // Coyote Start
         var markingOffset = offset ?? Vector2.Zero;
