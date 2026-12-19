@@ -485,6 +485,47 @@
     jumpsuit: ClothingUniformJumpsuitCasualRed
   groupBy: "CasualJumpsuits"
 
+# LoneStar below
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKUnderGarment
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKUnderGarment
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKGymBra
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKGymBra
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKBlackOveralls
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKBlackOveralls
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKTracksuitBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKTracksuitBlack
+  groupBy: "CasualJumpsuits"
+
 - type: loadout
   id: ContractorClothingUniformJumpskirtCasualRed
   effects:
@@ -805,6 +846,17 @@
     jumpsuit: ClothingUniformJumpskirtRoboticist
   groupBy: "UniformJumpskirts"
 
+# LoneStar
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMNKOfficeSkirt
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKOfficeSkirt
+  groupBy: "FormalJumpskirts"
+
 - type: loadout
   id: ContractorClothingUniformJumpsuitLawyerBlue
   effects:
@@ -1079,6 +1131,27 @@
   price: 0
   equipment:
     jumpsuit: ClothingUniformJumpskirtYellowOldDress
+  groupBy: "dresses"
+
+# LoneStar below
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMNKDressBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKDressBlack
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMNKBlackShoulder
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKBlackShoulder
   groupBy: "dresses"
 
 # Punk stuff

@@ -60,6 +60,13 @@
   - ContractorClothingUniformJumpsuitHawaiBlue
   - ContractorClothingUniformJumpsuitHawaiRed
   - ContractorClothingUniformJumpsuitHawaiYellow
+  - ContractorClothingUniformJumpskirtMNKOfficeSkirt # LoneStar
+  - ContractorClothingUniformJumpsuitMNKUnderGarment # LoneStar
+  - ContractorClothingUniformJumpskirtMNKDressBlack # LoneStar
+  - ContractorClothingUniformJumpsuitMNKGymBra # LoneStar
+  - ContractorClothingUniformJumpsuitMNKBlackOveralls # LoneStar
+  - ContractorClothingUniformJumpskirtMNKBlackShoulder # LoneStar
+  - ContractorClothingUniformJumpsuitMNKTracksuitBlack # LoneStar
   - ContractorClothingUniformJumpsuitFlannel
   - ContractorClothingUniformJumpsuitCasualBlue
   - ContractorClothingUniformJumpskirtCasualBlue
@@ -413,6 +420,9 @@
   - ContractorClothingOuterCoatBishop
   - ContractorClothingOuterCoatWitchHunter
   - ContractorClothingOuterCoatCardinal
+  - ContractorClothingOuterCoatMNKBlackJacket # LoneStar
+  - ContractorClothingOuterCoatMNKWhiteHoodie # LoneStar
+  - ContractorClothingOuterCoatMNKBlackTopCoat # LoneStar
   - ContractorClothingOuterEpiChaplainMantle # Coyote
   - ContractorClothingOuterPlagueSuit
   - ContractorWetFloorSign
