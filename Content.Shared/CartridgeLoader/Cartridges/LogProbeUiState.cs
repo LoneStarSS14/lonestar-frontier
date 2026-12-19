@@ -30,7 +30,7 @@ public sealed class LogProbeUiState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable, DataRecord]
-public sealed class PulledAccessLog
+public sealed partial class PulledAccessLog // LoneStar
 {
     public readonly TimeSpan Time;
     public readonly string Accessor;

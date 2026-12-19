@@ -4,7 +4,7 @@ This guide is for AI coding agents working in this repository. Human contributor
 
 ## Repository overview
 
-LoneStar Sector is a continuation of Coyote Sector, forked from Frontier Station, which is itself based on Space Station 14 and the RobustToolbox engine. The codebase is primarily C# on .NET 9, with YAML prototypes, Fluent localization, RSI assets, and generated maps.
+LoneStar Sector is a continuation of Coyote Sector, forked from Frontier Station, which is itself based on Space Station 14 and the RobustToolbox engine. The codebase is primarily C# on .NET 10, with YAML prototypes, Fluent localization, RSI assets, and generated maps.
 
 Upstream means Frontier Station unless a task explicitly refers to Space Station 14 or another fork.
 
@@ -151,7 +151,7 @@ python RUN_THIS.py
 git submodule update --init --recursive
 ```
 
-The repository CI uses .NET 9. Restore and build with:
+The repository CI uses .NET 10. Restore and build with:
 
 ```powershell
 dotnet restore
