@@ -94,6 +94,7 @@
     # Begin Frontier Additions
     ClothingUniformJumpskirtPerformer: 4294967295
     ClothingShoesBootsPerformer: 4294967295
+    ClothingShoesHighheelBoots: 2 # LoneStar
     ClothingUniformJumpskirtPerformerAlt: 4294967295 # LoneStar
     ClothingUniformMusicianSingerDress: 4294967295
     ClothingHandsMusicianSingerGloves: 4294967295
