@@ -103,6 +103,15 @@
   - type: RotationVisuals
     defaultRotation: 90
     horizontalRotation: 90
+  - type: Stamp # LoneStar
+    stampedName: stamp-component-stamped-name-cat
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-cat"
+    stampLargeIcon: "/Textures/_NF/Interface/Stamps/cat_stamp.png"
+  - type: UseDelay # LoneStar
+    delays:
+      stamp:
+        length: 1.0
 
 - type: entity
   id: BaseEmotionalGhostDog
@@ -186,6 +195,11 @@
         Base: caracal_flop
   - type: Inventory # Broken hats
     templateId: nfpet # Broken hats
+  - type: Stamp # LoneStar
+    stampedName: stamp-component-stamped-name-space-cat
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-cat"
+    stampLargeIcon: "/Textures/_NF/Interface/Stamps/astrocat_stamp.png"
 
 - type: entity
   suffix: Ghost

@@ -58,7 +58,7 @@ public sealed partial class PaperSystem : EntitySystem
         SubscribeLocalEvent<PaperComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<PaperComponent, InteractUsingEvent>(OnInteractUsing);
         SubscribeLocalEvent<PaperComponent, PaperInputTextMessage>(OnInputTextMessage);
-        SubscribeLocalEvent<PaperComponent, GetVerbsEvent<AlternativeVerb>>(AddSignVerb); // Frontier - Sign verb hook
+        SubscribeLocalEvent<PaperComponent, GetVerbsEvent<AlternativeVerb>>(AddAlternativeVerbs); // Frontier - Sign verb hook and Stamp verb for Pet Stamps
 
         SubscribeLocalEvent<RandomPaperContentComponent, MapInitEvent>(OnRandomPaperContentMapInit);
 
@@ -150,6 +150,79 @@ public sealed partial class PaperSystem : EntitySystem
             }
         }
     }
+
+    // LoneStar start
+    // Frontier - Pet Stamps
+    /// <summary>
+    ///     Adds the paper's alternative interaction verbs, such as signing and pet stamping.
+    /// </summary>
+    private void AddAlternativeVerbs(
+        EntityUid uid,
+        PaperComponent component,
+        GetVerbsEvent<AlternativeVerb> args)
+    {
+        AddSignVerb(uid, component, args);
+        AddStampVerb(uid, component, args);
+    }
+
+    /// <summary>
+    ///     Handles entities with a stamp component being able to stamp papers with their hands.
+    /// </summary>
+    private void AddStampVerb(EntityUid uid, PaperComponent component, GetVerbsEvent<AlternativeVerb> args)
+    {
+        if (!args.CanAccess || !args.CanInteract)
+            return;
+
+        if (uid != args.Target || HasComp<GhostComponent>(args.User))
+            return;
+
+        if (!TryComp<StampComponent>(args.User, out var stampComp))
+            return;
+
+        AlternativeVerb verb = new()
+        {
+            Act = () =>
+            {
+                if (StampDelayed(args.User))
+                    return;
+
+                if (!TryStamp((uid, component), GetStampInfo(stampComp), stampComp.StampState))
+                    return;
+
+                DelayStamp(args.User);
+
+                var stampPaperOtherMessage = Loc.GetString(
+                    "paper-component-action-stamp-paper-other-isstamp",
+                    ("user", args.User),
+                    ("target", uid));
+
+                _popupSystem.PopupEntity(
+                    stampPaperOtherMessage,
+                    args.User,
+                    Filter.PvsExcept(args.User, entityManager: EntityManager),
+                    true);
+
+                var stampPaperSelfMessage = Loc.GetString(
+                    "paper-component-action-stamp-paper-self-isstamp",
+                    ("target", uid));
+
+                _popupSystem.PopupClient(
+                    stampPaperSelfMessage,
+                    args.User,
+                    args.User);
+
+                _audio.PlayPredicted(stampComp.Sound, uid, args.User);
+
+                UpdateUserInterface((uid, component));
+            },
+            Text = Loc.GetString("paper-component-verb-stamp"),
+            Priority = 3
+        };
+
+        args.Verbs.Add(verb);
+    }
+    // End Frontier - Pet Stamps
+    // LoneStar end
 
     private void OnInteractUsing(Entity<PaperComponent> entity, ref InteractUsingEvent args)
     {
@@ -248,7 +321,8 @@ public sealed partial class PaperSystem : EntitySystem
         {
             Reapply = stamp.Reapply, // Frontier
             StampedName = stamp.StampedName,
-            StampedColor = stamp.StampedColor
+            StampedColor = stamp.StampedColor,
+            StampLargeIcon = stamp.StampLargeIcon // imp - Stamp Icons
         };
     }
 
@@ -337,6 +411,10 @@ public sealed partial class PaperSystem : EntitySystem
                 // but most of the existing images overlap
                 _appearance.SetData(entity, PaperVisuals.Stamp, entity.Comp.StampState, appearance);
             }
+        }
+        else // LoneStar: do not report success when stamp limits reject the attempt
+        {
+            return false;
         }
         return true;
     }
