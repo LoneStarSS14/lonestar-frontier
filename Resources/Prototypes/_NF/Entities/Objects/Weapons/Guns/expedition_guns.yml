@@ -440,6 +440,13 @@
 
 - type: entity
   parent:
+  - BaseExpeditionWeaponTier4
+  - NFWeaponEnergyShotgun
+  categories: [ HideSpawnMenu ]
+  id: NFWeaponEnergyShotgunEnergyShotgunExpedition # LoneStar #4891
+
+- type: entity
+  parent:
   #- BaseC2Contraband # Coyote: change. Prevents different base contraband levels from fighting with each other.
   - BaseExpeditionWeaponTier4
   - NFWeaponEnergyPistolLaserAntique

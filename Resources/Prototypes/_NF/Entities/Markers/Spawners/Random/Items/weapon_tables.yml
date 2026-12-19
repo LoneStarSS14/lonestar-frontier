@@ -309,6 +309,7 @@
       - id: WeaponCaseLongAtreidesExpedition
       - id: WeaponCaseShortSvalinnExpedition
       - id: WeaponCaseLongEnergyGunExpedition
+      - id: WeaponCaseLongEnergyShotgunExpedition # LoneStar #4891
       - id: WeaponCaseShortAnacondaExpedition
     - !type:NestedSelector
       weight: 0.05

@@ -495,10 +495,7 @@
 # defined to avoid linter issues
 # these should not be used in non-abstract entities
 
-- type: entity
-  parent: BulletLaserSpread
-  id: NFBulletLaserSpread
-  categories: [ HideSpawnMenu ]
+# LoneStar #4891: NFBulletLaserSpread moved to energy.yml for shotgun ammunition.
 
 - type: entity
   parent: AntiParticlesProjectile

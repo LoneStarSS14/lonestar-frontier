@@ -68,7 +68,7 @@
     table: !type:GroupSelector
       children:
       - id: WeaponCaseShortLaserGunExpedition
-        weight: 0.70
+        weight: 0.69 # LoneStar #4891
       - id: WeaponCaseShortSvalinnExpedition
         weight: 0.01 # LoneStar
       - id: WeaponCaseLongLaserRepeaterExpedition # LoneStar
@@ -76,6 +76,8 @@
       - id: WeaponCaseLongLaserCarbineExpedition
         weight: 0.23 # LoneStar
       - id: WeaponCaseShortAdvancedLaserExpedition
+        weight: 0.01
+      - id: WeaponCaseLongEnergyShotgunExpedition # LoneStar #4891
         weight: 0.01
 
 # region fluff
