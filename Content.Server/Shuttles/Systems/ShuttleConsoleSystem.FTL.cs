@@ -1,5 +1,6 @@
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Events;
+using Content.Shared._NF.Shuttles.Components; // LoneStar #4707
 using Content.Shared.Shuttles.BUIStates;
 using Content.Shared.Shuttles.Components;
 using Content.Shared.Shuttles.Events;
@@ -135,7 +136,8 @@ public sealed partial class ShuttleConsoleSystem
         }
 
         // Check shuttle can FTL to this target.
-        if (!_shuttle.CanFTLTo(shuttleUid.Value, targetMap, ent))
+        if (!_shuttle.CanFTLTo(shuttleUid.Value, targetMap, ent) &&
+            !HasComp<ShuttleFTLComponent>(shuttleUid)) // LoneStar #4707
         {
             return;
         }

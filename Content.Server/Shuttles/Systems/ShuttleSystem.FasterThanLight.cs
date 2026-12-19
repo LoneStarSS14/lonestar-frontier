@@ -3,6 +3,7 @@ using System.Linq;
 using System.Numerics;
 using Content.Server._NF.Shuttles.Components; // Frontier: FTL knockdown immunity
 using Content.Shared._NF.Atmos.Components; // Frontier
+using Content.Shared._NF.Shuttles.Components; // LoneStar #4707
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Events;
 using Content.Server.Station.Events;
@@ -242,7 +243,8 @@ public sealed partial class ShuttleSystem
             return false;
         }
 
-        if (TryComp<PhysicsComponent>(shuttleUid, out var shuttlePhysics))
+        if (TryComp<PhysicsComponent>(shuttleUid, out var shuttlePhysics) &&
+            !HasComp<ShuttleFTLComponent>(shuttleUid)) // LoneStar #4707
         {
 
             // Too large to FTL
