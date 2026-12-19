@@ -73,7 +73,7 @@
   # - type: TrashOnSolutionEmpty # LoneStar
   #   solution: beaker
   - type: StaticPrice
-    price: 100
+    price: 10 # LoneStar: 100 -> 10
   - type: DamageOnLand
     damage:
       types:
