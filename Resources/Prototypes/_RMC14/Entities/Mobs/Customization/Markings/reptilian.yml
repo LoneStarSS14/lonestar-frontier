@@ -2,6 +2,7 @@
   id: RMCLizardChestDragonwings
   bodyPart: Tail
   markingCategory: Chest
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: [Reptilian]
   sprites:
   - sprite: _RMC14/Mobs/Customization/reptilian.rsi
@@ -13,6 +14,7 @@
   id: RMCLizardSnakeTail
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: [Reptilian]
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -22,6 +24,7 @@
   id: RMCLizardSnakeTailAlt
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: [Reptilian]
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -33,6 +36,7 @@
   id: RMCLizardSnakeTailStripe
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: [Reptilian]
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -44,6 +48,7 @@
   id: RMCLizardSnakeTailStripeAlt
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: [Reptilian]
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -55,6 +60,7 @@
   id: RMCLizardSnakeTailUnder
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: [Reptilian]
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -66,6 +72,7 @@
   id: RMCLizardSnakeTailAnimated
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: []
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -75,6 +82,7 @@
   id: RMCLizardSnakeTailAltAnimated
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: []
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -86,6 +94,7 @@
   id: RMCLizardSnakeTailStripeAnimated
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: []
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -97,6 +106,7 @@
   id: RMCLizardSnakeTailStripeAltAnimated
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: []
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
@@ -108,6 +118,7 @@
   id: RMCLizardSnakeTailUnderAnimated
   bodyPart: Tail
   markingCategory: Tail
+  kindAllowance: [BasicHumanlike, BasicFurry, BasicRobot, VoxLike] # LoneStar: Allow all marking kinds
   speciesRestriction: []
   sprites:
   - sprite: _RMC14/Mobs/Customization/snake_tail.rsi
