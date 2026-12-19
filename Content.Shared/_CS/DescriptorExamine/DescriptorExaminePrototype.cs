@@ -10,7 +10,7 @@ public sealed partial class DescriptorExaminePrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; } = default!;
+    public string ID { get; private set; } = default!; // LoneStar
 
     /// <summary>
     /// The tag required to see this examine text, if any

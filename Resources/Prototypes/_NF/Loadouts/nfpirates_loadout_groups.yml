@@ -37,6 +37,7 @@
   name: loadout-group-contractor-ears
   loadouts:
   - NFPirateEarsClothingHeadsetFreelance
+  - NFPirateNFClothingWristsetPirateFreelancer
   fallbacks:
   - NFPirateEarsClothingHeadsetFreelance
 
@@ -119,6 +120,7 @@
   name: loadout-group-contractor-ears
   loadouts:
   - NFPirateCaptainEarsClothingHeadsetAltFreelancer
+  - NFPirateNFClothingWristsetPirateFreelancer
   fallbacks:
   - NFPirateCaptainEarsClothingHeadsetAltFreelancer
 

@@ -2,7 +2,6 @@ using System.Linq;
 using System.Numerics;
 using Content.Shared.Atmos;
 using Content.Shared.Damage;
-using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Prototypes;
 using Content.Shared.FixedPoint;
 using Content.Shared.Humanoid;
@@ -33,6 +32,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
     private readonly IResourceCache _cache;
 
     public Action? OnPrintPatientRecord; // Frontier: Allow printing hardcopy of patient information
+
     public HealthAnalyzerControl()
     {
         RobustXamlLoader.Load(this);
@@ -46,7 +46,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
         PrintRecordButton.OnPressed += (_) => OnPrintPatientRecord?.Invoke(); // Frontier
     }
 
-    public void Populate(HealthAnalyzerScannedUserMessage state)
+    public void Populate(HealthAnalyzerUiState state)
     {
         var target = _entityManager.GetEntity(state.TargetEntity);
 

@@ -159,6 +159,7 @@
   - ContractorUniformShortsRed
   - ContractorUniformShortsRedWithTop
   - ContractorClothingUniformJumpsuitClown
+  - ContractorClothingUniformJumpskirtClown
   - ContractorClothingUniformJumpsuitMime
   - ContractorClothingUniformJumpskirtMime
   - ContractorClothingUniformJumpsuitTshirtJeans
@@ -602,6 +603,7 @@
   minLimit: 1
   maxLimit: 1
   loadouts:
+  # headsets
   - ContractorClothingHeadsetGreyCommon
   - ContractorClothingHeadsetCargoCommon
   - ContractorClothingHeadsetMiningCommon
@@ -617,6 +619,23 @@
   - ContractorClothingHeadsetAltEngineeringCommon
   - ContractorClothingHeadsetAltMedicalCommon
   - ContractorClothingHeadsetAltScienceCommon
+  # wristsets
+  - ContractorNFClothingWristsetContractorCommon
+  - ContractorNFClothingWristsetContractorCommonAlt
+  - ContractorNFClothingWristsetCaptainCommon
+  - ContractorNFClothingWristsetCargoCommon
+  - ContractorNFClothingWristsetMiningCommon
+  - ContractorNFClothingWristsetEngineeringCommon
+  - ContractorNFClothingWristsetAtmosphericsCommon
+  - ContractorNFClothingWristsetMedicalCommon
+  - ContractorNFClothingWristsetScienceCommon
+  - ContractorNFClothingWristsetMedicalScienceCommon
+  - ContractorNFClothingWristsetRoboticsCommon
+  - ContractorNFClothingWristsetServiceCommon
+  - ContractorNFClothingWristsetServiceJanitorCommon
+  - ContractorNFClothingWristsetServiceClownCommon
+  - ContractorNFClothingWristsetServiceMimeCommon
+  - ContractorNFClothingWristsetPunkCommon
   fallbacks:
   - ContractorClothingHeadsetGreyCommon
   subgroups:
@@ -868,6 +887,7 @@
   - ContractorAccessConfigurator # Coyote: Add Civilian Access Configurator
     # Bureaucracy
   - ContractorBoxFolderMedicalDoctor
+  - ContractorBoxFolderMixedPapers
   - ContractorBrbSign
   - ContractorHandLabeler
   - ContractorStampsApprovedDenied
@@ -880,6 +900,9 @@
   - ContractorRubberStampTrader
   - ContractorRubberStampClown
   - ContractorRubberStampMime
+    # Posters
+  - ContractorNFPosterCorporate
+  - ContractorNFPosterContraband
   subgroups:
   - ChaplainBackpackItems # LoneStar
 
