@@ -70,12 +70,7 @@ public interface IBluespaceSpawnGroup
     /// <summary>
     /// Type of bias target to search for to bias the spawning direction.
     /// </summary>
-    public string? SpawnBiasTarget { get; }
-
-    /// <summary>
-    /// Whether or not to use the bias target's overrides or our own min and max distances.
-    /// </summary>
-    public bool SpawnBiasOverride { get; }
+    public string? SpawnBiasTarget { get; } // LoneStar: Bias targets steer direction only; spawn-group bounds remain authoritative.
 
     /// <summary>
     /// A localized name. Overrides other name fields.
@@ -146,9 +141,6 @@ public sealed class BluespaceDungeonSpawnGroup : IBluespaceSpawnGroup
     public string? SpawnBiasTarget { get; }
 
     /// <inheritdoc />
-    public bool SpawnBiasOverride { get; } = true;
-
-    /// <inheritdoc />
     public List<LocId> NameLoc { get; } = new();
 
     /// <inheritdoc />
@@ -188,9 +180,6 @@ public sealed class BluespaceGridSpawnGroup : IBluespaceSpawnGroup
     public float MaximumDistance { get; }
     /// <inheritdoc />
     public string? SpawnBiasTarget { get; }
-
-    /// <inheritdoc />
-    public bool SpawnBiasOverride { get; } = true;
     public List<LocId> NameLoc { get; } = new();
     public ProtoId<LocalizedDatasetPrototype>? NameDataset { get; }
 
