@@ -5,6 +5,7 @@ using Content.Server.Resist;
 using Content.Server.Popups;
 using Content.Server.Inventory;
 using Content.Server.Nyanotrasen.Item.PseudoItem;
+using Content.Server._NF.CryoSleep; // LoneStar: Frontier PR #4724
 using Content.Shared.Mobs;
 using Content.Shared.DoAfter;
 using Content.Shared.Buckle.Components;
@@ -79,7 +80,15 @@ namespace Content.Server.Carrying
             SubscribeLocalEvent<BeingCarriedComponent, StrappedEvent>(OnBuckleChange);
             SubscribeLocalEvent<BeingCarriedComponent, UnstrappedEvent>(OnBuckleChange);
             SubscribeLocalEvent<CarriableComponent, CarryDoAfterEvent>(OnDoAfter);
+            SubscribeLocalEvent<BeingCarriedComponent, CryosleepEnterEvent>(OnCarriedCryoEnter); // LoneStar
         }
+
+        // LoneStar start
+        private void OnCarriedCryoEnter(Entity<BeingCarriedComponent> ent, ref CryosleepEnterEvent args)
+        {
+            DropCarried(ent.Comp.Carrier, ent, attachToMap: false);
+        }
+        // LoneStar end
 
         private void OnPlayerConnect(EntityUid uid, ActorComponent component, ComponentStartup args)
         {
@@ -328,7 +337,7 @@ namespace Content.Server.Carrying
             return true;
         }
 
-        public void DropCarried(EntityUid carrier, EntityUid carried)
+        public void DropCarried(EntityUid carrier, EntityUid carried, bool attachToMap = true) // LoneStar
         {
             RemComp<CarryingComponent>(carrier); // get rid of this first so we don't recursively fire that event
             RemComp<CarryingSlowdownComponent>(carrier);
@@ -336,7 +345,10 @@ namespace Content.Server.Carrying
             RemComp<KnockedDownComponent>(carried);
             _actionBlockerSystem.UpdateCanMove(carried);
             _virtualItemSystem.DeleteInHandsMatching(carrier, carried);
-            _transform.AttachToGridOrMap(carried);
+            // LoneStar start
+            if (attachToMap)
+                _transform.AttachToGridOrMap(carried);
+            // LoneStar end
             _standingState.Stand(carried);
             _movementSpeed.RefreshMovementSpeedModifiers(carrier);
         }
@@ -380,7 +392,7 @@ namespace Content.Server.Carrying
                 // when this happens, it needs to be dropped because it leads to weird behavior
                 if (xform.ParentUid != carrier)
                 {
-                    DropCarried(carrier, carried);
+                    DropCarried(carrier, carried, attachToMap: false); // LoneStar
                     continue;
                 }
 
