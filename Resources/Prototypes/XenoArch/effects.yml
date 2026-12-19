@@ -928,7 +928,7 @@
         - id: MobAdultSlimesYellowAngry # Coyote
         - id: MobAngryBee # Coyote
         - id: MobBearSpace # Coyote
-        - id: MobXenoRavager # Coyote
+        - id: NFMobXenoRavager # LoneStar: Frontier PR #4914; Coyote
         - id: MobTick # Coyote
         - id: MobSpiderSpace # Coyote
         - id: MobPurpleSnake # Coyote
