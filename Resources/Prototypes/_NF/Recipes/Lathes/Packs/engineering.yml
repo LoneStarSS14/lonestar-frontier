@@ -102,6 +102,8 @@
 - type: latheRecipePack
   id: NFEngineeringBoardsCircuitImprinter
   recipes:
+  - AlertsComputerCircuitboard # LoneStar
+  - AtmosMonitoringComputerCircuitboard # LoneStar
   - GasMiningDrillMachineCircuitboard
   - GaslockFrameMachineCircuitboard
   - MaterialSiloMachineCircuitboard

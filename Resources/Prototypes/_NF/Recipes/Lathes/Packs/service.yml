@@ -185,12 +185,9 @@
   recipes:
   - KitchenAssemblerMachineCircuitboard # Frontier
   - ElectricRangeMachineCircuitboard # Frontier
-  - ImpCoffeeMachineCircuitboard # Frontier
   - ReagentGrinderMachineCircuitboard
   - MicrowaveMachineCircuitboard
   - ElectricGrillMachineCircuitboard
-  - BoozeDispenserMachineCircuitboard
-  - SodaDispenserMachineCircuitboard
   - BiogeneratorMachineCircuitboard
   - DeepFryerMachineCircuitboard
   - PortablePumpMachineCircuitBoard

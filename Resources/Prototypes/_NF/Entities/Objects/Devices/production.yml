@@ -670,12 +670,18 @@
       state: service
     - type: MachineBoard
       prototype: ImpCoffeeMachineEmpty
+      requirements: # LoneStar
+        MatterBin: 1 # LoneStar
       stackRequirements:
         Steel: 5
       tagRequirements:
           GlassBeaker:
             amount: 1
             defaultPrototype: Beaker
+    - type: Construction # LoneStar
+      graph: DrinkDispenserBoard # LoneStar
+      deconstructionTarget: null # LoneStar
+      node: coffeeDispenser # LoneStar
 
 - type: entity
   parent: StationAnchorCircuitboard

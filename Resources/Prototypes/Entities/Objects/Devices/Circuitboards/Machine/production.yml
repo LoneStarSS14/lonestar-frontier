@@ -1365,6 +1365,10 @@
           GlassBeaker:
             amount: 1
             defaultPrototype: Beaker
+    - type: Construction # LoneStar
+      graph: DrinkDispenserBoard # LoneStar
+      deconstructionTarget: null # LoneStar
+      node: boozeDispenser # LoneStar
 
 - type: entity
   id: CargoTelepadMachineCircuitboard
@@ -1416,6 +1420,10 @@
           GlassBeaker:
             amount: 1
             defaultPrototype: Beaker
+    - type: Construction # LoneStar
+      graph: DrinkDispenserBoard # LoneStar
+      deconstructionTarget: null # LoneStar
+      node: sodaDispenser # LoneStar
 
 - type: entity
   id: TelecomServerCircuitboard
