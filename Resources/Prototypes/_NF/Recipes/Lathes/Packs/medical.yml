@@ -12,6 +12,9 @@
   - CraftMedicalBag
   - CraftClothingEyesHudMedical
   - CraftClothingEyesEyepatchHudMedical
+  # LoneStar: Frontier PR #4983
+  - CraftMedicalDoctorFolder
+  - PlantBag
   # LoneStar
   - MedicalSprayBottleStypticPowder
   - MedicalSprayBottleSilverSulfadiazine
@@ -79,7 +82,7 @@
   - Defibrillator
   - HandheldHealthAnalyzer
   - DiseaseSwab
-  - BodyBag
+  # LoneStar: BodyBag moved to NFBasicStorageStatic (Frontier PR #4983)
 
 - type: latheRecipePack
   id: NFEmptyMedkitsStatic
