@@ -1,3 +1,4 @@
+## LoneStar: Food box prototype fixes from upstream #4780.
 # Donut
 
 # There is a newer, better version of the donutbox from tgstation included in the
@@ -46,7 +47,9 @@
       - Donut
   - type: Item
     sprite: Objects/Consumable/Food/Baked/donut.rsi
-    size: Small
+    size: Normal
+    shape:
+    - 0,0,2,1
     heldPrefix: box
   - type: StorageFill
     contents:
@@ -129,7 +132,10 @@
       - Egg
   - type: Item
     sprite: Objects/Consumable/Food/egg.rsi
-    size: Small
+    size: Normal
+    shape:
+    - 0,0,2,1
+    storedOffset: 0,-6
   - type: StorageFill
     contents:
     - id: FoodEgg
@@ -202,6 +208,7 @@
   parent: BoxCardboard
   id: FoodBoxPizza
   name: pizza box
+  description: A box for pizza. It keeps in the heat, the smell, and the memories of the best five minutes of your life.
   components:
   - type: Sprite
     sprite: Objects/Consumable/Food/Baked/pizza.rsi
@@ -226,6 +233,7 @@
     heldPrefix: box
     shape:
     - 0,0,2,1
+    storedOffset: 0,-6
   - type: Appearance
   - type: EntityStorageVisuals
     stateDoorOpen: box-open
@@ -235,16 +243,10 @@
   - type: NFIngredient # Frontier
 
 - type: entity
-  name: pizza box
   parent: FoodBoxPizza
   id: FoodBoxPizzaFilled
   suffix: Filled
   components:
-  - type: Sprite
-    layers:
-    - state: box
-    - state: box-open
-      map: ["enum.StorageVisualLayers.Door"]
   - type: StorageFill
     contents:
     - id: FoodPizzaArnold
@@ -283,8 +285,7 @@
     - id: KnifePlastic
 
 - type: entity
-  name: pizza box
-  parent: FoodBoxPizzaFilled
+  parent: FoodBoxPizza
   id: FoodBoxPizzaCotton
   suffix: Cotton Pizza
   components:
@@ -372,7 +373,10 @@
       - DonkPocket
   - type: Item
     sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
-    size: Small
+    size: Normal
+    shape:
+    - 0,0,2,1
+    storedOffset: -1,1
   - type: StorageFill
     contents:
     - id: FoodDonkpocket
@@ -389,8 +393,6 @@
   components:
   - type: Sprite
     state: spicy-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketSpicy
@@ -403,8 +405,6 @@
   components:
   - type: Sprite
     state: teriyaki-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketTeriyaki
@@ -417,8 +417,6 @@
   components:
   - type: Sprite
     state: pizza-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketPizza
@@ -431,8 +429,6 @@
   components:
   - type: Sprite
     state: stonk-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketStonk
@@ -457,8 +453,6 @@
   components:
   - type: Sprite
     state: berry-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketBerry
@@ -471,8 +465,6 @@
   components:
   - type: Sprite
     state: banana-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketHonk
@@ -486,8 +478,6 @@
   components:
   - type: Sprite
     state: dink-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketDink
@@ -500,8 +490,6 @@
   components:
   - type: Sprite
     state: moth-box
-  - type: Item
-    sprite: Objects/Consumable/Food/Baked/donkpocket.rsi
   - type: StorageFill
     contents:
     - id: FoodDonkpocketMoth
@@ -610,10 +598,8 @@
     - MimeHappyHonk
   - type: Sprite
     sprite: _NF/Objects/Storage/Happyhonk/mime.rsi # Frontier: _NF prefix
-    state: box
   - type: Item
     sprite: _NF/Objects/Storage/Happyhonk/mime.rsi # Frontier: _NF prefix
-    heldPrefix: box
 
 - type: entity
   id: HappyHonkNukie
@@ -624,10 +610,8 @@
   components:
   - type: Sprite
     sprite: _NF/Objects/Storage/Happyhonk/nukie.rsi # Frontier: _NF prefix
-    state: box
   - type: Item
     sprite: _NF/Objects/Storage/Happyhonk/nukie.rsi # Frontier: _NF prefix
-    heldPrefix: box
   - type: StorageFill
     contents:
       - id: C4
@@ -709,10 +693,8 @@
     - CluwneHappyHonk
   - type: Sprite
     sprite: _NF/Objects/Storage/Happyhonk/cluwne.rsi # Frontier: _NF prefix
-    state: box
   - type: Item
     sprite: _NF/Objects/Storage/Happyhonk/cluwne.rsi # Frontier: _NF prefix
-    heldPrefix: box
   - type: StorageFill
     contents:
       - id: CluwneHorn
@@ -725,8 +707,6 @@
   components:
   - type: StorageFill
     contents:
-      - id: FoodBurgerCrazy
-        orGroup: Burgers
       - id: FoodBurgerCheese
         orGroup: Burgers
       - id: DrinkColaCan
@@ -891,6 +871,8 @@
       - ClothMade
   - type: Item
     size: Normal
+    shape:
+    - 0,0,1,1
   - type: StorageFill
     contents:
     - id: MaterialCloth10

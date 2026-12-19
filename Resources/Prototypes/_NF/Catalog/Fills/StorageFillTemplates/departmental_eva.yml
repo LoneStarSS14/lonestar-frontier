@@ -34,6 +34,19 @@
     - id: ClothingShoesBootsMag
     - id: NFTankO2N2EqualFilled
 
+# LoneStar: Frontier PR #5026
+- type: entity
+  abstract: true
+  id: StorageFillEVASuitCC
+  description: Contains a standard issue central command EVA kit.
+  components:
+  - type: StorageFill
+    contents:
+    - id: ClothingOuterEVASuitCC
+    - id: JetpackCaptainFilled
+    - id: ClothingShoesBootsMag
+    - id: NFTankO2N2EqualFilled # LoneStar: match local EVA kits
+
 - type: entity
   abstract: true
   id: StorageFillEVASuitCaptain

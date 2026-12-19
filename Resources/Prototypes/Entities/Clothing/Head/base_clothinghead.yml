@@ -11,7 +11,7 @@
   - type: Item
     size: Small
     storedRotation: -90
-  - type: Food
+  - type: Edible
     requiresSpecialDigestion: true
   - type: SolutionContainerManager
     solutions:
@@ -67,9 +67,9 @@
   - type: ItemTogglePointLight
   - type: PointLight
     enabled: false
-    radius: 3
+    radius: 7 # LoneStar #4869 (Frontier: 3 to 7)
     energy: 1
-    mask: /Textures/Effects/LightMasks/cone.png
+    lightMask: ConeSingle # LoneStar
     autoRot: true
     netsync: false
   - type: Appearance
@@ -214,9 +214,9 @@
   - type: ItemTogglePointLight
   - type: PointLight
     enabled: false
-    radius: 3
-    energy: 2
-    mask: /Textures/Effects/LightMasks/cone.png
+    radius: 4.5 # Frontier: 3 < 4.5
+    energy: 4 # Frontier: 2 < 4
+    lightMask: ConeSingle # LoneStar
     autoRot: true
     netsync: false
   - type: Appearance

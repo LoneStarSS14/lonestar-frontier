@@ -6,7 +6,7 @@
   - type: Sprite
     sprite: Mobs/Species/Diona/organs.rsi
   - type: Organ
-  - type: Food
+  - type: Edible # LoneStar #4780
   - type: Extractable
     grindableSolutionName: organ
   - type: SolutionContainerManager
@@ -19,7 +19,7 @@
       food:
         maxVol: 5
         reagents:
-        - ReagentId: UncookedAnimalProteins
+        - ReagentId: Cellulose # LoneStar #4780
           Quantity: 5
   - type: FlavorProfile
     flavors:
@@ -73,12 +73,19 @@
     state: stomach
   - type: SolutionContainerManager
     solutions:
+      # Frontier
+      organ:
+        maxVol: 10
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 10
+      # Frontier End
       stomach:
         maxVol: 50
       food:
         maxVol: 5
         reagents:
-        - ReagentId: UncookedAnimalProteins
+        - ReagentId: Cellulose # LoneStar #4780
           Quantity: 5
   - type: Stomach
   - type: Metabolizer
@@ -130,6 +137,11 @@
       Lung:
         maxVol: 100
         canReact: False
+      food: # LoneStar #4780
+        maxVol: 5
+        reagents:
+        - ReagentId: Cellulose
+          Quantity: 5
 
 # Organs that turn into nymphs on removal
 - type: entity

@@ -28,6 +28,15 @@
   - type: AccessReader
     access: [["HeadOfPersonnel"]]
 
+# LoneStar: Frontier PR #5026
+- type: entity
+  parent: [ SuitStorageWallmount, StorageFillEVASuitCC ]
+  id: SuitStorageWallmountEVACC
+  suffix: EVA, Central Command
+  components:
+  - type: AccessReader
+    access: [["CentralCommand"]]
+
 - type: entity
   parent: [ SuitStorageWallmount, StorageFillEVASuitStc ]
   id: SuitStorageWallmountEVAStc

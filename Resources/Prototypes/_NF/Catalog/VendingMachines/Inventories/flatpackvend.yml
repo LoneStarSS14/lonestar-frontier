@@ -26,6 +26,7 @@
     MachineFlatpackerFlatpack: 4294967295
     ExosuitFabricatorFlatpack: 4294967295
     CircuitImprinterFlatpack: 4294967295
+    StationBeaconPart: 4294967295 # LoneStar
     GasThermoMachineFreezerFlatpack: 4294967295
     PortableGeneratorJrPacmanFlatpack: 4294967295
     PortableGeneratorPacmanFlatpack: 4294967295

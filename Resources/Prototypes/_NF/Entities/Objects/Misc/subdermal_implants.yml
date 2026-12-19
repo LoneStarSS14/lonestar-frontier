@@ -146,7 +146,7 @@
     enabled: false
     radius: 2.5
     softness: 5
-    mask: /Textures/Effects/LightMasks/cone.png
+    lightMask: ConeSingle # LoneStar
     autoRot: true
     color: "#ff0000"
   - type: UnpoweredFlashlight

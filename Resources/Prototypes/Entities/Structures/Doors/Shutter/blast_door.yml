@@ -50,6 +50,9 @@
     messagePerceivedByOthers: comp-window-knock
     interactSuccessSound:
       path: /Audio/Effects/glass_knock.ogg
+  - type: IconSmooth # LoneStar #4809
+    key: walls
+    mode: NoSprite
 
 - type: entity
   id: BlastDoorOpen

@@ -146,6 +146,15 @@
   - type: ActionGun
     action: ActionDragonsBreathBaby
     gunProto: BabyDragonsSparkGun
+  - type: Stamp # LoneStar
+    stampedName: stamp-component-stamped-name-dragon
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-dragon"
+    stampLargeIcon: "/Textures/_Impstation/Interface/Paper/Stamps/large_stamp-dragon.png"
+  - type: UseDelay # LoneStar
+    delays:
+      stamp:
+        length: 1.0
   # LoneStar
   - type: UserInterface
     interfaces:

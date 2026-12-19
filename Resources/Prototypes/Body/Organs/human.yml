@@ -6,9 +6,7 @@
   - type: Sprite
     sprite: Mobs/Species/Human/organs.rsi
   - type: Organ
-  - type: Food
-#    quality: Nasty # Frontier
-  - type: Extractable
+  - type: Extractable # LoneStar #4780
     grindableSolutionName: organ
   - type: SolutionContainerManager
     solutions:

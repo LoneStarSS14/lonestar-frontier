@@ -105,10 +105,16 @@
   minLimit: 1
   maxLimit: 1
   loadouts:
+  # headsets
   - MercenaryClothingHeadsetAltMercenaryCommon
-#  - MercenaryClothingHeadsetSecurityCommon
-#  - MercenaryClothingHeadsetBrigmedicCommon
-#  - MercenaryClothingHeadsetAltSecurityCommon
+  - MercenaryClothingHeadsetSecurityCommon
+  - MercenaryClothingHeadsetFirstResponderCommon
+  - MercenaryClothingHeadsetAltSecurityCommon
+  # wristsets
+  - MercenaryNFClothingWristsetMercenaryCommon
+  - MercenaryNFClothingWristsetPrivateSecCommon
+  - MercenaryNFClothingWristsetSecurityCommon
+  - MercenaryNFClothingWristsetFirstResponderCommon
   subgroups:
   - PilotEars
   - ContractorEars

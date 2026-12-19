@@ -248,7 +248,7 @@ public sealed partial class LoadoutGroupContainer : BoxContainer
 
     private LoadoutContainer CreateLoadoutUI(LoadoutPrototype proto, HumanoidCharacterProfile profile, RoleLoadout loadout, ICommonSession session, IDependencyCollection collection, LoadoutSystem loadoutSystem)
     {
-        var selected = loadout.SelectedLoadouts[_groupProto.ID];
+        var selected = loadout.SelectedLoadouts.GetValueOrDefault(_groupProto.ID, new()); // Frontier: indexer<GetValueOrDefault
         var pressed = selected.Any(entry => entry.Prototype == proto.ID);
         var enabled = loadout.IsValid(profile, session, proto.ID, collection, out var reason);
         var container = new LoadoutContainer(proto, !enabled, reason)

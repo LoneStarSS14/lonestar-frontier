@@ -107,7 +107,6 @@
     - type: CanMoveInAir
     - type: Tag
     - type: Access
-    - type: Timer
     - type: TimedSpawner
     - type: Jittering
 
@@ -116,24 +115,22 @@
 - type: entity
   abstract: true
   id: NFMobBossRestrictions
-  # LoneStar start
-  # components:
+  # components: # LoneStar, na.
   # - type: NFSalvageMobRestrictions
   #   addComponentsLeaveGrid:
   #   - type: TimedDespawn
-  #     lifetime: 15
+  #     lifetime: 240
   #   - type: PassiveDamage
   #     allowedStates:
   #     - Alive
   #     damage:
   #       types:
-  #         Cellular: 1
+  #         Cellular: 0.4
   #   - type: Pacified
   #   removeComponentsReturnGrid:
   #   - type: TimedDespawn
   #   - type: PassiveDamage
   #   - type: Pacified
-  # LoneStar end
 
 - type: entity
   abstract: true

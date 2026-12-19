@@ -21,9 +21,11 @@
   - type: Tag
     tags:
     - Spray
-  - type: Drink
+  - type: Edible
+    edible: Drink
     solution: spray
-    ignoreEmpty: true
+    destroyOnEmpty: false
+    utensil: None
     useSound:
       path: /Audio/Effects/spray3.ogg
     transferAmount: 10

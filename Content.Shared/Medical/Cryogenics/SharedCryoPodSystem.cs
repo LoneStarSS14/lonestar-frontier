@@ -1,6 +1,6 @@
+using System.Linq;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Body.Components;
-using System.Linq;
 using Content.Shared.Body.Systems;
 using Content.Shared.Chemistry;
 using Content.Shared.Chemistry.Components;
@@ -22,51 +22,50 @@ using Content.Shared.Mobs.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Physics; // Frontier
 using Content.Shared.Popups;
+using Content.Shared.Power;
 using Content.Shared.Standing;
 using Content.Shared.Stunnable;
+using Content.Shared.Tools.Systems;
+using Content.Shared.UserInterface;
 using Content.Shared.Verbs;
 using Robust.Shared.Containers;
 using Robust.Shared.Map; // Frontier
 using Robust.Shared.Serialization;
 using Robust.Shared.Timing;
-using Content.Shared.Tools.Systems;
-using Content.Shared.Power;
-using Content.Shared.UserInterface;
-
 namespace Content.Shared.Medical.Cryogenics;
 
-public abstract partial class SharedCryoPodSystem: EntitySystem
+public abstract partial class SharedCryoPodSystem : EntitySystem
 {
-    [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
-    [Dependency] protected readonly IGameTiming Timing = default!;
-    [Dependency] private readonly ClimbSystem _climb = default!;
-    [Dependency] private readonly EmagSystem _emag = default!;
-    [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
-    [Dependency] private readonly MobStateSystem _mobState = default!;
-    [Dependency] private readonly ReactiveSystem _reactive = default!;
-    [Dependency] protected readonly SharedAppearanceSystem Appearance = default!;
-    [Dependency] private readonly SharedBloodstreamSystem _bloodstream = default!;
-    [Dependency] private readonly SharedContainerSystem _container = default!;
-    [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
-    [Dependency] private readonly SharedHandsSystem _hands = default!;
-    [Dependency] private readonly SharedPointLightSystem _light = default!;
-    [Dependency] private readonly SharedPopupSystem _popup = default!;
-    [Dependency] private readonly SharedSolutionContainerSystem _solutionContainer = default!;
-    [Dependency] private readonly SharedToolSystem _tool = default!;
-    [Dependency] protected readonly SharedUserInterfaceSystem UI = default!;
-    [Dependency] private readonly StandingStateSystem _standingState = default!;
-    [Dependency] private readonly SharedInteractionSystem _interaction = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
+    [Dependency] private ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] protected IGameTiming Timing = default!;
+    [Dependency] private ClimbSystem _climb = default!;
+    [Dependency] private EmagSystem _emag = default!;
+    [Dependency] private ItemSlotsSystem _itemSlots = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
+    [Dependency] private ReactiveSystem _reactive = default!;
+    [Dependency] protected SharedAppearanceSystem Appearance = default!;
+    [Dependency] private SharedBloodstreamSystem _bloodstream = default!;
+    [Dependency] private SharedContainerSystem _container = default!;
+    [Dependency] private SharedDoAfterSystem _doAfter = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
+    [Dependency] private SharedPointLightSystem _light = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private SharedSolutionContainerSystem _solutionContainer = default!;
+    [Dependency] private SharedToolSystem _tool = default!;
+    [Dependency] protected SharedUserInterfaceSystem UI = default!;
+    [Dependency] private StandingStateSystem _standingState = default!;
 
     private EntityQuery<BloodstreamComponent> _bloodstreamQuery;
     private EntityQuery<ItemSlotsComponent> _itemSlotsQuery;
     private EntityQuery<FitsInDispenserComponent> _dispenserQuery;
     private EntityQuery<SolutionContainerManagerComponent> _solutionContainerQuery;
 
-    // Frontier: keep a list of cryogenics reagents. The pod will only filter these out from the provided solution.
+    // Frontier: keep a list of cryogenics reagents. The pod will only filter these out from the provided solution. TODO: Don't hardcode this
     private static readonly string[] CryogenicsReagents = ["Cryoxadone", "Aloxadone", "Doxarubixadone", "Opporozidone", "Necrosol", "Traumoxadone", "Stelloxadone"];
 
-    protected ISawmill Sawmill = default!;
+    [Dependency] private SharedTransformSystem _transform = default!; // Frontier
+    [Dependency] private SharedInteractionSystem _interaction = default!; // Frontier
+
     public override void Initialize()
     {
         base.Initialize();
@@ -137,18 +136,16 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         // Frontier
         // Filter out a fixed amount of each reagent from the cryo pod's beaker
+        // var solutionToInject = _solutionContainer.SplitSolution(containerSolution.Value, cryoPod.BeakerTransferAmount);
         var solutionToInject = _solutionContainer.SplitSolutionPerReagentWithOnly(injectingSolution.Value, entity.Comp.BeakerTransferAmount, CryogenicsReagents);
 
         // For every .25 units used, .5 units per second are added to the body, making cryo-pod more efficient than injections.
         solutionToInject.ScaleSolution(entity.Comp.PotencyMultiplier);
         // End Frontier
 
-        // var solutionToInject =
-        //     _solutionContainer.SplitSolution(injectingSolution.Value, entity.Comp.BeakerTransferAmount);
-
         if (solutionToInject.Volume > 0)
         {
-            _bloodstream.TryAddToChemicals((patient.Value, bloodstream), solutionToInject);
+            _bloodstream.TryAddToChemicals((patient.Value, bloodstream), solutionToInject); // Frontier TODO: Using TryAddToChemicals instead of TryAddToBloodstream because we don't have upstream's shared bloodstream update (upstream's PR #38690). Replace this once said PR's merged in.
             _reactive.DoEntityReaction(patient.Value, solutionToInject, ReactionMethod.Injection);
         }
     }
@@ -187,7 +184,7 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
             return;
 
         var containedEntity = ent.Comp.BodyContainer.ContainedEntity;
-        if (containedEntity == null || containedEntity == args.User || !HasComp<ActiveCryoPodComponent>(ent))
+        if (containedEntity == args.User)
             args.Cancel();
     }
 
@@ -255,12 +252,12 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
         args.Handled = true;
     }
 
-    protected void OnComponentInit(EntityUid uid, CryoPodComponent cryoPodComponent, ComponentInit args)
+    private void OnComponentInit(EntityUid uid, CryoPodComponent cryoPodComponent, ComponentInit args)
     {
         cryoPodComponent.BodyContainer = _container.EnsureContainer<ContainerSlot>(uid, CryoPodComponent.BodyContainerName);
     }
 
-    protected void UpdateAppearance(EntityUid uid, CryoPodComponent? cryoPod = null, AppearanceComponent? appearance = null)
+    private void UpdateAppearance(EntityUid uid, CryoPodComponent? cryoPod = null, AppearanceComponent? appearance = null)
     {
         if (!Resolve(uid, ref cryoPod))
             return;
@@ -306,7 +303,7 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         if (cryoPodComponent.Locked)
         {
-            _popup.PopupEntity(Loc.GetString("cryo-pod-locked"), uid, userId);
+            _popup.PopupClient(Loc.GetString("cryo-pod-locked"), uid, userId);
             return;
         }
 
@@ -321,14 +318,15 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
     /// <param name="uid">The cryopod entity</param>
     /// <param name="cryoPodComponent">Cryopod component of <see cref="uid"/></param>
     /// <returns>Ejected entity</returns>
-    public virtual EntityUid? EjectBody(EntityUid uid, CryoPodComponent? cryoPodComponent)
+    public EntityUid? EjectBody(EntityUid uid, CryoPodComponent? cryoPodComponent)
     {
         if (!Resolve(uid, ref cryoPodComponent))
             return null;
 
-        if (cryoPodComponent.BodyContainer.ContainedEntity is not {Valid: true} contained)
+        if (cryoPodComponent.BodyContainer.ContainedEntity is not { Valid: true } contained)
             return null;
 
+        // _container.Remove(contained, cryoPodComponent.BodyContainer); // Frontier
         // Frontier - smart drop spot
         var dropCoords = new EntityCoordinates(uid, cryoPodComponent.DropOffset);
 
@@ -364,15 +362,11 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         // Restore the correct position of the patient. Checking the components manually feels hacky, but I did not find a better way for now.
         if (HasComp<KnockedDownComponent>(contained) || _mobState.IsIncapacitated(contained))
-        {
             _standingState.Down(contained);
-        }
         else
-        {
             _standingState.Stand(contained);
-        }
 
-        // Frontier - merge note - remove the forceclimb statement
+        // _climb.ForciblySetClimbing(contained, uid); // Frontier
         UpdateAppearance(uid, cryoPodComponent);
         return contained;
     }
@@ -517,6 +511,7 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
 
         cryoPodComponent.PermaLocked = true;
         cryoPodComponent.Locked = true;
+        Dirty(uid, cryoPodComponent);
         args.Handled = true;
     }
 
@@ -538,7 +533,6 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
         args.Handled = true;
     }
     // End Frontier: demag
-
     private void OnSimpleUiMessage(Entity<CryoPodComponent> cryoPod, ref CryoPodSimpleUiMessage msg)
     {
         switch (msg.Type)
@@ -589,12 +583,8 @@ public abstract partial class SharedCryoPodSystem: EntitySystem
     protected abstract void UpdateUi(Entity<CryoPodComponent> cryoPod);
 
     [Serializable, NetSerializable]
-    public sealed partial class CryoPodPryFinished : SimpleDoAfterEvent
-    {
-    }
+    public sealed partial class CryoPodPryFinished : SimpleDoAfterEvent;
 
     [Serializable, NetSerializable]
-    public sealed partial class CryoPodDragFinished : SimpleDoAfterEvent
-    {
-    }
+    public sealed partial class CryoPodDragFinished : SimpleDoAfterEvent;
 }

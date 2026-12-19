@@ -462,7 +462,7 @@
         Base: dead
       Dead:
         Base: dead
-  - type: Food
+  - type: Edible # LoneStar #4780
   - type: Needs
     needs:
     - NeedHungerAnimal

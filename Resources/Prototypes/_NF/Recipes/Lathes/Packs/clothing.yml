@@ -224,6 +224,8 @@
   - ClothingUniformJumpsuitPirateSlops
   - ClothingUniformJumpskirtColorBrown
   # Outer
+  - ClothingLongcoatBlack
+  - ClothingLongcoatBrown
   - ClothingOuterCoatPirate
   - ClothingOuterCoatGentle
   - ClothingOuterCoatPirateCaptain
@@ -249,6 +251,7 @@
   - ClothingBunnyEarsPrisoner
   - ClothingBunnysuitPrisoner
   - ClothingBowtiePrisoner
+  - ClothingNeckScarfPirateAurecorsa
 
 - type: latheRecipePack
   id: NFUniformChaplainStatic

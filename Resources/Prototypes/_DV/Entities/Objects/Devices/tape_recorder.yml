@@ -14,6 +14,7 @@
   - type: Item
     size: Small
   - type: TapeRecorder
+    rewindSpeed: 5 # Frontier add rewindSpeed
   - type: ActiveListener
     range: 4
   - type: UseDelay
@@ -76,7 +77,7 @@
   parent: BaseItem
   id: CassetteTape
   name: cassette tape
-  description: A magnetic tape that can hold up to two minutes of content on either side.
+  description: A magnetic tape that can hold up to thirty minutes of content on either side. # LoneStar
   components:
   - type: Sprite
     sprite: _DV/Objects/Devices/cassette_tapes.rsi

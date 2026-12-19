@@ -242,7 +242,7 @@
   - type: MeleeWeapon
     soundHit:
       path: /Audio/Items/Toys/ian.ogg
-  - type: Food
+  - type: Edible # LoneStar #4780
     requiresSpecialDigestion: true
     useSound:
       path: /Audio/Items/Toys/ian.ogg
@@ -967,7 +967,7 @@
   - type: FlavorProfile
     flavors:
     - plastic
-  - type: Food
+  - type: Edible # LoneStar #4780
   - type: SolutionContainerManager
     solutions:
       food:

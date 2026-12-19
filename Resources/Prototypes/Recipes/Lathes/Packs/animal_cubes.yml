@@ -10,6 +10,7 @@
   - MothroachCube
   - MouseCube
   - CockroachCube
+  - KoiCube # LoneStar
 
 - type: latheRecipePack
   id: HostileCubesStatic

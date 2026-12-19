@@ -1121,6 +1121,14 @@
   parent: BaseNeckClothingRecipe
   result: ClothingNeckScarfChaplainStole
 
+- type: latheRecipe
+  id: ClothingNeckScarfPirateAurecorsa
+  parent: NFBaseJumpsuitRecipe
+  result: ClothingNeckScarfPirateAurecorsa
+  materials:
+    Gold: 300
+    Cloth: 500
+
 # region Syndicate
 
 - type: latheRecipe
@@ -1313,6 +1321,14 @@
 #  parent: NFBaseBootRecipe
 #  result: ClothingHandsGlovesCombatNfsdCream
 
+- type: latheRecipe
+  id: ClothingHandsGlovesColorYellow
+  parent: NFBaseBootRecipe
+  result: ClothingHandsGlovesColorYellow
+  categories:
+  - ClothesNF
+  - Tools
+
 # region Boots
 - type: latheRecipe
   id: ClothingShoesBootsMercenary
@@ -1404,6 +1420,31 @@
   id: ClothingEyesEyepatch
   parent: NFBaseJumpsuitRecipe
   result: ClothingEyesEyepatch
+
+- type: latheRecipe
+  parent: NFBaseWearableDeviceRecipe
+  id: NFClothingEyesGlassesMeson
+  result: ClothingEyesGlassesMeson
+  categories:
+  - ClothesNF
+  - Tools
+
+- type: latheRecipe
+  parent: NFBaseWearableDeviceRecipe
+  id: NFClothingEyesGlassesMesonScanner
+  result: NFClothingEyesGlassesMesonScanner
+  categories:
+  - ClothesNF
+  - Tools
+
+# LoneStar below
+- type: latheRecipe
+  parent: NFBaseWearableDeviceRecipe
+  id: NFClothingEyesGlassesMesonMedical
+  result: NFClothingEyesGlassesMesonMedical
+  categories:
+  - ClothesNF
+  - Tools
 
 # region Wallets
 - type: latheRecipe

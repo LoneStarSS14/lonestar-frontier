@@ -170,8 +170,8 @@
       - !type:GroupSelector
         weight: 0.01
         children:
-        # - id: NFBlueprintRogueSiliconBluespaceCapacitor # LoneStar, no
-        # - id: NFBlueprintRogueSiliconBluespaceMatterBin # LoneStar, no
-        # - id: NFBlueprintRogueSiliconBluespaceManipulator # LoneStar, no
+        - id: NFBlueprintRogueSiliconBluespaceCapacitor
+        - id: NFBlueprintRogueSiliconBluespaceMatterBin
+        - id: NFBlueprintRogueSiliconBluespaceManipulator
         # LoneStar v
         - id: NFBlueprintRogueSiliconPowerCellHyper

@@ -26,14 +26,14 @@ namespace Content.Client.UserInterface.Systems.Chat.Widgets;
 [Virtual]
 public partial class ChatBox : UIWidget
 {
-    [Dependency] private readonly IEntityManager _entManager = default!;
-    [Dependency] private readonly ILogManager _log = default!;
-    [Dependency] private readonly MarkupTagManager _markupTags = default!; // LoneStar
+    [Dependency] private IEntityManager _entManager = default!;
+    [Dependency] private ILogManager _log = default!;
+    [Dependency] private MarkupTagManager _markupTags = default!; // LoneStar
 
     private readonly ISawmill _sawmill;
     private readonly ChatUIController _controller;
-    [Dependency] private readonly IConfigurationManager _cfg = default!; // EE - Chat stacking
-    [Dependency] private readonly ILocalizationManager _loc = default!; // EE - Chat stacking
+    [Dependency] private IConfigurationManager _cfg = default!; // EE - Chat stacking
+    [Dependency] private ILocalizationManager _loc = default!; // EE - Chat stacking
 
     public bool Main { get; set; }
 
@@ -90,6 +90,8 @@ public partial class ChatBox : UIWidget
     {
         if (focused != _focused)
         {
+            if (focused) // LoneStar
+                _controller.CurrentChannel = SelectedChannel; // LoneStar
             _controller.NotifyChatFocus(focused);
             _focused = focused;
         }
@@ -275,6 +277,7 @@ public partial class ChatBox : UIWidget
             return;
 
         ChatInput.ChannelSelector.Select(toSelect);
+        _controller.CurrentChannel = toSelect; // DeltaV - Alt Chat Indicators
     }
 
     private void OnInputKeyBindDown(GUIBoundKeyEventArgs args)
@@ -449,7 +452,8 @@ public partial class ChatBox : UIWidget
         SetInputHeight();
 
         // Warn typing indicator about change
-        _controller.NotifyChatTextChange();
+        // _controller.NotifyChatTextChange(); // DeltaV
+        _controller.NotifySpecificChatTextChange(SelectedChannel); // DeltaV - Alt Chat Indicators
     }
 
     private int GetLineBreaks()

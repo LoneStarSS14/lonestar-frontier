@@ -28,22 +28,23 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Replays;
 using Robust.Shared.Utility;
+using Content.Server._NF.Radio.Components; // Frontier: add support for handheld radio frequency
 
 namespace Content.Server.Radio.EntitySystems;
 
 /// <summary>
 ///     This system handles intrinsic radios and the general process of converting radio messages into chat messages.
 /// </summary>
-public sealed class RadioSystem : EntitySystem
+public sealed partial class RadioSystem : EntitySystem
 {
-    [Dependency] private readonly INetManager _netMan = default!;
-    [Dependency] private readonly IReplayRecordingManager _replay = default!;
-    [Dependency] private readonly IAdminLogManager _adminLogger = default!;
-    [Dependency] private readonly IPrototypeManager _prototype = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly ChatSystem _chat = default!;
-    [Dependency] private readonly TransformSystem _t = default!;
-    [Dependency] private readonly HumanoidAppearanceSystem _ham = default!;
+    [Dependency] private INetManager _netMan = default!;
+    [Dependency] private IReplayRecordingManager _replay = default!;
+    [Dependency] private IAdminLogManager _adminLogger = default!;
+    [Dependency] private IPrototypeManager _prototype = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private ChatSystem _chat = default!;
+    [Dependency] private TransformSystem _t = default!;
+    [Dependency] private HumanoidAppearanceSystem _ham = default!;
 
     // set used to prevent radio feedback loops.
     private readonly HashSet<string> _messages = new();
@@ -76,6 +77,11 @@ public sealed class RadioSystem : EntitySystem
     {
         if (TryComp<RadioMicrophoneComponent>(source, out var radioMicrophone))
             return radioMicrophone.Frequency;
+
+        // Frontier: add support for handheld radio frequency
+        if (TryComp<HandheldRadioComponent>(source, out var radio))
+            return radio.Frequency;
+        // End Frontier
 
         return channel.Frequency;
     }
@@ -179,8 +185,8 @@ public sealed class RadioSystem : EntitySystem
             // If no name override is provided, we use the entity's name.
             entityName = "bingles";
         }
-        var nameHashColor = ColorExtensions.ConsistentRandomSeededColorFromString(entityName);
-        var nameHashColorAdjusted = ColorExtensions.PreventColorFromBeingTooCloseToTheBackgroundColor(nameHashColor); // pastilla loses
+        var nameHashColor = Content.Shared._CS.ColorExtensions.ConsistentRandomSeededColorFromString(entityName);
+        var nameHashColorAdjusted = Content.Shared._CS.ColorExtensions.PreventColorFromBeingTooCloseToTheBackgroundColor(nameHashColor); // pastilla loses
         var nameColorString = nameHashColorAdjusted.ToHex();
 
         var varb = Loc.GetString(_random.Pick(speech.SpeechVerbStrings));

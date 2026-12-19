@@ -71,7 +71,7 @@
     enabled: false
     radius: 3
     energy: 1
-    mask: /Textures/Effects/LightMasks/cone.png
+    lightMask: ConeSingle # LoneStar
     autoRot: true
     color: "#cc6600"
     netsync: false
@@ -221,6 +221,7 @@
     accent: OwOAccent
   - type: StaticPrice
     price: 15000
+  - type: CatWearable # Frontier
 
 - type: entity
   parent: [ClothingHeadHatCatEars, BaseToggleClothing]
@@ -321,6 +322,7 @@
     solution: drink
     delay: 0.5
     forceFeedDelay: 1.5
+    utensil: Spoon
   - type: FlavorProfile
     flavors:
       - water

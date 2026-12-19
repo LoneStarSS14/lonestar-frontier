@@ -1,7 +1,7 @@
 #region Bullets
 - type: entity
   id: BulletFireBoltMaster
-  parent: BulletFireBolt
+  parent: NFBulletMagicFireBoltMob
   categories: [ HideSpawnMenu ]
   name: fire bolt
   components:
@@ -12,7 +12,7 @@
 
 - type: entity
   id: BulletMagicBoltMaster
-  parent: BulletMagicBolt
+  parent: NFBulletMagicBoltMob
   categories: [ HideSpawnMenu ]
   name: magic bolt
   components:
@@ -24,7 +24,7 @@
 
 - type: entity
   id: BulletBloodCultDarkBoltMaster
-  parent: BulletBloodCultDarkBolt
+  parent: NFBulletMagicBloodCultDarkBoltMob
   categories: [ HideSpawnMenu ]
   name: blood bolt
   components:
@@ -36,7 +36,7 @@
 
 - type: entity
   id: BulletBloodCultHandMaster
-  parent: BulletBloodCultHand
+  parent: NFBulletMagicBloodCultHandMob
   categories: [ HideSpawnMenu ]
   name: blood hand
   components:
@@ -48,7 +48,7 @@
 
 - type: entity
   id: BulletIceGlobeMaster
-  parent: BulletIceGlobe
+  parent: NFBulletMagicIceBoltMob
   categories: [ HideSpawnMenu ]
   name : ice globe
   components:
@@ -105,21 +105,6 @@
     state: green-beam-01
 
 #region Conjured
-- type: entity
-  name: brick
-  parent: BrickConjured
-  id: BrickConjuredMaster
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Projectile
-    deleteOnCollide: false
-    damage:
-      types:
-        Blunt: 25
-        Structural: 15
-  - type: StaminaDamageOnCollide
-    damage: 15
-
 - type: entity
   categories: [ HideSpawnMenu ]
   parent: WaterElementalConjuredStaff

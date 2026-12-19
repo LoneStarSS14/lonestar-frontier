@@ -101,6 +101,10 @@
   id: ComputerTabletopBroken
   suffix: Tabletop
   components:
+  # LoneStar: Frontier PR #5043
+  - type: Construction
+    graph: ComputerTabletop
+    node: monitorBroken
   - type: Sprite
     drawdepth: SmallObjects
     sprite: _NF/Structures/Machines/computer_tabletop.rsi

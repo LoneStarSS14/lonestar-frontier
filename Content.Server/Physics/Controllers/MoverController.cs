@@ -20,17 +20,17 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server.Physics.Controllers;
 
-public sealed class MoverController : SharedMoverController
+public sealed partial class MoverController : SharedMoverController
 {
     private static readonly Gauge ActiveMoverGauge = Metrics.CreateGauge(
         "physics_active_mover_count",
         "Active amount of InputMovers being processed by MoverController");
 
-    [Dependency] private readonly ThrusterSystem _thruster = default!;
-    [Dependency] private readonly SharedTransformSystem _xformSystem = default!;
+    [Dependency] private ThrusterSystem _thruster = default!;
+    [Dependency] private SharedTransformSystem _xformSystem = default!;
     // Wayfarer: Shuttle autopilot
-    [Dependency] private readonly AutopilotSystem _autopilot = default!;
-    [Dependency] private readonly IChatManager _chatManager = default!;
+    [Dependency] private AutopilotSystem _autopilot = default!;
+    [Dependency] private IChatManager _chatManager = default!;
     // End Wayfarer
 
     private Dictionary<EntityUid, (ShuttleComponent, List<(EntityUid, PilotComponent, InputMoverComponent, TransformComponent)>)> _shuttlePilots = new();
@@ -561,7 +561,7 @@ public sealed class MoverController : SharedMoverController
                     PhysicsSystem.ApplyForce(shuttleUid, finalForce, body: body);
             }
 
-            if (MathHelper.CloseTo(angularInput, 0f))
+            if (MathHelper.CloseToPercent(angularInput, 0f))
             {
                 PhysicsSystem.SetSleepingAllowed(shuttleUid, body, true);
 
@@ -589,8 +589,8 @@ public sealed class MoverController : SharedMoverController
             }
 
             if (linearInput == Vector2.Zero &&
-                MathHelper.CloseTo(angularInput, 0f) &&
-                MathHelper.CloseTo(brakeInput, 0f) &&
+                MathHelper.CloseToPercent(angularInput, 0f) &&
+                MathHelper.CloseToPercent(brakeInput, 0f) &&
                 body.Awake &&
                 body.LinearVelocity.LengthSquared() <= IdleShuttleLinearVelocityEpsilon * IdleShuttleLinearVelocityEpsilon &&
                 MathF.Abs(body.AngularVelocity) <= IdleShuttleAngularVelocityEpsilon &&

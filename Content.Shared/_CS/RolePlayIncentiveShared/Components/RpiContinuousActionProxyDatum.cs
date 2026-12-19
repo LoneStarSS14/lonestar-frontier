@@ -10,21 +10,17 @@ namespace Content.Server._CS;
 /// This is used to track continuous actions that should give paywards over time.
 /// </summary>
 [Serializable]
+// LoneStar: removed inert DataField attributes from this non-data-definition class.
 public sealed class RpiContinuousActionProxyDatum(ProtoId<RpiContinuousProxyActionPrototype> proto)
 {
-    [DataField]
     [ViewVariables(VVAccess.ReadWrite)]
     public ProtoId<RpiContinuousProxyActionPrototype> Proto = proto;
-    [DataField]
     [ViewVariables(VVAccess.ReadWrite)]
     public TimeSpan TotalAccumulated = TimeSpan.Zero;
-    [DataField]
     [ViewVariables(VVAccess.ReadWrite)]
     public TimeSpan LastAccumulated = TimeSpan.Zero;
-    [DataField]
     [ViewVariables(VVAccess.ReadWrite)]
     public bool IsActive = true;
-    [DataField]
     [ViewVariables(VVAccess.ReadWrite)]
     public FixedPoint2 CurrentMultiplier = 1.0f;
 

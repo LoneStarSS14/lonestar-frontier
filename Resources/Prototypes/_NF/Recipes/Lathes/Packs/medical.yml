@@ -12,6 +12,9 @@
   - CraftMedicalBag
   - CraftClothingEyesHudMedical
   - CraftClothingEyesEyepatchHudMedical
+  # LoneStar: Frontier PR #4983
+  - CraftMedicalDoctorFolder
+  - PlantBag
   # LoneStar
   - MedicalSprayBottleStypticPowder
   - MedicalSprayBottleSilverSulfadiazine
@@ -58,6 +61,9 @@
   - CheapRollerBedSpawnFolded
   - EmergencyRollerBedSpawnFolded
   - WhiteCane
+  # LoneStar below
+  - OffsetCane
+  - OffsetCaneWood
 
 - type: latheRecipePack
   id: NFSurgeryBasicStatic
@@ -76,7 +82,7 @@
   - Defibrillator
   - HandheldHealthAnalyzer
   - DiseaseSwab
-  - BodyBag
+  # LoneStar: BodyBag moved to NFBasicStorageStatic (Frontier PR #4983)
 
 - type: latheRecipePack
   id: NFEmptyMedkitsStatic
@@ -99,7 +105,9 @@
   - DefibrillatorCompact
   - ReinforcedJug
   - BorgModuleAdvancedParamedic
+  - BorgModulePill
   - MedicalPouch
+  - PlantAnalyzer # LoneStar
 
 - type: latheRecipePack
   id: NFMedical

@@ -16,30 +16,32 @@ using Content.Shared.Timing; // Frontier
 using Content.Shared.Access.Systems; // Frontier
 using Content.Shared.Verbs; // Frontier
 using Content.Shared.Ghost; // Frontier
-using Content.Shared.IdentityManagement.Components; // Coyote
-using Content.Shared.Mind.Components; // Coyote
-using Content.Shared.Roles; // Coyote
+using Content.Shared.IdentityManagement; // RMC14
+using Content.Shared.IdentityManagement.Components; // RMC14
+using Content.Shared.Mind.Components; // RMC14
+using Content.Shared.Roles; // RMC14
 
 namespace Content.Shared.Paper;
 
-public sealed class PaperSystem : EntitySystem
+public sealed partial class PaperSystem : EntitySystem
 {
-    [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
-    [Dependency] private readonly IPrototypeManager _protoMan = default!;
-    [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
-    [Dependency] private readonly SharedInteractionSystem _interaction = default!;
-    [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
-    [Dependency] private readonly TagSystem _tagSystem = default!;
-    [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;
-    [Dependency] private readonly MetaDataSystem _metaSystem = default!;
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly UseDelaySystem _useDelay = default!; // Frontier
+    [Dependency] private ISharedAdminLogManager _adminLogger = default!;
+    [Dependency] private IPrototypeManager _protoMan = default!;
+    [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private SharedAppearanceSystem _appearance = default!;
+    [Dependency] private SharedInteractionSystem _interaction = default!;
+    [Dependency] private SharedPopupSystem _popupSystem = default!;
+    [Dependency] private TagSystem _tagSystem = default!;
+    [Dependency] private SharedUserInterfaceSystem _uiSystem = default!;
+    [Dependency] private MetaDataSystem _metaSystem = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private UseDelaySystem _useDelay = default!; // Frontier
 
     private const int ReapplyLimit = 10; // Frontier: limits on reapplied stamps
     private const int StampLimit = 100; // Frontier: limits on total stamps on a page (should be able to get a signature from everybody on the server on a page)
     private static readonly ProtoId<TagPrototype> NFPaperStampProtectedTag = "NFPaperStampProtected"; // Frontier
     private static readonly ProtoId<TagPrototype> NFWriteIgnoreUnprotectedStampsTag = "NFWriteIgnoreUnprotectedStamps"; // Frontier
+    [Dependency] private SharedIdentitySystem _identitySystem = default!; // RMC14
 
     private static readonly ProtoId<TagPrototype> WriteIgnoreStampsTag = "WriteIgnoreStamps";
     private static readonly ProtoId<TagPrototype> WriteTag = "Write";
@@ -56,12 +58,12 @@ public sealed class PaperSystem : EntitySystem
         SubscribeLocalEvent<PaperComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<PaperComponent, InteractUsingEvent>(OnInteractUsing);
         SubscribeLocalEvent<PaperComponent, PaperInputTextMessage>(OnInputTextMessage);
-        SubscribeLocalEvent<PaperComponent, GetVerbsEvent<AlternativeVerb>>(AddSignVerb); // Frontier - Sign verb hook
+        SubscribeLocalEvent<PaperComponent, GetVerbsEvent<AlternativeVerb>>(AddAlternativeVerbs); // Frontier - Sign verb hook and Stamp verb for Pet Stamps
 
         SubscribeLocalEvent<RandomPaperContentComponent, MapInitEvent>(OnRandomPaperContentMapInit);
 
         SubscribeLocalEvent<ActivateOnPaperOpenedComponent, PaperWriteEvent>(OnPaperWrite);
-        SubscribeLocalEvent<PaperComponent, PaperSignatureRequestMessage>(OnSignatureRequest); // Coyote
+        SubscribeLocalEvent<PaperComponent, PaperSignatureRequestMessage>(OnSignatureRequest); // RMC14
 
         _paperQuery = GetEntityQuery<PaperComponent>();
     }
@@ -148,6 +150,79 @@ public sealed class PaperSystem : EntitySystem
             }
         }
     }
+
+    // LoneStar start
+    // Frontier - Pet Stamps
+    /// <summary>
+    ///     Adds the paper's alternative interaction verbs, such as signing and pet stamping.
+    /// </summary>
+    private void AddAlternativeVerbs(
+        EntityUid uid,
+        PaperComponent component,
+        GetVerbsEvent<AlternativeVerb> args)
+    {
+        AddSignVerb(uid, component, args);
+        AddStampVerb(uid, component, args);
+    }
+
+    /// <summary>
+    ///     Handles entities with a stamp component being able to stamp papers with their hands.
+    /// </summary>
+    private void AddStampVerb(EntityUid uid, PaperComponent component, GetVerbsEvent<AlternativeVerb> args)
+    {
+        if (!args.CanAccess || !args.CanInteract)
+            return;
+
+        if (uid != args.Target || HasComp<GhostComponent>(args.User))
+            return;
+
+        if (!TryComp<StampComponent>(args.User, out var stampComp))
+            return;
+
+        AlternativeVerb verb = new()
+        {
+            Act = () =>
+            {
+                if (StampDelayed(args.User))
+                    return;
+
+                if (!TryStamp((uid, component), GetStampInfo(stampComp), stampComp.StampState))
+                    return;
+
+                DelayStamp(args.User);
+
+                var stampPaperOtherMessage = Loc.GetString(
+                    "paper-component-action-stamp-paper-other-isstamp",
+                    ("user", args.User),
+                    ("target", uid));
+
+                _popupSystem.PopupEntity(
+                    stampPaperOtherMessage,
+                    args.User,
+                    Filter.PvsExcept(args.User, entityManager: EntityManager),
+                    true);
+
+                var stampPaperSelfMessage = Loc.GetString(
+                    "paper-component-action-stamp-paper-self-isstamp",
+                    ("target", uid));
+
+                _popupSystem.PopupClient(
+                    stampPaperSelfMessage,
+                    args.User,
+                    args.User);
+
+                _audio.PlayPredicted(stampComp.Sound, uid, args.User);
+
+                UpdateUserInterface((uid, component));
+            },
+            Text = Loc.GetString("paper-component-verb-stamp"),
+            Priority = 3
+        };
+
+        args.Verbs.Add(verb);
+    }
+    // End Frontier - Pet Stamps
+    // LoneStar end
 
     private void OnInteractUsing(Entity<PaperComponent> entity, ref InteractUsingEvent args)
     {
@@ -246,7 +321,8 @@ public sealed class PaperSystem : EntitySystem
         {
             Reapply = stamp.Reapply, // Frontier
             StampedName = stamp.StampedName,
-            StampedColor = stamp.StampedColor
+            StampedColor = stamp.StampedColor,
+            StampLargeIcon = stamp.StampLargeIcon // imp - Stamp Icons
         };
     }
 
@@ -318,6 +394,7 @@ public sealed class PaperSystem : EntitySystem
         {
             entity.Comp.StampedBy.Add(stampInfo);
 
+            // Begin RMC14
             // Clean unfilled form and signature tags when stamping to finalize the document
             var cleanedContent = CleanUnfilledTags(entity.Comp.Content);
             if (cleanedContent != entity.Comp.Content)
@@ -325,6 +402,7 @@ public sealed class PaperSystem : EntitySystem
                 SetContent(entity, cleanedContent);
             }
 
+            // End RMC14
             Dirty(entity);
             if (entity.Comp.StampState == null && TryComp<AppearanceComponent>(entity, out var appearance))
             {
@@ -333,6 +411,10 @@ public sealed class PaperSystem : EntitySystem
                 // but most of the existing images overlap
                 _appearance.SetData(entity, PaperVisuals.Stamp, entity.Comp.StampState, appearance);
             }
+        }
+        else // LoneStar: do not report success when stamp limits reject the attempt
+        {
+            return false;
         }
         return true;
     }
@@ -408,7 +490,8 @@ public sealed class PaperSystem : EntitySystem
             {
                 TrySign((uid, component), args.User, args.Using.Value);
             },
-            Text = Loc.GetString("paper-component-verb-sign")
+            Text = Loc.GetString("paper-component-verb-sign"),
+            Priority = 3 // Higher than edible verbs
             // Icon = Don't have an icon yet. Todo for later.
         };
         args.Verbs.Add(verb);
@@ -494,7 +577,7 @@ public sealed class PaperSystem : EntitySystem
         _uiSystem.SetUiState(entity.Owner, PaperUiKey.Key, new PaperBoundUserInterfaceState(entity.Comp.Content, entity.Comp.StampedBy, entity.Comp.Mode));
     }
 
-    // Coyote: Port in fillable forms from RMC
+    // Begin RMC14
     private void OnSignatureRequest(Entity<PaperComponent> entity, ref PaperSignatureRequestMessage args)
     {
         var signature = GetPlayerSignature(args.Actor);
@@ -511,6 +594,7 @@ public sealed class PaperSystem : EntitySystem
     private string GetPlayerSignature(EntityUid player)
     {
         var name = string.Empty;
+        var rank = string.Empty;
         var role = string.Empty;
 
         // Get the identity entity (ID card, etc.)
@@ -536,8 +620,17 @@ public sealed class PaperSystem : EntitySystem
             }
         }
 
-        string? signature;
-        if (!string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
+        // Format: "Rank Name, Role" or fallback combinations
+        var signature = string.Empty;
+        if (!string.IsNullOrEmpty(rank) && !string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
+        {
+            signature = $"{rank} {name}, {role}";
+        }
+        else if (!string.IsNullOrEmpty(rank) && !string.IsNullOrEmpty(name))
+        {
+            signature = $"{rank} {name}";
+        }
+        else if (!string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
         {
             signature = $"{name}, {role}";
         }
@@ -574,7 +667,6 @@ public sealed class PaperSystem : EntitySystem
 
         return text;
     }
-
     /// <summary>
     /// Removes any unfilled [form] and [signature] tags, and converts [check] tags to ☐.
     /// Called when the paper is stamped to finalize the document.
@@ -587,7 +679,7 @@ public sealed class PaperSystem : EntitySystem
                   .Replace("[signature]", string.Empty)
                   .Replace("[check]", "☐");
     }
-    // Coyote End
+    // End RMC14
 }
 
 /// <summary>

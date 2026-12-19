@@ -56,15 +56,15 @@
       [head=2]Search Warrant[/head]
 
       [head=3]Warrant Information[/head]
-      [bold]Subject (Person/Vessel IFF):[/bold]
-      [bold]Request Reason:[/bold]
-      [bold]Shift Time Granted:[/bold]
+      [bold]Subject (Person/Vessel IFF):[/bold] [form]
+      [bold]Request Reason:[/bold] [form]
+      [bold]Shift Time Granted:[/bold] [form]
 
       [head=3]Requestor Information[/head]
-      [bold]Case #:[/bold]
-      [bold]Request Time:[/bold]
-      [bold]Requesting Officer:[/bold]
-      [bold]Officer Rank:[/bold]
+      [bold]Case #:[/bold] [form]
+      [bold]Request Time:[/bold] [form]
+      [bold]Requesting Officer:[/bold] [form]
+      [bold]Officer Rank:[/bold] [form]
 
 
 
@@ -82,18 +82,18 @@
       [color=#4f6e40]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]After Action Report[/head]
 
-      [bold]Case #:[/bold]
-      [bold]Offending Vessel:[/bold]
+      [bold]Case #:[/bold] [form]
+      [bold]Offending Vessel:[/bold] [form]
 
-      [bold]Suspect:[/bold]
-      [bold]Charges (list any escalations):[/bold]
+      [bold]Suspect:[/bold] [form]
+      [bold]Charges (list any escalations):[/bold] [form]
 
-      [bold]Suspect:[/bold]
-      [bold]Charges (list any escalations):[/bold]
+      [bold]Suspect:[/bold] [form]
+      [bold]Charges (list any escalations):[/bold] [form]
 
-      [bold]Responding Vessel:[/bold]
-      [bold]Time of Incident:[/bold]
-      [bold]Officers on Board:[/bold]
+      [bold]Responding Vessel:[/bold] [form]
+      [bold]Time of Incident:[/bold] [form]
+      [bold]Officers on Board:[/bold] [form]
 
       [head=3]Evidence Collected[/head]
       List all evidence collected below and the officer in possession.
@@ -127,25 +127,25 @@
       [head=2]Arrest Warrant[/head]
 
       [head=2]Defendant(s)[/head]
-      [bold]Name:[/bold]
-      [bold]Description:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Description:[/bold] [form]
 
-      [bold]Name:[/bold]
-      [bold]Description:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Description:[/bold] [form]
 
-      [bold]Name:[/bold]
-      [bold]Description:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Description:[/bold] [form]
 
       [head=2]Offense Details[/head]
-      [bold]Case #:[/bold]
-      [bold]Approximate Time of Offense:[/bold]
-      [bold]Location of Offense:[/bold]
-      [bold]Charges:[/bold]
+      [bold]Case #:[/bold] [form]
+      [bold]Approximate Time of Offense:[/bold] [form]
+      [bold]Location of Offense:[/bold] [form]
+      [bold]Charges:[/bold] [form]
 
       [head=2]Requestor Information[/head]
-      [bold]Requesting Ranger:[/bold]
-      [bold]Authorizing Ranger:[/bold]
-      [bold]Time of Authorization:[/bold]
+      [bold]Requesting Ranger:[/bold] [form]
+      [bold]Authorizing Ranger:[/bold] [form]
+      [bold]Time of Authorization:[/bold] [form]
 
 
 
@@ -164,23 +164,23 @@
       [head=2]Arrest Report[/head]
 
       [head=2]Incident Details[/head]
-      [bold]Case #:[/bold]
-      [bold]Time of Arrest:[/bold]
-      [bold]Location of Arrest:[/bold]
-      [bold]Charges:[/bold]
+      [bold]Case #:[/bold] [form]
+      [bold]Time of Arrest:[/bold] [form]
+      [bold]Location of Arrest:[/bold] [form]
+      [bold]Charges:[/bold] [form]
 
       [head=2]Arrested Person(s)[/head]
-      [bold]Name:[/bold]
-      [bold]Description:[/bold]
-      [bold]Fine or Punishment:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Description:[/bold] [form]
+      [bold]Fine or Punishment:[/bold] [form]
 
-      [bold]Name:[/bold]
-      [bold]Description:[/bold]
-      [bold]Fine or Punishment:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Description:[/bold] [form]
+      [bold]Fine or Punishment:[/bold] [form]
 
       [head=2]Arrestor[/head]
-      [bold]Arresting Ranger:[/bold]
-      [bold]Supervisor:[/bold]
+      [bold]Arresting Ranger:[/bold] [form]
+      [bold]Supervisor:[/bold] [form]
 
 
 
@@ -201,25 +201,25 @@
       [head=2]Duty Log[/head]
 
       [head=2]Chief Ranger[/head]
-      [bold]Name:[/bold]
-      [bold]Sign On Time:[/bold]
-      [bold]Sign Off Time:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Sign On Time:[/bold] [form]
+      [bold]Sign Off Time:[/bold] [form]
 
       [head=2]Rangers[/head]
-      [bold]Name:[/bold]
-      [bold]Position:[/bold]
-      [bold]Sign On Time:[/bold]
-      [bold]Sign Off Time:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Position:[/bold] [form]
+      [bold]Sign On Time:[/bold] [form]
+      [bold]Sign Off Time:[/bold] [form]
 
-      [bold]Name:[/bold]
-      [bold]Position:[/bold]
-      [bold]Sign On Time:[/bold]
-      [bold]Sign Off Time:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Position:[/bold] [form]
+      [bold]Sign On Time:[/bold] [form]
+      [bold]Sign Off Time:[/bold] [form]
 
-      [bold]Name:[/bold]
-      [bold]Position:[/bold]
-      [bold]Sign On Time:[/bold]
-      [bold]Sign Off Time:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Position:[/bold] [form]
+      [bold]Sign On Time:[/bold] [form]
+      [bold]Sign Off Time:[/bold] [form]
 
 
       [color=#AAAAAA]This Form is considered TSF Sensitive Data, Class 2, and is for internal LSRD use only.[/color]
@@ -237,27 +237,27 @@
       [color=#4f6e40]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Contraband Turnover Receipt[/head]
 
-      [bold]Contraband Holder:[/bold]
-      [bold]Total Contraband Value (FUC):[/bold]
+      [bold]Contraband Holder:[/bold] [form]
+      [bold]Total Contraband Value (FUC):[/bold] [form]
       [bold]Payout per FUC:[/bold] [color=#ff0000]$2,000[/color]
-      [bold]Payout Total:[/bold]
+      [bold]Payout Total:[/bold] $[form]
 
       [bold]C2 Contraband:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
       [bold]C3 Contraband:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
       [bold]C4 Contraband:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
-      [bold]Shift Time:[/bold]
+      [bold]Shift Time:[/bold] [form]
 
 
 
@@ -305,13 +305,13 @@
       [color=#4f6e40]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Class 2 Contraband License[/head]
 
-      [bold]License Holder:[/bold]
+      [bold]License Holder:[/bold] [form]
       [bold]Holder Crew:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
-      [bold]Shift Time:[/bold]
+      [bold]Shift Time:[/bold] [form]
 
       This License allows the Holder and crew, as listed above, to [bold]possess and use class 2 contraband[/bold].
       [bold]Unlawful use of any contraband may void this License.[/bold]
@@ -332,13 +332,13 @@
              [color=#4f6e40]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
              [head=2]Class 3 Contraband Permit[/head]
 
-             [bold]Permit Holder:[/bold]
+             [bold]Permit Holder:[/bold] [form]
              [bold]Holder Crew:[/bold]
-             [bullet/]
-             [bullet/]
-             [bullet/]
+             [bullet/] [form]
+             [bullet/] [form]
+             [bullet/] [form]
 
-             [bold]Shift Time:[/bold]
+             [bold]Shift Time:[/bold] [form]
 
              This Permit allows the Holder and crew, as listed above, to [bold]possess and use a specified single piece of class 3 contraband[/bold] and any quantity of compatible ammunition if applicable.
              [bold]Unlawful use of any contraband may void this License.[/bold]
@@ -359,13 +359,13 @@
       [color=#4f6e40]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Authorization for Bluespace Threats[/head]
 
-      [bold]Vessel Captain:[/bold]
-      [bold]Vessel IFF:[/bold]
-      [bold]Shift Time:[/bold]
+      [bold]Vessel Captain:[/bold] [form]
+      [bold]Vessel IFF:[/bold] [form]
+      [bold]Shift Time:[/bold] [form]
 
       [head=3][bold]Issuing Frontier Authority[/bold][/head]
-      [bold]Commanding Officer Name:[/bold]
-      [bold]Commanding Officer Rank:[/bold]
+      [bold]Commanding Officer Name:[/bold] [form]
+      [bold]Commanding Officer Rank:[/bold] [form]
 
       This document authorizes the above vessel and its captain to assist and [bold]cooperate with the LSRD and Frontier authorities[/bold] in neutralizing [bold]hostile bluespace threats[/bold] to Frontier. These include, but are not limited to:
           [bullet] Cultist vessels
@@ -398,17 +398,17 @@
       [head=2]Writ of The Frontier[/head]
 
       [head=3]Contraband Holder[/head]
-          [bold]Name:[/bold]
-          [bold]Species:[/bold]
-          [bold]Vessel IFF:[/bold]
+          [bold]Name:[/bold] [form]
+          [bold]Species:[/bold] [form]
+          [bold]Vessel IFF:[/bold] [form]
 
       [bold]Holder Crew:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
       [bold]Payout per FUC:[/bold] [color=#ff0000]$2,000[/color]
-      [bold]Shift Time:[/bold]
+      [bold]Shift Time:[/bold] [form]
 
       This document is a contract between the above Contraband Holder and Frontier Command.
 

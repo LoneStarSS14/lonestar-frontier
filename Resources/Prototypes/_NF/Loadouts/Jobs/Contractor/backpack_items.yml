@@ -254,7 +254,7 @@
   storage:
     back:
     - UrnMortuary
-    
+
 - type: loadout
   id: ContractorClothingHeadHatHairflower
   price: 0
@@ -514,6 +514,14 @@
     - BoxFolderMedicalDoctor
 
 - type: loadout
+  id: ContractorBoxFolderMixedPapers
+  price: 1000
+  name: folder (mixed papers)
+  storage:
+    back:
+    - BoxFolderMixedPapers
+
+- type: loadout
   id: ContractorBrbSign
   price: 500
   storage:
@@ -610,6 +618,24 @@
     back:
     - RubberStampEngineer
   groupBy: "Stamps"
+
+#posters
+- type: loadout
+  id: ContractorNFPosterCorporate
+  price: 5000
+  storage:
+    back:
+    - NFPosterCorporate
+
+- type: loadout
+  id: ContractorNFPosterContraband
+  price: 7500
+  hideEffects:
+    - !type:GroupLoadoutEffect
+      proto: NFNotFrontierOrNFSDStaff
+  storage:
+    back:
+    - NFPosterContraband
 
 # Coyote start # LoneStar TODO: Move these out
 - type: loadout

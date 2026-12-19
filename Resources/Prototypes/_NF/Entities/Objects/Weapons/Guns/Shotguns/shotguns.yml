@@ -60,6 +60,8 @@
     sprite: Objects/Weapons/Guns/Shotguns/enforcer_inhands_64x.rsi
   - type: NFWeaponDetails
     manufacturer: weapon-details-manufacturer-nanotrasen-munitions
+  - type: PirateBountyItem # Frontier
+    id: Enforcer # Frontier
 
 - type: entity
   id: NFWeaponShotgunKammerer
@@ -100,6 +102,9 @@
     capacity: 2
   - type: NFWeaponDetails
     manufacturer: weapon-details-manufacturer-custom-made
+  - type: Tag
+    tags:
+    - Sidearm
 
 - type: entity
   id: NFWeaponShotgunSawnEmpty

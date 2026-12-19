@@ -536,6 +536,7 @@
       - id: VendingMachineViroDrobe
       - id: VendingMachineArcadia # Coyote: Added to the clothes tables as it is no longer contra.
       - id: VendingMachineClothingPunk # Coyote: Added to the clothes tables as it is no longer contra.
+      - id: VendingMachineMNKDrobe
     - !type:NestedSelector
       tableId: TableDungeonLootGeneralVendomatsContraband
       weight: 0.05
@@ -573,6 +574,9 @@
       - id: VendingMachineAutoTuneVend
       - id: VendingMachinePottedPlantVend
       - id: WaterCooler
+      - id: VendingMachinePosterPrinter
+      - id: VendingMachinePosterPrinterNanotrasen
+      - id: VendingMachinePaintingPrinter
       # No food vendomats in expeds - buy from food ships or die
 #      - id: VendingMachineChang
 #      - id: VendingMachineDonut
@@ -604,6 +608,7 @@
       #- id: VendingMachineClothingPunk # Coyote: No longer contraband.
       - id: VendingMachineBountyVendPunk
       - id: VendingMachineSyndieContraband
+      - id: VendingMachinePosterPrinterSyndicate
 
 # region Flatpacks
 - type: entityTable

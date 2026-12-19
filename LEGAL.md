@@ -64,6 +64,9 @@ The table below lists Namespaces in the repository that map to a single known up
 | `_White` | White Dream | https://github.com/WWhiteDreamProject/wwdpublic | AGPL 3.0 |
 | `_white` | White Dream | https://github.com/WWhiteDreamProject/wwdpublic | AGPL 3.0 |
 | `Nyanotrasen` | Nyanotrasen | https://github.com/Nyanotrasen/Nyanotrasen | MIT |
+| `_RMC14` | RMC-14 | https://github.com/RMC-14/RMC-14 | MIT |
+| `_Starlight` | Starlight | https://github.com/ss14Starlight/space-station-14 | MIT (Modified) |
+(https://github.com/ss14Starlight/space-station-14/blob/starlight-dev/LICENSE-Starlight.TXT)
 
 Additional repositories with ported code without Namespaces (denoted by comments) are listed below.
 

@@ -1,0 +1,20 @@
+- type: entity
+  parent: BaseFlag
+  id: BaseFlagNF # LoneStar #4875
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Wallmounts/flags.rsi
+  - type: Construction
+    graph: NF_Flags
+
+- type: entity
+  parent: BaseFlagNF
+  id: FlagNfsd # LoneStar #4875
+  name: LSRD flag
+  description: A flag displaying the colors of the Lone Star Rangers Division.
+  components:
+  - type: Sprite
+    state: nfsd_flag
+  - type: Construction
+    node: FlagNfsd

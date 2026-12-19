@@ -18,6 +18,7 @@
                           VerticalExpand="True"
                           HorizontalExpand="True">
                 <controls1:StripeBack
+                    Name="FTLHeading"
                     MinSize="48 48">
                     <controls:Label Name="MapDisplayLabel" Text="{controls:Loc 'shuttle-console-ftl-label'}"
                                     VerticalExpand="True"

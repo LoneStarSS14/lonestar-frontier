@@ -205,6 +205,7 @@
       tags:
       - Recyclable
       - Trash
+      - Cartridge # LoneStar: Frontier PR #5005
     maxItemSize: Huge # so you can pick up scrap chunks
 
 #region treasure box
@@ -241,6 +242,7 @@
           map: [ "enum.ToggleableVisuals.Layer" ]
           shader: unshaded
     - type: Storage
+      maxItemSize: Large
       whitelist:
         components:
           - NFTreasure

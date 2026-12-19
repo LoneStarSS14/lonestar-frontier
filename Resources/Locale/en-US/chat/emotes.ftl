@@ -33,6 +33,7 @@ chat-emote-name-robotbeep = Robot
 chat-emote-name-yawn = Yawn
 chat-emote-name-snore = Snore
 chat-emote-name-gurgle = Gurgle
+chat-emote-name-flap = Flap Wings
 
 # Message
 chat-emote-msg-scream = screams!
@@ -76,3 +77,4 @@ chat-emote-name-yap = yaps
 chat-emote-name-gekker = gekkers
 chat-emote-msg-gurgle = gurgles.
 chat-emote-msg-coo = coos.
+chat-emote-msg-flap = flaps {POSS-ADJ($entity)} wings.
