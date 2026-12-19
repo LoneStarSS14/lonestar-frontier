@@ -53,6 +53,10 @@
   - NFBioGenWoodPlank
   - NFBioGenPaperSheet
   - NFBioGenSheetPlastic
+  # LoneStar: Frontier PR #4919
+  - BioGenMaterialCloth1
+  - BioGenMaterialCardboard1
+  - BioGenPaper
   - NFBioGenPaperRolling1
   - NFBioGenCigaretteFilter
 
