@@ -37,8 +37,9 @@
       - NFEmagPass
       - IdCard
       tags:
-      - Ring
-      - ConcealableWeapon
+      - FitsWallet
+      - Ring # LoneStar
+      - ConcealableWeapon # LoneStar
     blacklist:
       tags:
       - Book
@@ -59,7 +60,8 @@
           - NFShipyardVoucher
           - Card
           - NFEmagPass
-          - IdCard
+          tags:
+          - WalletPaper
       closed-cash:
         whitelist:
           components:

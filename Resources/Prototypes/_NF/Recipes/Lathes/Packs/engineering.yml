@@ -82,6 +82,8 @@
   - BorgModuleAdvancedTool
   - ShipyardRCD
   - ShipyardRCDAmmo
+  - ClothingHandsGlovesColorYellow
+  - NFClothingEyesGlassesMeson
 
 - type: latheRecipePack
   id: NFEngineeringBoards

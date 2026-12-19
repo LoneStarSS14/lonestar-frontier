@@ -16,10 +16,19 @@ namespace Content.Shared.Construction.Steps
                 return typeof(MaterialConstructionGraphStep);
             }
 
+            //Frontier
+            if (node.Has("part"))
+            {
+                return typeof(MachinePartStackConstructionGraphStep); // LoneStar
+            }
+            //End Frontier
+
+            // LoneStar start
             if (node.Has("machinePart"))
             {
                 return typeof(MachinePartConstructionGraphStep);
             }
+            // LoneStar end
 
             if (node.Has("tool"))
             {

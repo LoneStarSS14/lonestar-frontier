@@ -10,7 +10,7 @@ public sealed partial class RpiAuraPrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; } = default!;
+    public string ID { get; private set; } = default!; // LoneStar
 
     /// <summary>
     /// The multiplier applied by this aura at full effect.

@@ -10,7 +10,7 @@ public sealed partial class NeedSlowdownPrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; } = default!;
+    public string ID { get; private set; } = default!; // LoneStar
 
     /// <summary>
     /// The amount of slowdown to apply

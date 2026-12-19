@@ -8,12 +8,9 @@ namespace Content.Client.HealthAnalyzer.UI;
 [GenerateTypedNameReferences]
 public sealed partial class HealthAnalyzerWindow : FancyWindow
 {
-    public event Action? OnPrintPatientRecord; // Frontier: Allow printing hardcopy of patient information
-
     public HealthAnalyzerWindow()
     {
         RobustXamlLoader.Load(this);
-        HealthAnalyzer.OnPrintPatientRecord += () => OnPrintPatientRecord?.Invoke();
     }
 
     public void Populate(HealthAnalyzerScannedUserMessage msg)
@@ -21,7 +18,7 @@ public sealed partial class HealthAnalyzerWindow : FancyWindow
         HealthAnalyzer.Populate(msg.State);
     }
 
-    // Coyote: don't really like this but we need access to this component on HealthAnalyzerBoundUserInterface, for the print button.
+    // Frontier: don't really like this but we need access to this component on HealthAnalyzerBoundUserInterface, for the print button.
     // (and this is better than making that variable public cause its auto-generated)
     public HealthAnalyzerControl GetAnalyzerControl()
     {
