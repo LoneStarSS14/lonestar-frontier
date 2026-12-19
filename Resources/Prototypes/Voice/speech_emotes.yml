@@ -253,6 +253,7 @@
     - blink
     - blinks
     - blinked
+    - blinking # LoneStar
 
 - type: emote
   id: Snap
