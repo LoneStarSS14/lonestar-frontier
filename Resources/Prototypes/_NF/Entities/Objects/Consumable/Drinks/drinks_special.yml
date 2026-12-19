@@ -22,7 +22,7 @@
   - type: SolutionContainerManager
     solutions:
       drink:
-        maxVol: 1000
+        maxVol: 600 # LoneStar
   - type: Sprite
     sprite: _NF/Objects/Consumable/Drinks/shaker_bluespace.rsi
     layers:
