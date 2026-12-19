@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.RCD;
 
 [UsedImplicitly]
-public sealed class RCDMenuBoundUserInterface : BoundUserInterface
+public sealed partial class RCDMenuBoundUserInterface : BoundUserInterface
 {
     private const string TopLevelActionCategory = "Main";
 
@@ -32,8 +32,8 @@ public sealed class RCDMenuBoundUserInterface : BoundUserInterface
             ["WaterAndWaterfalls"] = ("rcd-component-water", new SpriteSpecifier.Texture(new ResPath("/Textures/_Everdream/Interface/Radial/RCD/shoreline_water.png"))), // LoneStar
         };
 
-    [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly ISharedPlayerManager _playerManager = default!;
+    [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private ISharedPlayerManager _playerManager = default!;
 
     private SimpleRadialMenu? _menu;
 

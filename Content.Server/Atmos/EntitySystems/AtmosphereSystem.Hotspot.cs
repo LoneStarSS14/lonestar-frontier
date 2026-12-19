@@ -8,7 +8,7 @@ namespace Content.Server.Atmos.EntitySystems
 {
     public partial class AtmosphereSystem
     {
-        [Dependency] private readonly GridTileLookupSystem _gridtileLookupSystem = default!;
+        [Dependency] private GridTileLookupSystem _gridtileLookupSystem = default!;
 
         private void ProcessHotspot(GridAtmosphereComponent gridAtmosphere, TileAtmosphere tile)
         {

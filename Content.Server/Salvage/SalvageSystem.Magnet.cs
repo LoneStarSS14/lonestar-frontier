@@ -21,7 +21,7 @@ public sealed partial class SalvageSystem
     private const float IdleDebrisLinearVelocityEpsilon = 0.05f;
     private const float IdleDebrisAngularVelocityEpsilon = 0.01f;
 
-    [Dependency] private readonly IRuntimeLog _runtimeLog = default!;
+    [Dependency] private IRuntimeLog _runtimeLog = default!;
 
     private static readonly ProtoId<RadioChannelPrototype> MagnetChannel = "Supply";
 

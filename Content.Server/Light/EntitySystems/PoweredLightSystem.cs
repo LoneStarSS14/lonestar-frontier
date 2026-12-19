@@ -14,11 +14,11 @@ namespace Content.Server.Light.EntitySystems;
 /// <summary>
 ///     System for the PoweredLightComponents
 /// </summary>
-public sealed class PoweredLightSystem : SharedPoweredLightSystem
+public sealed partial class PoweredLightSystem : SharedPoweredLightSystem
 {
-    [Dependency] private readonly IRobustRandom _random = default!; // Frontier
-    [Dependency] private readonly IGameTiming _gameTiming = default!;
-    [Dependency] private readonly RoleplayIncentiveSystem _rpi = default!;
+    [Dependency] private IRobustRandom _random = default!; // Frontier
+    [Dependency] private IGameTiming _gameTiming = default!;
+    [Dependency] private RoleplayIncentiveSystem _rpi = default!;
 
     public override void Initialize()
     {

@@ -15,7 +15,7 @@ using Robust.Shared.Containers; // Frontier
 namespace Content.Server.Audio.Jukebox;
 
 
-public sealed class JukeboxSystem : SharedJukeboxSystem
+public sealed partial class JukeboxSystem : SharedJukeboxSystem
 {
     // LoneStar start; Jukebox UX
     private static readonly ResolvedPathSpecifier StartingSong =
@@ -25,11 +25,11 @@ public sealed class JukeboxSystem : SharedJukeboxSystem
     private const float TrackStartDelay = 0.5f;
     // LoneStar end
 
-    [Dependency] private readonly IPrototypeManager _protoManager = default!;
-    [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
-    [Dependency] private readonly IRobustRandom _random = default!; // LoneStar
-    [Dependency] private readonly TransformSystem _transform = default!; // LoneStar
-    [Dependency] private readonly UserInterfaceSystem _userInterface = default!; // LoneStar
+    [Dependency] private IPrototypeManager _protoManager = default!;
+    [Dependency] private AppearanceSystem _appearanceSystem = default!;
+    [Dependency] private IRobustRandom _random = default!; // LoneStar
+    [Dependency] private TransformSystem _transform = default!; // LoneStar
+    [Dependency] private UserInterfaceSystem _userInterface = default!; // LoneStar
 
     public override void Initialize()
     {
