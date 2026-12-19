@@ -44,8 +44,13 @@ public sealed partial class WarDeclaratorSystem : EntitySystem
     {
         if (!_accessReaderSystem.IsAllowed(args.User, ent))
         {
-            var msg = Loc.GetString("war-declarator-not-working");
-            _popupSystem.PopupEntity(msg, ent);
+            // LoneStar start
+            if (!args.Silent)
+            {
+                var msg = Loc.GetString("war-declarator-not-working");
+                _popupSystem.PopupEntity(msg, ent);
+            }
+            // LoneStar end
             args.Cancel();
             return;
         }

@@ -446,12 +446,18 @@ public sealed partial class LockSystem : EntitySystem
             return;
 
         args.Cancel();
+
+        // LoneStar start
+        if (args.Silent)
+            return;
+
         if (lockComp.Locked && component.Popup != null)
         {
             _sharedPopupSystem.PopupClient(Loc.GetString(component.Popup), uid, args.User);
         }
 
         _audio.PlayPredicted(component.AccessDeniedSound, uid, args.User);
+        // LoneStar end
     }
 
     private void LockToggled(EntityUid uid, UIRequiresLockComponent component, LockToggledEvent args)

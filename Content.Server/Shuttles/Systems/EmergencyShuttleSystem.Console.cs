@@ -102,7 +102,8 @@ public sealed partial class EmergencyShuttleSystem
         if (!_configManager.GetCVar(CCVars.EmergencyEarlyLaunchAllowed))
         {
             args.Cancel();
-            _popup.PopupEntity(Loc.GetString("emergency-shuttle-console-no-early-launches"), uid, args.User);
+            if (!args.Silent) // LoneStar
+                _popup.PopupEntity(Loc.GetString("emergency-shuttle-console-no-early-launches"), uid, args.User);
         }
     }
 

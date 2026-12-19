@@ -23,7 +23,7 @@ public sealed partial class ActivatableUIRequiresAccessSystem : EntitySystem
         if (!_access.IsAllowed(args.User, activatableUI))
         {
             args.Cancel();
-            if (activatableUI.Comp.PopupMessage != null)
+            if (activatableUI.Comp.PopupMessage != null && !args.Silent) // LoneStar
                 _popup.PopupClient(Loc.GetString(activatableUI.Comp.PopupMessage), activatableUI, args.User);
         }
     }

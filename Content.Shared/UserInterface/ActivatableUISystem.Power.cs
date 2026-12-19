@@ -77,15 +77,16 @@ public sealed partial class ActivatableUISystem
 
     private void OnBatteryOpenAttempt(EntityUid uid, ActivatableUIRequiresPowerCellComponent component, ActivatableUIOpenAttemptEvent args)
     {
-        if (!TryComp<PowerCellDrawComponent>(uid, out var draw))
+        if (args.Cancelled)
             return;
 
         // Check if we have the appropriate drawrate / userate to even open it.
-        if (args.Cancelled ||
-            !_cell.HasActivatableCharge(uid, draw, user: args.User) ||
-            !_cell.HasDrawCharge(uid, draw, user: args.User))
+        // LoneStar start
+        if (!_cell.HasActivatableCharge(uid, user: args.Silent ? null : args.User) ||
+            !_cell.HasDrawCharge(uid, user: args.Silent ? null : args.User))
         {
             args.Cancel();
         }
+        // LoneStar end
     }
 }
