@@ -29,6 +29,7 @@
   - ShipyardCourier
   - ShipyardCrescent
   - ShipyardCrossroads
+  - ShipyardDove # LoneStar: Frontier PR #4963
   - ShipyardDragonfly
   - ShipyardDragoon
   - ShipyardDruid
@@ -66,6 +67,7 @@
   - ShipyardSkipper
   - ShipyardSpirit
   - ShipyardStasis
+  - ShipyardStellaris # LoneStar: Frontier PR #4963
   - ShipyardStringer
   - ShipyardStronghold
   - ShipyardSurveyor
@@ -204,6 +206,12 @@
   id: ShipyardCrossroads
   name: guide-entry-shipyard-crossroads
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Crossroads.xml"
+
+- type: guideEntry
+  # LoneStar: Frontier PR #4963
+  id: ShipyardDove
+  name: guide-entry-shipyard-dove
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Dove.xml"
 
 - type: guideEntry
   id: ShipyardDragonfly
@@ -389,6 +397,12 @@
   id: ShipyardStasis
   name: guide-entry-shipyard-stasis
   text: "/ServerInfo/_NF/Guidebook/Shipyard/Stasis.xml"
+
+- type: guideEntry
+  # LoneStar: Frontier PR #4963
+  id: ShipyardStellaris
+  name: guide-entry-shipyard-stellaris
+  text: "/ServerInfo/_NF/Guidebook/Shipyard/Stellaris.xml"
 
 - type: guideEntry
   id: ShipyardStringer

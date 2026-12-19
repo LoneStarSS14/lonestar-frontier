@@ -67,6 +67,8 @@ guide-entry-shipyard-construct = Construct
 guide-entry-shipyard-copperhead = Copperhead
 guide-entry-shipyard-crescent = Crescent
 guide-entry-shipyard-crossroads = Crossroads
+# LoneStar: Frontier PR #4963
+guide-entry-shipyard-dove = Dove
 guide-entry-shipyard-dragonfly = Dragonfly
 guide-entry-shipyard-dragoon = Dragoon
 guide-entry-shipyard-druid = Druid
@@ -107,6 +109,8 @@ guide-entry-shipyard-sparrow = Sparrow
 guide-entry-shipyard-skipper = Skipper
 guide-entry-shipyard-spirit = Spirit
 guide-entry-shipyard-stasis = Stasis
+# LoneStar: Frontier PR #4963
+guide-entry-shipyard-stellaris = Stellaris
 guide-entry-shipyard-stronghold = Stronghold
 guide-entry-shipyard-surveyor = Surveyor
 guide-entry-shipyard-tide = Tide
