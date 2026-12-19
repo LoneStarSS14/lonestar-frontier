@@ -95,7 +95,7 @@
     damage:
       types:
         Piercing: 35 # LoneStar
-    armorPenetration: 0.75
+    armorPenetration: 0.15 # LoneStar
 
 - type: entity
   id: NFBulletPistol45Overpressure
@@ -107,7 +107,7 @@
     damage:
       types:
         Piercing: 37 # LoneStar
-    armorPenetration: 0.75
+    armorPenetration: 0.15 # LoneStar
 
 - type: entity
   id: NFBulletPistol45Incendiary
@@ -120,7 +120,7 @@
       types:
         Blunt: 28 # LoneStar
         Heat: 7 # LoneStar
-    armorPenetration: 0.75
+    armorPenetration: 0.15 # LoneStar
 
 - type: entity
   id: NFBulletPistol45Uranium
@@ -133,7 +133,7 @@
       types:
         Blunt: 28 # LoneStar
         Radiation: 14 # LoneStar
-    armorPenetration: 0.75
+    armorPenetration: 0.15 # LoneStar
 
 - type: entity
   id: NFBulletPistol45Practice
@@ -145,7 +145,7 @@
     damage:
       types:
         Blunt: 0 # LoneStar
-    armorPenetration: 0.75
+    armorPenetration: 0.15 # LoneStar
 
 # Frontier
 # .45 pistol
@@ -160,7 +160,7 @@
       types:
         Shock: 8 # LoneStar
         Blunt: 27 # LoneStar
-    armorPenetration: 0.75
+    armorPenetration: 0.15 # LoneStar
 
 - type: entity
   id: NFBulletPistol45Rubber
@@ -172,6 +172,6 @@
     damage:
       types:
         Blunt: 0
-    armorPenetration: 0.75
+    armorPenetration: 0.15 # LoneStar
   - type: StaminaDamageOnCollide
     damage: 35 # LoneStar
