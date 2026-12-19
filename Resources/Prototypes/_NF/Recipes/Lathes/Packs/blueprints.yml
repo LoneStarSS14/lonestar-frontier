@@ -382,6 +382,7 @@
   - MassMediaCircuitboard
   - JukeboxCircuitBoard
   - SuperHarmonicaInstrument
+  - HandheldTelevision # LoneStar
   # RoboticCleanliness
   - BorgModuleAdvancedCleaning
   - PortablePumpMachineCircuitBoard

@@ -933,6 +933,7 @@
   - ComputerTelevisionCircuitboard
   - SurveillanceWirelessCameraMovableCircuitboard
   - SurveillanceWirelessCameraAnchoredCircuitboard
+  - HandheldTelevision # LoneStar
   technologyPrerequisites:
   - NFAudioVisualCommunication
   position: 1, 19
