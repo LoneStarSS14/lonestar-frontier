@@ -71,6 +71,12 @@
     ClothingKimonoPurple: 1
     ClothingKimonoSky: 1
     ClothingKimonoGreen: 1
+    # LoneStar below: Frontier PR #4840
+    ClothingKimonoCallestia: 1
+    ClothingKimonoAutumnal: 1
+    ClothingKimonoScales: 1
+    ClothingKimonoFineprint: 1
+    ClothingKimonoSunflower: 1
     ClothingHeadHatCasa: 4294967295
     FoodPoppy: 1
     ClothingHeadHatHairflower: 4294967295 # LoneStar: Clothing version, not food.
