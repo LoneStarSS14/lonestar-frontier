@@ -1,4 +1,5 @@
 using Content.Client.Atmos.EntitySystems;
+using Content.Client.Graphics; // LoneStar: Ported from new-frontiers-14/frontier-station-14#4975.
 using Content.Shared.Atmos;
 using Content.Shared.Atmos.Components;
 using Content.Shared.Atmos.EntitySystems;
@@ -25,7 +26,10 @@ public sealed partial class GasTileDangerousTemperatureOverlay : Overlay
     private readonly SharedTransformSystem _xformSys;
     private EntityQuery<GasTileOverlayComponent> _overlayQuery;
 
-    private IRenderTexture? _temperatureTarget;
+    // LoneStar start
+    private readonly OverlayResourceCache<CachedResources> _resources = new();
+    private List<Entity<MapGridComponent>> _grids = new();
+    // LoneStar end
 
     // Cache used to transform ThermalByte into Color for overlay
     private readonly Color[] _colorCache = new Color[256];
@@ -152,14 +156,17 @@ public sealed partial class GasTileDangerousTemperatureOverlay : Overlay
 
         var target = args.Viewport.RenderTarget;
 
-        if (_temperatureTarget?.Texture.Size != target.Size)
+        // LoneStar start
+        var res = _resources.GetForViewport(args.Viewport, static _ => new CachedResources());
+        if (res.TemperatureTarget is null || res.TemperatureTarget.Texture.Size != target.Size)
         {
-            _temperatureTarget?.Dispose();
-            _temperatureTarget = _clyde.CreateRenderTarget(
+            res.TemperatureTarget?.Dispose();
+            res.TemperatureTarget = _clyde.CreateRenderTarget(
                 target.Size,
                 new RenderTargetFormatParameters(RenderTargetColorFormat.Rgba8Srgb),
                 name: nameof(GasTileDangerousTemperatureOverlay));
         }
+        // LoneStar end
 
         var drawHandle = args.WorldHandle;
         var worldBounds = args.WorldBounds;
@@ -167,16 +174,14 @@ public sealed partial class GasTileDangerousTemperatureOverlay : Overlay
         var mapId = args.MapId;
         var worldToViewportLocal = args.Viewport.GetWorldToLocalMatrix();
 
-        var anyGasDrawn = false;
-        List<Entity<MapGridComponent>> grids = new();
-
-        drawHandle.RenderInRenderTarget(_temperatureTarget,
+        // LoneStar start
+        drawHandle.RenderInRenderTarget(res.TemperatureTarget,
             () =>
             {
-                grids.Clear();
-                _mapManager.FindGridsIntersecting(mapId, worldAABB, ref grids);
+                _grids.Clear();
+                _mapManager.FindGridsIntersecting(mapId, worldAABB, ref _grids);
 
-                foreach (var grid in grids)
+                foreach (var grid in _grids)
                 {
                     if (!_overlayQuery.TryGetComponent(grid.Owner, out var comp))
                         continue;
@@ -211,8 +216,6 @@ public sealed partial class GasTileDangerousTemperatureOverlay : Overlay
                             if (gasColor.A <= 0f)
                                 continue;
 
-                            anyGasDrawn = true;
-
                             drawHandle.DrawRect(
                                 Box2.CenteredAround(tilePosition + gridTileCenterVec, gridTileSizeVec),
                                 gasColor
@@ -222,32 +225,39 @@ public sealed partial class GasTileDangerousTemperatureOverlay : Overlay
                 }
             },
             new Color(0, 0, 0, 0));
+        // LoneStar end
 
         drawHandle.SetTransform(Matrix3x2.Identity);
 
-        if (!anyGasDrawn)
-        {
-            _temperatureTarget?.Dispose();
-            _temperatureTarget = null;
-            return false;
-        }
-
-        return true;
+        return true; // LoneStar
     }
 
     protected override void Draw(in OverlayDrawArgs args)
     {
-        if (_temperatureTarget is null)
-            return;
+        // LoneStar start
+        var res = _resources.GetForViewport(args.Viewport, static _ => new CachedResources());
 
-        args.WorldHandle.DrawTextureRect(_temperatureTarget.Texture, args.WorldBounds);
+        if (res.TemperatureTarget != null)
+            args.WorldHandle.DrawTextureRect(res.TemperatureTarget.Texture, args.WorldBounds);
+        // LoneStar end
         args.WorldHandle.SetTransform(Matrix3x2.Identity);
     }
 
     protected override void DisposeBehavior()
     {
-        _temperatureTarget?.Dispose();
-        _temperatureTarget = null;
+        _resources.Dispose(); // LoneStar
         base.DisposeBehavior();
     }
+
+    // LoneStar start
+    private sealed class CachedResources : IDisposable
+    {
+        public IRenderTexture? TemperatureTarget;
+
+        public void Dispose()
+        {
+            TemperatureTarget?.Dispose();
+        }
+    }
+    // LoneStar end
 }
