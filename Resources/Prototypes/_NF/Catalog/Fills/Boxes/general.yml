@@ -86,7 +86,7 @@
         - id: PaperColoredPurple
     - type: StaticPrice
       vendPrice: 600
-          
+
 - type: entity
   name: mystery spacemen minifigure bulk box
   parent: BoxCardboard
@@ -394,6 +394,7 @@
       amount: 6
 
 - type: entity
+  abstract: true # LoneStar
   name: pirate shipyard RCD box
   parent: BoxCardboard
   id: BoxPirateShipyardRCD

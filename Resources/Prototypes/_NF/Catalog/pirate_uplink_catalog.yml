@@ -976,6 +976,7 @@
           - PirateUplink
 
 - type: listing
+  abstract: true # LoneStar
   id: UplinkPiratePirateShipyardRCD
   name: uplink-pirate-shipyard-rcd-name
   description: uplink-pirate-shipyard-rcd-desc
