@@ -189,11 +189,11 @@ public sealed partial class SingleMarkingPicker : BoxContainer
         var sortedMarkings = _markingPrototypeCache.Where(m =>
             m.Key.ToLower().Contains(filter.ToLower()) ||
             GetMarkingName(m.Value).ToLower().Contains(filter.ToLower())
-        ).OrderBy(p => Loc.GetString($"marking-{p.Key}"));
+        ).OrderBy(p => GetMarkingName(p.Value)); // LoneStar: Frontier PR #5020
 
         foreach (var (id, marking) in sortedMarkings)
         {
-            var item = MarkingList.AddItem(Loc.GetString($"marking-{id}"), _sprite.Frame0(marking.Sprites[0]));
+            var item = MarkingList.AddItem(GetMarkingName(marking), _sprite.Frame0(marking.Sprites[0])); // LoneStar
             item.Metadata = marking.ID;
 
             if (_markings[Slot].MarkingId == id)
