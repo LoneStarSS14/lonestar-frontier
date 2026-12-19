@@ -1,11 +1,9 @@
 # Airlocks
 spray-painter-style-airlockstandard-mercenary = Mercenary
 spray-painter-style-airlockstandard-nfsd = NFSD
-spray-painter-style-airlockstandard-syndicate = Syndicate
 
 spray-painter-style-airlockglass-mercenary = Mercenary
 spray-painter-style-airlockglass-nfsd = NFSD
-spray-painter-style-airlockglass-syndicate = Syndicate
 
 # Docking Airlocks
 spray-painter-tab-category-docking = Docking
