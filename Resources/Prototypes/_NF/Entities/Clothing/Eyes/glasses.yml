@@ -38,6 +38,7 @@
     sprite: _NF/Clothing/Eyes/Glasses/nfsd_glasses.rsi
   - type: Clothing
     sprite: _NF/Clothing/Eyes/Glasses/nfsd_glasses.rsi
+  - type: VisionCorrection # LoneStar #4889
 
 - type: entity
   parent: [ClothingEyesGlassesNfsd, ClothingEyesHudMedical]
