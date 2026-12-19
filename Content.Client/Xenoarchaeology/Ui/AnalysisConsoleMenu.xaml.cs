@@ -4,6 +4,7 @@ using Content.Client.Resources;
 using Content.Client.UserInterface.Controls;
 using Content.Client.Xenoarchaeology.Artifact;
 using Content.Client.Xenoarchaeology.Equipment;
+using Content.Shared._NF.Xenoarchaeology.Artifact.Components; // LoneStar
 using Content.Shared.Xenoarchaeology.Artifact.Components;
 using Content.Shared.Xenoarchaeology.Equipment.Components;
 using Robust.Client.Audio;
@@ -213,20 +214,15 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         var hasInfo = _xenoArtifact.HasUnlockedPredecessor(artifact.Value, node.Value);
 
-        // // Frontier: hide xenoarch effects // LoneStar: Remove
-        // var description = (lockedState == 0) ?
-        //     Loc.GetString("analysis-console-info-effect-unknown") :
-        //     _ent.GetComponentOrNull<MetaDataComponent>(node.Value)?.EntityDescription ?? string.Empty;
-        // EffectValueLabel.SetMarkup(Loc.GetString("analysis-console-info-effect-value",
-        //     ("state", hasInfo),
-        //     ("info", description)));
-        // // End Frontier: hide xenoarch effects
-
-
-        EffectValueLabel.SetMarkup(Loc.GetString("analysis-console-info-effect-value", // LoneStar: Readd XenoArch Effects
+        // LoneStar: vague hints for locked nodes
+        var description = (lockedState == 0) ?
+            Loc.GetString(
+                _ent.GetComponentOrNull<NFXenoArtifactHintComponent>(node.Value)?.Hint ??
+                    "analysis-console-info-effect-unknown") :
+            _ent.GetComponentOrNull<MetaDataComponent>(node.Value)?.EntityDescription ?? string.Empty;
+        EffectValueLabel.SetMarkup(Loc.GetString("analysis-console-info-effect-value",
             ("state", hasInfo),
-            ("info", _ent.GetComponentOrNull<MetaDataComponent>(node.Value)?.EntityDescription ?? string.Empty)));
-
+            ("info", description)));
 
         var predecessorNodes = _xenoArtifact.GetPredecessorNodes(artifact.Value.Owner, node.Value);
         if (!hasInfo)
