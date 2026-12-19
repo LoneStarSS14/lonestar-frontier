@@ -2,8 +2,7 @@
   id: RadiationCollector
   name: radiation collector
   suffix: Empty tank
-  description: A machine that collects radiation and turns it into power. Requires Plasma, Frezon, or Tritium gas to function.
-  # Lonestar: Updated description to include Frezon and Tritium as reactants.
+  description: A machine that collects radiation and turns it into power. Requires Plasma, Frezon, or Tritium gas to function. # Lonestar: Updated description to include Frezon and Tritium as reactants.
   placement:
     mode: SnapgridCenter
   components:
@@ -61,8 +60,8 @@
     chargeModifier: 15000
     radiationReactiveGases:
       - reactantPrototype: Plasma
+        ##Lonestar Start
         powerGenerationEfficiency: 0.8
-        #Lonestar Start
         reactantBreakdownRate: 0.000003 #Lonestar: 32537 > 3. Doesn't need to be exact
                    # Lonestar: 0.000003 is around 8 hours.
       - reactantPrototype: Tritium
