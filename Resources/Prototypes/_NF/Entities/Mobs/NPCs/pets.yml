@@ -378,7 +378,6 @@
   - type: NpcFactionMember
     factions:
     - Cat # Needs to be neutral to dinosaurs.
-  - type: CavemanAccent
   - type: Stamp # LoneStar
     stampedName: stamp-component-stamped-name-clugg
     stampedColor: "#1c1c1c"

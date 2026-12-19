@@ -26,7 +26,6 @@ using Content.Shared.Clumsy;
 using Content.Shared.Clothing.Components;
 using Content.Shared.Cluwne;
 using Content.Shared.Damage;
-using Content.Shared.Damage.Systems;
 using Content.Shared.Database;
 using Content.Shared.Electrocution;
 using Content.Shared.Gravity;
@@ -55,11 +54,6 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Utility;
 using Timer = Robust.Shared.Timing.Timer;
-using Robust.Shared.Audio.Systems; // Frontier
-using Robust.Shared.Audio; // Frontier
-using Content.Server._NF.Speech.Components; // Frontier
-using Content.Shared.Damage.Prototypes; // Frontier
-using Content.Shared.Bed.Sleep; // Frontier
 
 namespace Content.Server.Administration.Systems;
 
@@ -91,9 +85,6 @@ public sealed partial class AdminVerbSystem
     [Dependency] private SharedTransformSystem _transformSystem = default!;
     [Dependency] private SuperBonkSystem _superBonkSystem = default!;
     [Dependency] private SlipperySystem _slipperySystem = default!;
-    [Dependency] private SharedAudioSystem _audio = default!; // Frontier
-    [Dependency] private DamageableSystem _damageable = default!; // Frontier
-    [Dependency] private SleepingSystem _sleep = default!; // Frontier
 
     private readonly EntProtoId _actionViewLawsProtoId = "ActionViewLaws";
     private readonly ProtoId<SiliconLawsetPrototype> _crewsimovLawset = "Crewsimov";
@@ -961,65 +952,7 @@ public sealed partial class AdminVerbSystem
         };
         args.Verbs.Add(omniaccent);
 
-        // Frontier
-        var cavemanName = Loc.GetString("admin-smite-caveman-name").ToLowerInvariant();
-        Verb caveman = new()
-        {
-            Text = cavemanName,
-            Category = VerbCategory.Smite,
-            Icon = new SpriteSpecifier.Rsi(new("_NF/Objects/Weapons/Melee/caveman_club.rsi"), "icon"),
-            Act = () =>
-            {
-                // Remove whatever they're holding, summon & pickup the funny club, destroy on failure
-                var hand = _handsSystem.GetActiveHand(args.Target);
-                if (hand != null)
-                {
-                    _handsSystem.TryDrop(args.Target, hand);
-                    var club = EntityManager.SpawnNextToOrDrop("CavemanClubCursed", args.Target);
-                    if (club.Valid &&
-                        !_handsSystem.TryPickupAnyHand(args.Target, club, false))
-                    {
-                        QueueDel(club);
-                    }
-                }
-
-                if (_prototypeManager.TryIndex<DamageTypePrototype>("Blunt", out var bluntProto))
-                {
-                    var bluntDamage = new DamageSpecifier(bluntProto, 10);
-                    _damageable.TryChangeDamage(args.Target, bluntDamage, true);
-                }
-
-                // Make them slip and fall.
-                var hadSlipComponent = EnsureComp(args.Target, out SlipperyComponent slipComponent);
-                if (!hadSlipComponent)
-                {
-                    slipComponent.SlipData.SuperSlippery = true;
-                    slipComponent.SlipData.StunTime = TimeSpan.FromSeconds(10);
-                    slipComponent.SlipData.KnockdownTime = TimeSpan.FromSeconds(10);
-                    slipComponent.SlipData.LaunchForwardsMultiplier = 1;
-                }
-
-                _slipperySystem.TrySlip(args.Target, slipComponent, args.Target, requiresContact: false);
-                if (!hadSlipComponent)
-                {
-                    RemComp(args.Target, slipComponent);
-                }
-
-                // Fall asleep
-                _sleep.TrySleeping(args.Target);
-
-                // Play a noise, they bonked their head
-                _popup.PopupEntity(Loc.GetString("admin-smite-caveman-self"), args.Target, player, PopupType.LargeCaution);
-                _audio.PlayPvs(new SoundPathSpecifier("/Audio/_NF/Effects/bonk.ogg"), args.Target, AudioParams.Default.WithMaxDistance(30.0f).WithVolume(3.0f));
-
-                EnsureComp<CavemanAccentComponent>(args.Target);
-            },
-            Impact = LogImpact.Extreme,
-            Message = string.Join(": ", cavemanName, Loc.GetString("admin-smite-caveman-description"))
-        };
-        args.Verbs.Add(caveman);
-        // End Frontier
-
+        // LoneStar: Frontier PR #4954 removed the caveman smite.
         var siliconName = Loc.GetString("admin-smite-silicon-laws-bound-name").ToLowerInvariant();
         Verb silicon = new()
         {
@@ -1050,6 +983,7 @@ public sealed partial class AdminVerbSystem
             Message = string.Join(": ", siliconName, Loc.GetString("admin-smite-silicon-laws-bound-description"))
         };
         args.Verbs.Add(silicon);
+
         var crawlerName = Loc.GetString("admin-smite-crawler-name").ToLowerInvariant();
         Verb crawler = new()
         {
