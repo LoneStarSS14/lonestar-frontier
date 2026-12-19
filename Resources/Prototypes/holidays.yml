@@ -427,10 +427,9 @@
 - type: holiday
   id: FestiveSeason
   name: holiday-name-festive-season
-  beginDay: 3 # Frontier: 1<3
+  beginDay: 1 # LoneStar
   endDay: 31
-  beginMonth: November
-  endMonth: December
+  beginMonth: December # LoneStar
   greet:
     !type:Custom
     text: holiday-custom-festive-season
