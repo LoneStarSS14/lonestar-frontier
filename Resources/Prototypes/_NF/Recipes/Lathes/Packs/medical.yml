@@ -58,6 +58,9 @@
   - CheapRollerBedSpawnFolded
   - EmergencyRollerBedSpawnFolded
   - WhiteCane
+  # LoneStar below
+  - OffsetCane
+  - OffsetCaneWood
 
 - type: latheRecipePack
   id: NFSurgeryBasicStatic

@@ -925,6 +925,11 @@
   - ContractorToolboxEmergency
   - ContractorToolboxMechanical
   - ContractorCane
+  # LoneStar below
+  - ContractorOffsetCane
+  - ContractorOffsetCaneClown
+  - ContractorOffsetCaneMime
+  - ContractorOffsetCaneWood
   - ContractorWheelchairFolded
   - ContractorLGBTQHandyFlag
   - ContractorNTHandyFlag
