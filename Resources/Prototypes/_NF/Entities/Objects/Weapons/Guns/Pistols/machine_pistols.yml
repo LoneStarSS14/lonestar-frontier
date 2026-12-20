@@ -71,7 +71,7 @@
     - 0,0,1,0
   - type: Tag
     tags:
-      - ConcealableWeapon
+      - FitsWallet
       - Sidearm
 
 - type: entity
