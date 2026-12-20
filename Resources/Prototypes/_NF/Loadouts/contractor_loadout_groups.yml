@@ -1044,7 +1044,7 @@
   - ContractorEncryptionKeyCargo
   - ContractorEncryptionKeyEngineering
   - ContractorEncryptionKeyScience
-  - ContractorEncryptionKeyGreeting
+  # - ContractorEncryptionKeyGreeting # LoneStar
   fallbacks:
   - ContractorEncryptionKeyTraffic
 

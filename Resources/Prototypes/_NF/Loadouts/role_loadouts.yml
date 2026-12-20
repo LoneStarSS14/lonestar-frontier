@@ -23,7 +23,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -50,7 +50,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -77,7 +77,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 # region Frontier
@@ -102,7 +102,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -125,7 +125,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -148,7 +148,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -173,7 +173,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -199,7 +199,7 @@
   - StationRepBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -224,7 +224,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 # region Misc
@@ -253,7 +253,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -280,7 +280,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 - type: roleLoadout
@@ -306,7 +306,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
 
 # region NFSD
@@ -334,7 +334,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NfsdSpeciesSpecific
 
 - type: roleLoadout
@@ -361,7 +361,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NfsdSpeciesSpecific
 
 - type: roleLoadout
@@ -390,7 +390,7 @@
   - ContractorBackpackItems
   - NurseInHand # Coyote: ContractorHandItems < NurseInHand (Inherits ContractorHandItems)
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NfsdSpeciesSpecific
 
 - type: roleLoadout
@@ -417,7 +417,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NfsdSpeciesSpecific
 
 - type: roleLoadout
@@ -444,7 +444,7 @@
   - ContractorBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific # Explicitly civilian variant
 
 # - type: roleLoadout # Fix when this is actully used
@@ -499,7 +499,7 @@
   - SeniorOfficerBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NfsdSpeciesSpecific
 
 - type: roleLoadout
@@ -527,7 +527,7 @@
   - SeniorOfficerBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NfsdSpeciesSpecific
 
 - type: roleLoadout
@@ -554,7 +554,7 @@
   - SeniorOfficerBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NfsdSpeciesSpecific
 
 # region NFPirate
@@ -612,7 +612,7 @@
   - PirateBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
   canCustomizeName: true # pseudonym?
 
@@ -642,7 +642,7 @@
   - PirateCaptainBackpackItems
   - ContractorHandItems
   - ContractorInstruments # Coyote
-  - ContractorSupportPets
+  # - ContractorSupportPets # LoneStar
   - NFSpeciesSpecific
   canCustomizeName: true # pseudonym?
 
