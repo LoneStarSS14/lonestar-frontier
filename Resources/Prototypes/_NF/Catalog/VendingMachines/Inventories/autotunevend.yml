@@ -68,9 +68,9 @@
 #    GunpetInstrument: 1 Sounds bad
     Rickenbacker4003Instrument: 4294967295
     LSRecordBloodRed: 4294967295 # LoneStar
-    NFPlushieLizardMusician: 1
+    # NFPlushieLizardMusician: 1 # LoneStar
     SuperHarmonicaInstrument: 1
   emaggedInventory:
     # SuperSynthesizerInstrument: 1 # LoneStar
     Rickenbacker4001Instrument: 1
-    SyndieRecord: 1
+    # SyndieRecord: 1 # LoneStar

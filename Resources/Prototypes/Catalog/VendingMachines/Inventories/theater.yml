@@ -100,7 +100,6 @@
     # Begin Frontier Additions
     ClothingUniformJumpskirtPerformer: 4294967295
     ClothingShoesBootsPerformer: 4294967295
-    ClothingShoesHighheelBoots: 2 # LoneStar
     ClothingUniformJumpskirtPerformerAlt: 4294967295 # LoneStar
     ClothingUniformMusicianSingerDress: 4294967295
     ClothingHandsMusicianSingerGloves: 4294967295
@@ -380,11 +379,12 @@
     ClothingUniformBrosBlazer: 4294967295
     ClothingUniformBrosBlazerSkirt: 4294967295
     # Euphoria
-    ClothingShoesHeelsBallet: 2
-    ClothingShoesHeelsKitten: 2
-    ClothingShoesHeelsKittenBlack: 2
-    ClothingShoesHeelsKittenCrimson: 2
-    ClothingShoesHeelsKittenRose: 2
+    ClothingShoesHighheelBoots: 4294967295
+    ClothingShoesHeelsBallet: 4294967295
+    ClothingShoesHeelsKitten: 4294967295
+    ClothingShoesHeelsKittenBlack: 4294967295
+    ClothingShoesHeelsKittenCrimson: 4294967295
+    ClothingShoesHeelsKittenRose: 4294967295
   contrabandInventory:
     ClothingHeadHatRichard: 4294967295
     ToyFigurineBoxer: 4294967295

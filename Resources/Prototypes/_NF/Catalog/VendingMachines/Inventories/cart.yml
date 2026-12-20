@@ -31,7 +31,7 @@
     HandLabeler: 4294967295
     BrbSign: 4294967295
     DeskBell: 4294967295
-    EncryptionKeyGreeting: 4294967295
+    # EncryptionKeyGreeting: 4294967295 # LoneStar
     EncryptionKeySecurity: 4294967295
     EncryptionKeyService: 4294967295
     EncryptionKeyNfsd: 5
