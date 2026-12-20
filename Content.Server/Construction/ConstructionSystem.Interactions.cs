@@ -330,7 +330,7 @@ namespace Content.Server.Construction
                     }
 
                     //Frontier : duplicated code to handle machine part stacks separately, so we can check part type instead of material
-                    if (insertStep is MachinePartConstructionGraphStep partInsertStep)
+                    if (insertStep is MachinePartStackConstructionGraphStep partInsertStep) // LoneStar
                     {
                         if (_stackSystem.Split(insert, partInsertStep.Amount, Transform(interactUsing.User).Coordinates) is not { } stack)
                             return HandleResult.False;

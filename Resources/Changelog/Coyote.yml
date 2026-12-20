@@ -5231,3 +5231,47 @@ Entries:
   id: 553
   time: '2026-12-17T03:40:29.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/370
+- author: archee1
+  changes:
+    - type: Fix
+      message: Slimes can eat food food again.
+    - type: Fix
+      message: >-
+        The store entries for the new freelancer guns are now correctly
+        displayed.
+  id: 554
+  time: '2026-12-18T18:13:56.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/380
+- author: archee1
+  changes:
+    - type: Add
+      message: Upstreaming from frontier up to 2026-06-30
+    - type: Fix
+      message: Constructable foods like custom burgers and tacos are makeable again.
+    - type: Fix
+      message: The cryo tube ui can be opened without a patient inside again.
+  id: 555
+  time: '2026-12-19T14:36:02.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/379
+- author: Wolfhauler
+  changes:
+    - type: Add
+      message: Added trit and frezon as rad collector reactants.
+  id: 556
+  time: '2026-12-20T16:00:43.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/384
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        The Energy Bat, a new T5 melee weapon dropped rarely in general, or from
+        the punk boss, its like a double bladed energy sword.
+    - type: Tweak
+      message: Energy melee weapons now use a wider variety of colours.
+    - type: Tweak
+      message: >-
+        Minor tweaks have been made to punk weapon and melee drops to give
+        generally less terrible loot and garbage items.
+  id: 557
+  time: '2026-12-20T16:02:38.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/382

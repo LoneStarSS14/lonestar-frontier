@@ -68,6 +68,11 @@ public interface IBluespaceSpawnGroup
     public float MaximumDistance { get; }
 
     /// <summary>
+    /// Type of bias target to search for to bias the spawning direction.
+    /// </summary>
+    public string? SpawnBiasTarget { get; }
+
+    /// <summary>
     /// A localized name. Overrides other name fields.
     /// </summary>
     public List<LocId> NameLoc { get; }
@@ -119,19 +124,21 @@ public enum BluespaceDatasetNameType
 }
 
 [DataRecord]
-public sealed class BluespaceDungeonSpawnGroup : IBluespaceSpawnGroup
+public sealed partial class BluespaceDungeonSpawnGroup : IBluespaceSpawnGroup // LoneStar
 {
     /// <summary>
     /// Prototypes we can choose from to spawn.
     /// </summary>
     public List<ProtoId<DungeonConfigPrototype>> Protos = new();
 
-    /// <summary>
-    /// Minimum distance from the map's origin to
-    /// </summary>
+    /// <inheritdoc />
     public float MinimumDistance { get; }
 
+    /// <inheritdoc />
     public float MaximumDistance { get; }
+
+    /// <inheritdoc />
+    public string? SpawnBiasTarget { get; }
 
     /// <inheritdoc />
     public List<LocId> NameLoc { get; } = new();
@@ -162,7 +169,7 @@ public sealed class BluespaceDungeonSpawnGroup : IBluespaceSpawnGroup
 }
 
 [DataRecord]
-public sealed class BluespaceGridSpawnGroup : IBluespaceSpawnGroup
+public sealed partial class BluespaceGridSpawnGroup : IBluespaceSpawnGroup // LoneStar
 {
     public List<ResPath> Paths = new();
 
@@ -171,6 +178,8 @@ public sealed class BluespaceGridSpawnGroup : IBluespaceSpawnGroup
 
     /// <inheritdoc />
     public float MaximumDistance { get; }
+    /// <inheritdoc />
+    public string? SpawnBiasTarget { get; }
     public List<LocId> NameLoc { get; } = new();
     public ProtoId<LocalizedDatasetPrototype>? NameDataset { get; }
 

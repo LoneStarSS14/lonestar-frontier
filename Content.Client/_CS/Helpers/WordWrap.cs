@@ -5,7 +5,7 @@ using Robust.Client.Graphics;
 using Robust.Shared.Log;
 using Robust.Shared.Utility;
 
-namespace Robust.Client.UserInterface;
+namespace Content.Client._CS.Helpers; // LoneStar
 
 /// <summary>
 /// This class is copied directly from RobustToolbox so that it can be accessed publicly

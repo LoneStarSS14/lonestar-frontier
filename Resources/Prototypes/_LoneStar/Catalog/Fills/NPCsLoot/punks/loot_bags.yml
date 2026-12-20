@@ -9,14 +9,15 @@
     table: !type:AllSelector
       children:
       - !type:NestedSelector # Weapon
-        tableId: LSTableGeneralWeaponMeleeT2
+        tableId: LSTableGeneralWeaponMelee234
         prob: 0.7
       - id: SpawnDungeonLootNpcPunksOuterClothes # Armor
-        prob: 0.3
+        prob: 0.1
       - id: SpawnDungeonLootNpcPunksSubstances # Substances
       - !type:GroupSelector # Loot
         children:
         - id: SpawnDungeonLootMaterialsBasicFull
+          weight: 3
         - id: SpawnDungeonLootNpcPunksFluffItems
 
 - type: entity
@@ -29,14 +30,15 @@
     table: !type:AllSelector
       children:
       - !type:NestedSelector # Weapon
-        tableId: LSTableGeneralWeaponRangedT2
+        tableId: LSTableGeneralWeaponRanged234
         prob: 0.7
       - id: SpawnDungeonLootNpcPunksOuterClothes # Armor
-        prob: 0.3
+        prob: 0.1
       - id: SpawnDungeonLootNpcPunksSubstances # Substances
       - !type:GroupSelector # Loot
         children:
         - id: SpawnDungeonLootMaterialsBasicFull
+          weight: 3
         - id: SpawnDungeonLootNpcPunksFluffItems
 #endregion
 
@@ -51,18 +53,19 @@
     table: !type:AllSelector
       children:
       - !type:NestedSelector # Weapon
-        tableId: LSTableGeneralWeaponMeleeT2
+        tableId: LSTableGeneralWeaponMelee234
         prob: 0.7
       - !type:GroupSelector # Armor
         children:
         - id: SpawnDungeonLootNpcPunksArmor
           weight: 0.7
         - id: SpawnDungeonLootNpcPunksOuterClothes
-          weight: 0.3
+          weight: 0.1
       - id: SpawnDungeonLootNpcPunksSubstances # Substances
       - !type:GroupSelector # Loot
         children:
         - id: SpawnDungeonLootMaterialsValuableFull
+          weight: 3
         - id: SpawnDungeonLootNpcPunksFluffItems
 
 - type: entity
@@ -75,18 +78,19 @@
     table: !type:AllSelector
       children:
       - !type:NestedSelector # Weapons
-        tableId: LSTableGeneralWeaponRangedT2
+        tableId: LSTableGeneralWeaponRanged234
         prob: 0.7
       - !type:GroupSelector # Armor
         children:
         - id: SpawnDungeonLootNpcPunksArmor
           weight: 0.7
         - id: SpawnDungeonLootNpcPunksOuterClothes
-          weight: 0.3
+          weight: 0.1
       - id: SpawnDungeonLootNpcPunksSubstances # Substances
       - !type:GroupSelector # Loot
         children:
         - id: SpawnDungeonLootMaterialsValuableFull
+          weight: 3
         - id: SpawnDungeonLootNpcPunksFluffItems
 #endregion
 
@@ -101,14 +105,14 @@
     table: !type:AllSelector
       children:
       - !type:NestedSelector # Weapons
-        tableId: LSTableGeneralWeaponMeleeT3
+        tableId: LSTableGeneralWeaponMeleeRare
         prob: 0.7
       - !type:GroupSelector # Armor
         children:
         - id: SpawnDungeonLootNpcPunksArmor
           weight: 0.7
         - id: SpawnDungeonLootNpcPunksOuterClothes
-          weight: 0.3
+          weight: 0.1
       - id: SpawnDungeonLootNpcPunksSubstances # Substances
       - !type:GroupSelector # Loot
         children:
@@ -118,7 +122,7 @@
           weight: 0.2
         - !type:NestedSelector
           tableId: LSTablePunksBlueprint
-          weight: 0.05
+          weight: 0.15
         - id: SpawnDungeonLootNpcPunksFluffItems
           weight: 0.3
 
@@ -132,7 +136,7 @@
     table: !type:AllSelector
       children:
       - !type:NestedSelector # Weapons
-        tableId: LSTableGeneralWeaponRangedUncommon
+        tableId: LSTableGeneralWeaponRangedRare
         prob: 0.7
       - !type:GroupSelector # Armor
         children:
@@ -149,7 +153,7 @@
           weight: 0.2
         - !type:NestedSelector # LoneStar
           tableId: LSTablePunksBlueprint
-          weight: 0.05
+          weight: 0.15
         - id: SpawnDungeonLootNpcPunksFluffItems
           weight: 0.3
 #endregion
@@ -164,6 +168,12 @@
     offset: 0.25
     table: !type:AllSelector
       children:
+      - !type:GroupSelector # Unique
+        children:
+        - id: EnergyBat
+        - !type:NestedSelector
+          weight: 17
+          tableId: LSTableGeneralWeaponMeleeRare
       - !type:GroupSelector # Weapon
         children:
         - id: WeaponCaseLongLaserCarbineExpedition
@@ -173,7 +183,7 @@
       - !type:GroupSelector # Armor
         children:
         - id: ClothingOuterArmorElitePunkRandomized
-          weight: 0.6
+          weight: 0.3
         - id: SpawnDungeonLootNpcPunksArmor
           weight: 0.3
         - id: SpawnDungeonLootNpcPunksOuterClothes
@@ -182,14 +192,10 @@
       - !type:GroupSelector # Loot
         children:
         - id: SpawnDungeonLootNpcCoins
-          weight: 0.2
         - id: SpawnDungeonLootMaterialsValuableFull
-          weight: 0.2
         - !type:NestedSelector
           tableId: LSTablePunksBlueprint
-          weight: 0.05
         - id: SpawnDungeonLootNpcPunksFluffItems
-          weight: 0.3
         - !type:GroupSelector # Loot 2
           children:
           - !type:NestedSelector

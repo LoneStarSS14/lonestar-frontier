@@ -75,18 +75,22 @@
   description: A kit of clandestine baked weapons.
   components:
   - type: Storage
-    maxItemSize: Normal
     grid:
-    - 0,0,4,4
+    - 0,0,3,3
+    maxItemSize: Normal
+  - type: Item
+    size: Huge
+    shape:
+    - 0,0,3,3
   - type: Sprite
     layers:
       - state: box_of_doom
       - state: france
   - type: StorageFill
     contents:
-      - id: WeaponCroissant
-        amount: 2
-      - id: WeaponBaguette
+      # - id: WeaponCroissant # LoneStar
+      #   amount: 2
+      # - id: WeaponBaguette
       - id: SyndicateMicrowaveMachineCircuitboard
       - id: PaperWrittenCombatBakeryKit
       - id: SyndicateElectricRangeMachineCircuitboard # Frontier

@@ -35,6 +35,52 @@
               tableId: LSTableGeneralWeaponMeleeT0
 
 - type: entityTable
+  id: LSTableGeneralWeaponMeleeNonLegendary
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector # Epic
+      weight: 1
+      tableId: LSTableGeneralWeaponMeleeT4
+    - !type:GroupSelector
+      weight: 24
+      children:
+      - !type:NestedSelector # Rare
+        weight: 2
+        tableId: LSTableGeneralWeaponMeleeT3
+      - !type:GroupSelector
+        weight: 14
+        children:
+        - !type:NestedSelector # Uncommon
+          weight: 2
+          tableId: LSTableGeneralWeaponMeleeT2
+        - !type:GroupSelector
+          weight: 5
+          children:
+          - !type:NestedSelector # Common
+            weight: 11
+            tableId: LSTableGeneralWeaponMeleeT1
+          - !type:NestedSelector # Trash
+            weight: 1
+            tableId: LSTableGeneralWeaponMeleeT0
+
+- type: entityTable
+  id: LSTableGeneralWeaponMelee234
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector # Legendary
+      weight: 1
+      tableId: LSTableGeneralWeaponMeleeT4
+    - !type:GroupSelector
+      weight: 19
+      children:
+      - !type:NestedSelector # Epic
+        weight: 1
+        tableId: LSTableGeneralWeaponMeleeT3
+      - !type:NestedSelector # Rare
+        weight: 7
+        tableId: LSTableGeneralWeaponMeleeT2
+
+- type: entityTable
   id: LSTableGeneralWeaponMeleeRare
   table: !type:GroupSelector
     children:
@@ -59,6 +105,8 @@
     - id: ArmBlade
     - id: WeaponCaseShortEnergySwordDoubleExpedition
     - id: EnergyKatana
+    - id: EnergyBat
+      weight: 0.5
 
 - type: entityTable
   id: LSTableGeneralWeaponMeleeT4

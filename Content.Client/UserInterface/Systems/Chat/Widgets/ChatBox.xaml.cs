@@ -90,6 +90,8 @@ public partial class ChatBox : UIWidget
     {
         if (focused != _focused)
         {
+            if (focused) // LoneStar
+                _controller.CurrentChannel = SelectedChannel; // LoneStar
             _controller.NotifyChatFocus(focused);
             _focused = focused;
         }
@@ -275,6 +277,7 @@ public partial class ChatBox : UIWidget
             return;
 
         ChatInput.ChannelSelector.Select(toSelect);
+        _controller.CurrentChannel = toSelect; // DeltaV - Alt Chat Indicators
     }
 
     private void OnInputKeyBindDown(GUIBoundKeyEventArgs args)
@@ -449,7 +452,8 @@ public partial class ChatBox : UIWidget
         SetInputHeight();
 
         // Warn typing indicator about change
-        _controller.NotifyChatTextChange();
+        // _controller.NotifyChatTextChange(); // DeltaV
+        _controller.NotifySpecificChatTextChange(SelectedChannel); // DeltaV - Alt Chat Indicators
     }
 
     private int GetLineBreaks()
