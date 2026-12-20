@@ -5260,3 +5260,18 @@ Entries:
   id: 556
   time: '2026-12-20T16:00:43.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/384
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        The Energy Bat, a new T5 melee weapon dropped rarely in general, or from
+        the punk boss, its like a double bladed energy sword.
+    - type: Tweak
+      message: Energy melee weapons now use a wider variety of colours.
+    - type: Tweak
+      message: >-
+        Minor tweaks have been made to punk weapon and melee drops to give
+        generally less terrible loot and garbage items.
+  id: 557
+  time: '2026-12-20T16:02:38.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/382
