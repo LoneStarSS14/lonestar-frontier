@@ -67,17 +67,16 @@
     ClothingShoesDameDane: 4294967295
     ClothingOuterDameDane: 4294967295
     ClothingUniformJumpsuitKimono: 4294967295
-    ClothingKimonoBlue: 1
-    ClothingKimonoPink: 1
-    ClothingKimonoPurple: 1
-    ClothingKimonoSky: 1
-    ClothingKimonoGreen: 1
-    # LoneStar below: Frontier PR #4840
-    ClothingKimonoCallestia: 1
-    ClothingKimonoAutumnal: 1
-    ClothingKimonoScales: 1
-    ClothingKimonoFineprint: 1
-    ClothingKimonoSunflower: 1
+    ClothingKimonoBlue: 4294967295
+    ClothingKimonoPink: 4294967295
+    ClothingKimonoPurple: 4294967295
+    ClothingKimonoSky: 4294967295
+    ClothingKimonoGreen: 4294967295
+    ClothingKimonoCallestia: 4294967295
+    ClothingKimonoAutumnal: 4294967295
+    ClothingKimonoScales: 4294967295
+    ClothingKimonoFineprint: 4294967295
+    ClothingKimonoSunflower: 4294967295
     ClothingHeadHatCasa: 4294967295
     ClothingHeadHatHairflower: 4294967295 # LoneStar: Clothing version, not food.
     ClothingHeadHatGladiator: 4294967295
@@ -154,8 +153,8 @@
     ClothingBeltSuspendersBlack: 4294967295
     ClothingBeltSuspendersRed: 4294967295
     RubberStampMime: 4294967295
-    ClothingMaskOniBlue: 2
-    ClothingMaskOniRed: 2
+    ClothingMaskOniBlue: 4294967295
+    ClothingMaskOniRed: 4294967295
     # End Frontier Additions
     ClothingUniformMusicKing: 4294967295
     ClothingUniformMusicKingBlack: 4294967295
