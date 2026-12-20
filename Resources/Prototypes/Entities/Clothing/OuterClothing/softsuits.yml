@@ -37,7 +37,7 @@
     - WhitelistChameleon
   - type: StaticPrice
     price: 1000 # Helmet is 500
-  # LoneStar: Frontier PR #4995
+  # Begin Frontier
   - type: GroupExamine
   - type: ClothingSpeedModifier
     walkModifier: 0.95
@@ -45,7 +45,7 @@
   - type: Item
     size: Normal
     shape:
-    - 0,0,2,2
+    - 0,0,2,2 # Slightly smaller shape than Departmental EVAs due to the helmet being separate
   - type: ExplosionResistance
     damageCoefficient: 0.9
   - type: Armor
@@ -56,6 +56,7 @@
         Piercing: 0.9
         Heat: 0.8
         Radiation: 0.25
+  # End Frontier
 
 #Emergency EVA
 - type: entity
