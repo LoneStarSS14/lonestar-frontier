@@ -94,12 +94,14 @@
   table: !type:GroupSelector
     children:
     - id: WeaponCaseLongSm
+    - id: WeaponCaseLongAkm
     - id: WeaponCaseLongBulldog
     - id: WeaponCaseLongC20r
     - id: WeaponCaseLongAtreidesExpedition
     - id: WeaponCaseShortSvalinnExpedition
     - id: WeaponCaseLongEnergyGunExpedition
     - id: WeaponCaseShortAnacondaExpedition
+    - id: WeaponCaseLongEnergyShotgunExpedition
 
 - type: entityTable
   id: LSTableGeneralWeaponRangedT3
@@ -136,6 +138,7 @@
     - id: WeaponCaseLongSniperCeremonialExpedition
     - id: WeaponCaseLongTypewriterExpedition
     - id: WeaponCaseLongMusketExpedition
+    - id: WeaponCaseLongLaserRepeaterExpedition
 
 - type: entityTable
   id: LSTableGeneralWeaponRangedT1
