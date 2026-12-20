@@ -1,0 +1,11 @@
+shift-schedule-title = Automatic shift schedule (UTC)
+shift-schedule-command-description = Opens shift settings.
+shift-schedule-command-help = shiftsettings
+shift-schedule-help = Enter literal "Day hh:mm" seperated by commas.
+shift-schedule-auto-call-help = e.g 'Monday 04:30, Friday 23:00'.
+shift-schedule-buffer = Minimum shift length buffer (hours):
+shift-schedule-save = Save schedule
+shift-schedule-saved = Saved. Changes apply to the next shift.
+shift-schedule-invalid-schedule = Invalid schedule. Use full English weekday names and 24-hour HH:MM times.
+shift-schedule-invalid-buffer = Invalid buffer. Enter a non-negative number of hours.
+shift-schedule-save-failed = Could not save the schedule. Check the server logs.
