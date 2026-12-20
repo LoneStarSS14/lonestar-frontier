@@ -20,8 +20,8 @@ chat-manager-whisper-headset-on-message = You can't whisper on the radio!
 
 chat-manager-server-wrap-message = [bold]{$message}[/bold]
 chat-manager-sender-announcement = Central Command
-chat-manager-sender-announcement-wrap-message = [font size=14][bold]{$sender} Announcement:[/font][font size=12]
-                                                {$message}[/bold][/font]
+chat-manager-sender-announcement-wrap-message = [font size=14][bold]{$sender} Announcement:[/bold][/font][font size=12]
+                                                {$message}[/font]
 chat-manager-entity-say-wrap-message = [font size={$fontSize}][BubbleHeader][bold][Name][color={$chatColor}]{$entityName}[/color][/Name][/bold][/BubbleHeader] {$verb}, [font={$fontType}]"[BubbleContent]{$message}[/BubbleContent]"[/font][/font]
 chat-manager-entity-say-bold-wrap-message = [font size={$fontSize}][BubbleHeader][bold][Name][color={$chatColor}]{$entityName}[/color][/Name][/bold][/BubbleHeader] {$verb}, [font={$fontType}]"[BubbleContent][bold]{$message}[/bold][/BubbleContent]"[/font][/font]
 
