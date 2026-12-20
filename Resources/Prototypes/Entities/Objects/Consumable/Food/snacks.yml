@@ -876,10 +876,10 @@
   - type: SolutionContainerManager
     solutions:
       food:
-        maxVol: 25 # LoneStar #4780
+        maxVol: 25
         reagents:
         - ReagentId: Fiber
-          Quantity: 20 # LoneStar #4780
+          Quantity: 20
   - type: Tag
     tags:
     - ClothMade

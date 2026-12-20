@@ -412,7 +412,7 @@
     - !type:TileNotBlocked
 
 - type: construction
-  id: BannerNfsd # LoneStar #4875
+  id: BannerNfsd
   graph: BannersGraph
   startNode: start
   targetNode: BannerNfsd
@@ -875,7 +875,7 @@
   canBuildInImpassable: true
 
 - type: construction
-  id: FlagNfsd # LoneStar #4875
+  id: FlagNfsd
   graph: NF_Flags
   startNode: start
   targetNode: FlagNfsd

@@ -33,7 +33,7 @@ namespace Content.Server.Nutrition.EntitySystems
         {
             base.Initialize();
 
-            // LoneStar #4780: Preserve cream-pie payload activation after FoodSystem removal.
+            // Preserve cream-pie payload activation after FoodSystem removal.
             SubscribeLocalEvent<CreamPieComponent, IngestedEvent>(OnConsume, after: [typeof(IngestionSystem)]);
             SubscribeLocalEvent<CreamPieComponent, SliceFoodEvent>(OnSlice);
 

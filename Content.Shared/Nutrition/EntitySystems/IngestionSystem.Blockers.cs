@@ -46,7 +46,7 @@ public sealed partial class IngestionSystem
     private void OnBlockerMaskToggled(Entity<IngestionBlockerComponent> entity, ref ItemMaskToggledEvent args)
     {
         entity.Comp.Enabled = !args.Mask.Comp.IsToggled;
-        Dirty(entity); // LoneStar #4780
+        Dirty(entity);
     }
 
     private void OnIngestionBlockerAttempt(Entity<IngestionBlockerComponent> entity, ref IngestionAttemptEvent args)

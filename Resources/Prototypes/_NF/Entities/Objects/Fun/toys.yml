@@ -728,7 +728,7 @@
   - type: MeleeWeapon
     soundHit:
       path: /Audio/Voice/Moth/moth_squeak.ogg
-  - type: Edible # LoneStar #4780
+  - type: Edible
     requiresSpecialDigestion: true
     useSound:
       path: /Audio/Voice/Moth/moth_chitter.ogg
@@ -841,7 +841,7 @@
   - type: Sprite
     sprite: _NF/Objects/Fun/catplushie.rsi
     state: black
-  - type: Item # LoneStar #4927
+  - type: Item
     sprite: _NF/Objects/Fun/catplushie.rsi
     heldPrefix: black
   - type: Clothing

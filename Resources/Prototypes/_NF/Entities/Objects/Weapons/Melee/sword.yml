@@ -1,6 +1,6 @@
 - type: entity
   name: plasteel arming sword
-  parent: [ BaseSword, BaseC1Contraband ] # LoneStar #4968
+  parent: [ BaseSword, BaseC1Contraband ]
   id: PlasteelArmingSword
   description: An ancient design manufactured with modern materials and machines for a very specific target demographic.
   components:
@@ -28,7 +28,7 @@
     - back
     - suitStorage
     - belt
-  - type: Tag # LoneStar #4968
+  - type: Tag
     tags:
     - Sheathable
 

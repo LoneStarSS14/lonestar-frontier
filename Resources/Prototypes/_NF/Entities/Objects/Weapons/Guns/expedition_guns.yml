@@ -436,7 +436,7 @@
   - BaseExpeditionWeaponTier4
   - NFWeaponEnergyShotgun
   categories: [ HideSpawnMenu ]
-  id: NFWeaponEnergyShotgunEnergyShotgunExpedition # LoneStar #4891
+  id: NFWeaponEnergyShotgunEnergyShotgunExpedition
 
 - type: entity
   parent:

@@ -775,7 +775,7 @@
   name: crostini
   parent: FoodBreadSliceBase
   id: FoodBreadBaguetteSlice
-  description: Bon ap-pétite! # LoneStar #4780
+  description: Bon ap-pétite!
   components:
   - type: Sprite
     state: crostini
@@ -797,7 +797,7 @@
   parent: FoodBreadBaguetteSlice
   id: FoodBreadBaguetteCottonSlice
   name: cotton crostini
-  description: Bon az-zétite! # LoneStar #4780
+  description: Bon az-zétite!
   components:
   - type: Sprite
     state: crostini-cotton

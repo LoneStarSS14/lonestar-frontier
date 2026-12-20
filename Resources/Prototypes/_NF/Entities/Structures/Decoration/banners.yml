@@ -9,7 +9,7 @@
     state: lsrd-banner
   - type: Construction
     graph: BannersGraph
-    node: BannerNfsd # LoneStar #4875
+    node: BannerNfsd
 
 - type: entity
   id: BannerGoblin01

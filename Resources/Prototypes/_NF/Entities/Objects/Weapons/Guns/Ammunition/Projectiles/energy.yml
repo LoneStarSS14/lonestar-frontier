@@ -63,7 +63,6 @@
       types:
         Heat: 30 # LoneStar
 
-# LoneStar #4891 below
 # Shotguns
 - type: entity
   id: NFBulletLaserVeryLow
@@ -146,7 +145,6 @@
   - type: StaminaDamageOnCollide
     damage: 20 # LoneStar
 
-# LoneStar #4891
 - type: entity
   name: disabling laser barrage
   id: NFBulletDisablerSpread

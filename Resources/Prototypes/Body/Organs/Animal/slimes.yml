@@ -36,7 +36,7 @@
       solutions:
         stomach:
           maxVol: 30.0
-        food: # LoneStar #4780
+        food:
           maxVol: 5
           reagents:
           - ReagentId: GreyMatter
@@ -72,7 +72,7 @@
         Lung:
           maxVol: 100.0
           canReact: false
-        food: # LoneStar #4780
+        food:
           maxVol: 5
           reagents:
           - ReagentId: Slime

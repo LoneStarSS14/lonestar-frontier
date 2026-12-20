@@ -401,7 +401,7 @@
   - type: Bloodstream
     bloodReagent: InsectBlood
     bloodMaxVolume: 20
-  - type: Edible # LoneStar #4780
+  - type: Edible
   - type: FlavorProfile
     flavors:
     - horrible
@@ -1846,7 +1846,7 @@
         Base: dead-0
       Dead:
         Base: splat-0
-  - type: Edible # LoneStar #4780
+  - type: Edible
   - type: FlavorProfile
     flavors:
     - meaty
@@ -3618,7 +3618,7 @@
         Base: dead-0
       Dead:
         Base: splat-0
-  - type: Edible # LoneStar #4780
+  - type: Edible
   - type: FlavorProfile
     flavors:
     - meaty

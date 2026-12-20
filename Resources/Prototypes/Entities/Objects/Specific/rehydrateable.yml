@@ -58,7 +58,7 @@
           Quantity: 9
         - ReagentId: Fat
           Quantity: 9
-  - type: Edible # LoneStar #4780
+  - type: Edible
     solution: cube
   - type: FlavorProfile
     flavors:

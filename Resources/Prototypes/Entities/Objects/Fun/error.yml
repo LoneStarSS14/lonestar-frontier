@@ -7,7 +7,7 @@
   - type: Sprite
     sprite: error.rsi
     state: error
-  - type: Edible # LoneStar #4780
+  - type: Edible
   - type: SolutionContainerManager
     solutions:
       food:

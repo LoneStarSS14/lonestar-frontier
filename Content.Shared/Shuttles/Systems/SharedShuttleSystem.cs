@@ -20,7 +20,7 @@ public abstract partial class SharedShuttleSystem : EntitySystem
     [Dependency] protected SharedTransformSystem XformSystem = default!;
     [Dependency] private EntityWhitelistSystem _whitelistSystem = default!;
 
-    public const float FTLRange = 5120f; // LoneStar #4707
+    public const float FTLRange = 5120f;
     public const float FTLBufferRange = 8f;
     public const float TileDensityMultiplier = 0.5f;
 

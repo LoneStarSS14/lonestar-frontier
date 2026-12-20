@@ -673,7 +673,7 @@
   - type: Sprite
     layers:
     - state: cotton-pizza
-  - type: Edible # LoneStar #4780
+  - type: Edible
     requiresSpecialDigestion: true
   - type: SliceableFood
     slice: FoodPizzaCottonSlice
@@ -714,7 +714,7 @@
     - ClothMade
     - Pizza
     - Slice
-  - type: Edible # Frontier # LoneStar #4780
+  - type: Edible # Frontier
     requiresSpecialDigestion: true # Frontier
   - type: SolutionContainerManager
     solutions:

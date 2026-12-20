@@ -28,7 +28,7 @@
     - state: pompile_3
       map: ["base"]
   - type: Appearance
-  - type: Edible # LoneStar #4780
+  - type: Edible
     requiresSpecialDigestion: true
   - type: FlavorProfile
     flavors:

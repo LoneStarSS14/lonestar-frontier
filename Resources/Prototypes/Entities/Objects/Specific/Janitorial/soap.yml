@@ -63,7 +63,7 @@
   - type: FlavorProfile
     flavors:
       - clean
-  - type: Edible # LoneStar #4780
+  - type: Edible
     solution: soap
   - type: BadFood
   - type: CleansForensics

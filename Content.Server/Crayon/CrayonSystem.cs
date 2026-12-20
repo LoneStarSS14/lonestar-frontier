@@ -44,7 +44,7 @@ public sealed partial class CrayonSystem : SharedCrayonSystem
         args.State = new CrayonComponentState(component.Color, component.SelectedState, component.Charges, component.Capacity);
     }
 
-    // LoneStar #4780: Run after IngestionSystem to preserve force-feeding.
+    // Run after IngestionSystem to preserve force-feeding.
     private void OnCrayonAfterInteract(EntityUid uid, CrayonComponent component, AfterInteractEvent args)
     {
         if (args.Handled || !args.CanReach)

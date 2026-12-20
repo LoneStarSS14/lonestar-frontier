@@ -66,7 +66,7 @@
             - material: Cloth
               amount: 2
               doAfter: 1
-        - to: BannerNfsd # LoneStar #4875
+        - to: BannerNfsd
           completed:
             - !type:SnapToGrid { }
           steps:
@@ -237,7 +237,7 @@
             - tool: Screwing
               doAfter: 1
 
-    - node: BannerNfsd # LoneStar #4875
+    - node: BannerNfsd
       entity: BannerNfsd
       edges:
         - to: start

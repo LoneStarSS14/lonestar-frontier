@@ -6,7 +6,7 @@
   - type: Sprite
     sprite: Mobs/Species/Diona/organs.rsi
   - type: Organ
-  - type: Edible # LoneStar #4780
+  - type: Edible
   - type: Extractable
     grindableSolutionName: organ
   - type: SolutionContainerManager
@@ -19,7 +19,7 @@
       food:
         maxVol: 5
         reagents:
-        - ReagentId: Cellulose # LoneStar #4780
+        - ReagentId: Cellulose
           Quantity: 5
   - type: FlavorProfile
     flavors:
@@ -85,7 +85,7 @@
       food:
         maxVol: 5
         reagents:
-        - ReagentId: Cellulose # LoneStar #4780
+        - ReagentId: Cellulose
           Quantity: 5
   - type: Stomach
   - type: Metabolizer
@@ -137,7 +137,7 @@
       Lung:
         maxVol: 100
         canReact: False
-      food: # LoneStar #4780
+      food:
         maxVol: 5
         reagents:
         - ReagentId: Cellulose

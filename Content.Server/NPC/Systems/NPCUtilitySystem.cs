@@ -187,7 +187,7 @@ public sealed partial class NPCUtilitySystem : EntitySystem
                         if (avoidBadFood && HasComp<BadFoodComponent>(targetUid))
                             return 0f;
 
-                        if (_ingestion.TotalNutrition(targetUid, owner) == 0.0f) // LoneStar #4780
+                        if (_ingestion.TotalNutrition(targetUid, owner) == 0.0f)
                             return 0f;
                     }
 

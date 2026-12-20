@@ -89,7 +89,7 @@
       ignoreWhitelist:
         components:
         - IgnoreKudzu
-    - type: Edible # LoneStar #4780
+    - type: Edible
       requiresSpecialDigestion: true
       delay: 0.5
     - type: FlavorProfile
@@ -100,7 +100,7 @@
         food:
           reagents:
           - ReagentId: Nutriment
-            Quantity: 0.1 # LoneStar #4780
+            Quantity: 0.1
     - type: Tag
       tags:
       - Ruminant
@@ -148,7 +148,7 @@
       - CrystalCyan
       rarePrototypes:
       - AnomalyFloraBulb
-    - type: Tag # LoneStar #4780
+    - type: Tag
       tags:
       - Ruminant
 
@@ -243,7 +243,7 @@
        types:
          Heat: 3
     - type: AtmosExposed
-    - type: Edible # delightfully devilish ! LoneStar #4780
+    - type: Edible # delightfully devilish !
       delay: 0.5
     - type: SpeedModifierContacts
       walkSpeedModifier: 0.3
@@ -269,7 +269,7 @@
     - type: Tag
       tags:
       - Meat
-      - Ruminant # LoneStar #4780
+      - Ruminant
 
 - type: entity
   name: dark haze

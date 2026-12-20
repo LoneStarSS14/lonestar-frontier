@@ -228,7 +228,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
             }
         }
 
-        // LoneStar #4780: Damage non-edible items and mobs.
+        // Damage non-edible items and mobs.
         if ((!HasComp<EdibleComponent>(item) || HasComp<MobStateComponent>(item)) &&
             TryComp<DamageableComponent>(item, out var damageableComponent))
         {
@@ -248,7 +248,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
     /// </summary>
     private void BurnItem(EntityUid uid, DeepFryerComponent component, EntityUid item)
     {
-        // LoneStar #4780: Burn edible items only.
+        // Burn edible items only.
         if (HasComp<EdibleComponent>(item) &&
             !HasComp<MobStateComponent>(item) &&
             MetaData(item).EntityPrototype?.ID != component.CharredPrototype)

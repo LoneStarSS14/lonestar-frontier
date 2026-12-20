@@ -64,7 +64,7 @@ public sealed partial class DeepFryerSystem
             RemComp<RespiratorComponent>(mob);
             RemComp<RottingComponent>(mob);
 
-            // LoneStar #4780: Ensure it's Edible so it passes the whitelist.
+            // Ensure it's Edible so it passes the whitelist.
             var mobFoodComponent = EnsureComp<EdibleComponent>(mob);
             if (!_solutionContainerSystem.EnsureSolutionEntity(mob, mobFoodComponent.Solution, out var alreadyHadFood, out var mobFood))
                 return false;
@@ -137,7 +137,7 @@ public sealed partial class DeepFryerSystem
             paperComponent.Content = stringBuilder.ToString();
         }
 
-        var foodComponent = EnsureComp<EdibleComponent>(item); // LoneStar #4780
+        var foodComponent = EnsureComp<EdibleComponent>(item);
         var extraSolution = new Solution();
         if (TryComp(item, out FlavorProfileComponent? flavorProfileComponent))
         {

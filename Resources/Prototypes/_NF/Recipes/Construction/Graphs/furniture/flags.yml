@@ -32,7 +32,7 @@
       - material: Cloth
         amount: 5
         doAfter: 2
-    - to: FlagNfsd # LoneStar #4875
+    - to: FlagNfsd
       completed:
       - !type:SnapToGrid
       steps:
@@ -47,5 +47,5 @@
     entity: SyndieFlag
   - node: PirateFlag
     entity: PirateFlag
-  - node: FlagNfsd # LoneStar #4875
+  - node: FlagNfsd
     entity: FlagNfsd

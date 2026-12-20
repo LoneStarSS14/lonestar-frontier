@@ -71,10 +71,10 @@ public sealed partial class IngestionSystem : EntitySystem
         // Interactions
         SubscribeLocalEvent<EdibleComponent, UseInHandEvent>(
             OnUseEdibleInHand,
-            after: [typeof(OpenableSystem), typeof(InventorySystem), typeof(ActivatableUISystem)]); // LoneStar #4780
+            after: [typeof(OpenableSystem), typeof(InventorySystem), typeof(ActivatableUISystem)]);
         SubscribeLocalEvent<EdibleComponent, AfterInteractEvent>(
             OnEdibleInteract,
-            after: [typeof(ToolOpenableSystem)]); // LoneStar #4780
+            after: [typeof(ToolOpenableSystem)]);
 
         // Generic Eating Handlers
         SubscribeLocalEvent<EdibleComponent, BeforeIngestedEvent>(OnBeforeIngested);
