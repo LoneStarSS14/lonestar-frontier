@@ -5253,3 +5253,10 @@ Entries:
   id: 555
   time: '2026-12-19T14:36:02.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/379
+- author: Wolfhauler
+  changes:
+    - type: Add
+      message: Added trit and frezon as rad collector reactants.
+  id: 556
+  time: '2026-12-20T16:00:43.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/384
