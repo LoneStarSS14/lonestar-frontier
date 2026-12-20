@@ -8,7 +8,6 @@ using Content.Shared.Movement.Systems;
 using Content.Shared.Movement.Components;
 using Content.Shared.Damage;
 using Robust.Shared.Timing;
-using Robust.Shared.Prototypes; // LoneStar
 // using Robust.Shared.Prototypes; // Wayfarer
 // using Content.Shared.Actions; // Wayfarer
 // using Content.Shared.Station; // Wayfarer
@@ -45,7 +44,6 @@ namespace Content.Server._Starlight.Shadekin;
 public sealed partial class ShadekinSystem : EntitySystem
 {
     [Dependency] private IGameTiming _timing = default!;
-    [Dependency] private IPrototypeManager _prototypes = default!; // LoneStar
     [Dependency] private AlertsSystem _alerts = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private EntityLookupSystem _lookup = default!;
@@ -75,6 +73,37 @@ public sealed partial class ShadekinSystem : EntitySystem
     // private static readonly ProtoId<TagPrototype> _damagedCoreTag = "DamagedShadekinCore"; // Wayfarer
     // private TimeSpan _nextUpdate = TimeSpan.Zero; // Wayfarer
     // private TimeSpan _updateCooldown = TimeSpan.FromSeconds(1f); // Wayfarer
+
+    private sealed class LightCone
+    {
+        public float Direction { get; set; }
+        public float InnerWidth { get; set; }
+        public float OuterWidth { get; set; }
+    }
+    private readonly Dictionary<string, List<LightCone>> lightMasks = new()
+    {
+        ["/Textures/Effects/LightMasks/cone.png"] = new List<LightCone>
+    {
+        new LightCone { Direction = 0, InnerWidth = 30, OuterWidth = 60 }
+    },
+        ["/Textures/Effects/LightMasks/double_cone.png"] = new List<LightCone>
+    {
+        new LightCone { Direction = 0, InnerWidth = 30, OuterWidth = 60 },
+        new LightCone { Direction = 180, InnerWidth = 30, OuterWidth = 60 }
+    },
+        // Hardlight
+        ["/Textures/_NF/Effects/LightMasks/beam.png"] = new List<LightCone>
+    {
+        new LightCone { Direction = 0, InnerWidth = 7.5f, OuterWidth = 15f }
+    },
+        // End Hardlight
+        // LoneStar start
+        ["/Textures/_NF/Effects/LightMasks/skullmask.png"] = new List<LightCone>
+    {
+        new LightCone { Direction = 0, InnerWidth = 179, OuterWidth = 180 }
+    }
+        // LoneStar end
+    };
 
     public override void Initialize()
     {
@@ -197,21 +226,18 @@ public sealed partial class ShadekinSystem : EntitySystem
             var attenuation = 1 - (denom * denom);
             var calculatedLight = 0f;
 
-            if (light.Comp.LightMask is { } lightMask)
+            if (light.Comp.MaskPath is not null)
             {
                 var angleToTarget = GetAngle(light, light.Comp, uid);
-                foreach (var cone in _prototypes.Index(lightMask).LightCones)
+                foreach (var cone in lightMasks[light.Comp.MaskPath])
                 {
                     var coneLight = 0f;
-                    var outerWidth = cone.OuterWidth.Degrees;
-                    var innerWidth = cone.InnerWidth.Degrees;
-                    var direction = cone.Direction.Degrees;
-                    var angleAttenuation = (float)(Math.Min(Math.Max(outerWidth - angleToTarget, 0f), innerWidth) / outerWidth);
+                    var angleAttenuation = (float)Math.Min((float)Math.Max(cone.OuterWidth - angleToTarget, 0f), cone.InnerWidth) / cone.OuterWidth;
 
-                    if (angleToTarget.Degrees - direction > outerWidth)
+                    if (angleToTarget.Degrees - cone.Direction > cone.OuterWidth)
                         continue;
-                    else if (angleToTarget.Degrees - direction > innerWidth
-                        && angleToTarget.Degrees - direction < outerWidth)
+                    else if (angleToTarget.Degrees - cone.Direction > cone.InnerWidth
+                        && angleToTarget.Degrees - cone.Direction < cone.OuterWidth)
                         coneLight = light.Comp.Energy * attenuation * attenuation * angleAttenuation;
                     else
                         coneLight = light.Comp.Energy * attenuation * attenuation;

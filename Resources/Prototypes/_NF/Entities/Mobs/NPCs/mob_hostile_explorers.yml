@@ -61,7 +61,7 @@
     netsync: false
     radius: 3
     energy: 1
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     color: "#47f8ff"
 
 # region Tier 1, melee

@@ -39,5 +39,5 @@
     radius: 2
     energy: 1.6
     color: "#9dc5c9"
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true

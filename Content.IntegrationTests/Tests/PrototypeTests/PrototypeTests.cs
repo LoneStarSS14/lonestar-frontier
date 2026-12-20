@@ -19,8 +19,7 @@ public sealed class PrototypeTests
     {
         // Frontier : adapted from #44364 because we don't have upstream #43182 and #43207 merged yet
         await using var pair = await PoolManager.GetServerClient();
-        var ser = pair.Server.ResolveDependency<ISerializationManager>();
-        var context = new PrototypeSaveTest.TestEntityUidContext(ser);
+        var context = new PrototypeSaveTest.TestEntityUidContext();
         await SaveThenValidatePrototype(pair.Server, "server", context);
         await pair.CleanReturnAsync();
         // End Frontier
@@ -35,8 +34,7 @@ public sealed class PrototypeTests
     {
         // Frontier : adapted from #44364 because we don't have upstream #43182 and #43207 merged yet
         await using var pair = await PoolManager.GetServerClient();
-        var ser = pair.Server.ResolveDependency<ISerializationManager>();
-        var context = new PrototypeSaveTest.TestEntityUidContext(ser);
+        var context = new PrototypeSaveTest.TestEntityUidContext();
         await SaveThenValidatePrototype(pair.Client, "client", context);
         await pair.CleanReturnAsync();
         // End Frontier
@@ -77,8 +75,7 @@ public sealed class PrototypeTests
     {
         // Frontier : adapted from #44364 because we don't have upstream #43182 and #43207 merged yet
         await using var pair = await PoolManager.GetServerClient();
-        var ser = pair.Server.ResolveDependency<ISerializationManager>();
-        var context = new PrototypeSaveTest.TestEntityUidContext(ser);
+        var context = new PrototypeSaveTest.TestEntityUidContext();
         await SaveLoadSavePrototype(pair.Server, context);
         await pair.CleanReturnAsync();
         // End Frontier
@@ -92,8 +89,7 @@ public sealed class PrototypeTests
     {
         // Frontier : adapted from #44364 because we don't have upstream #43182 and #43207 merged yet
         await using var pair = await PoolManager.GetServerClient();
-        var ser = pair.Server.ResolveDependency<ISerializationManager>();
-        var context = new PrototypeSaveTest.TestEntityUidContext(ser);
+        var context = new PrototypeSaveTest.TestEntityUidContext();
         await SaveLoadSavePrototype(pair.Client, context);
         await pair.CleanReturnAsync();
         // End Frontier

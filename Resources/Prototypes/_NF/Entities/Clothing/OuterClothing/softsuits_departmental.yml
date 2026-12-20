@@ -82,7 +82,7 @@
     enabled: false
     radius: 6
     energy: 1
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
     netsync: false
 

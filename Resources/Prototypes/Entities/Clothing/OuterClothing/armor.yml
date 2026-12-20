@@ -299,7 +299,7 @@
     color: "#80ff80"
     radius: 5
     energy: 2
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
     netsync: false
   - type: LightBehaviour

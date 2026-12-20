@@ -61,7 +61,7 @@
     enabled: false
     radius: 6
     energy: 1
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
     netsync: false
 
@@ -307,7 +307,7 @@
     radius: 2 # These are rotating blinker lights meant as alarm lights/sirens rather than actual lighting
     energy: 2
     color: "#ff7f00"
-    lightMask: ConeDouble # LoneStar
+    mask: /Textures/Effects/LightMasks/double_cone.png
   - type: RotatingLight
     speed: 360
 
@@ -460,7 +460,7 @@
     radius: 2 # These are rotating blinker lights meant as alarm lights/sirens rather than actual lighting
     energy: 2
     color: blue
-    lightMask: ConeDouble # LoneStar
+    mask: /Textures/Effects/LightMasks/double_cone.png
   - type: RotatingLight
     speed: 360
 
@@ -854,7 +854,7 @@
     radius: 2 # These are rotating blinker lights meant as alarm lights/sirens rather than actual lighting
     energy: 2
     color: red
-    lightMask: ConeDouble # LoneStar
+    mask: /Textures/Effects/LightMasks/double_cone.png
   - type: RotatingLight
     speed: 360
 
@@ -896,7 +896,7 @@
     enabled: false
     radius: 2 # These are rotating blinker lights meant as alarm lights/sirens rather than actual lighting
     energy: 2
-    lightMask: NFSkull # LoneStar
+    mask: /Textures/_NF/Effects/LightMasks/skullmask.png
   - type: RotatingLight
     speed: 360
 

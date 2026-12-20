@@ -235,7 +235,7 @@
     spriteLayer: light
   - type: PointLight
     enabled: false # DeltaV - comment to prevent upstream removing, borg id chips
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
     radius: 4
     netsync: false

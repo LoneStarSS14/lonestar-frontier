@@ -39,7 +39,7 @@
   - type: PointLight
     radius: 3
     energy: 5
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
   - type: RCDDeconstructable
     cost: 3

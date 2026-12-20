@@ -51,6 +51,6 @@
     radius: 3.5
     softness: 2
     color: "#FFC458"
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     netsync: false
     autoRot: true

@@ -59,7 +59,7 @@
     enabled: false
     radius: 3.5
     softness: 2
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
   - type: RandomMetadata
     descriptionSegments: [DescriptionsATV]
@@ -95,7 +95,7 @@
       enabled: false
       radius: 3.5
       softness: 2
-      lightMask: ConeSingle # LoneStar
+      mask: /Textures/Effects/LightMasks/cone.png
       autoRot: true
     - type: ItemSlots
       slots:
@@ -427,7 +427,7 @@
     enabled: false
     radius: 3.5
     softness: 2
-    lightMask: ConeSingle # LoneStar
+    mask: /Textures/Effects/LightMasks/cone.png
     autoRot: true
 
 - type: entity
@@ -617,7 +617,7 @@
     radius: 7
     energy: 3
     color: "#FF4020"
-    lightMask: ConeDouble # LoneStar
+    mask: /Textures/Effects/LightMasks/double_cone.png
   - type: Tag
     tags:
       - DoorBumpOpener
