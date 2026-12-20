@@ -293,6 +293,7 @@
     #     - Sheriff
 
 - type: listing
+  abstract: true # LoneStar
   id: UplinkSecurityLaserCannon
   name:  uplink-security-lasercanon-name
   description: uplink-security-lasercanon-desc
@@ -757,6 +758,7 @@
     #       - Sheriff
 
 - type: listing
+  abstract: true # LoneStar
   id: UplinkSecurityAmmunitionBoxRifle60
   name:  uplink-security-60sniperbox-name
   description: uplink-security-60sniperbox-desc
@@ -777,6 +779,7 @@
     - Sheriff
 
 - type: listing
+  abstract: true # LoneStar
   id: UplinkSecurityAmmunitionBoxRifle60Rubber
   name:  uplink-security-60sniperbox-rubber-name
   description: uplink-security-60sniperbox-rubber-desc
@@ -796,7 +799,7 @@
     - SeniorOfficer
     - Bailiff
     - Sheriff
-    
+
 - type: listing
   id: UplinkSecurityMagazineSubMachineGunRubber
   name:  uplink-security-smgmagazine-rubber-name
