@@ -35,6 +35,23 @@
               tableId: LSTableGeneralWeaponRangedT0
 
 - type: entityTable
+  id: LSTableGeneralWeaponRanged234
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector # Legendary
+      weight: 1
+      tableId: LSTableGeneralWeaponRangedT4
+    - !type:GroupSelector
+      weight: 19
+      children:
+      - !type:NestedSelector # Epic
+        weight: 1
+        tableId: LSTableGeneralWeaponRangedT3
+      - !type:NestedSelector # Rare
+        weight: 7
+        tableId: LSTableGeneralWeaponRangedT2
+
+- type: entityTable
   id: LSTableGeneralWeaponRangedRare
   table: !type:GroupSelector
     children:
