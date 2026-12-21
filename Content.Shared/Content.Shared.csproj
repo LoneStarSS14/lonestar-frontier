@@ -10,10 +10,18 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="JetBrains.Annotations" PrivateAssets="All" />
-    <PackageReference Include="YamlDotNet" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Content.Shared.Database\Content.Shared.Database.csproj" />
+    <ProjectReference Include="..\RobustToolbox\Lidgren.Network\Lidgren.Network.csproj">
+      <Private>false</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\RobustToolbox\Robust.Shared.Maths\Robust.Shared.Maths.csproj">
+      <Private>false</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\RobustToolbox\Robust.Shared\Robust.Shared.csproj">
+      <Private>false</Private>
+    </ProjectReference>
   </ItemGroup>
   <ItemGroup>
     <Compile Remove="Atmos\Visuals\AtmosPlaqueVisuals.cs" />
@@ -36,11 +44,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Chemistry\Dispenser\" />
-  </ItemGroup>
-  <Import Project="..\RobustToolbox\Imports\Shared.props" />
-  <Import Project="..\RobustToolbox\Imports\Lidgren.props" />
-  <ItemGroup>
-    <ProjectReference Update="..\RobustToolbox\Lidgren.Network\Lidgren.Network.csproj;..\RobustToolbox\Robust.Shared.Maths\Robust.Shared.Maths.csproj;..\RobustToolbox\Robust.Shared\Robust.Shared.csproj" Private="false" />
   </ItemGroup>
   <Import Project="..\RobustToolbox\MSBuild\Robust.Properties.targets" />
   <Import Project="..\RobustToolbox\MSBuild\Robust.CompNetworkGenerator.targets" />

@@ -11,7 +11,7 @@ public sealed partial class RpiTaxBracketPrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; } = default!;
 
     /// <summary>
     /// This bracket applies to you if you have less than this amount of $$$

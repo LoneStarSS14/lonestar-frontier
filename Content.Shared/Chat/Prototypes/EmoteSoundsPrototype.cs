@@ -21,7 +21,7 @@ public sealed partial class EmoteSoundsPrototype : IPrototype, IInheritingProtot
     /// <inheritdoc/>
     [AbstractDataField]
     [NeverPushInheritance]
-    public bool Abstract { get; private set; } // LoneStar
+    public bool Abstract { get; }
 
     /// <summary>
     ///     Optional fallback sound that will play if collection
