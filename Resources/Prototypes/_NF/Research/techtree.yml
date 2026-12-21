@@ -552,6 +552,7 @@
   position: 0, 11
 
 - type: technology
+  abstract: true # LoneStar, less tech bloat.
   id: NFMesonMedical
   name: nf-research-technology-meson-medical
   entityIcon: NFClothingEyesGlassesMesonMedical
@@ -606,6 +607,7 @@
   - BorgModuleAdvancedParamedic
   - BorgModuleAdvancedChemical
   - BorgModulePill
+  - NFClothingEyesGlassesMesonMedical
   technologyPrerequisites:
   - NFBluespaceChemistry
   position: 2, 10
