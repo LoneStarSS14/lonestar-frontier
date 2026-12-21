@@ -1,41 +1,26 @@
 <Document>
   # Vulpkanin
 
-  ### Homeworld
-  Altam, in the Vazzend System
-
-  ### Temperment
-  Vulpkanin are generally seen as one of the all around friendlier species in known space, their outgoing and kind natures pushing well with their desire for Industry and growth.  Not just of themselves, but of their companions and allies.
-
-  ### Secondary Species of Interest
-  Felinid - Vulpkanin have a mutual dislike with the Felinid peoples, both of which tending to trade in the same markets. Often the Vulpkanin themselves view this as more of a friendly rivalry though.
-
-  Moths - Much like the Felinids the Moth peoples are seen as friendly rivals - a group much like Felinids to help Vulpkanin merchants learn and grow to be better.
-
-  Rodentia - Many Vulpkanin adore their smaller mammalian companions, going out of their way to assist Rodentia even when it would be dangerous or unwise.
-
-
   <Box>
     <GuideEntityEmbed Entity="MobVulpkaninDummy" Caption=""/>
   </Box>
 
-  The Vulpkanin (vulp-ka-nin) are a race of humanoid canine-like beings.
+  ## Racial Features
 
-  ## Diet
+  ### Damage Modifiers
+  - Recieves 15% more Heat damage.
 
+  ### Diet
   - Can eat raw meat.
 
-  ## Benefits
+  ### Neutral
+  - Unarmed melee deals [color=red]2[/color] blunt damage and [color=red]3[/color] slashing damage.
+  - Has Deuteranopia vision (this can be disabled via an accessibility option).
 
-  - Uses their claws to do some Slashing and Blunt damage.
-  - Their fur makes them able to withstand cold environments without the need of a coat.
+  ### Benefits
+  - Can tolerate lower temperatures.
 
-  ## Special
-
-  - Comes with the Deuteranopia trait by default. This can be disabled via accessibility options.
-
-  ## Drawbacks
-
-  - They take 15% more Heat damage.
+  ### Drawbacks
+  - None.
 
 </Document>

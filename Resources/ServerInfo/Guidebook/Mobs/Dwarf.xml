@@ -5,7 +5,23 @@
     <GuideEntityEmbed Entity="MobDwarf" Caption=""/>
   </Box>
 
-  Dwarves are similar to humans in most respect, but tolerate alcohol better and are healed by it.
+  ## Racial Features
 
+  ### Damage Modifiers
+  - Recieves standard damage.
+
+  ### Diet
+  - Can drink raw ethanol.
+
+  ### Neutral
+  - Weighs 35% less than an equally sized Human.
+  - They have no unique mechanics or downsides, the universal standard.
+
+  ### Benefits
+  - Has a heavy resistance to Ethanol-based poisoning.
+  - Ethanol has minor healing properties.
+
+  ### Drawbacks
+  - None.
 
 </Document>

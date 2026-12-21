@@ -1,54 +1,31 @@
 <Document>
   # Species
 
-  Our Species pages contain two sections.  Lore information for the species followed by mechanical functions.
-  The Lore blurb will include homeworld, general rough temperament that others expect, and particular secondary species of interest to them.
-
-  ###Temperament Note:
-  Temperament is a very rough example to build off of, you are free to build your characters to largely your own design.  They are listed more as a jumping off point.
-
-
-  ###Species of Interest Note:
-  The Secondary Species of Interest Lore is not there for you to create excuses for why you want to genocide felinids or any other race (fictional or otherwise), it's to create
-  a roleplay hook for this gigantic slew of otherwise not-locked-together species.
-
   <Box>
+  <!-- Alphabetized by Caption -->
+  <GuideEntityEmbed Entity="MobAnthromorph" Caption="Anthromorph"/>
   <GuideEntityEmbed Entity="MobArachnid" Caption="Arachnid"/>
+  <GuideEntityEmbed Entity="MobAvali" Caption="Avali"/>
+  <GuideEntityEmbed Entity="MobChitinid" Caption="Chitinid"/>
   <GuideEntityEmbed Entity="MobDiona" Caption="Diona"/>
   <GuideEntityEmbed Entity="MobDwarf" Caption="Dwarf"/>
-  <GuideEntityEmbed Entity="MobFelinid" Caption="Human"/>
-  </Box>
-  <Box>
-  <GuideEntityEmbed Entity="MobMoth" Caption="Moth Person"/>
-  <GuideEntityEmbed Entity="MobReptilian" Caption="Reptilian"/>
-  <GuideEntityEmbed Entity="MobSlimePerson" Caption="Slime Person"/>
-  <GuideEntityEmbed Entity="MobVox" Caption="Vox"/>
-  </Box>
-  # Frontier specific species
-  <Box>
-  <GuideEntityEmbed Entity="MobGoblin" Caption="Goblin"/>
-  <GuideEntityEmbed Entity="MobSheleg" Caption="Sheleg"/>
-  </Box>
-  # Delta-V specific species
-  <Box>
-  <GuideEntityEmbed Entity="MobVulpkanin" Caption="Vulpkanin"/>
   <GuideEntityEmbed Entity="MobFelinid" Caption="Felinid"/>
-  <GuideEntityEmbed Entity="MobHarpy" Caption="Harpy"/>
-  <GuideEntityEmbed Entity="MobOni" Caption="Oni"/>
-  <GuideEntityEmbed Entity="MobIPCDummy" Caption="I.P.C."/>
   <GuideEntityEmbed Entity="MobFeroxi" Caption="Feroxi"/>
-  <GuideEntityEmbed Entity="MobRodentia" Caption="Rodentia"/>
+  <GuideEntityEmbed Entity="MobGoblin" Caption="Goblin"/>
+  <GuideEntityEmbed Entity="MobHarpy" Caption="Harpy"/>
+  <GuideEntityEmbed Entity="MobFelinid" Caption="Human"/>
+  <GuideEntityEmbed Entity="MobIPCDummy" Caption="I.P.C."/> <!-- IDK what to do about updating this one, its way too unique -->
+  <GuideEntityEmbed Entity="MobMoth" Caption="Moth Person"/>
+  <GuideEntityEmbed Entity="MobOni" Caption="Oni"/>
   <GuideEntityEmbed Entity="MobOvinia" Caption="Ovinia"/>
-  <GuideEntityEmbed Entity="MobChitinid" Caption="Chitinid"/>
-  </Box>
-  # Starlight specific species
-  <Box>
-  <GuideEntityEmbed Entity="MobAvali" Caption="Avali"/>
+  <GuideEntityEmbed Entity="MobReptilian" Caption="Reptilian"/>
   <GuideEntityEmbed Entity="MobResomi" Caption="Resomi"/>
+  <GuideEntityEmbed Entity="MobRodentia" Caption="Rodentia"/>
   <GuideEntityEmbed Entity="MobShadekin" Caption="Shadekin"/>
-  </Box>
-  # Coyote Sector specific species
-  <Box>
-  <GuideEntityEmbed Entity="MobAnthromorph" Caption="Anthromorph"/>
+  <GuideEntityEmbed Entity="MobSheleg" Caption="Sheleg"/>
+  <GuideEntityEmbed Entity="MobSlimePerson" Caption="Slime Person"/>
+  <GuideEntityEmbed Entity="MobTajaran" Caption="Tajaran"/>
+  <GuideEntityEmbed Entity="MobVox" Caption="Vox"/>
+  <GuideEntityEmbed Entity="MobVulpkanin" Caption="Vulpkanin"/>
   </Box>
 </Document>

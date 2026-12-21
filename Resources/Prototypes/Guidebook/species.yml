@@ -37,12 +37,12 @@
 - type: guideEntry
   id: Diona
   name: species-name-diona
-  text: "/ServerInfo/_NF/Guidebook/Mobs/Diona.xml" # Frontier: moved to _NF folder
+  text: "/ServerInfo/Guidebook/Mobs/Diona.xml" # LoneStar
 
 - type: guideEntry
   id: Dwarf
   name: species-name-dwarf
-  text: "/ServerInfo/_NF/Guidebook/Mobs/Dwarf.xml" # Frontier: moved to _NF folder
+  text: "/ServerInfo/Guidebook/Mobs/Dwarf.xml" # LoneStar
 
 - type: guideEntry
   id: Human

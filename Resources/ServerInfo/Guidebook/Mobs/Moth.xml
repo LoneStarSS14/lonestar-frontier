@@ -1,34 +1,27 @@
 <Document>
   # Moth People
 
-  ### Homeworld
-  Dõm, in the Garden System
-
-
-  ### Temperment
-  Most Moth people tend to be organized, careful and focused on mercantile interactions.
-
-  ### Secondary Species of Interest
-  Arachnids - Most Moth people are uncomfortable around Arachnids until they get to know them a bit better, while they largely accept the rumors of predation to be false the very build of the Arachnid form creates some stress.
-
-  Vulpkanin - Many of the Moth community have a friendly rivalry with their Vulpkanin crewmates when it comes to mercantilism and general productivity.
-
-  Rodentia - Rodentia are complicated for many in Moth society, while they find their short statures and generally mammalian forms pretty mundane or even adorable something about their rumored habits of making messes discomforts some.
-
-
   <Box>
     <GuideEntityEmbed Entity="MobMoth" Caption=""/>
   </Box>
 
-  <!-- Frontier: moth diet
-  They can eat cotton, fabrics and clothing, but virtually none of the food that others would consider "edible". They prefer a somewhat lower temperature range than humans.
-  -->
-  In addition to regular food, they can eat cotton and get nutrition from plant fibers that other species find indigestible. They prefer a somewhat cooler climate than humans.
-  <!-- End Frontier: moth diet -->
-  Their Insect Blood can't be metabolised from Iron like normal blood.
+  ## Racial Features
 
-  Their wings give them better acceleration if there is no gravity on the station, but they still can't move without equipment when floating out in space.
+  ### Damage Modifiers
+  - Receive 20% more Heat damage.
+  - Receive 30% less Cold damage.
 
-  They take [color=#1e90ff]30% less Cold damage[/color] but [color=#ffa500]30% more Heat damage, and catch on fire more easily[/color].
+  ### Diet
+  - Can eat fiber based foods.
+
+  ### Neutral
+  - None.
+
+  ### Benefits
+  - Better mobility in Zero-G (but not in empty space).
+  - Are far less affected by the cold from space.
+
+  ### Drawbacks
+  - They burn from fire 66% more heavily, and from temperatures 100% more heavily.
 
 </Document>
