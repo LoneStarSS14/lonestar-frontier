@@ -11,7 +11,7 @@
         - ReagentId: Anisette
           Quantity: 100
   - type: Label
-    currentLabel: anisette
+    currentLabel: reagent-name-anisette
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/anisettebottle.rsi
   - type: Sealable
@@ -29,7 +29,7 @@
         - ReagentId: Eggnog
           Quantity: 100
   - type: Label
-    currentLabel: eggnog
+    currentLabel: reagent-name-eggnog
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/syndicate_eggnog_bottle.rsi
     layers: # LoneStar
@@ -55,7 +55,7 @@
         - ReagentId: SyndicateEggnog
           Quantity: 100
   - type: Label
-    currentLabel: syndicate eggnog
+    currentLabel: reagent-name-syndicate-eggnog
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/syndicate_eggnog_bottle.rsi
     layers: # LoneStar
