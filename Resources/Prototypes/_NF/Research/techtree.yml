@@ -551,7 +551,6 @@
   - ReinforcedJug
   position: 0, 11
 
-# LoneStar below
 - type: technology
   id: NFMesonMedical
   name: nf-research-technology-meson-medical

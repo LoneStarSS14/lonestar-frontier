@@ -34,7 +34,6 @@
     - id: ClothingShoesBootsMag
     - id: NFTankO2N2EqualFilled
 
-# LoneStar: Frontier PR #5026
 - type: entity
   abstract: true
   id: StorageFillEVASuitCC

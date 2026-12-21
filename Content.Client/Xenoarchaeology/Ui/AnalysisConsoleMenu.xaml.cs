@@ -214,7 +214,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         var hasInfo = _xenoArtifact.HasUnlockedPredecessor(artifact.Value, node.Value);
 
-        // LoneStar: vague hints for locked nodes
+        // Frontier: vague hints for locked nodes
         var description = (lockedState == 0) ?
             Loc.GetString(
                 _ent.GetComponentOrNull<NFXenoArtifactHintComponent>(node.Value)?.Hint ??
@@ -223,6 +223,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
         EffectValueLabel.SetMarkup(Loc.GetString("analysis-console-info-effect-value",
             ("state", hasInfo),
             ("info", description)));
+        // End Frontier: vague hints for locked nodes
 
         var predecessorNodes = _xenoArtifact.GetPredecessorNodes(artifact.Value.Owner, node.Value);
         if (!hasInfo)

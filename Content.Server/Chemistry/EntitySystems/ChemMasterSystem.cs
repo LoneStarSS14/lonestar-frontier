@@ -207,7 +207,7 @@ namespace Content.Server.Chemistry.EntitySystems
                 return; // output can't fit pills
             }
 
-            // Ensure the number is valid. // LoneStar: Frontier PR #5048
+            // Ensure the number is valid.
             if (message.Number == 0
                 || (storage.Grid.GetArea()
                     - _storageSystem.GetCumulativeItemAreas((container, storage))

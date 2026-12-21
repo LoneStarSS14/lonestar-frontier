@@ -71,7 +71,6 @@
   id: ComputerWallmountBroken
   suffix: Wallmount
   components:
-  # LoneStar: Frontier PR #5043
   - type: Construction
     graph: ComputerWallmount
     node: monitorBroken

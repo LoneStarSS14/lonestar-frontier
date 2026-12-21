@@ -9,7 +9,7 @@ using Robust.Client.Player;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Configuration;
-using Robust.Shared.Prototypes; // LoneStar: Frontier PR #5020
+using Robust.Shared.Prototypes;
 using static Content.Client.Administration.UI.Tabs.PlayerTab.PlayerTabHeader;
 using static Robust.Client.UserInterface.Controls.BaseButton;
 
@@ -155,7 +155,7 @@ public sealed partial class PlayerTab : Control
 
         UpdateHeaderSymbols();
 
-        // LoneStar start: Frontier PR #5020
+        // LoneStar start
         SearchList.PopulateList(sortedPlayers.Select(info => new PlayerListData(info,
                 $"{info.Username} " +
                 $"{info.CharacterName} " +

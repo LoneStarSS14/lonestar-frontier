@@ -1,4 +1,3 @@
-# LoneStar: Imported from Frontier PR #4948 (Starlight koi port).
 - type: entity
   name: space koi
   id: BaseMobKoi

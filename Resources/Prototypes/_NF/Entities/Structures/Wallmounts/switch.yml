@@ -14,7 +14,6 @@
   - type: AccessReader
     access: [["Pirate"]]
 
-# LoneStar: Frontier PR #3589 adds button frames and labelled switches below.
 - type: entity
   id: ButtonFrameThruster
   parent: ButtonFrame

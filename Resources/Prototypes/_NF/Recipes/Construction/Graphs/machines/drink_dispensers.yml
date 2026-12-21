@@ -1,4 +1,3 @@
-# LoneStar: Drink dispenser board switching from Frontier PR #4942
 - type: constructionGraph
   id: DrinkDispenserBoard
   start: boozeDispenser

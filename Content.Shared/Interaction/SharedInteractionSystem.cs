@@ -1314,15 +1314,15 @@ namespace Content.Shared.Interaction
             var ev = new AccessibleOverrideEvent(user, target);
 
             RaiseLocalEvent(user, ref ev);
-            RaiseLocalEvent(target, ref ev); // LoneStar: Frontier PR #4932
+            RaiseLocalEvent(target, ref ev);
 
             if (ev.Handled)
                 return ev.Accessible;
 
-            return CanAccess(user, target); // LoneStar: Frontier PR #4932
+            return CanAccess(user, target);
         }
 
-        public bool CanAccess(EntityUid user, EntityUid target) // LoneStar: Frontier PR #4932
+        public bool CanAccess(EntityUid user, EntityUid target)
         {
             if (_containerSystem.IsInSameOrParentContainer(user, target, out _, out var container))
                 return true;
@@ -1526,7 +1526,7 @@ namespace Content.Shared.Interaction
     public record struct CombatModeShouldHandInteractEvent(bool Cancelled = false);
 
     /// <summary>
-    /// Override event raised on the user and target to determine whether the target is accessible. // LoneStar: Frontier PR #4932
+    /// Override event raised on the user and target to determine whether the target is accessible.
     /// </summary>
     /// <param name="User"></param>
     /// <param name="Target"></param>

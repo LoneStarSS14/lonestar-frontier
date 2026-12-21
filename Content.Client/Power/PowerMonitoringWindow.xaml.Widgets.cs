@@ -95,7 +95,7 @@ public sealed partial class PowerMonitoringWindow
             button.TextureRect.Texture = _spriteSystem.Frame0(new SpriteSpecifier.Rsi(new ResPath(entry.MetaData.Value.SpritePath), entry.MetaData.Value.SpriteState));
 
         // Update name
-        // LoneStar start: Frontier PR #5020
+        // LoneStar start
         // no Loc.GetString, as the name already gets localized in PowerMonitoringConsoleSystem
         var name = entry.MetaData.Value.EntityName;
         button.NameLocalized.Text = name;

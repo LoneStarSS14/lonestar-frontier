@@ -1,4 +1,3 @@
-# LoneStar: Frontier PR #3589 adds button frame nodes.
 - type: constructionGraph
   id: ButtonFrameGraph
   start: start

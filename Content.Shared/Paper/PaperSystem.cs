@@ -151,7 +151,6 @@ public sealed partial class PaperSystem : EntitySystem
         }
     }
 
-    // LoneStar start
     // Frontier - Pet Stamps
     /// <summary>
     ///     Adds the paper's alternative interaction verbs, such as signing and pet stamping.
@@ -222,7 +221,6 @@ public sealed partial class PaperSystem : EntitySystem
         args.Verbs.Add(verb);
     }
     // End Frontier - Pet Stamps
-    // LoneStar end
 
     private void OnInteractUsing(Entity<PaperComponent> entity, ref InteractUsingEvent args)
     {

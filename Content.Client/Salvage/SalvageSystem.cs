@@ -15,8 +15,8 @@ public sealed partial class SalvageSystem : SharedSalvageSystem
 {
     [Dependency] private IPlayerManager _playerManager = default!;
     [Dependency] private ContentAudioSystem _audio = default!;
-    [Dependency] private AudioSystem _audioSystem = default!; // _CS
-    [Dependency] private IConfigurationManager _cfg = default!; // _CS
+    [Dependency] private AudioSystem _audioSystem = default!; // Frontier
+    [Dependency] private IConfigurationManager _cfg = default!; // Frontier
 
     const float SalvageExpeditionMinMusicVolume = -30f; // _CS: expedition volume range
     const float SalvageExpeditionMaxMusicVolume = 3.0f; // _CS: expedition volume range

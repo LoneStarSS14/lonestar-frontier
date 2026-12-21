@@ -171,7 +171,7 @@ public sealed partial class FancyResearchConsoleMenu : FancyWindow
 
             if (!boundsSet)
             {
-                bounds = new Box2i(position, position); // LoneStar: Frontier PR #5071
+                bounds = new Box2i(position, position);
                 boundsSet = true;
             }
             else

@@ -1055,7 +1055,6 @@
       groups:
         Brute: 1
 
-# LoneStar below
 - type: entity
   parent: FoodBreadBase
   id: FoodBreadNutriBatard

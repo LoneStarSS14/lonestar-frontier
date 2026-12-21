@@ -107,7 +107,6 @@ guide-entry-shipyard-sparrow = Sparrow
 guide-entry-shipyard-skipper = Skipper
 guide-entry-shipyard-spirit = Spirit
 guide-entry-shipyard-stasis = Stasis
-# LoneStar: Frontier PR #4963
 guide-entry-shipyard-stellaris = Stellaris
 guide-entry-shipyard-stronghold = Stronghold
 guide-entry-shipyard-surveyor = Surveyor

@@ -1,4 +1,3 @@
-# LoneStar: Handheld television from Frontier PR #4945
 - type: entity
   parent: [BaseItem, RecyclableItemDeviceSmall]
   id: HandheldTelevision

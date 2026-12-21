@@ -1,4 +1,3 @@
-# LoneStar: Frontier PR #4994 relocates and expands harpy sound collections.
 - type: soundCollection
   id: HarpyScreams
   files:

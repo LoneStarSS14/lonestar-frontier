@@ -1,4 +1,3 @@
-# LoneStar: Frontier PR #3589 adds and names button frame recipes.
 - type: construction
   id: ButtonFrameGreyConstruction
   graph: ButtonFrameGraph

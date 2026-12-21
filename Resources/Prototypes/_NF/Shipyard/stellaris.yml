@@ -7,7 +7,7 @@
   category: Medium
   group: Shipyard
   shuttlePath: /Maps/_NF/Shuttles/stellaris.yml
-  guidebookPage: ShipyardStellaris # LoneStar: Frontier PR #4963
+  guidebookPage: ShipyardStellaris
   class:
   - Civilian
   engine:

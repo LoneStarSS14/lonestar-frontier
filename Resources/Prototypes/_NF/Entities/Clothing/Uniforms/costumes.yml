@@ -1,4 +1,3 @@
-# LoneStar: Added kimono variants from Frontier PR #4840.
 - type: entity
   parent: ClothingUniformSkirtBase
   id: ClothingKimonoAutumnal

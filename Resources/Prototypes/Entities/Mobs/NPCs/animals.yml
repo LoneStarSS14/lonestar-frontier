@@ -3224,7 +3224,7 @@
     kind: Intrinsic
 
   # Frontier: Pet Stamps
-  - type: Stamp # LoneStar
+  - type: Stamp
     stampedName: stamp-component-stamped-name-cat
     stampedColor: "#1c1c1c"
     stampState: "paper_stamp-cat"
@@ -3304,7 +3304,7 @@
         Structural: 15
 
   # Frontier: Pet Stamps
-  - type: Stamp # LoneStar
+  - type: Stamp
     stampedName: stamp-component-stamped-name-cat
     stampedColor: "#1c1c1c"
     stampState: "paper_stamp-cat"
@@ -3350,7 +3350,7 @@
     minSaturation: 5.0
 
   # Frontier: Pet Stamps
-  - type: Stamp # LoneStar
+  - type: Stamp
     stampedName: stamp-component-stamped-name-space-cat
     stampedColor: "#1c1c1c"
     stampState: "paper_stamp-cat"
@@ -3413,7 +3413,7 @@
       25: Dead
 
   # Frontier: Pet Stamps
-  - type: Stamp # LoneStar
+  - type: Stamp
     stampedName: stamp-component-stamped-name-cat
     stampedColor: "#1c1c1c"
     stampState: "paper_stamp-cat"
@@ -3700,14 +3700,14 @@
       - !type:GibBehavior
         recursive: false
   # Frontier: Pet Stamps
-  - type: Stamp # LoneStar
+  - type: Stamp
     stampedName: stamp-component-stamped-name-hamster
     stampedColor: "#1c1c1c"
     stampState: "paper_stamp-hamster"
     stampLargeIcon: "/Textures/_Impstation/Interface/Paper/Stamps/large_stamp-hamster.png"
     sound:
       path: /Audio/Animals/mouse_squeak.ogg
-  - type: UseDelay # LoneStar
+  - type: UseDelay
     delays:
       stamp:
         length: 1.0

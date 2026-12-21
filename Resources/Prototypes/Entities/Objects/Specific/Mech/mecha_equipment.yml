@@ -35,7 +35,7 @@
         - Mech # Frontier
         - MindContainer # Frontier
         - HumanoidAppearance # Frontier
-        - MagnetPickup # Frontier; LoneStar
+        - MagnetPickup # Frontier
     maxContents: 8
   - type: UIFragment
     ui: !type:MechGrabberUi
@@ -65,7 +65,7 @@
         - Mech # Frontier
         - MindContainer # Frontier
         - HumanoidAppearance # Frontier
-        - MagnetPickup # Frontier; LoneStar
+        - MagnetPickup # Frontier
     maxContents: 4
     grabDelay: 3
     grabEnergyDelta: -20

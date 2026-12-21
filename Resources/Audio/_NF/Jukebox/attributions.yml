@@ -93,7 +93,7 @@
   copyright: "Created by Bolgarich. Converted to mono OGG."
   source: "https://www.youtube.com/watch?v=SzEp2nv6oZ4"
 
-- files: ["sound_station_14_mono.ogg"] # LoneStar: Frontier PR #5024 attribution correction
+- files: ["sound_station_14_mono.ogg"]
   license: "CC-BY-3.0"
   copyright: "Created by Donchan. Converted to mono OGG."
   source: "https://www.youtube.com/watch?v=4nUpeYLKUns"

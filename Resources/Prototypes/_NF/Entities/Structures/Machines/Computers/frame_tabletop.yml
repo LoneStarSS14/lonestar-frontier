@@ -101,7 +101,6 @@
   id: ComputerTabletopBroken
   suffix: Tabletop
   components:
-  # LoneStar: Frontier PR #5043
   - type: Construction
     graph: ComputerTabletop
     node: monitorBroken

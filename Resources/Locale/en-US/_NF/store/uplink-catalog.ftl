@@ -349,7 +349,6 @@ uplink-pirate-flintlock-desc = A pirate captain's companion. Yarrr! Uses .60 ant
 uplink-pirate-shotgunammo-name = Blunderbuss Shell Box
 uplink-pirate-shotgunammo-desc = A box of .50 shotgun shells, used in the blunderbuss.
 
-# LoneStar: Frontier PR #4835
 # LoneStar start
 uplink-pirate-shotgunammobeanbag-name = Blunderbuss Beanbag Shell Box
 uplink-pirate-shotgunammobeanbag-desc = A box of .50 beanbag shells, used in the blunderbuss.
@@ -455,7 +454,6 @@ uplink-pirate-pouch-captain-desc = This pouch shows your status as the captain. 
 uplink-pirate-pouch-name = Pirate's Pouch
 uplink-pirate-pouch-desc = A pouch for organizing miscellaneous items.
 
-# LoneStar: Frontier PR #4867
 # LoneStar start
 uplink-pirate-spyglass-name = Spyglass
 uplink-pirate-spyglass-desc = A useful tool to spot your treasure before it spots you.

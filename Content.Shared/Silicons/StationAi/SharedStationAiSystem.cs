@@ -143,7 +143,7 @@ public abstract partial class SharedStationAiSystem : EntitySystem
         }
     }
 
-    // LoneStar start: Frontier PR #4932
+    // LoneStar start
     private void OnAiAccessible(Entity<StationAiOverlayComponent> ent, ref AccessibleOverrideEvent args)
     {
         // We don't want to allow entities to access the AI just because the eye is nearby.

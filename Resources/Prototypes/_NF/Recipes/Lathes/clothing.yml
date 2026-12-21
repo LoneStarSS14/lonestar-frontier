@@ -1437,7 +1437,6 @@
   - ClothesNF
   - Tools
 
-# LoneStar below
 - type: latheRecipe
   parent: NFBaseWearableDeviceRecipe
   id: NFClothingEyesGlassesMesonMedical

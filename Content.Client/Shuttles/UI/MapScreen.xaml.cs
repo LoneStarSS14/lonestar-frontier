@@ -113,13 +113,13 @@ public sealed partial class MapScreen : BoxContainer
         MapRadar.InFtl = true;
         MapFTLState.Text = Loc.GetString($"shuttle-console-ftl-state-{_state.ToString()}");
 
-        // LoneStar start: Frontier PR #4957
+        // Frontier: only allow pre-approved vessels to FTL
         var canFtl = _entManager.HasComponent<ShuttleFTLComponent>(_shuttleEntity);
         MapFTLButton.Visible = canFtl;
         MapFTLState.Visible = canFtl;
         FTLBar.Visible = canFtl;
         FTLHeading.Visible = canFtl;
-        // LoneStar end
+        // End Frontier
 
         switch (_state)
         {

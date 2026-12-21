@@ -1,5 +1,4 @@
 # Goblins
-# LoneStar: Frontier PR #4994 adds HarpyBodyEmotes below.
 - type: emoteSounds
   id: MaleGoblin
   params:

@@ -28,7 +28,6 @@
   - type: AccessReader
     access: [["HeadOfPersonnel"]]
 
-# LoneStar: Frontier PR #5026
 - type: entity
   parent: [ SuitStorageWallmount, StorageFillEVASuitCC ]
   id: SuitStorageWallmountEVACC

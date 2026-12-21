@@ -196,7 +196,7 @@ public sealed class ActionButton : Control, IEntityControl
         if (!_entities.TryGetComponent(Action, out MetaDataComponent? metadata))
             return null;
 
-        // LoneStar start: Frontier PR #5020
+        // LoneStar start
         var name = FormattedMessage.FromMarkupPermissive(metadata.EntityName);
         var desc = FormattedMessage.FromMarkupPermissive(metadata.EntityDescription);
         // LoneStar end

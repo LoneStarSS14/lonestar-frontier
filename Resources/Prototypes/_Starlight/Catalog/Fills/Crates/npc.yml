@@ -1,4 +1,3 @@
-# LoneStar below
 - type: entity
   id: CrateNPCSpaceKoi
   parent: CrateLivestock

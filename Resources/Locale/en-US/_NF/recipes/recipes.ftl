@@ -18,7 +18,6 @@ recipes-computer-wallmount-name = computer frame (wallmount)
 recipes-glowshrooms-floor-name = glowshrooms (floor)
 recipes-glowshrooms-wallmount-name = glowshrooms (wallmount)
 
-# LoneStar: Frontier PR #3589
 recipes-buttonframe-caution-name = button frame (caution)
 recipes-buttonframe-cautionsecurity-name = button frame (danger)
 recipes-buttonframe-exit-name = button frame (exit)

@@ -216,7 +216,7 @@ public sealed partial class MechGrabberSystem : EntitySystem
                 toRemove.Clear();
                 foreach (var contained in container.Value.ContainedEntities)
                 {
-                    if (HasComp<MagnetPickupComponent>(contained) // LoneStar; Frontier PR #4702
+                    if (HasComp<MagnetPickupComponent>(contained)
                         || HasComp<GhostRoleComponent>(contained)
                         || TryComp<MindContainerComponent>(contained, out var mindContainer)
                         && mindContainer.HasMind)

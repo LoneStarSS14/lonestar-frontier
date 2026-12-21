@@ -182,7 +182,6 @@ entities:
         path: /Audio/Effects/alert.ogg
     - type: WorldGenDistanceCarver
       distanceThresholds:
-        # LoneStar below #4923
         # Dead zone
         - maxDistance: 250
           prob: 0.0

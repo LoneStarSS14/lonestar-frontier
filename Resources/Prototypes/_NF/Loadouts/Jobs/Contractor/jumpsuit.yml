@@ -1642,7 +1642,6 @@
     jumpsuit: ClothingKimonoGreen
   groupBy: "CasualJumpsuits"
 
-# LoneStar below
 - type: loadout
   id: ContractorClothingKimonoCallestia
   effects:

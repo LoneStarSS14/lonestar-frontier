@@ -7,7 +7,7 @@ using Content.Shared.DoAfter;
 using Content.Shared.DragDrop;
 using Content.Shared.Examine;
 using Content.Shared.Hands;
-using Content.Shared.Humanoid; // LoneStar: Frontier PR #4932
+using Content.Shared.Humanoid;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
@@ -45,7 +45,7 @@ public sealed partial class SharedKitchenSpikeSystem : EntitySystem
     [Dependency] private SharedAudioSystem _audioSystem = default!;
     [Dependency] private SharedBodySystem _bodySystem = default!;
     [Dependency] private IGameTiming _gameTiming = default!;
-    [Dependency] private SharedInteractionSystem _interaction = default!; // LoneStar: Frontier PR #4932
+    [Dependency] private SharedInteractionSystem _interaction = default!;
 
     public override void Initialize()
     {
@@ -68,7 +68,7 @@ public sealed partial class SharedKitchenSpikeSystem : EntitySystem
 
         SubscribeLocalEvent<KitchenSpikeVictimComponent, ExaminedEvent>(OnVictimExamined);
 
-        // Prevent the victim from doing anything while on the spike. // LoneStar: Frontier PR #4932 removed cached movement restriction
+        // Prevent the victim from doing anything while on the spike.
         SubscribeLocalEvent<KitchenSpikeHookedComponent, ChangeDirectionAttemptEvent>(OnAttempt);
         SubscribeLocalEvent<KitchenSpikeHookedComponent, UseAttemptEvent>(OnAttempt);
         SubscribeLocalEvent<KitchenSpikeHookedComponent, ThrowAttemptEvent>(OnAttempt);
@@ -392,7 +392,7 @@ public sealed partial class SharedKitchenSpikeSystem : EntitySystem
         args.Cancel();
     }
 
-    // LoneStar start: Frontier PR #4932
+    // LoneStar start
     private void OnAccessibleOverride(Entity<KitchenSpikeHookedComponent> ent, ref AccessibleOverrideEvent args)
     {
         // Check if the entity is the target to avoid giving the hooked entity access to everything.

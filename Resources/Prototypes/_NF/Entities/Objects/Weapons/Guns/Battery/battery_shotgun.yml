@@ -1,4 +1,3 @@
-## LoneStar: Imported from upstream PR #4891.
 - type: entity
   name: energy shotgun
   parent: [ NFBaseWeaponEnergyShotgunFireModes, NFBaseWeaponFrameEnergyShotgunNanotrasen, BaseC2Contraband ]

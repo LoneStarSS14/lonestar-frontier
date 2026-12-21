@@ -64,7 +64,6 @@
     maxFillLevels: 6
     fillBaseName: fillEva
 
-# LoneStar: Frontier PR #5026
 - type: entity
   categories: [ HideSpawnMenu ] # debloat spawn menu
   id: LockerWallEVAColorCC

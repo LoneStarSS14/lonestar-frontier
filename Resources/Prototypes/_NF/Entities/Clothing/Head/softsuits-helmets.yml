@@ -178,7 +178,6 @@
         color: "#fbe6b8"
   - type: CatWearable # Frontier
 
-# LoneStar: Frontier PR #5026
 - type: entity
   parent: ClothingHeadEVAHelmetWithLightBase
   id: ClothingHeadEVAHelmetCC

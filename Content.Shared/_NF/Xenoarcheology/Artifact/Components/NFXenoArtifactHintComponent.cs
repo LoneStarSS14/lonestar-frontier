@@ -1,4 +1,3 @@
-// LoneStar: Ported from Frontier PR #4978
 using Robust.Shared.GameStates;
 
 namespace Content.Shared._NF.Xenoarchaeology.Artifact.Components;

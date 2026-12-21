@@ -36,7 +36,7 @@ namespace Content.Shared.Voting
             DisplayVotes = buffer.ReadBoolean();
             TargetEntity = buffer.ReadVariableInt32();
 
-            // LoneStar start: Frontier PR #5048
+            // LoneStar start
             var length = buffer.ReadByte();
             buffer.AssertAtLeastSize(length * (sizeof(short) + NetMessageExt.MinSizeOfString));
             Options = new (ushort votes, string name)[length];

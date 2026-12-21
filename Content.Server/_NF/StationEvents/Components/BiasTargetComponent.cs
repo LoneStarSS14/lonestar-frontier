@@ -1,6 +1,6 @@
 namespace Content.Server._NF.StationEvents.Components;
 
-// LoneStar start: Frontier PR #4973
+// LoneStar start
 // A component to bias the direction that objects spawn in.
 // Only the direction relative to 0,0 is considered
 [RegisterComponent]

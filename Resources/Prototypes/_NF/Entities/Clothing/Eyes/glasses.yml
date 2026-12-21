@@ -92,7 +92,6 @@
     action: ActionToggleTray
   - type: TrayScanner
 
-# LoneStar below: Frontier PR #4979
 - type: entity
   parent: [ClothingEyesBase, ShowMedicalIcons]
   id: NFClothingEyesGlassesMesonMedical

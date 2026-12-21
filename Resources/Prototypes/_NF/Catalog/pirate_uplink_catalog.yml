@@ -419,8 +419,6 @@
         tags:
           - PirateUplink
 
-# LoneStar: Frontier PR #4835
-# LoneStar below
 - type: listing
   id: UplinkPirateShotgunAmmoBeanbag
   name:  uplink-pirate-shotgunammobeanbag-name
@@ -485,7 +483,6 @@
         tags:
           - PirateUplink
 
-# LoneStar below
 - type: listing
   id: UplinkPirateRevolverAmmoRubber
   name:  uplink-pirate-revolverammorubber-name
@@ -566,7 +563,6 @@
         tags:
           - PirateUplink
 
-# LoneStar below
 - type: listing
   id: UplinkPirateFlintlockAmmoRubber
   name:  uplink-pirate-flintlockammorubber-name
@@ -941,8 +937,6 @@
   categories:
   - UplinkPirateUtility
 
-# LoneStar: Frontier PR #4867
-# LoneStar below
 - type: listing
   id: UplinkPirateSpyglass
   name:  uplink-pirate-spyglass-name

@@ -65,7 +65,7 @@
   - ToolboxEmergencyNF
   - UtilityBelt
   - ClothingOuterVestTank
-  - BodyBag # LoneStar: Frontier PR #4983
+  - BodyBag
 
 - type: latheRecipePack
   id: NFServiceToolsStatic

@@ -17,7 +17,7 @@
   category: Medium
   group: Expedition
   shuttlePath: /Maps/_NF/Shuttles/Expedition/dragonfly.yml
-  guidebookPage: ShipyardDragonfly # LoneStar: Frontier PR #4963
+  guidebookPage: ShipyardDragonfly
   class:
   - Expedition
   engine:

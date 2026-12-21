@@ -5,7 +5,6 @@ paper-component-action-signed-other = {CAPITALIZE(THE($user))} signs {THE($targe
 
 paper-component-examine-detail-signed-by = {CAPITALIZE(THE($paper))} {CONJUGATE-HAVE($paper)} been signed by: {$stamps}.
 
-# LoneStar: Pet stamp actions from Frontier PR #4762
 ### Pet Stamps
 paper-component-action-stamp-paper-other-isstamp = {CAPITALIZE(THE($user))} stamps {THE($target)}.
 paper-component-action-stamp-paper-self-isstamp = You stamp {THE($target)}.

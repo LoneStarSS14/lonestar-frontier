@@ -20,7 +20,7 @@ public abstract partial class SharedShuttleSystem : EntitySystem
     [Dependency] protected SharedTransformSystem XformSystem = default!;
     [Dependency] private EntityWhitelistSystem _whitelistSystem = default!;
 
-    public const float FTLRange = 5120f;
+    public const float FTLRange = 5120f; // Frontier: 256f<5120f
     public const float FTLBufferRange = 8f;
     public const float TileDensityMultiplier = 0.5f;
 
@@ -203,7 +203,7 @@ public abstract partial class SharedShuttleSystem : EntitySystem
         // This is the already adjusted position
         var targetPosition = mapCoordinates.Position;
 
-        // LoneStar: Reject invalid FTL targets, ported from Frontier PR #4940 (upstream #46577).
+        // Reject invalid FTL targets.
         if (!coordinates.IsValid(EntityManager) || !double.IsFinite(angle.Theta))
         {
             Log.Error($"Found invalid FTL destination with coordinates {coordinates} and angle {angle} for shuttle {shuttleUid}");

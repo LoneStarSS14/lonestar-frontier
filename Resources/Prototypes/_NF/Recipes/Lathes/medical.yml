@@ -106,7 +106,6 @@
     Steel: 25
     Plastic: 100
 
-# LoneStar: Frontier PR #4983
 - type: latheRecipe
   parent: BaseToolRecipe
   id: CraftMedicalDoctorFolder

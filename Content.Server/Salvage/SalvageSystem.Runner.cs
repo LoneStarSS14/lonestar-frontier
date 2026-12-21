@@ -55,7 +55,7 @@ public sealed partial class SalvageSystem
      */
 
     [Dependency] private MobStateSystem _mobState = default!;
-    [Dependency] private GameTicker _gameTicker = default!; // _CS
+    [Dependency] private GameTicker _gameTicker = default!; // Frontier
     [Dependency] private BuckleSystem _buckle = default!;
     [Dependency] private IPlayerManager _players = default!;
     [Dependency] private DamageableSystem _damageable = default!;

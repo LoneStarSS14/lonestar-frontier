@@ -6,7 +6,6 @@
   - NFClothingOuterEVASuitBase
   id: NFDepartmentalEVASuit
   components:
-  # LoneStar below
   - type: Tag
     tags:
     - MonkeyWearable # Arcadia and LVHI bugged for monkeys
@@ -305,7 +304,6 @@
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadEVAHelmetSr
 
-# LoneStar: Frontier PR #5026
 - type: entity
   parent: NFDepartmentalEVASuit
   id: ClothingOuterEVASuitCC
@@ -1312,7 +1310,6 @@
   description: An EVA suit with a built-in helmet commonly issued to boxers in the random corner.
   suffix: Frontier, Randomized colors
   components:
-  # LoneStar below: Frontier PR #5001
   - type: Sprite
     layers:
     - state: icon-base

@@ -1,4 +1,4 @@
-# LoneStar start: Frontier PR #5020
+# LoneStar start
 marking-UndergarmentTopTanktop = Tanktop
 marking-UndergarmentTopTanktop-tanktop = Tanktop
 marking-UndergarmentTopBinder = Binder

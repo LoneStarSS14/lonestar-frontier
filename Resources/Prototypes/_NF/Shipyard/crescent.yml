@@ -18,7 +18,7 @@
   group: Shipyard
   access: Command # LoneStar
   shuttlePath: /Maps/_NF/Shuttles/crescent.yml
-  guidebookPage: ShipyardCrescent # LoneStar: Frontier PR #4963
+  guidebookPage: ShipyardCrescent
   class:
   - Science
   - Chemistry

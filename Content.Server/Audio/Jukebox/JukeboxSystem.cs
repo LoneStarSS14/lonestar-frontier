@@ -9,7 +9,7 @@ using Robust.Shared.Audio.Systems;
 // using Robust.Shared.Player; // LoneStar
 using Robust.Shared.Prototypes;
 using JukeboxComponent = Content.Shared.Audio.Jukebox.JukeboxComponent;
-using Robust.Shared.Random; // Frontier
+using Robust.Shared.Random; // wizden#42210
 using Robust.Shared.Containers; // Frontier
 
 namespace Content.Server.Audio.Jukebox;
@@ -27,8 +27,8 @@ public sealed partial class JukeboxSystem : SharedJukeboxSystem
 
     [Dependency] private IPrototypeManager _protoManager = default!;
     [Dependency] private AppearanceSystem _appearanceSystem = default!;
-    [Dependency] private IRobustRandom _random = default!; // LoneStar
-    [Dependency] private TransformSystem _transform = default!; // LoneStar
+    [Dependency] private IRobustRandom _random = default!; // wizden#42210
+    [Dependency] private TransformSystem _transform = default!; // Frontier
     [Dependency] private UserInterfaceSystem _userInterface = default!; // LoneStar
 
     public override void Initialize()
@@ -42,7 +42,7 @@ public sealed partial class JukeboxSystem : SharedJukeboxSystem
         // SubscribeLocalEvent<JukeboxComponent, JukeboxSetTimeMessage>(OnJukeboxSetTime); // LoneStar
         SubscribeLocalEvent<JukeboxComponent, ComponentInit>(OnComponentInit);
         SubscribeLocalEvent<JukeboxComponent, ComponentShutdown>(OnComponentShutdown);
-        SubscribeLocalEvent<JukeboxComponent, EntRemovedFromContainerMessage>(OnRecordRemoved); // LoneStar
+        SubscribeLocalEvent<JukeboxComponent, EntRemovedFromContainerMessage>(OnRecordRemoved); // Frontier
 
         SubscribeLocalEvent<JukeboxComponent, ComponentStartup>(OnComponentStartup); // Frontier
         SubscribeLocalEvent<JukeboxComponent, PowerChangedEvent>(OnPowerChanged);
@@ -328,6 +328,7 @@ public sealed partial class JukeboxSystem : SharedJukeboxSystem
         return component.State;
     }
 
+    // Frontier
     private void OnRecordRemoved(Entity<JukeboxComponent> entity, ref EntRemovedFromContainerMessage args)
     {
         if (args.Entity != entity.Comp.PlayingRecord)
@@ -335,6 +336,7 @@ public sealed partial class JukeboxSystem : SharedJukeboxSystem
 
         Stop(entity, true);
     }
+    // End Frontier
 
     private bool TryGetRecordForSong(EntityUid jukebox, ProtoId<JukeboxPrototype> song,
         EntityUid? preferredRecord, out EntityUid record)
@@ -379,8 +381,10 @@ public sealed partial class JukeboxSystem : SharedJukeboxSystem
 
     private void SetAudioOffset(JukeboxComponent component)
     {
+        // Frontier: wallmount jukebox
         if (TryComp<TransformComponent>(component.AudioStream, out var xform))
             _transform.SetLocalPosition(component.AudioStream.Value, component.AudioOffset, xform);
+        // End Frontier
     }
 
     private void PlayRecordScratch(Entity<JukeboxComponent> jukebox)

@@ -26,7 +26,7 @@
   category: Large # LoneStar
   group: Expedition
   shuttlePath: /Maps/_NF/Shuttles/Expedition/decadedove.yml
-  guidebookPage: ShipyardDove # LoneStar: Frontier PR #4963
+  guidebookPage: ShipyardDove
   class:
   - Expedition
   - Cargo # Coyote

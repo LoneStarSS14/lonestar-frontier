@@ -18,7 +18,7 @@ namespace Content.Shared.Preferences
         public override void ReadFromBuffer(NetIncomingMessage buffer, IRobustSerializer serializer)
         {
             var length = buffer.ReadVariableInt32();
-            buffer.AssertAtLeastSize(length); // LoneStar: Frontier PR #5048
+            buffer.AssertAtLeastSize(length);
 
             using (var stream = new MemoryStream())
             {

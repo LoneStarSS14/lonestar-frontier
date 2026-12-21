@@ -1,5 +1,5 @@
 using Content.Client.Atmos.EntitySystems;
-using Content.Client.Graphics; // LoneStar: Ported from new-frontiers-14/frontier-station-14#4975.
+using Content.Client.Graphics;
 using Content.Shared.Atmos;
 using Content.Shared.Atmos.Components;
 using Content.Shared.Atmos.EntitySystems;
