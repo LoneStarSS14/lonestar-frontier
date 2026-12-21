@@ -306,7 +306,8 @@ public abstract partial class SharedGunSystem : EntitySystem
                 default:
                     throw new ArgumentOutOfRangeException($"No implemented shooting behavior for {gun.SelectedMode}!");
             }
-        } else
+        }
+        else
         {
             shots = Math.Min(shots, gun.ShotsPerBurstModified - gun.ShotCounter);
         }
@@ -386,18 +387,20 @@ public abstract partial class SharedGunSystem : EntitySystem
         }
 
         // Shoot confirmed - sounds also played here in case it's invalid (e.g. cartridge already spent).
-        Shoot(gunUid, gun, ev.Ammo, fromCoordinates, toCoordinates.Value, out var userImpulse, user, throwItems: attemptEv.ThrowItems);
+        Shoot(gunUid, gun, ev.Ammo, fromCoordinates, toCoordinates.Value, out _, user, throwItems: attemptEv.ThrowItems); // LoneStar: no shooter pushback
         var shotEv = new GunShotEvent(user, ev.Ammo);
         RaiseLocalEvent(gunUid, ref shotEv);
 
-        if (!userImpulse || !TryComp<PhysicsComponent>(user, out var userPhysics))
-            return;
-
-        var shooterEv = new ShooterImpulseEvent();
-        RaiseLocalEvent(user, ref shooterEv);
-
-        if (shooterEv.Push)
-            CauseImpulse(fromCoordinates, toCoordinates.Value, user, userPhysics);
+        // LoneStar start, no shooter pushback
+        // if (!userImpulse || !TryComp<PhysicsComponent>(user, out var userPhysics))
+        //     return;
+        //
+        // var shooterEv = new ShooterImpulseEvent();
+        // RaiseLocalEvent(user, ref shooterEv);
+        //
+        // if (shooterEv.Push)
+        //     CauseImpulse(fromCoordinates, toCoordinates.Value, user, userPhysics);
+        // LoneStar end
     }
 
     public void Shoot(
