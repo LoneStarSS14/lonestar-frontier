@@ -6,9 +6,9 @@
   needName: "Hunger"
   needKind: "Hunger"
   color: "Pink"
-  maxValue: 150 # In starlight this is 50... should we also do 50?
+  maxValue: 100
   minValue: 0
-  minutesFromMaxToMin: 150 # 2.5 hours
+  minutesFromMaxToMin: 180
   startingMinutesWorthOfDecay: 100
   secondsPerUpdate: 1
   alertCategory: "Hunger"

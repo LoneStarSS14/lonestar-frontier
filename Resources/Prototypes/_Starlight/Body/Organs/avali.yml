@@ -13,6 +13,7 @@
       - Crayon
       - Paper
       - AvianFood
+    isSpecialDigestibleExclusive: false # LoneStar
   - type: SolutionContainerManager
     solutions:
       stomach:

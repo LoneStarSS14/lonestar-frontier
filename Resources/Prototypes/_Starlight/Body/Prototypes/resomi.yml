@@ -22,7 +22,7 @@
       organs:
         heart: OrganResomiHeart # Starlight
         lungs: OrganResomiLungs
-        stomach: OrganResomiStomach
+        stomach: OrganAvaliStomach # LoneStar, Temp fix.
         liver: OrganResomiLiver
         kidneys: OrganResomiKidneys
         # Coyote: No null

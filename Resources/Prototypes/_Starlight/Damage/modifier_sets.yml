@@ -1,6 +1,6 @@
 - type: damageModifierSet
   id: Avali # Not as good as thick fur like the vulps, but still rather insulating.
   coefficients:
-    Cold: 0.6
-    Heat: 1.4
+    Cold: 0.7 # LoneStar
+    Heat: 1.25 # LoneStar
   ignoreArmorPierceFlags: All # Goobstation

@@ -106,7 +106,7 @@
         Blunt: 2
         Slash: 3
   - type: Damageable
-    damageModifierSet: Vulpkanin
+    damageModifierSet: Rodentia
   - type: Butcherable
     spawned:
     - id: FoodMeatRat
