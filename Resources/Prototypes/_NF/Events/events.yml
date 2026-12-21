@@ -2,14 +2,14 @@
   id: NFBasicCalmEventsTable
   table: !type:AllSelector # we need to pass a list of rules, since rules have further restrictions to consider via StationEventComp
     children:
-#    - id: NFBreakerFlip # this suffocates people :c
-#    - id: NFIonStorm # Coyote: Edit This currently results in unfixable ion laws and drone lawset
+    # - id: NFBreakerFlip # LoneStar, too annoying to log in to every APC being off, re-enable if ever made to only affect ships with active players.
+    # - id: NFIonStorm # LoneStar, ruins borg players, they are not played by laws here.
     - id: NFPowerGridCheck
     - id: NFRandomSentience
     - id: NFSolarFlare
     - id: NFVentClog
-    - id: NFBluespaceCargoCrate
-    - id: NFBluespaceMcCargoCrate
+    # - id: NFBluespaceCargoCrate # LoneStar, waiter waiter, more crates compressed under my table, and garbage i will never use.
+    # - id: NFBluespaceMcCargoCrate # LoneStar, food is abundant, broken mc cargos already come by enough.
     - id: NFBluespaceSyndicateCrate
     - id: NFBluespaceBrokenMcDelivery
     - id: NFSmugglingFax
