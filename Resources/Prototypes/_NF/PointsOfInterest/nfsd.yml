@@ -40,13 +40,15 @@
           stationDescription: 'frontier-lobby-nfsd-description'
           lobbySortOrder: 2
         - type: StationJobs
-          availableJobs: # LoneStar v
+          availableJobs:
+            # LoneStar start
             LSChiefRanger: [ 2, 2 ]
             LSEnforcer: [ 5, 5 ]
             LSRetrievalOfficer: [ 5, 5 ]
-            LSDetective: [ 1, 1 ] # LoneStar
+            LSDetective: [ 1, 1 ]
             LSCorpsman: [ 5, 5 ]
             LSClerk: [ -1, -1 ]
+            # LoneStar end
         - type: StationDeadDropReporting
           messageSet: Nfsd
         - type: StationDeadDropHintExempt
