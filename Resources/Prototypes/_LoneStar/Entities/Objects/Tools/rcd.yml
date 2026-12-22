@@ -47,6 +47,8 @@
     - BulbLight
     # Decals
     - Catwalk
+    - CatwalkHazard
+    - PirateCatwalkHazard
     # Tiles
     - Plating
     - PlatingCornerNE
@@ -114,6 +116,7 @@
     - BulbLight
     # Decals
     - Catwalk
+    - CatwalkHazard
     # Tiles
     - Plating
     - PlatingCornerNE
