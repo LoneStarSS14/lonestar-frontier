@@ -1,6 +1,6 @@
 # _CS Start
 ## UI
-bank-atm-menu-title = NT Galactic Bank
+bank-atm-menu-title = Galactic Bank
 bank-atm-menu-balance-label = Balance:{" "}
 bank-atm-menu-no-bank = No Bank Account!
 bank-atm-menu-withdraw-button = Withdraw

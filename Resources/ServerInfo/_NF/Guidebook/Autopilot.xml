@@ -15,7 +15,7 @@
   To engage the autopilot:
 
   1. Open the [color=#a4885c]shuttle console[/color] in your cockpit.
-  2. Select a target destination on the radar (such as a POI, station, or another ship).
+  2. Set a target destination on the radar (such as a POI, station, or another ship).
   3. Click the [color=#a4885c]"Enable Autopilot"[/color] button at the top of the console right click menu.
 
   Once engaged, the autopilot will:
@@ -34,5 +34,4 @@
   - The autopilot cannot dock for you - you must manually dock when you reach your destination
   - Always monitor your shuttle while autopilot is active
   - The autopilot may not react to sudden threats or changes in the environment
-  - Announce your intended route over the traffic channel ([color=#CC6633]:d[/color]) before engaging autopilot for long journeys
 </Document>
