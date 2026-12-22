@@ -8,9 +8,12 @@
       steps:
       - material: Steel
         amount: 3
+        doAfter: 1 
       - material: MetalRod
         amount: 5
+        doAfter: 1
       - material: CableHV
         amount: 2
+        doAfter: 1
   - node: flatpack
     entity: SolarAssemblyFlatpack

@@ -73,9 +73,7 @@
   result: SolarAssemblyFlatpack
   completetime: 1.5 # Completes quickly - you need a lot of the things
   materials:
-    Steel: 500
-    Silver: 100
-    Gold: 50
+    Steel: 700 #lonestar: 500>700 steel, removed gold and silver cause hand recipe is around 7 steel
 
 - type: latheRecipe
   id: GasDepositLocator
