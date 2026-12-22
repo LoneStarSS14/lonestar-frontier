@@ -65,7 +65,7 @@
     supplyRampTolerance: 500
     supplyRampRate: 500
   - type: NFSolarPanel # Frontier: SolarPanel<NFSolarPanel (grid-based tracking)
-    maxSupply: 1750 # Lonestar: 1000 > 1750 To improve viability
+    maxSupply: 2000 # Lonestar: 1000 > 2000 To improve viability
   - type: Sprite
     sprite: Structures/Power/Generation/solar_panel.rsi
     state: solar_panel_plasma
@@ -108,7 +108,7 @@
     supplyRampTolerance: 500
     supplyRampRate: 500
   - type: NFSolarPanel # Frontier: SolarPanel<NFSolarPanel (grid-based tracking)
-    maxSupply: 2500 # Lonestar: 1500 > 2500 To improve viability
+    maxSupply: 3000 # Lonestar: 1500 > 3000 To improve viability
   - type: Sprite
     sprite: Structures/Power/Generation/solar_panel.rsi
     state: solar_panel_uranium

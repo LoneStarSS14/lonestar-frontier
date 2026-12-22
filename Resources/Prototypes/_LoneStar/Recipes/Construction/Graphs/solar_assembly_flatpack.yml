@@ -1,0 +1,16 @@
+- type: constructionGraph
+  id: SolarAssemblyFlatpack
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: flatpack
+      steps:
+      - material: Steel
+        amount: 3
+      - material: MetalRod
+        amount: 5
+      - material: CableHV
+        amount: 2
+  - node: flatpack
+    entity: SolarAssemblyFlatpack
