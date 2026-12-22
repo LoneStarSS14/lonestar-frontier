@@ -4,7 +4,9 @@ using System.Linq;
 using System.Numerics;
 using Content.Client.ContextMenu.UI;
 using Content.Client.Examine;
+using Content.Client.Guidebook.RichText; // LoneStar
 using Content.Client.Guidebook.Richtext;
+using Content.Client.UserInterface.ControlExtensions; // LoneStar
 using Content.Client.Verbs.UI;
 using Content.Shared.Input;
 using Content.Shared.Tag;
@@ -22,6 +24,7 @@ namespace Content.Client.Guidebook.Controls;
 /// <summary>
 ///     Control for embedding an entity into a guidebook/document. This is effectively a sprite-view that supports
 ///     examination, interactions, and captions.
+///     An optional Link attribute opens a guidebook entry when clicked. <!-- LoneStar -->
 /// </summary>
 [GenerateTypedNameReferences]
 public sealed partial class GuideEntityEmbed : BoxContainer, IDocumentTag
@@ -74,6 +77,9 @@ public sealed partial class GuideEntityEmbed : BoxContainer, IDocumentTag
     protected override void KeyBindDown(GUIBoundKeyEventArgs args)
     {
         base.KeyBindDown(args);
+        if (args.Handled) // LoneStar
+            return; // LoneStar
+
         // get an entity associated with this element
         var entity = Sprite?.Owner;
 
@@ -169,6 +175,26 @@ public sealed partial class GuideEntityEmbed : BoxContainer, IDocumentTag
 
         if (args.TryGetValue("Interactive", out var interactive))
             Interactive = bool.Parse(interactive);
+
+        // LoneStar start
+        if (args.TryGetValue("Link", out var link))
+        {
+            DefaultCursorShape = CursorShape.Hand;
+            OnKeyBindDown += ev =>
+            {
+                if (ev.Function != EngineKeyFunctions.UIClick)
+                    return;
+
+                if (this.TryGetParentHandler<ILinkClickHandler>(out var handler))
+                {
+                    handler.HandleClick(link);
+                    ev.Handle();
+                }
+                else
+                    _sawmill.Warning("No valid guidebook link handler found.");
+            };
+        }
+        // LoneStar end
 
         if (args.TryGetValue("Rotation", out var rotation))
         {
