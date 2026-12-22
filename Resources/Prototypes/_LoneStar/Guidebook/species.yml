@@ -1,0 +1,41 @@
+- type: guideEntry
+  id: BasicSpecies
+  name: guide-entry-basic-species
+  text: "/ServerInfo/_LoneStar/Guidebook/Mobs/SpeciesGroup.xml"
+  children:
+    - Anthromorph # Coyote
+    - Arachnid
+    - Dwarf # Note: Frontier changes inside
+    - Felinid # DeltaV
+    - Feroxi # Flooftier
+    - Human
+    - Ovinia # Den
+    - Reptilian
+    - Rodentia # Flooftier
+    - Tajaran # EE
+    - Vulpkanin # DeltaV
+
+- type: guideEntry
+  id: AdvancedSpecies
+  name: guide-entry-advanced-species
+  text: "/ServerInfo/_LoneStar/Guidebook/Mobs/SpeciesGroup.xml"
+  children:
+    - Chitinid # DeltaV
+    - Diona # Note: Frontier changes inside
+    - Goblin # Frontier
+    - Harpy # DeltaV
+    - Moth
+    - Oni # DeltaV
+    - SlimePerson
+    - Shadekin # Starlight
+
+- type: guideEntry
+  id: ChallengingSpecies
+  name: guide-entry-challenging-species
+  text: "/ServerInfo/_LoneStar/Guidebook/Mobs/SpeciesGroup.xml"
+  children:
+    - Avali # Starlight
+    - IPC
+    - Resomi # Starlight
+    - Sheleg # Frontier
+    - Vox

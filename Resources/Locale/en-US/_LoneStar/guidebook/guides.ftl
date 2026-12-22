@@ -27,3 +27,8 @@ guide-entry-sop-sector-command-secretary = Secretary
 
 # Nash Staff
 guide-entry-sop-nash-staff-station-guard = Station Guard
+
+# Species
+guide-entry-basic-species = Basic Species
+guide-entry-advanced-species = Advanced Species
+guide-entry-challenging-species = Challenging Species
