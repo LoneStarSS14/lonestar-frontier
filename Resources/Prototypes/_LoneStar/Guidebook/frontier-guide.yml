@@ -1,0 +1,7 @@
+- type: guideEntry
+  id: NF14Misc
+  name: guide-entry-nf14-misc
+  text: "/ServerInfo/_NF/Guidebook/NewFrontier14.xml"
+  children:
+    - BloodCultStavesGuide
+    - WizardStavesGuide

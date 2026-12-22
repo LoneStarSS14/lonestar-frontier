@@ -40,3 +40,6 @@ guide-entry-lore-tsf = Trans Solar Federation
 guide-entry-lore-solarian-navy = Solarian Navy
 guide-entry-lore-lsrd = Lone Star Rangers Division
 guide-entry-lore-freelancers-guild = Freelancers Guild
+
+# NF14
+guide-entry-nf14-misc = Misc.
