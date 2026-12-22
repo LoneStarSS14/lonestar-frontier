@@ -11,6 +11,7 @@
   filterEnabled: False
 
 - type: guideEntry
+  abstract: true # LoneStar
   id: ArchetypesRangedWeapons
   name: guide-entry-weapons-ranged-archetypes
   text: "/ServerInfo/_NF/Guidebook/Weapons/ArchetypesRangedWeapons.xml"

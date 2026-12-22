@@ -9,14 +9,16 @@ This section will explain most the common terminology used on the server both in
 
   ## Levels of Chat
   - IC (In Character): All conversation in world and in game, taking into consideration the lore and rp other players are having.
-  - OOC (Out Of Character): All conversation with knowledge outside the game and themes that do not take inside the game universe (disabled mid round).
+  - OOC (Out Of Character): All conversation with knowledge outside the game and themes that do not take inside the game universe (OOC is typically disabled mid round).
   - LOOC (Local Out Of Character): Same as OOC but spans the range of only your character.
+  - SOOC (Ship Out Of Character): Same as LOOC, but spans shortband radio range and says which ship the message comes from.
+  - SLOOC (Subtle Out Of Character): Same as LOOC, but can only be heard by other physical players within 1 tile of you.
 
   ## Metacommunications
   The sharing of ingame information trough outside communications like VC(Voice Chat), discord or any other means.
 
   ## POI
-  Acronym for Point Of Interest, it is used for every station that spawns at the start of the round and acts as a meeting point where shuttles can dock at, examples being Tinnia's, Frontier Outpost, The Pit, Medical Dispatch and so on.
+  Acronym for Point Of Interest, it is used for every station that spawns at the start of the round and acts as a meeting point where shuttles can dock at, examples being Tinnia's, Nash Station, The Pit, Medical Dispatch and so on.
 
   ## SSD (Sudden Sleep Disease)
   IC term for going AFK or disconnecting from the game, it is considered for them to still be alive and should be roleplayed as any sleeping being.
@@ -26,5 +28,8 @@ This section will explain most the common terminology used on the server both in
 
   ## UIV
   Unidentified Vessel, a ship with no designation that is part of either a criminal or more dangerous organization not affiliated with Nanotrasen.
+
+  ## TSF / ColComm
+  The Trans Solar Federation / ColComm is the servers version of Central Command, the company that invested and has leading say over the sector, often usually used to refer to the admins IC.
 
 </Document>
