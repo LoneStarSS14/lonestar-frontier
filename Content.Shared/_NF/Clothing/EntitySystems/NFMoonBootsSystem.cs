@@ -19,6 +19,7 @@ public sealed partial class SharedNFMoonBootsSystem : EntitySystem
     [Dependency] private ItemToggleSystem _toggle = default!;
     [Dependency] private SharedContainerSystem _container = default!;
     [Dependency] private SharedItemSystem _item = default!;
+    [Dependency] private SharedGravitySystem _gravity = default!; // LoneStar
 
     public override void Initialize()
     {
@@ -59,6 +60,8 @@ public sealed partial class SharedNFMoonBootsSystem : EntitySystem
 
     public void UpdateMoonbootEffects(EntityUid user, Entity<NFMoonBootsComponent> ent, bool state)
     {
+        _gravity.RefreshWeightless(user); // LoneStar
+
         if (state)
             _alerts.ShowAlert(user, ent.Comp.MoonBootsAlert);
         else
