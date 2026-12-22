@@ -231,6 +231,7 @@
     Heat: 1.25
     Poison: 0.0
     Radiation: 0.0
+  ignoreArmorPierceFlags: All # Goobstation
 
 # immune to everything except physical and heat damage
 - type: damageModifierSet
