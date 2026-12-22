@@ -8,9 +8,9 @@
   ## Racial Features
 
   ### Damage Modifiers
-  - Takes 30% more Blunt.
-  - Takes 15% more Slash.
-  - Takes 15% more Pierce.
+  - Takes 30% more Blunt damage.
+  - Takes 15% more Slash damage.
+  - Takes 15% more Pierce damage.
 
   ### Diet
   - Can eat raw meat.
@@ -23,7 +23,7 @@
   ### Benefits
   - Can fit in duffelbags.
   - Can rummage in disposal chutes to dig up trash.
-  - Can store small items in a 2x2 storage (their mouth), using this space muffles their speech (items are dropped if attacked stunned or shoved.)
+  - Can store small items in a 2x2 storage (their mouth), using this space muffles their speech (items are dropped if attacked, stunned, or shoved.)
   - Can sneak underneath table-like objects.
 
   ### Drawbacks

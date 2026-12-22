@@ -12,9 +12,9 @@
   ## Racial Features
 
   ### Damage Modifiers
-    Takes 20% more Brute.
-    Takes 25% less Poison.
-    Takes 10% less Caustic.
+  - Takes 20% more Brute damage.
+  - Takes 25% less Poison damage.
+  - Takes 10% less Caustic damage.
 
   ### Diet
   - No notable dietary differences from Humans.
@@ -31,6 +31,6 @@
 
   ### Drawbacks
   - Always triggers mousetraps when stepped over.
-  - Inherently scream when sprayed with water.
+  - Inherently screams when sprayed with water.
 
 </Document>

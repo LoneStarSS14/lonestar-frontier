@@ -8,10 +8,10 @@
   ## Racial Features
 
   ### Damage Modifiers
-  - Takes 80% less Radiation
-  - Takes 10% less Brute.
-  - Takes 10% more Cold.
-  - Takes 15% more Shock.
+  - Takes 80% less Radiation damage.
+  - Takes 10% less Brute damage.
+  - Takes 10% more Cold damage.
+  - Takes 15% more Shock damage.
 
   ### Diet
   - Can eat raw meat.
@@ -20,10 +20,10 @@
   - Weighs 20% more than an equally sized Human.
 
   ### Benefits
-  - Recoveres radiation passively, but it must be purged from their systems in the form of a small rock [color=#ff0f0f]WARNING:The Chitzite they expel is slightly radioactive [/color].
+  - Recovers radiation passively, but it must be purged from their systems in the form of a small rock [color=#ff0f0f]WARNING: The Chitzite they expel is slightly radioactive [/color].
 
   ### Drawbacks
-  - Regular syringes can not be used on them.
+  - Regular syringes cannot be used on them.
   - Is inhibited by cold temperatures more heavily.
 
 </Document>
