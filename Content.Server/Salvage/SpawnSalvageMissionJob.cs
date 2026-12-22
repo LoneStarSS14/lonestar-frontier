@@ -33,16 +33,16 @@ using Robust.Shared.Random;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Content.Server.Shuttles.Components;
-// _CS Start: shared objective radar blips
-using Content.Server._NF.Radar;
-using Content.Server._NF.Salvage.Expeditions; // _CS
-using Content.Server.Station.Systems; // _CS
 using Content.Server.Shuttles.Systems;
-using Content.Server._NF.Salvage.Expeditions.Structure; // _CS
-using Content.Shared.NPC.Prototypes;
-using Content.Shared._NF.Radar;
-using Content.Shared.Station.Components; // Frontier
-// _CS End: shared objective radar blips
+using Content.Server._NF.Radar; // CS
+using Content.Server.Station.Systems; // Frontier
+using Content.Server._NF.Salvage.Expeditions.Structure; // Frontier
+using Content.Server._NF.Salvage.Expeditions; // Frontier
+using Content.Server.Station.Components; // Frontier
+using Content.Shared._NF.Atmos.Components; // Frontier
+using Content.Shared.NPC.Prototypes; // CS
+using Content.Shared._NF.Radar; // CS
+using Content.Shared.Station.Components; // LoneStar
 
 namespace Content.Server.Salvage;
 
@@ -176,6 +176,7 @@ public sealed class SpawnSalvageMissionJob : Job<bool>
             mapUid,
             _entManager.System<SharedSalvageSystem>().GetFTLName(_prototypeManager.Index(SalvageSystem.PlanetNames), _missionParams.Seed));
         _entManager.AddComponent<FTLBeaconComponent>(mapUid);
+        _entManager.EnsureComponent<AtmosDisabledMapComponent>(mapUid); // Frontier: disable atmos devices on exped map
 
         // Saving the mission mapUid to a CD is made optional, in case one is somehow made in a process without a CD entity
         if (CoordinatesDisk.HasValue)

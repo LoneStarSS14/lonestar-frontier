@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Reflection;
 using Robust.Shared.Localization;
 using Robust.Shared.Toolshed;
+using Robust.UnitTesting; // LoneStar
 
 namespace Content.IntegrationTests.Tests.Toolshed;
 
@@ -19,7 +20,7 @@ public sealed class LocTest : ToolshedTest
         var locStrings = new HashSet<string>();
 
         var ignored = new HashSet<Assembly>()
-            {typeof(LocTest).Assembly, typeof(Robust.UnitTesting.Shared.Toolshed.LocTest).Assembly};
+            {typeof(LocTest).Assembly, typeof(RobustIntegrationTest).Assembly}; // LoneStar
 
         await Server.WaitAssertion(() =>
         {

@@ -16,9 +16,10 @@ using Content.Shared.Timing; // Frontier
 using Content.Shared.Access.Systems; // Frontier
 using Content.Shared.Verbs; // Frontier
 using Content.Shared.Ghost; // Frontier
-using Content.Shared.IdentityManagement.Components; // Coyote
-using Content.Shared.Mind.Components; // Coyote
-using Content.Shared.Roles; // Coyote
+using Content.Shared.IdentityManagement; // RMC14
+using Content.Shared.IdentityManagement.Components; // RMC14
+using Content.Shared.Mind.Components; // RMC14
+using Content.Shared.Roles; // RMC14
 
 namespace Content.Shared.Paper;
 
@@ -40,6 +41,7 @@ public sealed class PaperSystem : EntitySystem
     private const int StampLimit = 100; // Frontier: limits on total stamps on a page (should be able to get a signature from everybody on the server on a page)
     private static readonly ProtoId<TagPrototype> NFPaperStampProtectedTag = "NFPaperStampProtected"; // Frontier
     private static readonly ProtoId<TagPrototype> NFWriteIgnoreUnprotectedStampsTag = "NFWriteIgnoreUnprotectedStamps"; // Frontier
+    [Dependency] private readonly SharedIdentitySystem _identitySystem = default!; // RMC14
 
     private static readonly ProtoId<TagPrototype> WriteIgnoreStampsTag = "WriteIgnoreStamps";
     private static readonly ProtoId<TagPrototype> WriteTag = "Write";
@@ -61,7 +63,7 @@ public sealed class PaperSystem : EntitySystem
         SubscribeLocalEvent<RandomPaperContentComponent, MapInitEvent>(OnRandomPaperContentMapInit);
 
         SubscribeLocalEvent<ActivateOnPaperOpenedComponent, PaperWriteEvent>(OnPaperWrite);
-        SubscribeLocalEvent<PaperComponent, PaperSignatureRequestMessage>(OnSignatureRequest); // Coyote
+        SubscribeLocalEvent<PaperComponent, PaperSignatureRequestMessage>(OnSignatureRequest); // RMC14
 
         _paperQuery = GetEntityQuery<PaperComponent>();
     }
@@ -318,6 +320,7 @@ public sealed class PaperSystem : EntitySystem
         {
             entity.Comp.StampedBy.Add(stampInfo);
 
+            // Begin RMC14
             // Clean unfilled form and signature tags when stamping to finalize the document
             var cleanedContent = CleanUnfilledTags(entity.Comp.Content);
             if (cleanedContent != entity.Comp.Content)
@@ -325,6 +328,7 @@ public sealed class PaperSystem : EntitySystem
                 SetContent(entity, cleanedContent);
             }
 
+            // End RMC14
             Dirty(entity);
             if (entity.Comp.StampState == null && TryComp<AppearanceComponent>(entity, out var appearance))
             {
@@ -408,7 +412,8 @@ public sealed class PaperSystem : EntitySystem
             {
                 TrySign((uid, component), args.User, args.Using.Value);
             },
-            Text = Loc.GetString("paper-component-verb-sign")
+            Text = Loc.GetString("paper-component-verb-sign"),
+            Priority = 3 // Higher than edible verbs
             // Icon = Don't have an icon yet. Todo for later.
         };
         args.Verbs.Add(verb);
@@ -494,7 +499,7 @@ public sealed class PaperSystem : EntitySystem
         _uiSystem.SetUiState(entity.Owner, PaperUiKey.Key, new PaperBoundUserInterfaceState(entity.Comp.Content, entity.Comp.StampedBy, entity.Comp.Mode));
     }
 
-    // Coyote: Port in fillable forms from RMC
+    // Begin RMC14
     private void OnSignatureRequest(Entity<PaperComponent> entity, ref PaperSignatureRequestMessage args)
     {
         var signature = GetPlayerSignature(args.Actor);
@@ -511,6 +516,7 @@ public sealed class PaperSystem : EntitySystem
     private string GetPlayerSignature(EntityUid player)
     {
         var name = string.Empty;
+        var rank = string.Empty;
         var role = string.Empty;
 
         // Get the identity entity (ID card, etc.)
@@ -536,8 +542,17 @@ public sealed class PaperSystem : EntitySystem
             }
         }
 
-        string? signature;
-        if (!string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
+        // Format: "Rank Name, Role" or fallback combinations
+        var signature = string.Empty;
+        if (!string.IsNullOrEmpty(rank) && !string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
+        {
+            signature = $"{rank} {name}, {role}";
+        }
+        else if (!string.IsNullOrEmpty(rank) && !string.IsNullOrEmpty(name))
+        {
+            signature = $"{rank} {name}";
+        }
+        else if (!string.IsNullOrEmpty(name) && !string.IsNullOrEmpty(role))
         {
             signature = $"{name}, {role}";
         }
@@ -574,7 +589,6 @@ public sealed class PaperSystem : EntitySystem
 
         return text;
     }
-
     /// <summary>
     /// Removes any unfilled [form] and [signature] tags, and converts [check] tags to ☐.
     /// Called when the paper is stamped to finalize the document.
@@ -587,7 +601,7 @@ public sealed class PaperSystem : EntitySystem
                   .Replace("[signature]", string.Empty)
                   .Replace("[check]", "☐");
     }
-    // Coyote End
+    // End RMC14
 }
 
 /// <summary>

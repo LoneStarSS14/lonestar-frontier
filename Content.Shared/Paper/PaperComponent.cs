@@ -68,8 +68,7 @@ public sealed partial class PaperComponent : Component
             Text = text;
         }
     }
-
-    // Coyote: Ports in fillable forms from RMC
+    // Begin RMC14
     [Serializable, NetSerializable]
     public sealed class PaperSignatureRequestMessage : BoundUserInterfaceMessage
     {
@@ -80,7 +79,7 @@ public sealed partial class PaperComponent : Component
             SignatureIndex = signatureIndex;
         }
     }
-    // Coyote End
+    // End RMC14
 
     [Serializable, NetSerializable]
     public enum PaperUiKey

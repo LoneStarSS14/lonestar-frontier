@@ -2,7 +2,7 @@
   id: RadiationCollector
   name: radiation collector
   suffix: Empty tank
-  description: A machine that collects radiation and turns it into power. Requires plasma gas to function.
+  description: A machine that collects radiation and turns it into power. Requires Plasma, Frezon, or Tritium gas to function. # Lonestar: Updated description to include Frezon and Tritium as reactants.
   placement:
     mode: SnapgridCenter
   components:
@@ -60,12 +60,21 @@
     chargeModifier: 15000
     radiationReactiveGases:
       - reactantPrototype: Plasma
+        ##Lonestar Start
+        powerGenerationEfficiency: 0.8
+        reactantBreakdownRate: 0.000003 #Lonestar: 32537 > 3. Doesn't need to be exact
+                   # Lonestar: 0.000003 is around 8 hours.
+      - reactantPrototype: Tritium
+        powerGenerationEfficiency: 1.2
+                   # Lonestar: 1.2 to make Tritium reward for taking the time to make trit.
+        reactantBreakdownRate: 0.0000015
+                   # Lonestar: 0.0000015 is around 16 hours.
+      - reactantPrototype: Frezon
         powerGenerationEfficiency: 1
-        reactantBreakdownRate: 0.0000032537
-        # Coyote: edit - Adjusted to have a halflife of 8 hours. Math is as follows with current values: 2 moles, 7.4 rads, 0.0001 reactantbreakdown rate (old value)
-        # f(t)=2e^(-7.4*0.0001*t)
-        # 0.0001 only has a half life of 15 minutes. Readjusting to 8 hours.
-        # reactantBreakdownRate = ln(0.5)/(-7.4*8*60*60) = 0.00000325237
+                   # Lonestar: 1 to make Frezon reward for taking the time to make it but for time instead of money.
+        reactantBreakdownRate: 0.000001
+                   # Lonestar: 0.000001 is around 24 hours.
+        ## Lonestar End
   - type: RadiationReceiver
   - type: PowerSupplier
   - type: Anchorable

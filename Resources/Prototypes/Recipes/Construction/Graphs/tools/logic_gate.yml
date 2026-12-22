@@ -1,4 +1,4 @@
-- type: constructionGraph
+﻿- type: constructionGraph
   id: LogicGate
   start: start
   graph:
@@ -46,14 +46,10 @@
         doAfter: 1
     - to: memory_cell
       steps:
-      - machinePart: Manipulator # LoneStar: use existing machinePart serializer
-        store: machine_parts
+      - part: Manipulator # Frontier
+        store: machine_parts # Frontier
         amount: 2
-        name: machine-part-name-manipulator
-        icon:
-          sprite: _NF/Objects/Misc/stock_parts.rsi
-          state: micro_mani
-        doAfter: 1
+        doAfter: 1 #Frontier
       - material: Cable
         amount: 2
         doAfter: 1

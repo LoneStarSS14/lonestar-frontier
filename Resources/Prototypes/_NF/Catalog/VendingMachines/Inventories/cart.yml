@@ -9,6 +9,7 @@
     MercenaryPDA: 4294967295
     ContractorIDCard: 4294967295
     ClothingHeadsetGrey: 4294967295
+    NFClothingWristsetContractorCommonAlt: 4294967295 #infinite
     RubberStampSecretary: 4294967295 # LoneStar
     RubberStampCaptain: 4294967295
     RubberStampApproved: 4294967295
@@ -48,6 +49,9 @@
     ClothingHeadsetNfsdBrownCommon: 4294967295 #infinite
     ClothingHeadsetNfsdCreamCommon: 4294967295 #infinite
     ClothingHeadsetNfsdGreenCommon: 4294967295 #infinite
+    NFClothingWristsetNfsdBrownCommon: 4294967295 #infinite
+    NFClothingWristsetNfsdGreenCommon: 4294967295 #infinite
+    NFClothingWristsetNfsdCreamCommon: 4294967295 #infinite
     NFPrisonerPDA: 4294967295 #infinite
     NFPrisonerIDCard: 4294967295 #infinite
     ClothingHeadsetPrison: 4294967295 #infinite
