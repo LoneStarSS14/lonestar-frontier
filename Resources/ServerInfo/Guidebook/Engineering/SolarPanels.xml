@@ -12,7 +12,7 @@
 
   Because of this, you might see some panels generating 0 W of power, while others generate a lot more.
   This is because your grid or another is occluding some panels.
-  To fix this either move your ship or rotate it towards the sun and make sure nothing is inbetween you or the sun.
+  To fix this to fix this, move your ship so that nothing is in between your panels and the sunlight.
 
   ## Construction
 
@@ -22,7 +22,7 @@
     <GuideEntityEmbed Entity="SheetGlass10" Caption=""/>
   </Box>
 
-  You can either make solar assemblies by hand, or create them in a engineering fabricator.
+  You can either make solar assemblies by hand, or create them at a engineering fabricator.
   
   ## Repairs
   Solar panels can sometimes be damaged, and require repair.
@@ -41,9 +41,9 @@
 
   At shuttle purchase, solar panels are misaligned and must be aligned with the solar control computer to start generating power.
 
-  If panels are making 0 W of power, they are blocked by your grid, or another.
+  If panels are making 0 W of power, they are blocked by your grid, or a exterior grid / station.
 
-  If you are making them from scratch, you will need to run a line of [color=orange]HV wire[/color] from your smes's or substation to a exterior lattice or tile that you have the solar panels on.
+  If you are making them from scratch, you will need to run a line of [color=orange]HV cable[/color] from your SMES or substation to a exterior lattice or tile that you have the solar panels on.
 
   Aswell as its best practice to add solars on all sides so your ship doesn't block all of the panels at the same time.
 
@@ -58,7 +58,7 @@
     <GuideEntityEmbed Entity="SolarPanelUranium" Caption=""/>
   </Box>
 
-  This can be done by prying it off with a crowbar, it may then be replaced may then be replaced with plasma or uranium glass sheets.
+  This can be done by prying it off with a crowbar, it may then be replaced with plasma or uranium glass sheets.
   While [color=lightblue]glass[/color] solar panels generate [color=lightblue]1 kW[/color] of power,
   [color=purple]Plasma[/color] and [color=green]Uranium[/color] solar panels generate [color=purple] 2 kW[/color] and [color=green] 3 kW[/color] of power respectively.
   They also are much tougher than regular solar panels.
