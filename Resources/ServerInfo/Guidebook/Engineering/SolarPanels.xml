@@ -12,7 +12,7 @@
 
   Because of this, you might see some panels generating 0 W of power, while others generate a lot more.
   This is because your grid or another is occluding some panels.
-  To fix this to fix this, move your ship so that nothing is in between your panels and the sunlight.
+  To fix this, move your ship so that nothing is in between your panels and the sunlight.
 
   ## Construction
 
@@ -41,7 +41,7 @@
 
   At shuttle purchase, solar panels are misaligned and must be aligned with the solar control computer to start generating power.
 
-  If panels are making 0 W of power, they are blocked by your grid, or a exterior grid / station.
+  If panels are making 0 W of power, they are blocked by your grid, or an exterior grid / station.
 
   If you are making them from scratch, you will need to run a line of [color=orange]HV cable[/color] from your SMES or substation to a exterior lattice or tile that you have the solar panels on.
 
