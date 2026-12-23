@@ -706,12 +706,6 @@
       weight: 0.01
     - id: WallRockChromiteSilver
       weight: 0.01
-    # Aurora's Song start
-    - id: ASWallRockChromiteMnemolith
-      weight: 0.09
-    - id: ASWallRockChromiteEidolite
-      weight: 0.02
-    # Aurora's Song end
     - id: WallRockChromitePlasma
       weight: 0.04
     - id: WallRockChromiteUranium
@@ -726,6 +720,10 @@
       weight: 0.0025
     - id: NFChromiteElementalSpawner
       weight: 0.05
+    - id: ASWallRockChromiteMnemolith # AS
+      weight: 0.09
+    - id: ASWallRockChromiteEidolite # AS
+      weight: 0.02
 
 - type: entity
   id: NFChromiteMineralSoft

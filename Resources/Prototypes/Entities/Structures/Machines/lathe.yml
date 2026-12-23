@@ -752,7 +752,7 @@
       whitelist:
         tags:
           - Ore
-          - Ingot # Aurora's Song - Allow gold and silver bars to be alloyed into electrum.
+          - Ingot # Aurora's Song
     - type: Lathe
       idleState: icon
       runningState: building

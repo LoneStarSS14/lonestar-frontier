@@ -219,13 +219,6 @@
     - node: TableWood
       entity: TableWood
       edges:
-        # Aurora's Song start
-        - to: SomberTable
-          steps:
-            - material: ElectrumScrap
-              amount: 1
-              doAfter: 1
-        # Aurora's Song end
         - to: TableFrame
           completed:
             - !type:SpawnPrototype
@@ -290,6 +283,12 @@
           steps:
             - material: WoodPlank
               amount: 2
+              doAfter: 1
+
+        - to: SomberTable # AS
+          steps:
+            - material: ElectrumScrap
+              amount: 1
               doAfter: 1
 
     - node: TableCarpet
@@ -439,13 +438,6 @@
     - node: CounterWood
       entity: TableCounterWood
       edges:
-        # Aurora's Song start
-        - to: SomberCounter
-          steps:
-            - material: ElectrumScrap
-              amount: 1
-              doAfter: 1
-        # Aurora's Song end
         - to: CounterWoodFrame
           completed:
             - !type:SpawnPrototype
@@ -454,6 +446,24 @@
           steps:
             - tool: Prying
               doAfter: 1
+
+        - to: SomberCounter # AS
+          steps:
+            - material: ElectrumScrap
+              amount: 1
+              doAfter: 1
+
+    - node: TableXeno
+      entity: TableXeno
+      edges:
+      - to: TableFrame
+        completed:
+        - !type:SpawnPrototype
+          prototype: SheetSteel1
+          amount: 1
+        steps:
+        - tool: Anchoring
+          doAfter: 1
 
     # Aurora's Song start
     - node: SomberTable
@@ -480,15 +490,3 @@
             - tool: Prying
               doAfter: 1
     # Aurora's Song end
-
-    - node: TableXeno
-      entity: TableXeno
-      edges:
-      - to: TableFrame
-        completed:
-        - !type:SpawnPrototype
-          prototype: SheetSteel1
-          amount: 1
-        steps:
-        - tool: Anchoring
-          doAfter: 1
