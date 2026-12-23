@@ -73,11 +73,11 @@
   result: SolarAssemblyFlatpack
   completetime: 1.5 # Completes quickly - you need a lot of the things
   materials:
-  # LoneStar start
-  Steel: 700
-  # Silver: 100
-  # Gold: 50
-  # LoneStar end
+   # LoneStar start
+   Steel: 700
+   # Silver: 100
+   # Gold: 50
+   # LoneStar end
 
 - type: latheRecipe
   id: GasDepositLocator
