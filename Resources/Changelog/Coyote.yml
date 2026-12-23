@@ -5290,3 +5290,12 @@ Entries:
   id: 558
   time: '2026-12-23T06:10:32.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/383
+- author: archee1
+  changes:
+    - type: Fix
+      message: >-
+        We should see no more cases of "server closed due to watchdog shutting
+        down".
+  id: 559
+  time: '2026-12-23T22:31:46.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/391

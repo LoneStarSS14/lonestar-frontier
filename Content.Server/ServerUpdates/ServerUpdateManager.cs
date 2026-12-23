@@ -107,29 +107,30 @@ public sealed partial class ServerUpdateManager : IPostInjectInit
     /// <summary>
     ///     Checks whether there are still players on the server,
     /// and if not starts a timer to automatically reboot the server if an update is available.
+    /// This function is hijacked by Lonestar to ignore players and always return a time 7 days later.
     /// </summary>
     private void ServerEmptyUpdateRestartCheck(string reason)
     {
         // Can't simple check the current connected player count since that doesn't update
         // before PlayerStatusChanged gets fired.
         // So in the disconnect handler we'd still see a single player otherwise.
-        var playersOnline = _playerManager.Sessions.Any(p => p.Status != SessionStatus.Disconnected);
-        if (playersOnline || !(_updateOnRoundEnd || ShouldShutdownDueToUptime()))
-        {
-            // Still somebody online.
-            return;
-        }
 
-        if (_restartTime != null)
-        {
-            // Do nothing because we already have a timer running.
-            return;
-        }
-
-        var restartDelay = TimeSpan.FromSeconds(_cfg.GetCVar(CCVars.UpdateRestartDelay));
+        // LoneStar start
+        var restartDelay = TimeSpan.FromSeconds(604800); // 7 days.
         _restartTime = restartDelay + _gameTiming.RealTime;
+        return;
 
-        _sawmill.Debug("Started server-empty restart timer due to {Reason}", reason);
+        // if (_restartTime != null)
+        // {
+        //     // Do nothing because we already have a timer running.
+        //     return;
+        // }
+        //
+        // var restartDelay = TimeSpan.FromSeconds(_cfg.GetCVar(CCVars.UpdateRestartDelay));
+        // _restartTime = restartDelay + _gameTiming.RealTime;
+        //
+        // _sawmill.Debug("Started server-empty restart timer due to {Reason}", reason);
+        // LoneStar end
     }
 
     private void DoShutdown()
