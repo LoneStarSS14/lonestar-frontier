@@ -33,12 +33,6 @@
     damageModifierSet: Metallic # Metal structure instead of wood like the other somber closets
   - type: Destructible
     thresholds:
-    - trigger: # In case it gets nuked it doesn't cause lag by dumping its contents
-        !type:DamageTrigger
-        damage: 300
-      behaviors:
-      - !type:DoActsBehavior
-        acts: [ "Destruction" ]
     - trigger:
         !type:DamageTrigger
         damage: 100

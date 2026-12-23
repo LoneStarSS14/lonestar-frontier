@@ -17,7 +17,7 @@
   - type: Item
     sprite: _DEN/Objects/Materials/materials.rsi
     heldPrefix: mnemolith
-    size: Small # Can be smaller than other materials since it's almost useless
+    size: Normal
   - type: Appearance
   - type: ConstructionMaterials # Aurora's Song - Allow mnemolith in construction bags
   - type: Tag
