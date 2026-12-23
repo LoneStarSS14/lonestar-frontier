@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Shared.Hands.Components;
+using Content.Shared.Hands.EntitySystems;
 using JetBrains.Annotations;
 using Robust.Shared.Map;
 using Robust.Shared.Serialization;
@@ -155,6 +156,26 @@ namespace Content.Shared.Hands
             User = user;
         }
     }
+
+    // LoneStar start #4883
+    /// <summary>
+    /// Raised against an item being picked up before it is actually inserted
+    /// into the user's hand container. This can have side effects and may cancel the pickup.
+    /// </summary>
+    /// <param name="User">The user picking up the item.</param>
+    /// <param name="Cancelled">If true, the item will not be equipped into the user's hand.</param>
+    [ByRefEvent]
+    public record struct BeforeGettingEquippedHandEvent(EntityUid User, bool Cancelled = false);
+
+    /// <summary>
+    /// Raised against a mob picking up an item before it is actually inserted
+    /// into the user's hand container. This can have side effects and may cancel the pickup.
+    /// </summary>
+    /// <param name="Item">The item being picked up.</param>
+    /// <param name="Cancelled">If true, the item will not be equipped into the user's hand.</param>
+    [ByRefEvent]
+    public record struct BeforeEquippingHandEvent(EntityUid Item, bool Cancelled = false);
+    // LoneStar end
 
     /// <summary>
     ///     Raised when putting an entity into a hand slot

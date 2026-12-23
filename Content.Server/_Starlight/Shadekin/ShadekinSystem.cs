@@ -95,8 +95,14 @@ public sealed partial class ShadekinSystem : EntitySystem
         ["/Textures/_NF/Effects/LightMasks/beam.png"] = new List<LightCone>
     {
         new LightCone { Direction = 0, InnerWidth = 7.5f, OuterWidth = 15f }
-    }
+    },
         // End Hardlight
+        // LoneStar start
+        ["/Textures/_NF/Effects/LightMasks/skullmask.png"] = new List<LightCone>
+    {
+        new LightCone { Direction = 0, InnerWidth = 179, OuterWidth = 180 }
+    }
+        // LoneStar end
     };
 
     public override void Initialize()

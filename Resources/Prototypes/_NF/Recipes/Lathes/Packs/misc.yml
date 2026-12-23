@@ -65,6 +65,7 @@
   - ToolboxEmergencyNF
   - UtilityBelt
   - ClothingOuterVestTank
+  - BodyBag
 
 - type: latheRecipePack
   id: NFServiceToolsStatic

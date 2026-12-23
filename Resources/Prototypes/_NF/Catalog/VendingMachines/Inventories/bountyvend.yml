@@ -26,6 +26,7 @@
     PinpointerScanner: 3 # Lonestar
     NFBaseClothingNeckHolsterThigh: 3
     NFBaseClothingNeckSheathThigh: 3
+    HandheldTelevision: 3 # LoneStar
 # Mercenary
     ClothingHeadBandMercenary: 3
     ClothingHeadHatBeretMercenary: 3
@@ -119,6 +120,7 @@
     PinpointerScanner: 4294967295 # Lonestar
     NFBaseClothingNeckHolsterThigh: 4294967295
     NFBaseClothingNeckSheathThigh: 4294967295
+    HandheldTelevision: 4294967295
 # Mercenary
     ClothingHeadBandMercenary: 4294967295
     ClothingHeadHatBeretMercenary: 4294967295

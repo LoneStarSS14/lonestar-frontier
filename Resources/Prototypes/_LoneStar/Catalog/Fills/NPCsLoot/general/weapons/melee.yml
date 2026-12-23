@@ -198,7 +198,6 @@
     children:
     - id: ClothingHandsKnuckleDusters
     - id: BaseBallBat
-    - id: CavemanClub
     - id: Chainsaw
     - id: KitchenKnife
 

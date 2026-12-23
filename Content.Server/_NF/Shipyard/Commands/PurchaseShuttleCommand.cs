@@ -11,10 +11,10 @@ namespace Content.Server._NF.Shipyard.Commands;
 /// Purchases a shuttle and docks it to a station.
 /// </summary>
 [AdminCommand(AdminFlags.Fun)]
-public sealed class PurchaseShuttleCommand : IConsoleCommand
+public sealed partial class PurchaseShuttleCommand : IConsoleCommand
 {
-    [Dependency] private readonly IEntitySystemManager _sysManager = default!;
-    [Dependency] private readonly IEntityManager _entityManager = default!;
+    [Dependency] private IEntitySystemManager _sysManager = default!;
+    [Dependency] private IEntityManager _entityManager = default!;
     public string Command => "purchaseshuttle";
     public string Description => Loc.GetString("shipyard-commands-purchase-desc");
     public string Help => $"{Command} <station ID> <gridfile path>";
@@ -40,7 +40,7 @@ public sealed class PurchaseShuttleCommand : IConsoleCommand
         switch (args.Length)
         {
             case 1:
-                return CompletionResult.FromHint(Loc.GetString("station-id"));
+                return CompletionResult.FromHint(Loc.GetString("cmd-hint-station-id"));
             case 2:
                 return CompletionResult.FromHint(Loc.GetString("cmd-hint-savemap-path"));
         }

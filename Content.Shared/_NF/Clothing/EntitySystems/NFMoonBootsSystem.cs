@@ -11,14 +11,15 @@ using Content.Shared.Clothing;
 
 namespace Content.Shared._NF.Clothing.EntitySystems;
 
-public sealed class SharedNFMoonBootsSystem : EntitySystem
+public sealed partial class SharedNFMoonBootsSystem : EntitySystem
 {
-    [Dependency] private readonly AlertsSystem _alerts = default!;
-    [Dependency] private readonly ClothingSystem _clothing = default!;
-    [Dependency] private readonly InventorySystem _inventory = default!;
-    [Dependency] private readonly ItemToggleSystem _toggle = default!;
-    [Dependency] private readonly SharedContainerSystem _container = default!;
-    [Dependency] private readonly SharedItemSystem _item = default!;
+    [Dependency] private AlertsSystem _alerts = default!;
+    [Dependency] private ClothingSystem _clothing = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private ItemToggleSystem _toggle = default!;
+    [Dependency] private SharedContainerSystem _container = default!;
+    [Dependency] private SharedItemSystem _item = default!;
+    [Dependency] private SharedGravitySystem _gravity = default!; // LoneStar
 
     public override void Initialize()
     {
@@ -59,6 +60,8 @@ public sealed class SharedNFMoonBootsSystem : EntitySystem
 
     public void UpdateMoonbootEffects(EntityUid user, Entity<NFMoonBootsComponent> ent, bool state)
     {
+        _gravity.RefreshWeightless(user); // LoneStar
+
         if (state)
             _alerts.ShowAlert(user, ent.Comp.MoonBootsAlert);
         else

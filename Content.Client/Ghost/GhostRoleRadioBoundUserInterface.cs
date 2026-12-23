@@ -4,7 +4,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Ghost;
 
-public sealed class GhostRoleRadioBoundUserInterface : BoundUserInterface
+public sealed partial class GhostRoleRadioBoundUserInterface : BoundUserInterface
 {
     private GhostRoleRadioMenu? _ghostRoleRadioMenu;
 

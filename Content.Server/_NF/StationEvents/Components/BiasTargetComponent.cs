@@ -1,5 +1,6 @@
 namespace Content.Server._NF.StationEvents.Components;
 
+// LoneStar start
 // A component to bias the direction that objects spawn in.
 // Only the direction relative to 0,0 is considered
 [RegisterComponent]
@@ -11,3 +12,4 @@ public sealed partial class BiasTargetComponent : Component
     [DataField(required: true)]
     public string id = "";
 }
+// LoneStar end

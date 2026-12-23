@@ -51,6 +51,15 @@ namespace Content.Server.Gravity
 
         private void OnGravityInit(EntityUid uid, GravityComponent component, ComponentInit args)
         {
+            // LoneStar start
+            if (component.Inherent)
+            {
+                var ev = new GravityChangedEvent(uid, component.Enabled);
+                RaiseLocalEvent(uid, ref ev, true);
+                return;
+            }
+            // LoneStar end
+
             RefreshGravity(uid);
         }
 

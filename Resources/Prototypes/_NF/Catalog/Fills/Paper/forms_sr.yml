@@ -7,7 +7,7 @@
 - type: entity
   id: BoxFolderSr
   parent: BoxFolderBase
-  name: SR folder
+  name: SR form folder
   description: A folder filled with paperwork templates.
   suffix: Forms
   components:
@@ -44,17 +44,17 @@
       [color=#000f89]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Employment Contract[/head]
 
-      [bold]Name:[/bold]
-      [bold]Species:[/bold]
-      [bold]Position Title:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Species:[/bold] [form]
+      [bold]Position Title:[/bold] [form]
       [bold]Position Responsibilities:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
-      [bold]Hourly Wage:[/bold]
+      [bold]Hourly Wage:[/bold] $[form]
 
-      [bold]Shift Time:[/bold]
+      [bold]Shift Time:[/bold] [form]
 
 
 
@@ -72,16 +72,16 @@
       [color=#000f89]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Employee Pay History[/head]
 
-      [bold]Name:[/bold]
-      [bold]Position Title:[/bold]
-      [bold]Hourly Wage:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Position Title:[/bold] [form]
+      [bold]Hourly Wage:[/bold] $[form]
       [bold]Pay History (Shift Time, Wage Recieved):[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
 
 
@@ -99,10 +99,10 @@
       [color=#000f89]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Fund Requisition[/head]
 
-      [bold]Name:[/bold]
-      [bold]Amount:[/bold]
-      [bold]Reason:[/bold]
-      [bold]Shift Time:[/bold]
+      [bold]Name:[/bold] [form]
+      [bold]Amount:[/bold] $[form]
+      [bold]Reason:[/bold] [form]
+      [bold]Shift Time:[/bold] [form]
 
 
 
@@ -120,13 +120,13 @@
       [color=#000f89]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Authorization for Bluespace Threats[/head]
 
-      [bold]Vessel Captain:[/bold]
-      [bold]Vessel IFF:[/bold]
-      [bold]Shift Time:[/bold]
+      [bold]Vessel Captain:[/bold] [form]
+      [bold]Vessel IFF:[/bold] [form]
+      [bold]Shift Time:[/bold] [form]
 
       [bold]Issuing Frontier Command:[/bold]
-          [bullet]XXXXXXXX, Station Representative
-          [bullet]XXXXXXXX, NFSD senior staff
+          [bullet][form], Station Representative
+          [bullet][form], NFSD senior staff
 
       This document authorizes the above vessel and its captain to assist and cooperate with the NFSD and Frontier authorities in neutralizing hostile bluespace threats to Frontier. These include, but are not limited to
           [bullet] Cultist vessels
@@ -158,10 +158,10 @@
       [color=#000f89]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Shuttle Title Change[/head]
 
-      [bold]Name of Captain:[/bold]
-      [bold]Old Ship Title:[/bold]
-      [bold]New Ship Title:[/bold]
-      [bold]Shift Time:[/bold]
+      [bold]Name of Captain:[/bold] [form]
+      [bold]Old Ship Title:[/bold] [form]
+      [bold]New Ship Title:[/bold] [form]
+      [bold]Shift Time:[/bold] [form]
 
 
 
@@ -208,12 +208,12 @@
 #      [color=#660000]This Form may only be issued without an acting Sheriff or with the acting Sheriff's approval.[/color]
 #
 #      [head=3]Contraband Holder[/head]
-#          [bold]Name:[/bold]
-#          [bold]Species:[/bold]
-#          [bold]Vessel IFF:[/bold]
+#          [bold]Name:[/bold] [form]
+#          [bold]Species:[/bold] [form]
+#          [bold]Vessel IFF:[/bold] [form]
 #
 #      [bold]Payout per FUC:[/bold] [color=#ff0000]$2,000[/color]
-#      [bold]Shift Time:[/bold]
+#      [bold]Shift Time:[/bold] [form]
 #
 #      This document is a contract between the above Contraband Holder and Frontier Command.
 #
@@ -237,26 +237,26 @@
       [color=#000f89]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Contraband Turnover Receipt[/head]
 
-      [bold]Contraband Holder:[/bold]
-      [bold]Total Contraband Value (FUC):[/bold]
+      [bold]Contraband Holder:[/bold] [form]
+      [bold]Total Contraband Value (FUC):[/bold] [form]
       [bold]Payout per FUC:[/bold] [color=#ff0000]$2,000[/color]
-      [bold]Payout Total:[/bold]
+      [bold]Payout Total:[/bold] [form]
 
       [bold]C2 Contraband:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
       [bold]C3 Contraband:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
       [bold]C4 Contraband:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
-      [bold]Shift Time:[/bold]
+      [bold]Shift Time:[/bold] [form]
 
 
 
@@ -301,13 +301,13 @@
       [color=#000f89]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
       [head=2]Class 3 Contraband Permit[/head]
 
-      [bold]Permit Holder:[/bold]
+      [bold]Permit Holder:[/bold] [form]
       [bold]Holder Crew:[/bold]
-          [bullet/]
-          [bullet/]
-          [bullet/]
+          [bullet/] [form]
+          [bullet/] [form]
+          [bullet/] [form]
 
-      [bold]Shift Time:[/bold]
+      [bold]Shift Time:[/bold] [form]
 
       This Permit allows the Holder and crew, as listed above, to possess and use a specified single piece of class 3 contraband and any quantity of compatible ammunition if applicable.
       Unlawful use of any contraband may void this License.

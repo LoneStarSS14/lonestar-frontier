@@ -84,6 +84,7 @@
   - ShipyardRCDAmmo
   - ClothingHandsGlovesColorYellow
   - NFClothingEyesGlassesMeson
+  - NFClothingEyesGlassesMesonScanner
 
 - type: latheRecipePack
   id: NFEngineeringBoards
@@ -101,6 +102,8 @@
 - type: latheRecipePack
   id: NFEngineeringBoardsCircuitImprinter
   recipes:
+  - AlertsComputerCircuitboard # LoneStar
+  - AtmosMonitoringComputerCircuitboard # LoneStar
   - GasMiningDrillMachineCircuitboard
   - GaslockFrameMachineCircuitboard
   - MaterialSiloMachineCircuitboard
@@ -120,6 +123,7 @@
   - ConstructionBagOfHolding
   - ClothingBeltChiefEngineer
   - ClothingShoesBootsMag
+  - NFClothingEyesGlassesMesonScanner
   # - FireExtinguisherBluespace # Delta-V
   - SuperCapacitorStockPart
   - SuperMatterBinStockPart

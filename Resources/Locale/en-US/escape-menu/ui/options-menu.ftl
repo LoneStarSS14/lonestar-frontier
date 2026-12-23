@@ -45,6 +45,7 @@ ui-options-bwoink-sound = Play AHelp Notification Sound
 ui-options-mention-sound = Play Mention Sound
 ui-options-looc-sound = Play LOOC Notification Sound
 ui-options-subtle-sound = Play Subtle Notification Sound
+ui-options-audio-hrtf = Enable HRTF Audio Processing (Requires Restart)
 ui-options-volume-label = Volume
 
 ## Graphics menu

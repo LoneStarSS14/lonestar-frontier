@@ -36,7 +36,7 @@
     back:
     - ShipVoucherFrontierValet
   encryptionKeys:
-  - EncryptionKeyGreeting
+  # - EncryptionKeyGreeting # LoneStar
   - EncryptionKeyService
 
 - type: chameleonOutfit

@@ -54,13 +54,13 @@ public sealed partial class SalvageSystem
      * Handles actively running a salvage expedition.
      */
 
-    [Dependency] private readonly MobStateSystem _mobState = default!;
-    [Dependency] private readonly GameTicker _gameTicker = default!; // _CS
-    [Dependency] private readonly BuckleSystem _buckle = default!;
-    [Dependency] private readonly IPlayerManager _players = default!;
-    [Dependency] private readonly DamageableSystem _damageable = default!;
-    [Dependency] private readonly TemperatureSystem _temperature = default!;
-    [Dependency] private readonly BankSystem _bank = default!; // LoneStar
+    [Dependency] private MobStateSystem _mobState = default!;
+    [Dependency] private GameTicker _gameTicker = default!; // Frontier
+    [Dependency] private BuckleSystem _buckle = default!;
+    [Dependency] private IPlayerManager _players = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
+    [Dependency] private TemperatureSystem _temperature = default!;
+    [Dependency] private BankSystem _bank = default!; // LoneStar
 
     private static readonly TimeSpan StandardShipExpeditionDuration = TimeSpan.FromMinutes(15);
     // _CS Start: extended shared expedition duration

@@ -16,7 +16,7 @@
     sprite: _Impstation/Objects/Consumable/Food/Cloth/puffpuff.rsi
   - type: Item
     heldPrefix: puff-puffs
-  - type: Food
+  - type: Edible
     requiresSpecialDigestion: true
     trash:
     - FoodPacketFoodBoatTrash
@@ -55,7 +55,7 @@
     sprite: _Impstation/Objects/Consumable/Food/Cloth/pomgo.rsi
   - type: Item
     heldPrefix: pomgo
-  - type: Food
+  - type: Edible
     requiresSpecialDigestion: true
     trash:
     - FoodKebabSkewer
@@ -94,7 +94,7 @@
     sprite: _Impstation/Objects/Consumable/Food/Cloth/pompette.rsi
   - type: Item
     heldPrefix: pompette
-  - type: Food
+  - type: Edible
     requiresSpecialDigestion: true
   - type: SolutionContainerManager
     solutions:

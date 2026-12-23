@@ -311,27 +311,29 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-  # TODO: Maybe change start & end to unique Voice over audio
-    startAnnouncement: station-event-bluespace-generic-ftl-start-announcement
+    # LoneStar start
+    # TODO: Maybe change start & end to unique Voice over audio
+    startAnnouncement: station-event-bluespace-broken-mcdelivery-start-announcement
     startAudio:
-      path: /Audio/_NF/Announcements/PocketSizedAndy/andy2_bluespace_ship_arrival.ogg
-    warningAnnouncement: station-event-bluespace-generic-ftl-warning-announcement
-    endAnnouncement: station-event-bluespace-generic-ftl-end-announcement
+      path: /Audio/Announcements/announce.ogg
+    warningAnnouncement: station-event-bluespace-broken-mcdelivery-warning-announcement
+    endAnnouncement: station-event-bluespace-broken-mcdelivery-end-announcement
     endAudio:
-      path: /Audio/_NF/Announcements/PocketSizedAndy/andy2_bluespace_ship_leave.ogg
-    earliestStart: 20
-    maximumPlayers: 20
+      path: /Audio/Announcements/announce.ogg
+    earliestStart: 30
+    maximumPlayers: 15
     weight: 5
     duration: 900
-    maxDuration: 1800
-    reoccurrenceDelay: 240 # once per 4 hours
+    maxDuration: 1200
+    reoccurrenceDelay: 360
+    # LoneStar end
   - type: BluespaceErrorRule
     groups:
       grid: !type:GridSpawnGroup
         nameLoc:
         - station-event-bluespace-name-BrokenMcDelivery
-        minCount: 2
-        maxCount: 3
+        minCount: 1
+        maxCount: 2
         minimumDistance: 1500
         maximumDistance: 2500
         addComponents:

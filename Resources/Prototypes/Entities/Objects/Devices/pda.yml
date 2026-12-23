@@ -1032,6 +1032,8 @@
   - type: Tag #  Ignore Chameleon tags
     tags:
     - DoorBumpOpener
+  - type: SentienceTarget # LoneStar
+    weight: 0.0 # LoneStar
 
 - type: entity
   parent: CentcomPDA

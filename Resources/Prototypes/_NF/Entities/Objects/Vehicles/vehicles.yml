@@ -391,8 +391,11 @@
     tags:
       - Wringer
       - DoorBumpOpener
-  - type: Drink
+  - type: Edible
+    edible: Drink
     solution: bucket
+    utensil: Spoon
+    destroyOnEmpty: false
   - type: ContainerContainer
     containers:
       storagebase: !type:Container
@@ -830,7 +833,6 @@
   name: dumpster
   description: It only has one wheel!
   components:
-  - type: Timer
   - type: TimedSpawner
     prototypes:
     - SpawnGoblinMadeToolMalfunction

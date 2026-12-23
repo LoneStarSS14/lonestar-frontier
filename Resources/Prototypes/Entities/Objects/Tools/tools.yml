@@ -335,6 +335,7 @@
     - BulbLight
     # Decals
     - Catwalk
+    - CatwalkHazard # Frontier
     # Tiles
     - Plating
     - PlatingCornerNE

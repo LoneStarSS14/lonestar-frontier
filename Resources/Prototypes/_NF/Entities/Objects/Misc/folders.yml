@@ -1,0 +1,10 @@
+- type: entity
+  id: BoxFolderMedicalDoctorEmpty
+  parent: BoxFolderBaseEmpty
+  name: medical doctor folder
+  description: A folder for medical paperwork.
+  components:
+  - type: Sprite
+    layers:
+    - state: folder-white
+    - state: folder-base

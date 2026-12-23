@@ -63,6 +63,7 @@
   id: NFMercenaryAmmoBoxesStatic
   recipes:
   - NFAmmunitionBoxPistol35
+  - NFAmmunitionBoxPistol45 # LoneStar
   - CSAmmunitionBoxPistol40
   - NFAmmunitionBoxShellShotgunBuckshot
   - NFAmmunitionBoxRifle20
@@ -129,3 +130,8 @@
   - PlasteelEpeeNF
   - PlasteelAxeNF
   - PlasteelSpearNF
+
+- type: latheRecipePack
+  id: NFMercenaryTechfabEmag
+  recipes:
+  - NFWeaponRifleAssaultEstoc

@@ -33,8 +33,10 @@
   - DawInstrumentMachineCircuitboard
   - MassMediaCircuitboard
   - JukeboxCircuitBoard
+  - SuperHarmonicaInstrument
   # RoboticCleanliness
   - BorgModuleAdvancedCleaning
+  - BorgModuleAdvancedSprayNozzle
   - PortablePumpMachineCircuitBoard
   # IndustrialCutter
   - CutterMachineCircuitboard
@@ -120,6 +122,7 @@
   - JawsOfLife
   - ClothingBeltChiefEngineer
   - BorgModuleAdvancedTool
+  - NFClothingEyesGlassesMesonScanner
   # PortableFission
   - PortableGeneratorDKJrMachineCircuitboard
   # RapidConstruction
@@ -159,6 +162,7 @@
   # MechanizedTreatment
   - BorgModuleAdvancedChemical
   - BorgModuleAdvancedParamedic
+  - BorgModulePill
   # RoboticCleanliness
   - PortablePumpMachineCircuitBoard
   # AdvancedCleaning
@@ -198,6 +202,8 @@
   - ClothingOuterHardsuitResponseBlue
   # LoneStar v
   - LSSmartFridgeCircuitboard
+  # ProtectiveMedicalInformation
+  - NFClothingEyesGlassesMesonMedical
 
 # region Mercenary
 - type: latheRecipePack
@@ -366,6 +372,7 @@
   - HydroponicsTrayMachineCircuitboard
   - ReagentGrinderIndustrialMachineCircuitboard
   - PlantAnalyzer
+  - BorgModuleMutation
   # AudioVisualCommunication
   - SurveillanceWirelessCameraMovableCircuitboard
   - SurveillanceWirelessCameraAnchoredCircuitboard
@@ -373,8 +380,11 @@
   - ComputerTelevisionCircuitboard
   - SynthesizerInstrument
   - DawInstrumentMachineCircuitboard
+  - AdvancedBorgModuleMusique
   - MassMediaCircuitboard
   - JukeboxCircuitBoard
+  - SuperHarmonicaInstrument
+  - HandheldTelevision # LoneStar
   # RoboticCleanliness
   - BorgModuleAdvancedCleaning
   - PortablePumpMachineCircuitBoard
@@ -437,8 +447,11 @@
   - ServiceSelectiveDropper
   - KitchenAssemblerMachineCircuitboard
   - ElectricRangeMachineCircuitboard
+  - NFServiceDrinkShakerBluespace
   # MobileSanitation
+  # MobileLogisticsAndSanitation
   - JanicartFlatpack
+  - MailTrolleyFlatpack
   # MagnetsTech
   - NFClothingShoesBootsMoon
   # HardsuitsSpecialized

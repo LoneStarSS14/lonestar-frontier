@@ -97,7 +97,7 @@
   abstract: true
   parent: [ BaseItem, BaseC1Contraband ] # Frontier: BaseSecurityCargoContraband<BaseC1Contraband
   id: BaseWeaponCrusher # Crusher? But I...
-  name: crusher
+  name: crusher axe # Frontier: crusher<crusher axe
   description: An early design of the proto-kinetic accelerator.
   components:
   - type: Sharp
@@ -161,6 +161,7 @@
       types:
         Blunt: 6
         Slash: 4
+    # armorPenetration: 0.5 # Frontier # LoneStar
     soundHit:
       collection: MetalThud
   - type: Wieldable
@@ -187,7 +188,7 @@
   - type: MeleeWeapon
     autoAttack: true
     wideAnimationRotation: -135
-    attackRate: 2
+    attackRate: 1.5 # Frontier: 2.0<1.5, in line with other daggers
     damage:
       types:
         Slash: 12
@@ -258,6 +259,7 @@
       types:
         Blunt: 3
         Slash: 7
+    # armorPenetration: 0.5 # Frontier # LoneStar
   - type: IncreaseDamageOnWield
     damage:
       types:

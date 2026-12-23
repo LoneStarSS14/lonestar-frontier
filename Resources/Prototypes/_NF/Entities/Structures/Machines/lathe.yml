@@ -97,6 +97,7 @@
     - NFServiceToolsStatic
     - NFServiceEvaPackStatic
     - NFServiceKitchenStatic
+    - NFServiceToysStatic
     - NFServiceStatic
     - NFPaperAndPaperAccessories
     - ReportingStatic # DeltaV
@@ -363,6 +364,10 @@
     - NFMercenaryArchetypeStatic
     - LSMercenaryStatic # LoneStar
     - NFMercenaryArchetypeMeleeStatic
+
+  - type: EmagLatheRecipes
+    emagStaticPacks:
+    - NFMercenaryTechfabEmag
   - type: BlueprintReceiver
     whitelist:
       tags:
@@ -702,12 +707,12 @@
     - state: icon
       map: ["enum.LatheVisualLayers.IsRunning"]
     - state: pirate
-    - state: unlit
+    - state: unlit-p # LoneStar
       shader: unshaded
       map: ["enum.PowerDeviceVisualLayers.Powered"]
     - state: inserting
       map: ["enum.MaterialStorageVisualLayers.Inserting"]
-    - state: panel
+    - state: panel-p # LoneStar
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
   - type: Machine
     board: PirateTechFabCircuitboardNF
