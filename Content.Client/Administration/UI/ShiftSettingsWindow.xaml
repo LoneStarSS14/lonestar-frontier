@@ -36,5 +36,17 @@
             <Label Text="{Loc administration-shift-settings-current-shift-end}" MinSize="150 0" />
             <Label Name="CurrentShiftEndLabel" Text="{Loc administration-shift-settings-no-shift-end}" />
         </BoxContainer>
+        <!-- LoneStar start -->
+        <Label Text="{Loc shift-schedule-title}" StyleClasses="LabelBig" />
+        <Label Text="{Loc shift-schedule-help}" />
+        <Label Text="{Loc shift-schedule-auto-call-help}" />
+        <LineEdit Name="ScheduleInput" Access="Public" HorizontalExpand="True" />
+        <BoxContainer Orientation="Horizontal" SeparationOverride="4">
+            <Label Text="{Loc shift-schedule-buffer}" />
+            <LineEdit Name="ScheduleBufferInput" Access="Public" HorizontalExpand="True" />
+            <Button Name="SaveScheduleButton" Access="Public" Text="{Loc shift-schedule-save}" />
+        </BoxContainer>
+        <Label Name="ScheduleStatus" Access="Public" />
+        <!-- LoneStar end -->
     </BoxContainer>
 </DefaultWindow>

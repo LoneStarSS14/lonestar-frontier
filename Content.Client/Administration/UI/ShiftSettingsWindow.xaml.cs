@@ -18,6 +18,7 @@ public sealed partial class ShiftSettingsWindow : DefaultWindow
 
     private readonly ClientGameTicker _gameTicker;
     private readonly ButtonGroup _timeModeButtonGroup = new();
+    private bool _updatingAutoCall; // LoneStar
 
     public ShiftSettingsWindow()
     {
@@ -34,11 +35,7 @@ public sealed partial class ShiftSettingsWindow : DefaultWindow
         ClearShiftEndTimeButton.OnPressed += OnClearShiftEndTime;
         ShiftEndAutoCallCheckbox.OnToggled += OnAutoCallToggled;
 
-        // Initialize the checkbox to checked by default (server default is true)
-        // Note: This window doesn't sync with server state changes made by other admins or other means.
-        // The checkbox reflects the default state and updates when toggled in this window.
-        ShiftEndAutoCallCheckbox.Pressed = true;
-        UpdateAutoCallStatus(true);
+        SetAutoCallState(true); // LoneStar: replaced by server state when the panel opens.
     }
 
     private void OnSetShiftEndTime(Button.ButtonEventArgs args)
@@ -67,9 +64,21 @@ public sealed partial class ShiftSettingsWindow : DefaultWindow
 
     private void OnAutoCallToggled(BaseButton.ButtonToggledEventArgs args)
     {
+        if (_updatingAutoCall) // LoneStar
+            return;
         _console.ExecuteCommand($"setshiftendshuttle {args.Pressed.ToString().ToLower()}");
         UpdateAutoCallStatus(args.Pressed);
     }
+
+    // LoneStar start
+    public void SetAutoCallState(bool enabled)
+    {
+        _updatingAutoCall = true;
+        ShiftEndAutoCallCheckbox.Pressed = enabled;
+        _updatingAutoCall = false;
+        UpdateAutoCallStatus(enabled);
+    }
+    // LoneStar end
 
     private void UpdateAutoCallStatus(bool enabled)
     {
