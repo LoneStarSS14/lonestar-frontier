@@ -537,6 +537,7 @@
       - id: VendingMachineArcadia # Coyote: Added to the clothes tables as it is no longer contra.
       - id: VendingMachineClothingPunk # Coyote: Added to the clothes tables as it is no longer contra.
       - id: VendingMachineMNKDrobe
+      - id: VendingMachineSomberMantis # Aurora
     - !type:NestedSelector
       tableId: TableDungeonLootGeneralVendomatsContraband
       weight: 0.05
@@ -609,7 +610,6 @@
       - id: VendingMachineBountyVendPunk
       - id: VendingMachineSyndieContraband
       - id: VendingMachinePosterPrinterSyndicate
-      - id: VendingMachineSomberMantis # Aurora
 
 # region Flatpacks
 - type: entityTable

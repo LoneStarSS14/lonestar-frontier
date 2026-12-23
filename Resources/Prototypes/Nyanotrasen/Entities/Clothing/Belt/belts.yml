@@ -1,13 +1,3 @@
-# SPDX-FileCopyrightText: 2023 Colin-Tel
-# SPDX-FileCopyrightText: 2023 Fluffiest Floofers
-# SPDX-FileCopyrightText: 2023 Tad "Taddy" Johnson
-# SPDX-FileCopyrightText: 2024 Debug
-# SPDX-FileCopyrightText: 2024 Rane
-# SPDX-FileCopyrightText: 2025 Jakumba
-# SPDX-FileCopyrightText: 2025 Rosycup
-# SPDX-FileCopyrightText: 2025 Skubman
-# SPDX-FileCopyrightText: 2025 sleepyyapril
-#
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
 - type: entity
@@ -22,26 +12,6 @@
     defaultStorageOrientation: Vertical
     grid:
     - 0,0,7,1
-    #whitelist: # Aurora: Remove belt whitelist
-    #  tags:
-    #    - Folder
-    #    - Document
-    #    - Write
-    #    - HandLabeler
-    #    - Flashlight
-    #    - Syringe # TheDen
-    #    - Bottle # TheDen
-    #    - PillCanister # TheDen
-    #    - Pill # TheDen
-    #    - Flash # TheDen
-    #    - ScienceTool # TheDen
-    #    - MantisBeltStorable # TheDen - Only to be used for mantis-specific items
-        # - ForensicBeltEquip # TheDen - The old name of the mantis belt's whitelist tag, now made more clear
-        # - Sidearm # TheDen - Only tagged mantis weapons will fit inside
-      # components: # TheDen - Doing it this way makes these items fit only if you click them onto the belt sprite itself...
-        # - AnomalyScanner
-        # - NodeScanner
-        # - Flash
   - type: Appearance # TheDen - It has a sheath for MantisMeleeKnife or MantisMeleeCane (MantisMeleeFist is worn like a glove, and MantisMeleeGreatsword is intentionally excluded)
   - type: ContainerContainer # TheDen - The rest of this item is our code
     containers:
@@ -100,8 +70,6 @@
   - type: Tag
     tags:
     - WhitelistChameleon # We really need chameleon belts...
- # - type: GuideHelp # Aurora: Remove guide
- #   guides: [ MantisGuide ]
 
 - type: entity
   parent: ClothingBeltBase # DeltaV - reparent from ClothingBeltStorageBase

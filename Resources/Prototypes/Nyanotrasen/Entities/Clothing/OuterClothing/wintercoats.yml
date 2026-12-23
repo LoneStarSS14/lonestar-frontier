@@ -1,4 +1,3 @@
-# SPDX-License-Identifier: MIT AND AGPL-3.0-or-later
 
 - type: entity
   parent: ClothingOuterWinterCoat
@@ -32,10 +31,3 @@
       sprite: Nyanotrasen/Clothing/OuterClothing/WinterCoats/mail_winter_coat.rsi
     - type: Clothing
       sprite: Nyanotrasen/Clothing/OuterClothing/WinterCoats/mail_winter_coat.rsi
-
-- type: entity
-  parent: ClothingOuterWinterCoat
-  id: ClothingOuterWinterCoatMantis
-  name: mantis winter coat
-  description: Solve cold cases in style.
-  abstract: true # made abstract so it can be referenced without worrying about the missing sprites - Aurora Song

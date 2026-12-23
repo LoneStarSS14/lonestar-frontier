@@ -91,27 +91,27 @@
   - type: Clothing
     equippedPrefix: flipped
 
-#- type: entity
-#  parent: [ClothingBackpackMessengerBase, BaseFoldable]
-#  id: ClothingBackpackMessengerMantis
-#  name: mantis messenger bag
-#  description: "A low-profile messenger bag for the mantis, within an electrum shell shaped like a watchful eye. The strap can be flipped to the other side."
-#  components:
-#  - type: Sprite
-#    sprite: _DEN/Clothing/Back/Messenger/mantis.rsi
-#    layers:
-#    - state: icon
-#      map: ["unfoldedLayer"]
-#    - state: icon-flipped
-#      map: ["foldedLayer"]
-#      visible: false
-#  - type: Appearance
-#  - type: Foldable
-#    canFoldInsideContainer: true
-#    foldVerbText: fold-flip-verb
-#    unfoldVerbText: fold-flip-verb
-#  - type: FoldableClothing
-#    foldedEquippedPrefix: flipped
+- type: entity
+  parent: [NFClothingMessenger, BaseFoldable]
+  id: ClothingBackpackMessengerMantis
+  name: mantis messenger bag
+  description: "A low-profile messenger bag for the mantis, within an electrum shell shaped like a watchful eye. Designed with clips that fit your uniform perfectly, allowing the strap to be removed as desired."
+  components:
+  - type: Sprite
+    sprite: _DEN/Clothing/Back/Messenger/mantis.rsi
+    layers:
+    - state: icon
+      map: ["unfoldedLayer"]
+    - state: icon-flipped
+      map: ["foldedLayer"]
+      visible: false
+  - type: Appearance
+  - type: Foldable
+    canFoldInsideContainer: true
+    foldVerbText: fold-straps-verb
+    unfoldVerbText: unfold-straps-verb
+  - type: FoldableClothing
+    foldedEquippedPrefix: flipped
 
 - type: entity
   parent: ClothingBackpack

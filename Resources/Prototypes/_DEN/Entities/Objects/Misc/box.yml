@@ -119,7 +119,6 @@
         - Bottle
         - PillCanister
         - Pill
-        - MantisBeltStorable
       components:
         - AnomalyScanner
         - NodeScanner
@@ -129,9 +128,6 @@
     - id: LanternMantis
     #- id: BoxFolderMantis
     - id: HandLabelerMantis
-  - type: Tag
-    tags:
-    - MantisBeltStorable
 
 - type: entity
   parent: MantisCaseSmall # Contraband since its contents are
@@ -157,15 +153,7 @@
         - MantisBoxChemicalsStorable # Possibly redundant, but it has its own tag just in case
   - type: StorageFill
     contents:
-    - id: SyringeMantis
     - id: ChemistryEmptyBottleMantis
-    #- id: PillCanisterMnemolithMantis # The bottles are labeled and color coded for safety
-    #- id: PillCanisterSpaceDrugsMantis
-    #- id: PillCanisterCryptobiolinMantis
-    #- id: PillCanisterMindbreakerToxinMantis # They don't have mindbreaker bullets anymore, so they get this instead
-  - type: Tag
-    tags:
-    - MantisBeltStorable
 
 - type: entity
   parent: MantisCase
@@ -196,9 +184,6 @@
     - id: CandleSomberMantisSmall
     - id: CandleSomberMantis
     - id: CandleSomberMantisSmall
-  - type: Tag
-    tags:
-    - MantisBeltStorable
 
 - type: entity
   parent: MantisCaseLarge # Contraband since its contents are
@@ -227,9 +212,5 @@
     - id: WrenchMantis # A pretty but otherwise normal wrench for anchoring chains
     #- id: LeashMantis # Matching chain leashes with sprites made to look like anchor points rather than handles
       amount: 4
-  - type: Tag
-    tags:
-    - MantisBeltStorable
-    - MantisBoxRestraintsStorable # Technically you could put this box inside itself, but only one should exist in a game at a time since it's a loadout item
 
 # Mantis cases end

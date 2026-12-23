@@ -1,9 +1,3 @@
-# SPDX-FileCopyrightText: 2023 Fluffiest Floofers
-# SPDX-FileCopyrightText: 2024 Debug
-# SPDX-FileCopyrightText: 2024 Rane
-# SPDX-FileCopyrightText: 2025 Shaman
-# SPDX-FileCopyrightText: 2025 sleepyyapril
-#
 # SPDX-License-Identifier: MIT AND AGPL-3.0-or-later
 
 - type: entity
@@ -13,8 +7,6 @@
   suffix: Empty
   description: "Concealed knowledge stirs within, revealed only to those who can pierce the veil." # TheDen
   components:
-  #- type: AccessReader
-  #  access: [["Mantis"]]
   - type: Sprite # TheDen - Edited everything below this point wow
     sprite: _DEN/Structures/Specific/Mantis/closetmantis.rsi
   - type: Appearance

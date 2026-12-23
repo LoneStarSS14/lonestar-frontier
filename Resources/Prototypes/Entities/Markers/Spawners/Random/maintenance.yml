@@ -176,7 +176,6 @@
       - id: RubberStampGreytide
       - id: MysteryLighterBox
       - id: GoldenPersonalAI
-      - id: LanternSomber
 
 - type: entity
   name: Maint Loot Spawner

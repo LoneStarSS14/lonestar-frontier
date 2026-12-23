@@ -150,7 +150,6 @@
     folded: true
   - type: Tag
     tags:
-    - MantisBeltStorable
     - DoorBumpOpener
 
 - type: entity

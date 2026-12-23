@@ -60,5 +60,4 @@
   - type: Tag
     tags:
     - Bottle
-    - MantisBeltStorable
     - MantisBoxChemicalsStorable

@@ -1,8 +1,5 @@
-# SPDX-FileCopyrightText: 2025 ASaltySeabass
-#
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-# Mantis guns start
 - type: entity
   parent: BaseWeaponPowerCell
   id: BaseMantisRanged # Lorewise, they use altered and contained anomaly cores to generate physical ammo
@@ -50,9 +47,7 @@
   - type: ThrowingAngle
     angle: -90
     angularVelocity: true
-  - type: Tag
-    tags:
-    - MantisBeltStorable
+
 - type: entity
   parent: BaseMantisRanged
   id: MantisRangedPistol
@@ -93,7 +88,6 @@
   - type: Tag
     tags:
     - Sidearm
-    - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisRanged
@@ -135,7 +129,6 @@
   - type: Tag
     tags:
     - Sidearm
-    - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisRanged
@@ -178,9 +171,6 @@
     damage:
       types:
         Blunt: 9
-  - type: Tag
-    tags:
-    - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisRanged
@@ -231,7 +221,3 @@
     damage:
       types:
         Blunt: 9
-  - type: Tag
-    tags:
-    - MantisBeltStorable
-# Mantis guns end

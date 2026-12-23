@@ -24,6 +24,3 @@
       Silver: 50 # 1 ingot
   - type: StaticPrice
     price: 20 # The value of one gold and one silver ingot, if they just sell it # Aurora: 35>20, satisfy abritrage
-  - type: Tag
-    tags:
-    - MantisBeltStorable # Why not, their gear is made of it

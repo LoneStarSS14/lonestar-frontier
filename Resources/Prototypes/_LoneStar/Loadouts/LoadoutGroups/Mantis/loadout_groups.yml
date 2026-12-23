@@ -1,0 +1,109 @@
+
+- type: loadoutGroup
+  id: LSMantisJumpsuit
+  name: loadout-group-jumpsuit
+  loadouts:
+  - ContractorClothingUniformMantisLoincloth
+  - ContractorClothingUniformMantisDark
+  - ContractorClothingUniformMantisOrnate
+  - ContractorClothingUniformMantisAiry
+
+- type: loadoutGroup
+  id: LSMantisBackpack
+  name: loadout-group-backpack
+  loadouts:
+  - ContractorClothingBackpackMantis
+  - ContractorClothingBackpackDuffelMantis
+  - ContractorClothingBackpackSatchelMantis
+  - ContractorClothingBackpackMantisPurse
+
+- type: loadoutGroup
+  id: LSMantisOuterClothing
+  name: loadout-group-outerclothing
+  loadouts:
+  - ContractorClothingOuterCoatMantisAiry
+  - ContractorClothingOuterCoatMantisOrnate
+  - ContractorClothingWinterCoatMantisMu
+
+- type: loadoutGroup
+  id: LSMantisBelt
+  name: loadout-group-belt
+  loadouts:
+  - ContractorClothingBeltMantisAiry
+  - ContractorClothingBeltMantisDark
+  - ContractorClothingBeltMantisOrnate
+
+- type: loadoutGroup
+  id: LSMantisShoes
+  name: loadout-group-shoes
+  loadouts:
+  - ContractorClothingShoesMantisAiry
+  - ContractorClothingShoesMantisDark
+  - ContractorClothingShoesMantisOrnate
+
+- type: loadoutGroup
+  id: LSMantisHead
+  name: loadout-group-head
+  loadouts:
+  - ContractorClothingMantisFezAiry
+  - ContractorClothingMantisFezOrnate
+  - ContractorClothingMantisHoodDark
+
+- type: loadoutGroup
+  id: LSMantisEars
+  name: loadout-group-ears
+  loadouts:
+  - ContractorClothingHeadsetMantis
+  - ContractorClothingHeadsetAltMantis
+
+- type: loadoutGroup
+  id: LSMantisGloves
+  name: loadout-group-gloves
+  loadouts:
+  - ContractorClothingHandsGlovesMantisAiry
+  - ContractorClothingHandsGlovesMantisDark
+  - ContractorClothingHandsGlovesMantisOrnate
+
+- type: loadoutGroup
+  id: LSMantisNeck
+  name: loadout-group-neck
+  loadouts:
+  - ContractorClothingNeckCloakMantisDark
+  - ContractorClothingNeckMantleMantisOrnate
+  - ContractorClothingNeckMantisShackles
+
+- type: loadoutGroup
+  id: LSMantisPDA
+  name: loadout-group-pda
+  loadouts:
+  - PsionicMantisPDA
+
+- type: loadoutGroup
+  id: LSMantisGlasses
+  name: loadout-group-glasses
+  loadouts:
+  - ContractorClothingEyesGlassesMantis
+  - ContractorClothingEyesGlassesMantisTinted
+  - ContractorClothingEyesGlassesMantisBlindfold
+
+- type: loadoutGroup
+  id: LSMantisBackpackItems
+  name: loadout-group-backpack-items
+  loadouts:
+  - ContractorCaseMantisCandles
+  - ContractorCaseMantisTools
+  - ContractorFlippoLighterMantis
+  - ContractorKnifeRavel
+
+- type: loadoutGroup
+  id: LSMantisHandItems
+  name: loadout-group-hand-items
+  loadouts:
+  - ContractorMantisMeleeCane
+
+- type: loadoutGroup
+  id: LSMantisFace
+  name: loadout-group-face
+  loadouts:
+  - ContractorClothingMaskMantisVeil
+  - ContractorClothingMaskMantisRitual

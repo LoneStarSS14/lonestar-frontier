@@ -22,7 +22,6 @@
   - type: Tag
     tags:
     - RawMaterial
-    - MantisBeltStorable # Why not, their gear is made of it
   - type: Stack
     stackType: Mnemolith
     baseLayer: base
@@ -104,9 +103,6 @@
     solution: food
   - type: Extractable
     grindableSolutionName: food
-  - type: Tag
-    tags:
-    - MantisBeltStorable # Why not, their gear is made of it
 
 - type: entity
   parent: MaterialBase
@@ -132,7 +128,6 @@
   - type: Tag
     tags:
     - RawMaterial
-    - MantisBeltStorable # Why not, their gear is made of it
   - type: Stack
     stackType: Eidolite
     baseLayer: base

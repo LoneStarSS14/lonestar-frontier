@@ -76,4 +76,3 @@
   - type: Tag
     tags:
     - MantisBoxCandlesStorable # Why not
-    - MantisBeltStorable

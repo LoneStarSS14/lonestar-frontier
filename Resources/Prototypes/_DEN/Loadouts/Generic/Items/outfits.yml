@@ -10,11 +10,11 @@
     shoes: ClothingShoesSandalsMantisAiry
     head: ClothingHeadHatFezMantisAiry
     mask: ClothingMaskMantisVeil
-    id: ASForensicMantisPDA # Aurora
+    id: PsionicMantisPDA # Aurora
     ears: ClothingHeadsetMantis
     gloves: ClothingHandsGlovesMantisAiry
     outerClothing: ClothingOuterCoatMantisAiry
-    belt: ClothingBeltMantisAiryLoot
+    belt: ClothingBeltMantisAiry
 
 - type: startingGear
   id: MantisGearDark
@@ -24,11 +24,11 @@
     shoes: ClothingShoesSandalsMantisDark
     head: ClothingHeadHoodMantisDark
     mask: ClothingMaskMantisRitual
-    id: ASForensicMantisPDA # Aurora
+    id: PsionicMantisPDA # Aurora
     ears: ClothingHeadsetMantis
     gloves: ClothingHandsGlovesMantisDark
     outerClothing: ClothingOuterWinterCoatMantisDark
-    belt: ClothingBeltMantisDarkLoot
+    belt: ClothingBeltMantisDark
 
 - type: startingGear
   id: MantisGearOrnate
@@ -37,11 +37,11 @@
     back: ClothingBackpackSatchelMantis
     shoes: ClothingShoesSandalsMantisOrnate
     head: ClothingHeadHatFezMantisOrnate
-    id: ASForensicMantisPDA # Aurora
+    id: PsionicMantisPDA # Aurora
     ears: ClothingHeadsetMantis
     gloves: ClothingHandsGlovesMantisOrnate
     outerClothing: ClothingOuterCoatMantisOrnate
-    belt: ClothingBeltMantisOrnateLoot
+    belt: ClothingBeltMantisOrnate
 
 - type: startingGear
   id: MantisGearDebug
@@ -51,8 +51,8 @@
     shoes: ClothingShoesSandalsMantisDark
     head: ClothingHeadHatFezMantisAiry
     eyes: ClothingEyesGlassesEpistemicsMantis
-    id: ASForensicMantisPDA # Aurora
+    id: PsionicMantisPDA # Aurora
     ears: ClothingHeadsetMantis
     gloves: ClothingHandsGlovesMantisOrnate
     outerClothing: ClothingOuterCoatMantisOrnateFolded
-    belt: ClothingBeltMantisAiryLoot
+    belt: ClothingBeltMantisAiry

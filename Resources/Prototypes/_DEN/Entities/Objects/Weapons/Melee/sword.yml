@@ -1,96 +1,15 @@
-# SPDX-FileCopyrightText: 2025 Jakumba
-# SPDX-FileCopyrightText: 2025 MajorMoth
-# SPDX-FileCopyrightText: 2025 Rosycup
-# SPDX-FileCopyrightText: 2025 sleepyyapril
-#
 # SPDX-License-Identifier: MIT AND AGPL-3.0-or-later
+
 - type: entity
-  name: antique greatsword
   parent: BaseSword
-  id: Greatsword
-  description: A massive blade more akin to a hunk of well forged metal on a stick, enhanced with bluespace tech, there are tally marks etched onto the base of the blade.
+  id: MantisMeleeGreatsword
+  name: faust
+  description: "A mnemolith greatsword whose unstable resonance makes it treacherous to wield. It must be properly wielded--without absolute focus, the blade resists. Unmatched against psionic and otherworldly threats."
   components:
-  - type: Sprite
-    sprite: _DEN/Objects/Weapons/Melee/shieldblade.rsi
-    state: icon
-  - type: MeleeWeapon # Aurora: A lot of these values are changed and all the commented out stuff doesn't work on our fork or isn't viable on our fork
-    wideAnimationRotation: -135
-    attackRate: 0.75 # Aurora
-    range: 1.85
-    damage:
-      types:
-        Slash: 10
-        Blunt: 10
-        Structural: 20
-    bluntStaminaDamageFactor: 0.5 # Aurora
-    #heavyRateModifier: 2
-    #heavyRangeModifier: 1
-    #heavyDamageBaseModifier: 1
-    #heavyStaminaCost: 15
-    #maxTargets: 10
-    angle: 60
-    soundHit:
-      collection: MetalThud
-  - type: DamageOtherOnHit
-    damage:
-      types:
-        Slash: 20 # Same dps as a esword
-        Blunt: 20 # Same dps as a esword
-        Structural: 40 # Same as an e-sword
-    #staminaCost: 18
-  - type: MeleeRequiresWield
-  - type: EmbeddableProjectile
-  #- type: EmbedPassiveDamage
- # - type: UseDelayOnMeleeHit
- # - type: MeleeThrowOnHit
- #   speed: 3
- #   distance: 1
-    #lifetime: 1
-  - type: Reflect
-    reflectProb: .25
-    spread: 90
-  - type: ThrowingAngle
-    angle: 225
-  - type: Item
-    size: Ginormous
-  - type: Clothing
-    sprite: _DEN/Objects/Weapons/Melee/shieldblade.rsi
-    slots:
-    - Back
-    - suitStorage
-  - type: Wieldable # Aurora
-
-- type: entity
-  name: greatsword
-  parent: Greatsword
-  id: GreatswordBlueshield
-  description: A massive blade more akin to a hunk of well forged metal on a stick, enhanced with bluespace technology.
-  components:
-  - type: Sprite
-    sprite: _DEN/Objects/Weapons/Melee/shieldbladeblue.rsi
-    state: icon
-  - type: Clothing
-    sprite: _DEN/Objects/Weapons/Melee/shieldbladeblue.rsi
-    slots:
-    - Back
-    - suitStorage
-
-- type: entity # Please expect this to need rebalancing...
-  parent: BaseSword # Aurora: Remove psionic and mantis contra
-  id: MantisMeleeGreatsword # The risk/reward option, highly likely to knock you on your ass and get you killed, extremely difficult to use effectively
-  name: faust # Part of the reason it's so punishing, aside from the challenge, is because antags could possibly use it against psions - it needs to be unreliable
-  description: "A mnemolith greatsword whose unstable resonance makes it treacherous to wield. It must be properly wielded--without absolute focus, the blade resists. Unmatched against psionic and otherworldly threats." # Aurora: Adjusted description
-  components: # Yes the description is long, but players must understand how it works from description alone, and I want it to remain in-universe
   - type: Grammar # Faust is its name
     attributes:
       proper: true
-  #- type: AntiPsionicWeapon
-  #  punish: true # It'll hurt you if you hit anything non-psionic (a mouse, a wall, etc.)
-  #  punishChances: 1 # Every time
-  #  punishSelfDamage: 35 # It hits you as hard as you would've hit a psion, because you're psionic
-  #  punishStunDuration: 5 # And it stuns you like a noospheric storm
   - type: MeleeRequiresWield
-    #fumbleOnAttempt: true # It'll also stun you if you try to swing it one-handed
   - type: Wieldable
     wieldSound:
       path: /Audio/_DEN/Weapons/Melee/faustwield.ogg

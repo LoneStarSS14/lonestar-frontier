@@ -336,7 +336,7 @@
   desc: reagent-desc-mindbreaker-toxin
   physicalDesc: reagent-physical-desc-opaque
   flavor: bitter
-  color: "#53b598" # TheDen - Slightly cooler color to differentiate it from space drugs
+  color: "#77b58e"
   plantMetabolism:
   - !type:PlantAdjustToxins
     amount: 10

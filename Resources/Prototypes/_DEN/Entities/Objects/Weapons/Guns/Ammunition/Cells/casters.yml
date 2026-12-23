@@ -32,7 +32,6 @@
   - type: Tag
     tags:
       - MantisCaster
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCaster
@@ -83,7 +82,6 @@
     tags:
       - MantisCaster
       - MantisCasterPistol
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCaster
@@ -107,7 +105,6 @@
     tags:
       - MantisCaster
       - MantisCasterRevolver
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCaster
@@ -132,7 +129,6 @@
     tags:
       - MantisCaster
       - MantisCasterShotgun
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCaster
@@ -155,7 +151,6 @@
     tags:
       - MantisCaster
       - MantisCasterSubMachineGun
-      - MantisBeltStorable
 
 # Cryptobiolin casters
 - type: entity
@@ -270,7 +265,6 @@
     tags:
       - MantisCaster
       - MantisCasterPistol
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCasterNoRecharge
@@ -296,7 +290,6 @@
     tags:
       - MantisCaster
       - MantisCasterRevolver
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCasterNoRecharge
@@ -322,7 +315,6 @@
     tags:
       - MantisCaster
       - MantisCasterShotgun
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCasterNoRecharge
@@ -346,7 +338,6 @@
     tags:
       - MantisCaster
       - MantisCasterSubMachineGun
-      - MantisBeltStorable
 
 # Capgun casters
 - type: entity
@@ -370,7 +361,6 @@
     tags:
       - MantisCaster
       - MantisCasterPistol
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCasterCapgun
@@ -395,7 +385,6 @@
     tags:
       - MantisCaster
       - MantisCasterRevolver
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCasterCapgun
@@ -421,7 +410,6 @@
     tags:
       - MantisCaster
       - MantisCasterShotgun
-      - MantisBeltStorable
 
 - type: entity
   parent: BaseMantisCasterCapgun
@@ -444,4 +432,3 @@
     tags:
       - MantisCaster
       - MantisCasterSubMachineGun
-      - MantisBeltStorable

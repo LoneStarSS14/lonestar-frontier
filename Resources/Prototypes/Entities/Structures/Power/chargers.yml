@@ -106,8 +106,7 @@
           tags:
           - PowerCell
           - PowerCellSmall
-          - MantisCaster # TheDen - Necessary so mantis gun magazines can't power flashlights
-
+          - MantisCaster # TheDen
 
 - type: entity
   parent: [ BaseItemRecharger, ConstructibleMachine ]

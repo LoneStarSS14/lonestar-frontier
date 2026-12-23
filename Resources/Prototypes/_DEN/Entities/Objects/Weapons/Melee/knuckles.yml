@@ -54,7 +54,6 @@
     tags:
     - WhitelistChameleon
     - MantisFist
-    - MantisBeltStorable
   - type: UseDelay # Aurora
     delay: 3 # Aurora
   - type: UseDelayOnMeleeHit # Aurora
