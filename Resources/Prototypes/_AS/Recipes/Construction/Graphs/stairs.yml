@@ -13,11 +13,10 @@
             - !type:EntityAnchored {}
           steps:
             - material: WoodPlank
-              amount: 4
-              doAfter: 5
+              amount: 2
+              doAfter: 1
             - material: ElectrumScrap
               amount: 1
-              doAfter: 1
 
         - to: StairStageSomberAmaranth
           completed:
@@ -26,11 +25,10 @@
             - !type:EntityAnchored {}
           steps:
             - material: WoodPlank
-              amount: 4
-              doAfter: 5
+              amount: 2
+              doAfter: 1
             - material: ElectrumScrap
               amount: 1
-              doAfter: 1
 
         - to: StairSomberMnemolith
           completed:
@@ -39,8 +37,8 @@
             - !type:EntityAnchored {}
           steps:
             - material: Mnemolith
-              amount: 4
-              doAfter: 5
+              amount: 2
+              doAfter: 1
 
         - to: StairStageSomberMnemolith
           completed:
@@ -49,8 +47,8 @@
             - !type:EntityAnchored {}
           steps:
             - material: Mnemolith
-              amount: 4
-              doAfter: 5
+              amount: 2
+              doAfter: 1
 
     - node: StairSomberAmaranth
       entity: StairSomberAmaranth
@@ -59,13 +57,13 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 4
+              amount: 2
             - !type:SpawnPrototype
               prototype: ScrapElectrum
               amount: 1
           steps:
             - tool: Prying
-              doAfter: 5
+              doAfter: 1
 
     - node: StairStageSomberAmaranth
       entity: StairStageSomberAmaranth
@@ -74,13 +72,13 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialWoodPlank1
-              amount: 4
+              amount: 2
             - !type:SpawnPrototype
               prototype: ScrapElectrum
               amount: 1
           steps:
             - tool: Prying
-              doAfter: 5
+              doAfter: 1
 
     - node: StairSomberMnemolith
       entity: StairSomberMnemolith
@@ -89,10 +87,10 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialMnemolith1
-              amount: 4
+              amount: 2
           steps:
             - tool: Prying
-              doAfter: 5
+              doAfter: 1
 
     - node: StairStageSomberMnemolith
       entity: StairStageSomberMnemolith
@@ -101,7 +99,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: MaterialMnemolith1
-              amount: 4
+              amount: 2
           steps:
             - tool: Prying
-              doAfter: 5
+              doAfter: 1
