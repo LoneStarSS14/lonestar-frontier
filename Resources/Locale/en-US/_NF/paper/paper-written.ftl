@@ -1,25 +1,26 @@
-paper-written-frontier-fridge = [head=1][color=#1a6295]Nanotrasen[/color][/head]
+# LoneStar: Escape leading markup for Fluent.
+paper-written-frontier-fridge = {"["}head=1][color=#1a6295]Nanotrasen[/color][/head]
 
-    [bold]ATTN:[/bold]
+    {"["}bold]ATTN:[/bold]
     Frontier Station Staff
 
-    [bold]FROM:[/bold]
-    [italic]Stamps-the-Papers[/italic]
-    [bold][color=darkred]Sergeant[/color][/bold], Fax and Broadcast Department
-    [bold][color=green]Central Command[/color][/bold]
+    {"["}bold]FROM:[/bold]
+    {"["}italic]Stamps-the-Papers[/italic]
+    {"["}bold][color=darkred]Sergeant[/color][/bold], Fax and Broadcast Department
+    {"["}bold][color=green]Central Command[/color][/bold]
 
-    [bold]/MESSAGE/[/bold]
+    {"["}bold]/MESSAGE/[/bold]
 
     We have been notified of wasteful behavior in the Frontier Staff break area. Please ensure you remove your food from the fridge before the end of shift, otherwise it will be removed and composted.
 
     Please join us in this effort to reduce food waste.
 
-    [bold]/END FAX/[/bold]
+    {"["}bold]/END FAX/[/bold]
 
-paper-written-grifty-script = [color=#1b67a5]█▄ █ ▀█▀    [head=3]Grifty's Script[/head]
+paper-written-grifty-script = {"["}color=#1b67a5]█▄ █ ▀█▀    [head=3]Grifty's Script[/head]
     █ ▀█     █       Grifty's Gas and Grub
 
-    [bold]ATTENTION STORE ASSOCIATE! FOLLOW THIS SCRIPT[/bold]
+    {"["}bold]ATTENTION STORE ASSOCIATE! FOLLOW THIS SCRIPT[/bold]
 
     Greeting our guests:
     "Hi there! Welcome to Grifty's! Can I interest you in our Gas n' Grub deal? Get a free box of donkpockets with every full tank of plasma!"
@@ -38,9 +39,9 @@ paper-written-grifty-window = Hey boss,
 
     The crack in the plasma chamber's gettin' bigger, and I'm worried about the containment unit. What happens if the glass breaks?
 
-paper-written-party-procedure = [color=#1a6295]◥[bold]N[/bold]◣ [bold]Department of Recreation[/bold][/color]
-    [color=#1a6295]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
-    [head=3]Official Party Preparation Procedure[/head]
+paper-written-party-procedure = {"["}color=#1a6295]◥[bold]N[/bold]◣ [bold]Department of Recreation[/bold][/color]
+    {"["}color=#1a6295]‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾[/color]
+    {"["}head=3]Official Party Preparation Procedure[/head]
 
     Thank you for purchasing your official, NT-approved party crate.
 
@@ -54,4 +55,4 @@ paper-written-party-procedure = [color=#1a6295]◥[bold]N[/bold]◣ [bold]Depart
 
     Have fun! Remember to recycle all expended material upon party completion.
 
-    [italic]Disclaimer: Nanotrasen is not responsible for any loss of profit that was caused by the purchase of this crate. Any medical costs accrued due to the use of this crate and the items it contains will not be covered for by Nanotrasen. Nanotrasen does not make any guarantees that the use of the items in this crate will result in having fun.[/italic]
+    {"["}italic]Disclaimer: Nanotrasen is not responsible for any loss of profit that was caused by the purchase of this crate. Any medical costs accrued due to the use of this crate and the items it contains will not be covered for by Nanotrasen. Nanotrasen does not make any guarantees that the use of the items in this crate will result in having fun.[/italic]
