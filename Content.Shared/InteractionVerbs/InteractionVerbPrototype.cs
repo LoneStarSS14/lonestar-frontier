@@ -17,15 +17,15 @@ public sealed partial class InteractionVerbPrototype : IPrototype, IInheritingPr
 {
     /// <inheritdoc />
     [ParentDataField(typeof(AbstractPrototypeIdArraySerializer<InteractionVerbPrototype>))]
-    public string[]? Parents { get; private set; } // LoneStar
+    public string[]? Parents { get; }
 
     /// <inheritdoc />
     [NeverPushInheritance]
     [AbstractDataField]
-    public bool Abstract { get; private set; } // LoneStar
+    public bool Abstract { get; }
 
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; } = default!;
 
     // Locale getters
     public string Name => Loc.TryGetString($"interaction-{ID}-name", out var loc) ? loc : ID;

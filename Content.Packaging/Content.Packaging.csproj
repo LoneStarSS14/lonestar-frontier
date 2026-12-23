@@ -6,6 +6,9 @@
     <ServerGarbageCollection>True</ServerGarbageCollection>
   </PropertyGroup>
 
-  <Import Project="..\RobustToolbox\Imports\Packaging.props" />
+  <ItemGroup>
+    <ProjectReference Include="..\RobustToolbox\Robust.Packaging\Robust.Packaging.csproj" />
+  </ItemGroup>
+
   <Import Project="..\RobustToolbox\MSBuild\Robust.Properties.targets" />
 </Project>

@@ -2,7 +2,6 @@
 using System.Reflection;
 using Content.Server.Administration.Managers;
 using Robust.Shared.Toolshed;
-using Robust.UnitTesting; // LoneStar
 
 namespace Content.IntegrationTests.Tests.Toolshed;
 
@@ -15,7 +14,7 @@ public sealed class AdminTest : ToolshedTest
         var toolMan = Server.ResolveDependency<ToolshedManager>();
         var admin = Server.ResolveDependency<IAdminManager>();
         var ignored = new HashSet<Assembly>()
-            {typeof(LocTest).Assembly, typeof(RobustIntegrationTest).Assembly}; // LoneStar
+            {typeof(LocTest).Assembly, typeof(Robust.UnitTesting.Shared.Toolshed.LocTest).Assembly};
 
         await Server.WaitAssertion(() =>
         {
