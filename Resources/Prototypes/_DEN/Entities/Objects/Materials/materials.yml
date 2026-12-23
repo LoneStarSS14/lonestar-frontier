@@ -23,8 +23,7 @@
   - type: Tag
     tags:
     - RawMaterial
-    - Ore # Aurora's Song - Allow mnemolith to be collected by ore bags.
-    - MantisBeltStorable # Why not, their gear is made of it
+    - Ore # Aurora's Song
   - type: Stack
     stackType: Mnemolith
     baseLayer: base
