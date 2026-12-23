@@ -2,9 +2,6 @@
   id: Vial
 
 - type: Tag
-  id: ConcealableWeapon
-
-- type: Tag
   id: WhitelistChameleonAdvancedCollar
 
 - type: Tag

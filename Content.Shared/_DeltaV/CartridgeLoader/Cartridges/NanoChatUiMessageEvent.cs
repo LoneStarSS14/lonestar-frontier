@@ -58,8 +58,8 @@ public enum NanoChatUiMessageType : byte
 }
 
 // putting this here because i can
-[Serializable, NetSerializable, DataRecord]
-public partial struct NanoChatRecipient // LoneStar
+[Serializable, NetSerializable, DataRecord] // LoneStar: source-generated data record
+public partial struct NanoChatRecipient
 {
     /// <summary>
     ///     The recipient's unique NanoChat number.
@@ -97,8 +97,8 @@ public partial struct NanoChatRecipient // LoneStar
     }
 }
 
-[Serializable, NetSerializable, DataRecord]
-public partial struct NanoChatMessage // LoneStar
+[Serializable, NetSerializable, DataRecord] // LoneStar: source-generated data record
+public partial struct NanoChatMessage
 {
     public const int MaxContentLength = 256;
 
@@ -150,8 +150,8 @@ public partial struct NanoChatMessage // LoneStar
 ///     NanoChat log data struct
 /// </summary>
 /// <remarks>Used by the LogProbe</remarks>
-[Serializable, NetSerializable, DataRecord]
-public readonly partial struct NanoChatData( // LoneStar
+[Serializable, NetSerializable, DataRecord] // LoneStar: source-generated data record
+public readonly partial struct NanoChatData(
     Dictionary<uint, NanoChatRecipient> recipients,
     Dictionary<uint, List<NanoChatMessage>> messages,
     uint? cardNumber,

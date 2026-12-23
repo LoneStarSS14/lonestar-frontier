@@ -1,5 +1,6 @@
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Events;
+using Content.Shared._NF.Shuttles.Components; // Frontier: Making FTL on shuttles work with ShuttleFTL component
 using Content.Shared.Shuttles.BUIStates;
 using Content.Shared.Shuttles.Components;
 using Content.Shared.Shuttles.Events;
@@ -135,7 +136,8 @@ public sealed partial class ShuttleConsoleSystem
         }
 
         // Check shuttle can FTL to this target.
-        if (!_shuttle.CanFTLTo(shuttleUid.Value, targetMap, ent))
+        if (!_shuttle.CanFTLTo(shuttleUid.Value, targetMap, ent) &&
+            !HasComp<ShuttleFTLComponent>(shuttleUid)) // Frontier, added check for ShuttleFTL to allow grid to ignore mass check
         {
             return;
         }

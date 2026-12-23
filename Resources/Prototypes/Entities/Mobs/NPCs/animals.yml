@@ -341,7 +341,6 @@
   parent: FoodEggLaid # Frontier: FoodEgg<FoodEggLaid
   suffix: Fertilized, Chicken
   components:
-  - type: Timer
   - type: TimedSpawner
     prototypes:
     - MobChicken
@@ -402,7 +401,7 @@
   - type: Bloodstream
     bloodReagent: InsectBlood
     bloodMaxVolume: 20
-  - type: Food
+  - type: Edible
   - type: FlavorProfile
     flavors:
     - horrible
@@ -790,7 +789,6 @@
   parent: FoodEggLaid # Frontier: FoodEgg<FoodEggLaid
   suffix: Fertilized, Duck
   components:
-    - type: Timer
     - type: TimedSpawner
       prototypes:
       - MobDuckMallard
@@ -1848,7 +1846,7 @@
         Base: dead-0
       Dead:
         Base: splat-0
-  - type: Food
+  - type: Edible
   - type: FlavorProfile
     flavors:
     - meaty
@@ -3225,6 +3223,14 @@
   - type: LeashAnchor # Floofstation
     kind: Intrinsic
 
+  # Frontier: Pet Stamps
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-cat
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-cat"
+    stampLargeIcon: "/Textures/_NF/Interface/Stamps/cat_stamp.png"
+  # End Frontier
+
 - type: entity
   name: calico cat
   id: MobCatCalico
@@ -3297,6 +3303,14 @@
         Piercing: 6
         Structural: 15
 
+  # Frontier: Pet Stamps
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-cat
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-cat"
+    stampLargeIcon: "/Textures/_NF/Interface/Stamps/syndicat_stamp.png"
+  # End Frontier
+
 - type: entity
   name: space cat
   id: MobCatSpace
@@ -3334,6 +3348,14 @@
       path: /Audio/Animals/cat_meow.ogg
   - type: Respirator #It just works?
     minSaturation: 5.0
+
+  # Frontier: Pet Stamps
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-space-cat
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-cat"
+    stampLargeIcon: "/Textures/_NF/Interface/Stamps/astrocat_stamp.png"
+  # End Frontier
 
 - type: entity
   name: caracal cat
@@ -3389,6 +3411,14 @@
     thresholds:
       0: Alive
       25: Dead
+
+  # Frontier: Pet Stamps
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-cat
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-cat"
+    stampLargeIcon: "/Textures/_NF/Interface/Stamps/kitten_stamp.png"
+  # End Frontier
 
 - type: entity
   name: sloth
@@ -3519,10 +3549,19 @@
     description: ghost-role-information-hamster-description
     rules: ghost-role-information-nonantagonist-rules
   - type: GhostTakeoverAvailable
+  - type: Clothing
+    quickEquip: false
+    sprite: Mobs/Animals/hamster.rsi
+    slots:
+    - HEAD
   - type: Speech
     speechVerb: SmallMob
     speechSounds: Squeak
-    allowedEmotes: ['Squeak']
+    allowedEmotes:
+    - Squeak
+  - type: EmitSoundOnTrigger
+    sound:
+      path: "/Audio/Animals/mouse_squeak.ogg"
   - type: Sprite
     drawdepth: SmallMobs
     sprite: Mobs/Animals/hamster.rsi
@@ -3579,7 +3618,7 @@
         Base: dead-0
       Dead:
         Base: splat-0
-  - type: Food
+  - type: Edible
   - type: FlavorProfile
     flavors:
     - meaty
@@ -3660,6 +3699,19 @@
       behaviors:
       - !type:GibBehavior
         recursive: false
+  # Frontier: Pet Stamps
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-hamster
+    stampedColor: "#1c1c1c"
+    stampState: "paper_stamp-hamster"
+    stampLargeIcon: "/Textures/_Impstation/Interface/Paper/Stamps/large_stamp-hamster.png"
+    sound:
+      path: /Audio/Animals/mouse_squeak.ogg
+  - type: UseDelay
+    delays:
+      stamp:
+        length: 1.0
+  # End Frontier
   - type: LeashAnchor # Floofstation
     kind: Intrinsic
 

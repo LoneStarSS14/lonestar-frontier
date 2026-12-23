@@ -66,6 +66,7 @@
   cost: 2500
   recipeUnlocks:
   - ClothingBeltChiefEngineer
+  - NFClothingEyesGlassesMesonScanner
   prerequisiteLineType: Diagonal
   technologyPrerequisites:
   - NFAdvancedParts
@@ -551,6 +552,20 @@
   position: 0, 11
 
 - type: technology
+  abstract: true # LoneStar, less tech bloat.
+  id: NFMesonMedical
+  name: nf-research-technology-meson-medical
+  entityIcon: NFClothingEyesGlassesMesonMedical
+  discipline: NFMedical
+  tier: 1
+  cost: 1000
+  recipeUnlocks:
+  - NFClothingEyesGlassesMesonMedical
+  technologyPrerequisites:
+  - NFReinforcedJug
+  position: 0, 12
+
+- type: technology
   id: NFBluespaceChemistry
   name: nf-research-technology-bluespace-chemistry
   entityIcon: BluespaceBeaker
@@ -591,6 +606,8 @@
   recipeUnlocks:
   - BorgModuleAdvancedParamedic
   - BorgModuleAdvancedChemical
+  - BorgModulePill
+  - NFClothingEyesGlassesMesonMedical
   technologyPrerequisites:
   - NFBluespaceChemistry
   position: 2, 10
@@ -918,7 +935,7 @@
   - JukeboxCircuitBoard
   technologyPrerequisites:
   - NFAdvancedEntertainment
-  position: 1, 18
+  position: 2, 19
 
 - type: technology
   id: NFAdvancedEntertainment
@@ -931,6 +948,7 @@
   - ComputerTelevisionCircuitboard
   - SurveillanceWirelessCameraMovableCircuitboard
   - SurveillanceWirelessCameraAnchoredCircuitboard
+  - HandheldTelevision # LoneStar
   technologyPrerequisites:
   - NFAudioVisualCommunication
   position: 1, 19
@@ -949,6 +967,20 @@
   position: 1, 20
 
 - type: technology
+  id: NFAdvancedCyborgInstruments
+  name: nf-research-technology-advanced-cyborg-instruments
+  entityIcon: AdvancedBorgModuleMusique
+  discipline: NFService
+  tier: 1
+  cost: 2500
+  recipeUnlocks:
+  - AdvancedBorgModuleMusique
+  - BorgModuleMutation
+  technologyPrerequisites:
+  - NFAdvancedInstruments
+  position: 3, 19
+
+- type: technology
   id: NFPushHorn
   name: nf-research-technology-clowning-utilities
   entityIcon: PushHorn
@@ -959,7 +991,20 @@
   - PushHorn
   technologyPrerequisites:
   - NFAdvancedEntertainment
-  position: 2, 19
+  position: 1, 18
+
+- type: technology
+  id: SuperInstruments
+  name: nf-research-technology-super-instruments
+  entityIcon: SuperHarmonicaInstrument
+  discipline: NFService
+  tier: 1
+  cost: 7500
+  recipeUnlocks:
+  - SuperHarmonicaInstrument
+  technologyPrerequisites:
+  - NFAdvancedInstruments
+  position: 2, 18
 
 # region Janitorial
 
@@ -976,13 +1021,14 @@
 
 - type: technology
   id: NFJanicart
-  name: nf-research-technology-janicart
+  name: nf-research-technology-mobile-service
   entityIcon: NFVehicleJanicart
   discipline: NFService
   tier: 1
   cost: 2500
   recipeUnlocks:
   - JanicartFlatpack
+  - MailTrolleyFlatpack
   technologyPrerequisites:
   - NFBasicSpray
   position: 0, 22
@@ -1037,6 +1083,7 @@
   cost: 2500
   recipeUnlocks:
   - BorgModuleAdvancedCleaning
+  - BorgModuleAdvancedSprayNozzle
   technologyPrerequisites:
   - NFAdvancedCleaning
   position: 3, 21
@@ -1153,6 +1200,7 @@
   - ElectricRangeMachineCircuitboard
   - KitchenAssemblerMachineCircuitboard
   - ReagentGrinderIndustrialMachineCircuitboard
+  - NFServiceDrinkShakerBluespace
   technologyPrerequisites:
   - NFFoodService
   position: 2, 24

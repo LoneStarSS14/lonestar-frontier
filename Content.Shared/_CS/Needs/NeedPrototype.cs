@@ -12,7 +12,7 @@ public sealed partial class NeedPrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; private set; } // LoneStar = default!;
 
     #region General Info
     /// <summary>

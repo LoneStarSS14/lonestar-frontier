@@ -271,6 +271,20 @@
   categories: [ HideSpawnMenu ]
   id: NFWeaponRifleAssaultGestioExpedition
 
+- type: entity
+  parent:
+  - BaseExpeditionWeaponTier4 # LoneStar
+  - NFWeaponRifleAssaultEstoc
+  categories: [ HideSpawnMenu ]
+  id: NFWeaponRifleAssaultEstocExpedition
+
+- type: entity
+  parent:
+  - BaseExpeditionWeaponTier2
+  - NFWeaponEnergyRifleAssaultLaserRepeater
+  categories: [ HideSpawnMenu ]
+  id: NFWeaponEnergyRifleAssaultLaserRepeaterExpedition # LoneStar
+
 ## Rifles
 - type: entity
   parent:
@@ -297,6 +311,13 @@
   - NFWeaponRifleAssaultLecter
   categories: [ HideSpawnMenu ]
   id: NFWeaponRifleAssaultLecterExpedition
+
+- type: entity
+  parent:
+  - BaseExpeditionWeaponTier4
+  - NFWeaponRifleAssaultRomulan
+  categories: [ HideSpawnMenu ]
+  id: NFWeaponRifleAssaultRomulanExpedition
 
 - type: entity
   parent:
@@ -382,13 +403,6 @@
 ## Rifles
 - type: entity
   parent:
-  - BaseExpeditionWeaponTier4
-  - NFWeaponRifleAssaultEstoc
-  categories: [ HideSpawnMenu ]
-  id: NFWeaponRifleAssaultEstocExpedition
-
-- type: entity
-  parent:
   #- BaseC2Contraband # Coyote: change. Prevents different base contraband levels from fighting with each other.
   - BaseExpeditionWeaponTier4Syndicate
   - NFWeaponRifleAssaultSm
@@ -416,6 +430,13 @@
   - NFWeaponEnergyPistolLaserAdvanced
   categories: [ HideSpawnMenu ]
   id: NFWeaponEnergyPistolLaserAdvancedExpedition
+
+- type: entity
+  parent:
+  - BaseExpeditionWeaponTier4
+  - NFWeaponEnergyShotgun
+  categories: [ HideSpawnMenu ]
+  id: NFWeaponEnergyShotgunEnergyShotgunExpedition
 
 - type: entity
   parent:

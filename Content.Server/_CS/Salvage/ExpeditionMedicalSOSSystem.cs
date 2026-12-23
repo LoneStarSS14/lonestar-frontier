@@ -24,7 +24,6 @@ public sealed class ExpeditionMedicalSOSSystem : EntitySystem
     [Dependency] private readonly RadioSystem _radio = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;
-    [Dependency] private readonly IMapManager _mapManager = default!;
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;
 
     public override void Initialize()
@@ -79,7 +78,7 @@ public sealed class ExpeditionMedicalSOSSystem : EntitySystem
 
         // Send from each map entity so listeners on every map receive the broadcast,
         // since the Medical channel is not long-range (map-scoped by default).
-        foreach (var mapId in _mapManager.GetAllMapIds())
+        foreach (var mapId in _mapSystem.GetAllMapIds())
         {
             if (mapId == MapId.Nullspace)
                 continue;

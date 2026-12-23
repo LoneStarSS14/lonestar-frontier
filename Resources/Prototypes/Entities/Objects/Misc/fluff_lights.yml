@@ -161,8 +161,11 @@
     closeable: true
     closeSound:
       collection: bottleCloseSounds
-  - type: Drink
+  - type: Edible
+    edible: Drink
     solution: drink
+    destroyOnEmpty: false
+    utensil: None
   - type: SolutionContainerManager
     solutions:
       drink:

@@ -8,7 +8,7 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
 
 namespace Content.Shared.Body.Components
 {
-    [RegisterComponent, NetworkedComponent, Access(typeof(StomachSystem), typeof(FoodSystem))]
+    [RegisterComponent, NetworkedComponent, Access(typeof(StomachSystem))]
     public sealed partial class StomachComponent : Component
     {
         /// <summary>
@@ -90,7 +90,8 @@ namespace Content.Shared.Body.Components
         }
 
         /// <summary>
-        ///     Frontier: If false, this entity can eat anything with FoodComponent.RequiresSpecialDigestion set to false.  If true, it can only eat items matching its specialDigestion criteria.
+        ///     Frontier: If false, this entity can eat anything with EdibleComponent.RequiresSpecialDigestion
+        ///     set to false. If true, it can only eat items matching its specialDigestion criteria.
         /// </summary>
         [DataField]
         public bool SpecialDigestibleOnly = false;

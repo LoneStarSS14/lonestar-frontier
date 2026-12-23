@@ -1,5 +1,5 @@
 - type: entity
-  parent: [DrinkBottleVisualsOpenable, DrinkBottleGlassBaseFull]
+  parent: [DrinkVisualsOpenable, DrinkBottleGlassBaseFull] # LoneStar
   id: DrinkAnisetteBottleFull
   name: anisette bottle
   description: Liquor made of anise and sugar, typically used as a sweeter form of absinthe.
@@ -11,13 +11,13 @@
         - ReagentId: Anisette
           Quantity: 100
   - type: Label
-    currentLabel: anisette
+    currentLabel: reagent-name-anisette
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/anisettebottle.rsi
   - type: Sealable
                                                                       # you're welcome az
 - type: entity
-  parent: [DrinkBottleVisualsAll, DrinkBottleGlassBaseFull]
+  parent: [DrinkVisualsAllFilled, DrinkBottleGlassBaseFull] # LoneStar
   id: DrinkEggnogBottleFull
   name: eggnog bottle
   description: A fancy looking bottle of eggnog, with a festive label and sealed cap.
@@ -29,16 +29,21 @@
         - ReagentId: Eggnog
           Quantity: 100
   - type: Label
-    currentLabel: eggnog
+    currentLabel: reagent-name-eggnog
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/syndicate_eggnog_bottle.rsi
+    layers: # LoneStar
+    - state: icon_empty
+      map: ["enum.OpenableVisuals.Layer"]
+    - state: fill-3
+      map: ["enum.SolutionContainerLayers.Fill"]
   - type: Sealable
   - type: SolutionContainerVisuals
     maxFillLevels: 3
     fillBaseName: fill-
     inHandsMaxFillLevels: 0 # LoneStar, test fail fix
 - type: entity
-  parent: [DrinkBottleVisualsAll, DrinkBottleGlassBaseFull]
+  parent: [DrinkVisualsAllFilled, DrinkBottleGlassBaseFull] # LoneStar
   id: DrinkSyndicateEggnogBottleFull
   name: syndicate eggnog bottle
   description: A bottle of eggnog, with a festive label and sealed cap.
@@ -50,9 +55,14 @@
         - ReagentId: SyndicateEggnog
           Quantity: 100
   - type: Label
-    currentLabel: syndicate eggnog
+    currentLabel: reagent-name-syndicate-eggnog
   - type: Sprite
     sprite: _Floof/Objects/Consumable/Drinks/syndicate_eggnog_bottle.rsi
+    layers: # LoneStar
+    - state: icon_empty
+      map: ["enum.OpenableVisuals.Layer"]
+    - state: fill-3
+      map: ["enum.SolutionContainerLayers.Fill"]
   - type: Sealable
   - type: SolutionContainerVisuals
     maxFillLevels: 3

@@ -39,7 +39,6 @@
       tags:
       - FitsWallet
       - Ring # LoneStar
-      - ConcealableWeapon # LoneStar
     blacklist:
       tags:
       - Book

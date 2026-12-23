@@ -10,7 +10,7 @@ public sealed partial class RpiContinuousProxyActionPrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; private set; } // LoneStar = default!;
 
     /// <summary>
     /// How long does it take to reach max RPI bonus?

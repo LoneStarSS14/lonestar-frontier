@@ -5,3 +5,4 @@
     Slash: 1.15
     Blunt: 0.75
     Heat: 0.75
+  ignoreArmorPierceFlags: All # Goobstation

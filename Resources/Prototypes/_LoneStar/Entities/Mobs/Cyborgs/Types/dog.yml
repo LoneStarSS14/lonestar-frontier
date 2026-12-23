@@ -7,6 +7,7 @@
   - BorgModuleTool
   - BorgModuleArtifact
   - BorgModuleAnomaly
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   spriteRsiPath: _LoneStar/Entities/Mobs/Silicon/Cyborg/dog.rsi
   inventoryTemplateId: borgUnified
@@ -34,6 +35,7 @@
   - BorgModuleConstruction
   - BorgModuleRCDShipyard
   - BorgModuleCable
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   spriteRsiPath: _LoneStar/Entities/Mobs/Silicon/Cyborg/dog.rsi
   inventoryTemplateId: borgUnified
@@ -61,6 +63,7 @@
   - BorgModuleMining
   - BorgModuleTraversal
   - BorgModuleAppraisal
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   spriteRsiPath: _LoneStar/Entities/Mobs/Silicon/Cyborg/dog.rsi
   inventoryTemplateId: borgUnified
@@ -88,6 +91,7 @@
   - BorgModuleChemical
   - BorgModuleTopicals
   - BorgModuleRescue
+  - BorgModuleBureaucracy
   - BorgModuleJetpack
   # - BorgModuleLollypopMedical # LoneStar
   - BorgModuleAdvancedParamedic
@@ -131,6 +135,7 @@
   - BorgModuleHarvesting
   - BorgModuleNFService
   - BorgModuleChef
+  - BorgModuleBureaucracy
   spriteRsiPath: _LoneStar/Entities/Mobs/Silicon/Cyborg/dog.rsi
   inventoryTemplateId: borgUnified
   spriteBodyState: serviced-sit
@@ -155,6 +160,7 @@
   - BorgModuleTool
   - BorgModuleCleaning
   - BorgModuleCustodial
+  - BorgModuleBureaucracy
   spriteRsiPath: _LoneStar/Entities/Mobs/Silicon/Cyborg/dog.rsi
   inventoryTemplateId: borgUnified
   spriteBodyState: janitord-sit

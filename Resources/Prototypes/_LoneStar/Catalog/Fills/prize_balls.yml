@@ -9,14 +9,17 @@
       - id: SyndicateFlippo
       - id: BalloonSyn
       - id: TowelColorSyndicate
-      - id: ToyFigurineNukie
-      - id: ToyFigurineNukieCommander
-      - id: ToyFigurineFootsoldier
-      - id: ToyFigurineNukieElite
+      - !type:GroupSelector
+        children:
+        - id: ToyFigurineNukie
+        - id: ToyFigurineNukieCommander
+        - id: ToyFigurineFootsoldier
+        - id: ToyFigurineNukieElite
       - id: PlushieNuke
       - id: ClothingUniformJumpsuitRecruitSyndieNF
       - id: SyndicateBusinessCard
       - id: BedsheetSyndie
+      - id: SprayPainterSyndicate
     - !type:GroupSelector # Uncommon
       weight: 5
       children:

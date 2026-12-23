@@ -67,7 +67,7 @@
   - type: EmitSoundOnCollide
     sound:
       collection: FelinidMews
-  - type: Food
+  - type: Edible
     requiresSpecialDigestion: true
     useSound:
       collection: FelinidMews

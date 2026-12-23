@@ -5275,3 +5275,18 @@ Entries:
   id: 557
   time: '2026-12-20T16:02:38.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/382
+- author: archee1
+  changes:
+    - type: Add
+      message: Upstreaming of frontier PRs from july through december.
+    - type: Add
+      message: Once again a lot of stuff coming in with this, too much to list.
+    - type: Fix
+      message: UIVs no longer have weightless loose objects
+    - type: Fix
+      message: Moonboots no longer behave weirdly
+    - type: Tweak
+      message: Shooting guns no longer pushes you backwards
+  id: 558
+  time: '2026-12-23T06:10:32.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/383

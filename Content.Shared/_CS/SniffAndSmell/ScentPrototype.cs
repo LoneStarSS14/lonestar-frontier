@@ -11,7 +11,7 @@ public sealed partial class ScentPrototype : IPrototype, IInheritingPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; private set; } // LoneStar = default!;
 
     /// <inheritdoc />
     /// <summary>

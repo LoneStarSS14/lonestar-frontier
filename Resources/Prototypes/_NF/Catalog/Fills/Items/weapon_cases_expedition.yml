@@ -346,7 +346,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: NFWeaponRifleAssaultRomulan
+    - id: NFWeaponRifleAssaultRomulanExpedition
       amount: 1
     - id: NFMagazineRifle20
       amount: 2
@@ -454,6 +454,18 @@
     - id: PowerCellHigh
       amount: 2
 
+# LoneStar
+- type: entity
+  parent: [WeaponCaseLong, RareWeaponCase]
+  id: WeaponCaseLongLaserRepeaterExpedition
+  suffix: Dungeon, Laser Repeater
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: StorageFill
+    contents:
+    - id: NFWeaponEnergyRifleAssaultLaserRepeater
+      amount: 1
+
 - type: entity
   parent: [WeaponCaseLong, RareWeaponCase]
   id: WeaponCaseLongLaserCarbineExpedition
@@ -529,6 +541,17 @@
   - type: StorageFill
     contents:
     - id: NFWeaponEnergyRifleTemperatureExpedition
+      amount: 1
+
+- type: entity
+  parent: [WeaponCaseLong, RareWeaponCase]
+  id: WeaponCaseLongEnergyShotgunExpedition
+  suffix: Dungeon, Energy Shotgun
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: StorageFill
+    contents:
+    - id: NFWeaponEnergyShotgunEnergyShotgunExpedition
       amount: 1
 
 #region Sniper

@@ -11,7 +11,7 @@ public sealed partial class RpiChatJudgementModifierPrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; private set; } // LoneStar = default!;
 
     /// <summary>
     /// Modifier dict!

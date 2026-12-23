@@ -10,7 +10,6 @@ namespace Content.Server.Cargo.Systems;
 public sealed partial class PricingSystem
 {
     [Dependency] private readonly SharedMapSystem _map = default!;
-    [Dependency] private readonly IMapManager _mapManager = default!;
     /// <summary>
     /// Minimum price added to a ship for being exped capable.
     /// </summary>
@@ -168,7 +167,7 @@ public sealed partial class PricingSystem
         if (playerMap == null)
             return CompletionResult.FromOptions(options);
 
-        foreach (var grid in _mapManager.GetAllGrids(playerMap.Value).OrderBy(o => o.Owner))
+        foreach (var grid in _map.GetAllGrids(playerMap.Value).OrderBy(o => o.Owner))
         {
             var uid = grid.Owner;
             if (!TryComp(uid, out TransformComponent? gridXform))

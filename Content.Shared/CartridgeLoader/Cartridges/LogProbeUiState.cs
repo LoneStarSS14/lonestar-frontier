@@ -29,8 +29,8 @@ public sealed class LogProbeUiState : BoundUserInterfaceState
     }
 }
 
-[Serializable, NetSerializable, DataRecord]
-public sealed partial class PulledAccessLog // LoneStar
+[Serializable, NetSerializable, DataRecord] // LoneStar: source-generated data record
+public sealed partial class PulledAccessLog
 {
     public readonly TimeSpan Time;
     public readonly string Accessor;

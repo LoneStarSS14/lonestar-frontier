@@ -28,6 +28,7 @@
                 <CheckBox Name="MentionSoundCheckBox" Text="{Loc 'ui-options-mention-sound'}" />
                 <CheckBox Name="LoocSoundCheckBox" Text="{Loc 'ui-options-looc-sound'}" />
                 <CheckBox Name="SubtleSoundCheckBox" Text="{Loc 'ui-options-subtle-sound'}" />
+                <CheckBox Name="AudioHrtfCheckBox" Text="{Loc 'ui-options-audio-hrtf'}" />
             </BoxContainer>
         </BoxContainer>
         <ui:OptionsTabControlRow Name="Control" Access="Public" />

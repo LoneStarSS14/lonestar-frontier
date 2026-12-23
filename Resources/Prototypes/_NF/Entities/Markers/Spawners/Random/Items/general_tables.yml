@@ -536,6 +536,7 @@
       - id: VendingMachineViroDrobe
       - id: VendingMachineArcadia # Coyote: Added to the clothes tables as it is no longer contra.
       - id: VendingMachineClothingPunk # Coyote: Added to the clothes tables as it is no longer contra.
+      - id: VendingMachineMNKDrobe
     - !type:NestedSelector
       tableId: TableDungeonLootGeneralVendomatsContraband
       weight: 0.05

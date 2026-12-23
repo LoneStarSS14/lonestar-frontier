@@ -10,6 +10,7 @@
     Radiation: 0.5
     Heat: 1.5
     Shock: 1.5
+  ignoreArmorPierceFlags: All # Goobstation
 
 - type: damageModifierSet
   id: SyndicateAssaultBorgExpedition
@@ -19,3 +20,4 @@
     Piercing: 0.80
     Heat: 1.25
     Shock: 1.5
+  ignoreArmorPierceFlags: All # Goobstation

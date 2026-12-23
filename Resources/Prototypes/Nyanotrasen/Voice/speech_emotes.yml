@@ -3,7 +3,7 @@
   id: Hiss
   category: Felinid
   name: Hiss
-  icon: Interface/Actions/scream.png
+  icon: _DV/Interface/Emotes/hiss.png
   available: false
   showInWheel: false # Coyote
   whitelist:
@@ -28,7 +28,7 @@
   id: Meow
   category: Felinid
   name: Meow
-  icon: Interface/Actions/scream.png
+  icon: _DV/Interface/Emotes/meow.png
   available: false
   whitelist:
     components:
@@ -70,7 +70,7 @@
   id: Mew
   category: Felinid
   name: Mew
-  icon: Interface/Actions/scream.png
+  icon: _DV/Interface/Emotes/mew.png
   available: false
   whitelist:
     components:
@@ -89,7 +89,7 @@
   id: Growl
   category: Felinid
   name: Growl
-  icon: Interface/Actions/scream.png
+  icon: _DV/Interface/Emotes/growl.png
   available: false
   showInWheel: false # Coyote
   whitelist:
@@ -109,7 +109,7 @@
   id: Purr
   category: Felinid
   name: Purr
-  icon: Interface/Actions/scream.png
+  icon: _DV/Interface/Emotes/purr.png
   available: false
   whitelist:
     components:

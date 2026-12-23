@@ -2,6 +2,7 @@
   id: AutoDrobeInventory
   startingInventory:
     ClothingUniformRandomArmless: 4294967295
+    ClothingUniformRandomArmlessNoSkirt: 4294967295
     ClothingUniformRandomStandard: 4294967295
     ClothingUniformRandomBra: 4294967295
     ClothingUniformRandomShorts: 4294967295
@@ -66,6 +67,16 @@
     ClothingShoesDameDane: 4294967295
     ClothingOuterDameDane: 4294967295
     ClothingUniformJumpsuitKimono: 4294967295
+    ClothingKimonoBlue: 4294967295
+    ClothingKimonoPink: 4294967295
+    ClothingKimonoPurple: 4294967295
+    ClothingKimonoSky: 4294967295
+    ClothingKimonoGreen: 4294967295
+    ClothingKimonoCallestia: 4294967295
+    ClothingKimonoAutumnal: 4294967295
+    ClothingKimonoScales: 4294967295
+    ClothingKimonoFineprint: 4294967295
+    ClothingKimonoSunflower: 4294967295
     ClothingHeadHatCasa: 4294967295
     ClothingHeadHatHairflower: 4294967295 # LoneStar: Clothing version, not food.
     ClothingHeadHatGladiator: 4294967295
@@ -142,6 +153,8 @@
     ClothingBeltSuspendersBlack: 4294967295
     ClothingBeltSuspendersRed: 4294967295
     RubberStampMime: 4294967295
+    ClothingMaskOniBlue: 4294967295
+    ClothingMaskOniRed: 4294967295
     # End Frontier Additions
     ClothingUniformMusicKing: 4294967295
     ClothingUniformMusicKingBlack: 4294967295
@@ -365,11 +378,12 @@
     ClothingUniformBrosBlazer: 4294967295
     ClothingUniformBrosBlazerSkirt: 4294967295
     # Euphoria
-    ClothingShoesHeelsBallet: 2
-    ClothingShoesHeelsKitten: 2
-    ClothingShoesHeelsKittenBlack: 2
-    ClothingShoesHeelsKittenCrimson: 2
-    ClothingShoesHeelsKittenRose: 2
+    ClothingShoesHighheelBoots: 4294967295
+    ClothingShoesHeelsBallet: 4294967295
+    ClothingShoesHeelsKitten: 4294967295
+    ClothingShoesHeelsKittenBlack: 4294967295
+    ClothingShoesHeelsKittenCrimson: 4294967295
+    ClothingShoesHeelsKittenRose: 4294967295
   contrabandInventory:
     ClothingHeadHatRichard: 4294967295
     ToyFigurineBoxer: 4294967295

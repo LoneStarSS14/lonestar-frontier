@@ -16,7 +16,7 @@
       - EncryptionKeyCommand
       - EncryptionKeyNfsd
       - EncryptionKeyTraffic
-      - EncryptionKeyGreeting
+      # - EncryptionKeyGreeting # LoneStar
 
 - type: entity
   parent: TelecomServer

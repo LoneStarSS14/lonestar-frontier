@@ -22,7 +22,7 @@ namespace Content.Shared.InteractionVerbs;
 public sealed partial class InteractionPopupPrototype : IPrototype
 {
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; private set; } // LoneStar = default!;
 
     [DataField]
     public PopupType PopupType = PopupType.Medium;

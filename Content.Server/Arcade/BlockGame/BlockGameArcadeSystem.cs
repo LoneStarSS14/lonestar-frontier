@@ -8,11 +8,11 @@ using Robust.Shared.Random; // Coyote
 
 namespace Content.Server.Arcade.BlockGame;
 
-public sealed class BlockGameArcadeSystem : EntitySystem
+public sealed partial class BlockGameArcadeSystem : EntitySystem
 {
-    [Dependency] private readonly UserInterfaceSystem _uiSystem = default!;
-    [Dependency] private readonly SpeakOnUIClosedSystem _speakOnUIClosed = default!;
-    [Dependency] private readonly IRobustRandom _random = default!; // Coyote
+    [Dependency] private UserInterfaceSystem _uiSystem = default!;
+    [Dependency] private SpeakOnUIClosedSystem _speakOnUIClosed = default!;
+    [Dependency] private IRobustRandom _random = default!; // Coyote
 
     public override void Initialize()
     {
@@ -66,13 +66,15 @@ public sealed class BlockGameArcadeSystem : EntitySystem
 
     private void OnAfterUIOpen(EntityUid uid, BlockGameArcadeComponent component, AfterActivatableUIOpenEvent args)
     {
+        // LoneStar start
         if (component.Player == null)
-            component.Player = args.Actor;
+            component.Player = args.User;
         else
-            component.Spectators.Add(args.Actor);
+            component.Spectators.Add(args.User);
 
-        UpdatePlayerStatus(uid, args.Actor, component);
-        component.Game?.UpdateNewPlayerUI(args.Actor);
+        UpdatePlayerStatus(uid, args.User, component);
+        component.Game?.UpdateNewPlayerUI(args.User);
+        // LoneStar end
     }
 
     private void OnAfterUiClose(EntityUid uid, BlockGameArcadeComponent component, BoundUIClosedEvent args)

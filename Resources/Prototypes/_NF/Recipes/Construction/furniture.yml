@@ -412,6 +412,18 @@
     - !type:TileNotBlocked
 
 - type: construction
+  id: BannerNfsd
+  graph: BannersGraph
+  startNode: start
+  targetNode: BannerNfsd
+  category: construction-category-furniture
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
   id: BannerBlue
   graph: BannersGraph
   startNode: start
@@ -857,6 +869,16 @@
   graph: NF_Flags
   startNode: start
   targetNode: PirateFlag
+  category: construction-category-flags
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: true
+
+- type: construction
+  id: FlagNfsd
+  graph: NF_Flags
+  startNode: start
+  targetNode: FlagNfsd
   category: construction-category-flags
   objectType: Structure
   placementMode: SnapgridCenter

@@ -15,6 +15,36 @@
     steps: 4
     zeroVisible: true
 
+- type: entity # TODO: switch to .25 rifle (caseless)
+  id: NFWeaponRifleAssaultM90GrenadeLauncher
+  parent: [ NFBaseWeaponRifleAssaultChamber20, NFBaseWeaponFrameRifleAssaultCybersun ]
+  name: M-90 carbine # LoneStar
+  description: "An older bullpup carbine model, long discarded by modern militaries for more conventional and cheaper rifles. An old standby often used by Syndicate agents when resupply is uncertain." # LoneStar
+  components:
+  - type: Clothing
+    sprite: _LoneStar/Objects/Weapons/Guns/Rifles/m90.rsi # LoneStar
+  - type: Sprite
+    sprite: _LoneStar/Objects/Weapons/Guns/Rifles/m90.rsi # LoneStar
+
+- type: entity
+  id: NFWeaponRifleAssaultLecter
+  parent: [ BaseC2ContrabandUnredeemable, NFBaseWeaponRifleAssaultChamber20, NFBaseWeaponFrameRifleAssaultNanotrasen ]
+  name: Lecter
+  description: |-
+    A medium end military grade assault rifle. On the receiver is a label that says 'for authorized use only.'
+  components: &lecterComponents
+  - type: Clothing
+    sprite: _NF/Objects/Weapons/Guns/Rifles/lecter.rsi
+  - type: Sprite
+    sprite: _NF/Objects/Weapons/Guns/Rifles/lecter.rsi
+  - type: MagazineVisuals
+    magState: mag
+    steps: 3
+    zeroVisible: true
+  - type: Gun
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
+
 - type: entity
   id: NFWeaponRifleAssaultEstoc
   parent: [NFBaseWeaponRifleAssaultChamber20, NFBaseWeaponFrameRifleAssaultCybersun]
@@ -46,36 +76,6 @@
   - type: EyeCursorOffset
     maxOffset: 2
     pvsIncrease: 0.2
-
-- type: entity # TODO: switch to .25 rifle (caseless)
-  id: NFWeaponRifleAssaultM90GrenadeLauncher
-  parent: [ NFBaseWeaponRifleAssaultChamber20, NFBaseWeaponFrameRifleAssaultCybersun ]
-  name: M-90 carbine # LoneStar
-  description: "An older bullpup carbine model, long discarded by modern militaries for more conventional and cheaper rifles. An old standby often used by Syndicate agents when resupply is uncertain." # LoneStar
-  components:
-  - type: Clothing
-    sprite: _LoneStar/Objects/Weapons/Guns/Rifles/m90.rsi # LoneStar
-  - type: Sprite
-    sprite: _LoneStar/Objects/Weapons/Guns/Rifles/m90.rsi # LoneStar
-
-- type: entity
-  id: NFWeaponRifleAssaultLecter
-  parent: [ BaseC2ContrabandUnredeemable, NFBaseWeaponRifleAssaultChamber20, NFBaseWeaponFrameRifleAssaultNanotrasen ]
-  name: Lecter
-  description: |-
-    A medium end military grade assault rifle. On the receiver is a label that says 'for authorized use only.'
-  components: &lecterComponents
-  - type: Clothing
-    sprite: _NF/Objects/Weapons/Guns/Rifles/lecter.rsi
-  - type: Sprite
-    sprite: _NF/Objects/Weapons/Guns/Rifles/lecter.rsi
-  - type: MagazineVisuals
-    magState: mag
-    steps: 3
-    zeroVisible: true
-  - type: Gun
-    soundGunshot:
-      path: /Audio/Weapons/Guns/Gunshots/ltrifle.ogg
 
 #region WizDen: Rubber
 - type: entity

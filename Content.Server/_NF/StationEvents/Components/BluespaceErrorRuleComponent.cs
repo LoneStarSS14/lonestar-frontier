@@ -70,7 +70,7 @@ public interface IBluespaceSpawnGroup
     /// <summary>
     /// Type of bias target to search for to bias the spawning direction.
     /// </summary>
-    public string? SpawnBiasTarget { get; }
+    public string? SpawnBiasTarget { get; } // LoneStar: Bias targets steer direction only; spawn-group bounds remain authoritative.
 
     /// <summary>
     /// A localized name. Overrides other name fields.
@@ -124,7 +124,7 @@ public enum BluespaceDatasetNameType
 }
 
 [DataRecord]
-public sealed partial class BluespaceDungeonSpawnGroup : IBluespaceSpawnGroup // LoneStar
+public sealed partial class BluespaceDungeonSpawnGroup : IBluespaceSpawnGroup
 {
     /// <summary>
     /// Prototypes we can choose from to spawn.
@@ -169,7 +169,7 @@ public sealed partial class BluespaceDungeonSpawnGroup : IBluespaceSpawnGroup //
 }
 
 [DataRecord]
-public sealed partial class BluespaceGridSpawnGroup : IBluespaceSpawnGroup // LoneStar
+public sealed partial class BluespaceGridSpawnGroup : IBluespaceSpawnGroup
 {
     public List<ResPath> Paths = new();
 

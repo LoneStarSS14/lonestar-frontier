@@ -145,7 +145,7 @@
 
 - type: entity
   name: energy katana
-  parent: [ Katana, BaseC2Contraband ]
+  parent: [ BaseC3Contraband, Katana ] #Frontier: Added C3 contraband tag
   id: EnergyKatana
   description: A katana infused with strong energy.
   components:

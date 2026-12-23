@@ -60,6 +60,13 @@
   - ContractorClothingUniformJumpsuitHawaiBlue
   - ContractorClothingUniformJumpsuitHawaiRed
   - ContractorClothingUniformJumpsuitHawaiYellow
+  - ContractorClothingUniformJumpskirtMNKOfficeSkirt # LoneStar
+  - ContractorClothingUniformJumpsuitMNKUnderGarment # LoneStar
+  - ContractorClothingUniformJumpskirtMNKDressBlack # LoneStar
+  - ContractorClothingUniformJumpsuitMNKGymBra # LoneStar
+  - ContractorClothingUniformJumpsuitMNKBlackOveralls # LoneStar
+  - ContractorClothingUniformJumpskirtMNKBlackShoulder # LoneStar
+  - ContractorClothingUniformJumpsuitMNKTracksuitBlack # LoneStar
   - ContractorClothingUniformJumpsuitFlannel
   - ContractorClothingUniformJumpsuitCasualBlue
   - ContractorClothingUniformJumpskirtCasualBlue
@@ -152,6 +159,14 @@
   - ContractorClothingUniformJumpsuitKimono
   - ContractorClothingKimonoBlue
   - ContractorClothingKimonoPink
+  - ContractorClothingKimonoPurple
+  - ContractorClothingKimonoSky
+  - ContractorClothingKimonoGreen
+  - ContractorClothingKimonoCallestia
+  - ContractorClothingKimonoAutumnal
+  - ContractorClothingKimonoScales
+  - ContractorClothingKimonoFineprint
+  - ContractorClothingKimonoSunflower
   - ContractorClothingUniformJumpsuitGladiator
   - ContractorClothingUniformJumpskirtPerformer
   - ContractorClothingUniformJumpskirtJanimaid
@@ -394,7 +409,11 @@
   - ContractorClothingOuterCoatJacketLettermanBlue # Punkish (Static visuals)
   - ContractorClothingOuterCoatJacketLettermanBrown # Punkish (Static visuals)
   - ContractorClothingOuterCoatJacketLettermanRed # Punkish (Static visuals)
+  - ContractorClothingOuterCoatJacketLettermanGreen # Punkish (Static visuals)
   - ContractorClothingOuterCoatJacketLettermanMagenta # Punkish (Static visuals)
+  - ContractorClothingOuterCoatLettermanBlue # Nyanotrasen Letterman Variant
+  - ContractorClothingOuterCoatLettermanRed # Nyanotrasen Letterman Variant
+  - ContractorClothingOuterCoatLettermanFrontier # Nyanotrasen Letterman Variant
   - ContractorClothingOuterCoatBomberPinkSleeves # Punkish (Static visuals)
   - ContractorClothingOuterCoatBomberRandomized # Punkish (Randomized visuals)
   - ContractorClothingOuterCoatRandomized # Punkish (Randomized visuals)
@@ -406,6 +425,9 @@
   - ContractorClothingOuterCoatBishop
   - ContractorClothingOuterCoatWitchHunter
   - ContractorClothingOuterCoatCardinal
+  - ContractorClothingOuterCoatMNKBlackJacket # LoneStar
+  - ContractorClothingOuterCoatMNKWhiteHoodie # LoneStar
+  - ContractorClothingOuterCoatMNKBlackTopCoat # LoneStar
   - ContractorClothingOuterEpiChaplainMantle # Coyote
   - ContractorClothingOuterPlagueSuit
   - ContractorWetFloorSign
@@ -689,6 +711,7 @@
   - ContractorClothingOuterPoncho
   - ContractorClothingOuterPonchoClassic
   - ContractorClothingNeckCloakMiner
+  - ContractorClothingNeckCloakWitchCloak
   - ContractorClothingNeckCloakMoth
   - ContractorClothingNeckScarfChaplainStole
   - ContractorClothingNeckStoleChaplain
@@ -714,6 +737,7 @@
   - ContractorClothingNeckMantle # Coyote
   - ContractorClothingNeckTieGeoffroyblack12 # Coyote
   - ContractorClothingNeckMantleCap
+  - ContractorClothingNeckMantleSalvage
   - ContractorClothingNeckCloakCap
   - ContractorClothingNeckCloakCapFormal
   - ContractorClothingNeckCloakQm
@@ -916,19 +940,24 @@
   - ContractorToolboxEmergency
   - ContractorToolboxMechanical
   - ContractorCane
+  # LoneStar below
+  - ContractorOffsetCane
+  - ContractorOffsetCaneClown
+  - ContractorOffsetCaneMime
+  - ContractorOffsetCaneWood
+  - ContractorWheelchairFolded
   - ContractorLGBTQHandyFlag
   - ContractorNTHandyFlag
   - ContractorBalloonNT
   - ContractorFlashlightUmbrella
   - ContractorHoverbikeFlatpack
   - ContractorHoverchairFlatpack
-  - ContractorEmotionalPetCarrier
   - ContractorAppraisalTool
   - ContractorPickaxe
   - ContractorHandheldGPSBasic
   - ContractorRadioHandheld
   - ContractorNetworkConfigurator
-  - ContractorHandheldHealthAnalyzerUnpowered
+  - ContractorHandheldHealthAnalyzer
   - ContractorAnomalyScanner
   - ContractorBucket
   - ContractorGeigerCounter
@@ -939,6 +968,7 @@
   - ContractorHandheldCrewMonitor
   - ContractorHypoMini
   - ContractorBible
+  - ContractorHandheldTelevision # LoneStar
   - ContractorBibleDruid # Coyote
   - ContractorBodycam
   subgroups:
@@ -1006,13 +1036,14 @@
   id: ContractorEncryptionKey
   name: loadout-group-contractor-encryption-key
   minLimit: 0
-  maxLimit: 5
+  maxLimit: 6
   loadouts:
   - ContractorEncryptionKeyTraffic
   - ContractorEncryptionKeyMedical
   - ContractorEncryptionKeyCargo
   - ContractorEncryptionKeyEngineering
   - ContractorEncryptionKeyScience
+  # - ContractorEncryptionKeyGreeting # LoneStar
   fallbacks:
   - ContractorEncryptionKeyTraffic
 
@@ -1054,3 +1085,38 @@
   - ContractorBibleUserImplanter
   fallbacks:
   - ContractorMedicalTrackingImplanter
+
+- type: loadoutGroup
+  id: ContractorSupportPets
+  name: loadout-group-contractor-support-pets
+  minLimit: 0
+  maxLimit: 1
+  loadouts:
+
+  - ContractorEmotionalPetCarrier
+  - ContractorCrateEmotionalSupportCat
+  - ContractorCrateEmotionalSupportKitten
+  - ContractorCrateEmotionalSupportCalicoCat
+  - ContractorCrateEmotionalSupportCaracalCat
+  - ContractorCrateEmotionalSupportBingusCat
+  - ContractorCrateEmotionalSupportSpaceCat
+  - ContractorCrateEmotionalSupportSiameseCat
+  - ContractorCrateEmotionalSupportCorgi
+  - ContractorCrateEmotionalSupportCorgiPuppy
+  - ContractorCrateEmotionalSupportPug
+  - ContractorCrateEmotionalSupportPibbleBlack
+  - ContractorCrateEmotionalSupportPibbleBrown
+  - ContractorCrateEmotionalSupportPibbleCoffee
+  - ContractorCrateEmotionalSupportPibbleDarkBrown
+  - ContractorCrateEmotionalSupportPibbleFawn
+  - ContractorCrateEmotionalSupportPibbleGrey
+  - ContractorCrateEmotionalSupportPibbleSusieQ
+  - ContractorCrateEmotionalSupportPibbleWhite
+  - ContractorCrateEmotionalSupportChicken
+  - ContractorCrateEmotionalSupportFox
+  - ContractorCrateEmotionalSupportOpossum
+  - ContractorCrateEmotionalSupportHamster
+  - ContractorCrateEmotionalSupportRaccoon
+  - ContractorCrateEmotionalSupportParrot
+  - ContractorCrateEmotionalSupportMouse
+  - ContractorCrateEmotionalSupportFerret

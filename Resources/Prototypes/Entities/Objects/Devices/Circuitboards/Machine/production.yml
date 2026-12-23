@@ -109,6 +109,8 @@
         GlassBeaker:
           amount: 2
           defaultPrototype: Beaker
+    - type: PirateBountyItem # Frontier
+      id: TechFabCircuitboard # Frontier
 
 - type: entity
   id: AmmoTechFabCircuitboard
@@ -125,6 +127,8 @@
         Manipulator: 1 # Frontier
       # stackRequirements: # Frontier
       #   Manipulator: 2 # Frontier
+    - type: PirateBountyItem # Frontier
+      id: TechFabCircuitboard # Frontier
 
 - type: entity
   id: MedicalTechFabCircuitboard
@@ -148,7 +152,7 @@
     - type: StealTarget
       stealGroup: MedicalTechFabCircuitboard
     - type: PirateBountyItem # Frontier
-      id: MedicalTechFabCircuitboard # Frontier
+      id: TechFabCircuitboard # Frontier
 
 - type: entity
   id: CircuitImprinterMachineCircuitboard
@@ -1361,6 +1365,10 @@
           GlassBeaker:
             amount: 1
             defaultPrototype: Beaker
+    - type: Construction # LoneStar
+      graph: DrinkDispenserBoard # LoneStar
+      deconstructionTarget: null # LoneStar
+      node: boozeDispenser # LoneStar
 
 - type: entity
   id: CargoTelepadMachineCircuitboard
@@ -1412,6 +1420,10 @@
           GlassBeaker:
             amount: 1
             defaultPrototype: Beaker
+    - type: Construction # LoneStar
+      graph: DrinkDispenserBoard # LoneStar
+      deconstructionTarget: null # LoneStar
+      node: sodaDispenser # LoneStar
 
 - type: entity
   id: TelecomServerCircuitboard

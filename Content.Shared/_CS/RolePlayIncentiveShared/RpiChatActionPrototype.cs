@@ -10,7 +10,7 @@ public sealed partial class RpiChatActionPrototype : IPrototype
 {
     /// <inheritdoc/>
     [IdDataField]
-    public string ID { get; private set; } = default!; // LoneStar
+    public string ID { get; private set; } // LoneStar = default!;
 
     /// <summary>
     /// The category this action falls under.

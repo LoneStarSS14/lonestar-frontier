@@ -18,7 +18,7 @@
   parent: [ BaseC1Contraband, NFBaseGunMeleeAttackBayonet, NFBaseWeaponRifleChamber30, NFBaseWeaponFrameRifleSteelbolt ]
   # _CS End: Align musket with the 30-caliber chamber parent used by steelbolt bolt-action balance.
   name: musket
-  description: This should've been in a museum long before you were born.
+  description: This should've been in a museum long before you were born. Equipped with bayonet.
   components:
   - type: Sprite
     sprite: Objects/Weapons/Guns/Snipers/musket.rsi
