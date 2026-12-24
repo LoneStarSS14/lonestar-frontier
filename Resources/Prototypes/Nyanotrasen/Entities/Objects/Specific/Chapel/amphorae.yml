@@ -14,7 +14,7 @@
       jar:
         maxVol: 120
   - type: Edible
-    edible: jar
+    edible: Drink
     solution: jar
     destroyOnEmpty: false
     utensil: None
