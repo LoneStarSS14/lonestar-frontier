@@ -5370,3 +5370,14 @@ Entries:
   id: 561
   time: '2026-12-24T02:41:01.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/389
+- author: Wolfhauler
+  changes:
+    - type: Tweak
+      message: Solar panel buff.
+    - type: Tweak
+      message: Solar panel guidebook entry edited to fit frontier.
+    - type: Add
+      message: Solar panel crafting recipe.
+  id: 562
+  time: '2026-12-24T03:45:23.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/385
