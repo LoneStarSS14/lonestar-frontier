@@ -18,6 +18,7 @@
     sprite: _DEN/Objects/Devices/pda.rsi
     layers:
     - state: "pda-mantis"
+      map: [ "enum.PdaVisualLayers.Base" ]
     - state: "mantis-light_overlay"
       map: [ "enum.PdaVisualLayers.Flashlight" ]
       shader: "unshaded"
