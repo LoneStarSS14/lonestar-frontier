@@ -1,0 +1,169 @@
+- type: entity
+  parent: Stairs
+  id: StairSomberSteel
+  name: steel stairs
+  suffix: Somber
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_somber_steel
+    drawdepth: FloorTiles
+
+- type: entity
+  parent: StairSomberSteel
+  id: StairSomberWood
+  name: wood stairs
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_somber_wood
+    drawdepth: FloorTiles
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Wood
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 500
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroyHeavy
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          MaterialWoodPlank:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: StairSomberWood
+  id: StairSomberAmaranth
+  name: amaranth stairs
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_somber_amaranth
+    drawdepth: FloorTiles
+  - type: Construction # Aurora's Song
+    graph: ASstairs
+    node: StairSomberAmaranth
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 500
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroyHeavy
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          MaterialWoodPlank:
+            min: 1
+            max: 2
+          ScrapElectrum:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: StairSomberSteel
+  id: StairSomberMnemolith
+  name: mnemolith stairs
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_somber_mnemolith
+    drawdepth: FloorTiles
+  - type: Construction # Aurora's Song
+    graph: ASstairs
+    node: StairSomberMnemolith
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 500
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          MaterialMnemolith1:
+            min: 2
+            max: 2
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  parent: StairSomberSteel
+  id: StairStageSomberSteel
+  name: steel stairs
+  suffix: Somber, Stage
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_stage_somber_steel
+    drawdepth: FloorTiles
+
+- type: entity
+  parent: StairSomberWood
+  id: StairStageSomberWood
+  name: wood stairs
+  suffix: Somber, Stage
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_stage_somber_wood
+    drawdepth: FloorTiles
+
+
+- type: entity
+  parent: StairSomberAmaranth
+  id: StairStageSomberAmaranth
+  name: amaranth stairs
+  suffix: Somber, Stage
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_stage_somber_amaranth
+    drawdepth: FloorTiles
+  - type: Construction # Aurora's Song
+    graph: ASstairs
+    node: StairStageSomberAmaranth
+
+- type: entity
+  parent: StairSomberMnemolith
+  id: StairStageSomberMnemolith
+  name: mnemolith stairs
+  suffix: Somber, Stage
+  components:
+  - type: Sprite
+    sprite: _DEN/Structures/stairs.rsi
+    state: stairs_stage_somber_mnemolith
+    drawdepth: FloorTiles
+  - type: Construction # Aurora's Song
+    graph: ASstairs
+    node: StairStageSomberMnemolith

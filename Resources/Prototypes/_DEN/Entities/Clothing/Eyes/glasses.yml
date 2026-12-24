@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT AND AGPL-3.0-or-later
+
 - type: entity
   parent: ClothingEyesBase
   id: ClothingEyesGlassesRimless
@@ -15,47 +17,49 @@
     - type: Tag
       tags:
       - WhitelistChameleon
-
-# Mantis Clothes Port from the Den
 - type: entity
-  parent: ClothingEyesGlassesSunglasses
+  parent: ClothingEyesGlassesMeson # Aurora
   id: ClothingEyesGlassesEpistemicsVisor
   name: epi psionics visor
-  description: An upgraded visor that provide flash immunity and a epistemics psionics HUD.
+  description: An upgraded visor that provides weld protection.
   components:
-    - type: Sprite
-      sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_alt.rsi
-    - type: Clothing
-      sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_alt.rsi
-
+  - type: Sprite
+    sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_alt.rsi
+  - type: Clothing
+    sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_alt.rsi
 
 - type: entity
-  parent: ClothingEyesGlassesSunglasses
+  parent: ClothingEyesGlassesEpistemicsVisor
   id: ClothingEyesGlassesEpistemicsMantis
   name: mantis psionics pince-nez
-  description: "A pince-nez that provides flash immunity and a psionics HUD. Comes with prescription eidolite lenses, if requested."
+  description: "A pince-nez that provides weld and flash protection. Comes with prescription eidolite lenses, if requested." #Aurora
   components:
   - type: Sprite
     sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_mantis.rsi
   - type: Clothing
     sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_mantis.rsi
+  - type: VisionCorrection
+  - type: Tag
+    tags:
+    - WhitelistChameleon
 
 - type: entity
-  parent: ClothingEyesGlassesSunglasses
+  parent: [ClothingEyesGlassesEpistemicsMantis]
   id: ClothingEyesGlassesEpistemicsMantisTinted
   name: mantis psionics pince-nez (tinted)
-  description: "A tinted pince-nez that provides flash immunity and a psionics HUD. Comes with prescription eidolite lenses, if requested."
+  description: "A pince-nez that provides weld and flash protection. Comes with prescription eidolite lenses, if requested."
   components:
   - type: Sprite
     sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_mantis_dark.rsi
   - type: Clothing
     sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_mantis_dark.rsi
+  - type: VisionCorrection
 
 - type: entity
   parent: ClothingEyesGlassesSunglasses
   id: ClothingEyesGlassesEpistemicsMantisMirrored
   name: mantis psionics pince-nez (mirrored)
-  description: "A mirrored pince-nez that provides flash immunity and a psionics HUD. Comes with prescription eidolite lenses, if requested."
+  description: "A mirrored pince-nez that provides flash immunity. Comes with prescription eidolite lenses, if requested."
   components:
   - type: Sprite
     sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_mantis_mirrored.rsi
@@ -66,7 +70,7 @@
   parent: ClothingEyesGlassesSunglasses
   id: ClothingEyesGlassesEpistemicsMantisVeil
   name: mantis psionics blindfold
-  description: "A sheer blindfold decorated with an electrum eye that provides flash immunity and psionics vision."
+  description: "A sheer blindfold decorated with an electrum eye that provides flash immunity."
   components:
   - type: Sprite
     sprite: _DEN/Clothing/Eyes/Glasses/epiglasses_mantis_alt.rsi

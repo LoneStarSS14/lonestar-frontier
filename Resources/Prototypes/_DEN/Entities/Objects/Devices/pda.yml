@@ -1,21 +1,4 @@
-# SPDX-FileCopyrightText: 2023 Fluffiest Floofers
-# SPDX-FileCopyrightText: 2023 Tim Falken
-# SPDX-FileCopyrightText: 2024 Debug
-# SPDX-FileCopyrightText: 2024 Milon
-# SPDX-FileCopyrightText: 2024 Mnemotechnican
-# SPDX-FileCopyrightText: 2024 Rane
-# SPDX-FileCopyrightText: 2024 ShatteredSwords
-# SPDX-FileCopyrightText: 2024 VMSolidus
-# SPDX-FileCopyrightText: 2024 sleepyyapril
-# SPDX-FileCopyrightText: 2025 John Willis
-# SPDX-FileCopyrightText: 2025 Rosycup
-# SPDX-FileCopyrightText: 2025 Shaman
-# SPDX-FileCopyrightText: 2025 Steven Higginbotham
-# SPDX-FileCopyrightText: 2026 Jakumba
-#
 # SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
-
-# Mantis Clothes Port from the Den
 
 - type: entity # TheDen - Changed pretty much everything
   parent: BasePDA
@@ -23,14 +6,19 @@
   name: mantis PDA
   description: "This PDA marks its bearer as a member of the Outer Chamber--a mantis, the Greek word for \"seer.\" The eye on its display seems to track whoever dares to look back. Carried in a pocket, because you couldn't bear to hang this hunk of plastic on your belt."
   components:
+  - type: Appearance
+    appearanceDataInit:
+     enum.PdaVisuals.PdaType:
+       !type:String
+       pda-mantis
   - type: Item # I gave them custom sprites so they don't need the color codes that I added later
     sprite: _DEN/Objects/Devices/pda.rsi
     heldPrefix: mantis
   - type: Sprite
     sprite: _DEN/Objects/Devices/pda.rsi
     layers:
-    - state: "pda"
-    - map: [ "enum.PdaVisualLayers.Base" ]
+    - state: "pda-mantis"
+      map: [ "enum.PdaVisualLayers.Base" ]
     - state: "mantis-light_overlay"
       map: [ "enum.PdaVisualLayers.Flashlight" ]
       shader: "unshaded"
@@ -57,5 +45,3 @@
     borderColor: "#3b3640"
     accentVColor: "#431b57"
     accentHColor: "#8c1c54"
-  - type: Icon
-    sprite: _DEN/Objects/Devices/pda.rsi

@@ -1,0 +1,58 @@
+# For admin Debug > Set Outfit use or possibly salvage bodies
+
+## Mantis
+
+- type: startingGear
+  id: MantisGearAiry
+  equipment:
+    jumpsuit: ClothingUniformSkirtMantisAiry
+    back: ClothingBackpackSatchelMantis
+    shoes: ClothingShoesSandalsMantisAiry
+    head: ClothingHeadHatFezMantisAiry
+    mask: ClothingMaskMantisVeil
+    id: PsionicMantisPDA # Aurora
+    ears: ClothingHeadsetMantis
+    gloves: ClothingHandsGlovesMantisAiry
+    outerClothing: ClothingOuterCoatMantisAiry
+    belt: ClothingBeltMantisAiry
+
+- type: startingGear
+  id: MantisGearDark
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMantisDark
+    back: ClothingBackpackSatchelMantis
+    shoes: ClothingShoesSandalsMantisDark
+    head: ClothingHeadHoodMantisDark
+    mask: ClothingMaskMantisRitual
+    id: PsionicMantisPDA # Aurora
+    ears: ClothingHeadsetMantis
+    gloves: ClothingHandsGlovesMantisDark
+    outerClothing: ClothingOuterWinterCoatMantisDark
+    belt: ClothingBeltMantisDark
+
+- type: startingGear
+  id: MantisGearOrnate
+  equipment:
+    jumpsuit: ClothingUniformSkirtMantisOrnate
+    back: ClothingBackpackSatchelMantis
+    shoes: ClothingShoesSandalsMantisOrnate
+    head: ClothingHeadHatFezMantisOrnate
+    id: PsionicMantisPDA # Aurora
+    ears: ClothingHeadsetMantis
+    gloves: ClothingHandsGlovesMantisOrnate
+    outerClothing: ClothingOuterCoatMantisOrnate
+    belt: ClothingBeltMantisOrnate
+
+- type: startingGear
+  id: MantisGearDebug
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMantisDark
+    back: ClothingBackpackSatchelMantis
+    shoes: ClothingShoesSandalsMantisDark
+    head: ClothingHeadHatFezMantisAiry
+    eyes: ClothingEyesGlassesEpistemicsMantis
+    id: PsionicMantisPDA # Aurora
+    ears: ClothingHeadsetMantis
+    gloves: ClothingHandsGlovesMantisOrnate
+    outerClothing: ClothingOuterCoatMantisOrnateFolded
+    belt: ClothingBeltMantisAiry

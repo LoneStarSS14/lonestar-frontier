@@ -1,7 +1,7 @@
-# LoneStar Clothes Port from the Den
+# SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
 - type: entity
-  parent: ClothingMaskGasSecurity
+  parent: ClothingMaskBase
   id: ClothingMaskMantisVeil
   name: mantis veil
   description: "A sheer veil ornamented with electrum hoops. Pairs well with your blindfold."
@@ -22,7 +22,7 @@
     - WhitelistChameleon
 
 - type: entity
-  parent: ClothingMaskGasSecurity
+  parent: ClothingMaskBase
   id: ClothingMaskMantisRitual
   name: mask of the unburdened
   description: "A gilded funerary mask reminiscent of ancient rulers, its features smoothed into an expression of serene finality."

@@ -160,6 +160,8 @@
     - id: CigCartonRed
     - id: CigCartonGreen
     - id: CigCartonBlack
+    - id: CigPackMnemolith # TheDen
+      weight: 0.5
     - id: CigarCase
     - id: CigarGoldCase
       weight: 0.25

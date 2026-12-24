@@ -92,6 +92,9 @@
     graph: DisposalMachine
     node: disposal_unit
   - type: DisposalUnit
+    blacklist:
+      tags:
+      - MantisGreatsword # TheDen - Prevents a potential exploit
   - type: ThrowInsertContainer
     containerId: disposals
     probability: 0.67

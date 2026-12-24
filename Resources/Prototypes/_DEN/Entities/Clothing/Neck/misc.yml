@@ -1,4 +1,4 @@
-# Mantis Clothes Port from the Den
+# SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
 - type: entity
   parent: ClothingNeckCollarBase
@@ -36,8 +36,8 @@
     delay: 0.92 # This is just under one swing animation
   - type: Appearance
   - type: ToggleableVisuals
-    spriteLayer: null # Swinging it only changes the inhand sprites # LoneStar - this is broken. Revisit.
-    # replaceMode: true # The original inhand sprites won't remain visible when toggled # LoneStar, TODO: disabled, check later.
+    spriteLayer: null # Swinging it only changes the inhand sprites
+    replaceMode: true # The original inhand sprites won't remain visible when toggled
     inhandVisuals:
       left:
       - state: swinging-inhand-left
@@ -50,7 +50,8 @@
   - type: Clothing
     sprite: _DEN/Clothing/Neck/Misc/mantispendulum.rsi
   - type: MeleeWeapon
-    attackRate: .6666
+    attackRate: 1.6
+    #maxTargets: 1
     angle: 90
     soundHit:
       path: /Audio/_DEN/Effects/crystaltap3.ogg

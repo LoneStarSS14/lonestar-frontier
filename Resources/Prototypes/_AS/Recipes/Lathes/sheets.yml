@@ -1,0 +1,7 @@
+﻿- type: latheRecipe
+  id: ScrapElectrum
+  result: ScrapElectrum
+  completetime: 0.06
+  materials:
+    Gold: 100
+    Silver: 100

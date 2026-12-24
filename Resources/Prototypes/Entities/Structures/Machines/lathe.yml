@@ -752,6 +752,7 @@
       whitelist:
         tags:
           - Ore
+          - Ingot # Aurora's Song
     - type: Lathe
       idleState: icon
       runningState: building
@@ -848,6 +849,7 @@
     - NFFloorsMiscStatic # Frontier
     - NFFloorTiles # Frontier
     - NFFloorTilesCarpet # Frontier
+    - ASSomberTilesStatic # Aurora's Song
     dynamicPacks: # Frontier
     - FauxTiles # Frontier
   - type: EmagLatheRecipes # Frontier

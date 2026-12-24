@@ -236,6 +236,7 @@
   - ContractorClothingUniformJumpskirtColorGrey
   subgroups:
   - CoyoteJumpsuit
+  - LSMantisJumpsuit # LoneStar
 
 - type: loadoutGroup
   id: ContractorBackpack
@@ -325,6 +326,8 @@
   - ContractorClothingBackpackSatchelMime
   - ContractorClothingBackpackMessengerMime
   - ClothingBackpackMessengerInvisible # LoneStar
+  subgroups:
+  - LSMantisBackpack # LoneStar
   fallbacks:
   - ContractorClothingBackpack
 
@@ -433,6 +436,8 @@
   - ContractorWetFloorSign
   - ContractorClothingOuterCoatExpensive
   - ContractorClothingOuterCoatSpaceAsshole
+  subgroups:
+  - LSMantisOuterClothing # LoneStar
 
 - type: loadoutGroup
   id: ContractorBelt
@@ -472,6 +477,8 @@
   - ContractorClothingBeltPunkRandomizedFilled # Punkish (Randomized visuals)
   - ContractorClothingBeltSheathFilledHilt
   - ContractorClothingBeltChampion
+  subgroups:
+  - LSMantisBelt # LoneStar
 
 - type: loadoutGroup
   id: ContractorShoes
@@ -538,6 +545,7 @@
   subgroups:
   - CoyoteShoes
   - MercenaryShoes # LoneStar
+  - LSMantisShoes # LoneStar
 
 - type: loadoutGroup
   id: ContractorHead
@@ -618,6 +626,7 @@
   - ContractorClothingHeadHatTophat
   subgroups:
   - DenParamedicHead # LoneStar
+  - LSMantisHead # LoneStar
 
 - type: loadoutGroup
   id: ContractorEars
@@ -661,7 +670,7 @@
   fallbacks:
   - ContractorClothingHeadsetGreyCommon
   subgroups:
-  - PsionicMantisEars # LoneStar
+  - LSMantisEars # LoneStar
 
 - type: loadoutGroup
   id: ContractorGloves
@@ -689,6 +698,8 @@
   - ContractorClothingHandsGlovesBoxingYellow
   - ContractorClothingHandsGlovesCaptain
   - ContractorClothingHandsGlovesColorWhite
+  subgroups:
+  - LSMantisGloves # LoneStar
 
 - type: loadoutGroup
   id: ContractorNeck
@@ -763,6 +774,8 @@
   # Everdream Collars
   - LoadoutClothingNeckChaplainCollar
   - LoadoutClothingNeckKeepsakeCollar
+  subgroups:
+  - LSMantisNeck # LoneStar
 
 - type: loadoutGroup
   id: ContractorPDA
@@ -805,7 +818,7 @@
   fallbacks:
   - ContractorContractorPDA
   subgroups:
-  - PsionicMantisPDA # LoneStar
+  - LSMantisPDA # LoneStar
 
 - type: loadoutGroup
   id: ContractorGlasses
@@ -825,6 +838,8 @@
   - ContractorClothingEyesPunkInfoShades # Punkish (Randomized visuals)
   - ContractorClothingEyesEyepatchHudDiag
   - ContractorClothingEyesEyepatchHudMedical
+  subgroups:
+  - LSMantisGlasses # LoneStar
 
 - type: loadoutGroup
   id: ContractorBackpackItems
@@ -929,6 +944,7 @@
   - ContractorNFPosterContraband
   subgroups:
   - ChaplainBackpackItems # LoneStar
+  - LSMantisBackpackItems # LoneStar
 
 - type: loadoutGroup
   id: ContractorHandItems
@@ -973,6 +989,7 @@
   - ContractorBodycam
   subgroups:
   - ChaplainBackpackItems # LoneStar
+  - LSMantisHandItems # LoneStar
 
 - type: loadoutGroup
   id: ContractorFace
@@ -995,6 +1012,7 @@
   - ContractorClothingMaskClownBald
   subgroups:
   - DenMiscFace # LoneStar
+  - LSMantisFace # LoneStar
   fallbacks:
   - ContractorClothingMaskBreath
 

@@ -1,7 +1,8 @@
-# Mantis Clothes Port from the Den
+# SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
+# Mantis belts start
 - type: entity
-  parent: [ClothingBeltStorageBase, BaseFoldable]
+  parent: [ClothingBeltMantis, BaseFoldable]
   id: ClothingBeltMantisAiry
   name: airy mantis belt
   description: "A finely-woven rope belt with loops to carry mantis equipment. The loose end can be tucked in, if you prefer clean lines. It has sheaths for certain weapons."

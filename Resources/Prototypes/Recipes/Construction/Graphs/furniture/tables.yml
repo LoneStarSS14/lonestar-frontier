@@ -285,6 +285,12 @@
               amount: 2
               doAfter: 1
 
+        - to: SomberTable # AS
+          steps:
+            - material: ElectrumScrap
+              amount: 1
+              doAfter: 1
+
     - node: TableCarpet
       entity: TableCarpet
       edges:
@@ -441,6 +447,12 @@
             - tool: Prying
               doAfter: 1
 
+        - to: SomberCounter # AS
+          steps:
+            - material: ElectrumScrap
+              amount: 1
+              doAfter: 1
+
     - node: TableXeno
       entity: TableXeno
       edges:
@@ -452,3 +464,29 @@
         steps:
         - tool: Anchoring
           doAfter: 1
+
+    # Aurora's Song start
+    - node: SomberTable
+      entity: SomberTable
+      edges:
+        - to: TableWood
+          completed:
+            - !type:SpawnPrototype
+              prototype: ScrapElectrum
+              amount: 1
+          steps:
+            - tool: Prying
+              doAfter: 1
+
+    - node: SomberCounter
+      entity: SomberCounter
+      edges:
+        - to: CounterWood
+          completed:
+            - !type:SpawnPrototype
+              prototype: ScrapElectrum
+              amount: 1
+          steps:
+            - tool: Prying
+              doAfter: 1
+    # Aurora's Song end

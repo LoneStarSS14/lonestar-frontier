@@ -24,34 +24,6 @@
     unfoldVerbText: unfold-verb
   - type: FoldableClothing
     foldedEquippedPrefix: folded
-  
-# These sleeves have a butcherable type to switch sides for the folding specifically.
-# But I figure it would get in the way of the consistency of expecting cloth from butchering clothes.
-
-#   - type: Butcherable
-#     butcherDelay: 0.5
-#     butcheringType: Knife
-#     spawned:
-#     - id: ClothingHandsGlovesMantisAiryTailored
-#       amount: 1
-
-# - type: entity
-#   parent: ClothingHandsGlovesMantisAiry
-#   id: ClothingHandsGlovesMantisAiryTailored
-#   name: airy mantis sleeves (tailored)
-#   description: "Wide-cuffed sleeves over finger-loop gloves. The right cuff can be fastened tighter, if it's in the way of your mantle. But...only the right cuff, for some reason... If you have a knife, you could probably tailor that button onto the other sleeve instead."
-#   categories: [ HideSpawnMenu ]
-#   components:
-#   - type: Sprite
-#     sprite: _DEN/Clothing/Hands/Gloves/mantis_gloves_airy_tailored.rsi
-#   - type: Clothing
-#     sprite: _DEN/Clothing/Hands/Gloves/mantis_gloves_airy_tailored.rsi
-#   - type: Butcherable
-#     butcherDelay: 0.5
-#     butcheringType: Knife
-#     spawned:
-#     - id: ClothingHandsGlovesMantisAiry
-#       amount: 1
 
 - type: entity
   parent: ClothingHandsBase

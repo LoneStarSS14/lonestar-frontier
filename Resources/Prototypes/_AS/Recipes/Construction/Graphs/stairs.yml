@@ -1,0 +1,105 @@
+- type: constructionGraph
+  id: ASstairs
+  start: start
+  graph:
+    - node: start
+      actions:
+        - !type:DestroyEntity {}
+      edges:
+        - to: StairSomberAmaranth
+          completed:
+            - !type:SnapToGrid
+          conditions:
+            - !type:EntityAnchored {}
+          steps:
+            - material: WoodPlank
+              amount: 2
+              doAfter: 1
+            - material: ElectrumScrap
+              amount: 1
+
+        - to: StairStageSomberAmaranth
+          completed:
+            - !type:SnapToGrid
+          conditions:
+            - !type:EntityAnchored {}
+          steps:
+            - material: WoodPlank
+              amount: 2
+              doAfter: 1
+            - material: ElectrumScrap
+              amount: 1
+
+        - to: StairSomberMnemolith
+          completed:
+            - !type:SnapToGrid
+          conditions:
+            - !type:EntityAnchored {}
+          steps:
+            - material: Mnemolith
+              amount: 2
+              doAfter: 1
+
+        - to: StairStageSomberMnemolith
+          completed:
+            - !type:SnapToGrid
+          conditions:
+            - !type:EntityAnchored {}
+          steps:
+            - material: Mnemolith
+              amount: 2
+              doAfter: 1
+
+    - node: StairSomberAmaranth
+      entity: StairSomberAmaranth
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: MaterialWoodPlank1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: ScrapElectrum
+              amount: 1
+          steps:
+            - tool: Prying
+              doAfter: 1
+
+    - node: StairStageSomberAmaranth
+      entity: StairStageSomberAmaranth
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: MaterialWoodPlank1
+              amount: 2
+            - !type:SpawnPrototype
+              prototype: ScrapElectrum
+              amount: 1
+          steps:
+            - tool: Prying
+              doAfter: 1
+
+    - node: StairSomberMnemolith
+      entity: StairSomberMnemolith
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: MaterialMnemolith1
+              amount: 2
+          steps:
+            - tool: Prying
+              doAfter: 1
+
+    - node: StairStageSomberMnemolith
+      entity: StairStageSomberMnemolith
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: MaterialMnemolith1
+              amount: 2
+          steps:
+            - tool: Prying
+              doAfter: 1

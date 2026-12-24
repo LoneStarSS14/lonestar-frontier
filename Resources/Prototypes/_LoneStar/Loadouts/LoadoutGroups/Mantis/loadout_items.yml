@@ -1,0 +1,269 @@
+#region Shoes
+- type: loadout
+  id: ContractorClothingShoesMantisAiry
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesSandalsMantisAiry
+
+- type: loadout
+  id: ContractorClothingShoesMantisDark
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesSandalsMantisDark
+
+- type: loadout
+  id: ContractorClothingShoesMantisOrnate
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesSandalsMantisOrnate
+
+#region PDA
+- type: loadout
+  id: PsionicMantisPDA
+  price: 1500
+  equipment:
+    id: PsionicMantisPDA
+
+#region OuterClothing
+- type: loadout
+  id: ContractorClothingOuterCoatMantisAiry
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFCoatCapable
+  price: 300
+  equipment:
+    outerClothing: ClothingOuterCoatMantisAiry
+
+- type: loadout
+  id: ContractorClothingOuterCoatMantisOrnate
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFCoatCapable
+  price: 750
+  equipment:
+    outerClothing: ClothingOuterCoatMantisOrnate
+
+- type: loadout
+  id: ContractorClothingWinterCoatMantisMu
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFCoatCapable
+  price: 1250
+  equipment:
+    outerClothing: ClothingOuterWinterCoatMantisMu
+
+#region Neck
+- type: loadout
+  id: ContractorClothingNeckCloakMantisDark
+  price: 500
+  equipment:
+    neck: ClothingNeckCloakMantisDark
+
+- type: loadout
+  id: ContractorClothingNeckMantleMantisOrnate
+  price: 500
+  equipment:
+    neck: ClothingNeckMantleMantisOrnate
+
+- type: loadout
+  id: ContractorClothingNeckMantisShackles
+  price: 500
+  equipment:
+    neck: ClothingNeckMantisShackles
+
+#region Uniform
+- type: loadout
+  id: ContractorClothingUniformMantisLoincloth
+  price: 300
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMantisLoincloth
+
+- type: loadout
+  id: ContractorClothingUniformMantisDark
+  price: 300
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMantisDark
+
+- type: loadout
+  id: ContractorClothingUniformMantisOrnate
+  price: 300
+  equipment:
+    jumpsuit: ClothingUniformSkirtMantisOrnate
+
+- type: loadout
+  id: ContractorClothingUniformMantisAiry
+  price: 300
+  equipment:
+    jumpsuit: ClothingUniformSkirtMantisAiry
+
+#region Head
+- type: loadout
+  id: ContractorClothingMantisFezAiry
+  price: 250
+  equipment:
+    head: ClothingHeadHatFezMantisAiry
+
+- type: loadout
+  id: ContractorClothingMantisFezOrnate
+  price: 250
+  equipment:
+    head: ClothingHeadHatFezMantisOrnate
+
+- type: loadout
+  id: ContractorClothingMantisHoodDark
+  price: 250
+  equipment:
+    head: ClothingHeadHoodMantisDark
+
+#region Inhand Items
+- type: loadout
+  id: ContractorMantisMeleeCane
+  price: 1000
+  inhand:
+  - MantisMeleeCane
+
+#region Gloves
+- type: loadout
+  id: ContractorClothingHandsGlovesMantisAiry
+  price: 300
+  equipment:
+    gloves: ClothingHandsGlovesMantisAiry
+
+- type: loadout
+  id: ContractorClothingHandsGlovesMantisDark
+  price: 300
+  equipment:
+    gloves: ClothingHandsGlovesMantisDark
+
+- type: loadout
+  id: ContractorClothingHandsGlovesMantisOrnate
+  price: 300
+  equipment:
+    gloves: ClothingHandsGlovesMantisOrnate
+
+#region Mask
+- type: loadout
+  id: ContractorClothingMaskMantisVeil
+  price: 200
+  equipment:
+    mask: ClothingMaskMantisVeil
+
+- type: loadout
+  id: ContractorClothingMaskMantisRitual
+  price: 200
+  equipment:
+    mask: ClothingMaskMantisRitual
+
+#region Eyes
+- type: loadout
+  id: ContractorClothingEyesGlassesMantis
+  price: 1000
+  equipment:
+    eyes: ClothingEyesGlassesEpistemicsMantis
+
+- type: loadout
+  id: ContractorClothingEyesGlassesMantisTinted
+  price: 1000
+  equipment:
+    eyes: ClothingEyesGlassesEpistemicsMantisTinted
+
+- type: loadout
+  id: ContractorClothingEyesGlassesMantisBlindfold
+  price: 1000
+  equipment: #I know it's confusing, but this is the blindfold, not the veil, which is a mask.
+    eyes: ClothingEyesGlassesEpistemicsMantisVeil
+
+#region Headset
+- type: loadout
+  id: ContractorClothingHeadsetMantis
+  price: 250
+  equipment:
+    ears: ClothingHeadsetMantis
+
+- type: loadout
+  id: ContractorClothingHeadsetAltMantis
+  price: 250
+  equipment:
+    ears: ClothingHeadsetAltMantis
+
+#region Belt
+- type: loadout
+  id: ContractorClothingBeltMantisAiry
+  price: 500
+  equipment:
+    belt: ClothingBeltMantisAiry
+
+- type: loadout
+  id: ContractorClothingBeltMantisDark
+  price: 500
+  equipment:
+    belt: ClothingBeltMantisDark
+
+- type: loadout
+  id: ContractorClothingBeltMantisOrnate
+  price: 500
+  equipment:
+    belt: ClothingBeltMantisOrnate
+
+#region Backpack
+- type: loadout
+  id: ContractorClothingBackpackMantis
+  price: 500
+  equipment:
+    back: ClothingBackpackMantisFlipped
+
+- type: loadout
+  id: ContractorClothingBackpackDuffelMantis
+  price: 500
+  equipment:
+    back: ClothingBackpackDuffelMantisFlipped
+
+- type: loadout
+  id: ContractorClothingBackpackSatchelMantis
+  price: 500
+  equipment:
+    back: ClothingBackpackSatchelMantis
+
+- type: loadout
+  id: ContractorClothingBackpackMantisPurse
+  price: 500
+  equipment:
+    back: ClothingBackpackSatchelMantisPurseFlipped
+
+#region Backpack Items
+- type: loadout
+  id: ContractorCaseMantisCandles
+  price: 500
+  storage:
+    back:
+    - MantisCaseCandles
+
+- type: loadout
+  id: ContractorCaseMantisTools
+  price: 500
+  storage:
+    back:
+    - MantisCaseTools
+
+- type: loadout
+  id: ContractorFlippoLighterMantis
+  price: 200
+  storage:
+    back:
+    - FlippoLighterMantis
+
+- type: loadout
+  id: ContractorKnifeRavel
+  price: 650
+  storage:
+    back:
+    - MantisTailorsKnife

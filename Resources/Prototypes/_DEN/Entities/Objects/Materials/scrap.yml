@@ -1,0 +1,36 @@
+- type: entity
+  parent: BaseScrap
+  id: ScrapElectrum
+  name: electrum scrap
+  description: "A broken fragment of forged electrum, a natural alloy of gold and silver. Once used to crown the monuments of ancient empires."
+  components:
+  - type: Item
+    sprite: _DEN/Objects/Materials/Scrap/generic.rsi
+    size: Small
+  - type: Sprite
+    layers:
+      - sprite: _DEN/Objects/Materials/Scrap/generic.rsi
+        state: electrum1
+        map: [ "enum.DamageStateVisualLayers.Base" ]
+  - type: Icon # Aurora's Song
+    sprite: _DEN/Objects/Materials/Scrap/generic.rsi
+    state: electrum1
+  - type: RandomSprite
+    available:
+      - enum.DamageStateVisualLayers.Base:
+          electrum1: ""
+          electrum2: ""
+          electrum3: ""
+  - type: PhysicalComposition
+    materialComposition: # Considering the color, it should be more like 75% gold and 25% silver, but I don't want to give salvagers less than a bar of each
+      Gold: 50 # 1 ingot
+      Silver: 50 # 1 ingot
+  - type: StaticPrice
+    price: 20 # The value of one gold and one silver ingot, if they just sell it # Aurora: 35>20, satisfy abritrage
+  - type: ConstructionMaterials # Aurora's Song - Allow electrum scrap in construction bags
+  - type: Stack # Aurora's Song - Allow electrum scrap to stack.
+    stackType: ElectrumScrap
+    count: 1
+  - type: Tag
+    tags:
+    - ElectrumScrap # Aurora's Song

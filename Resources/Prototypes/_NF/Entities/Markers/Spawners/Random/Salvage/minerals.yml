@@ -720,6 +720,10 @@
       weight: 0.0025
     - id: NFChromiteElementalSpawner
       weight: 0.05
+    - id: ASWallRockChromiteMnemolith # AS
+      weight: 0.09
+    - id: ASWallRockChromiteEidolite # AS
+      weight: 0.02
 
 - type: entity
   id: NFChromiteMineralSoft

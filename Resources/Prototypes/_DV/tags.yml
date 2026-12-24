@@ -16,9 +16,6 @@
   id: Directional
 
 - type: Tag
-  id: ForensicBeltEquip
-
-- type: Tag
   id: Gavel
 
 - type: Tag
@@ -38,9 +35,6 @@
 
 - type: Tag
   id: PreventLabel
-
-- type: Tag # Ovinia, allows them to use specified emotes
-  id: OviniaEmotes
 
 - type: Tag
   id: Wakizashi
