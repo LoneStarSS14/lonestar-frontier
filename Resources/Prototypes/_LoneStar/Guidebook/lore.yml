@@ -1,0 +1,41 @@
+- type: guideEntry
+  id: LoreMaster
+  name: guide-entry-lore-master
+  priority: 0
+  text: "/ServerInfo/_LoneStar/Guidebook/Lore/Master.xml"
+  children:
+  - LoreTsf
+  - LoreNanotrasen
+  - LoreSolarianNavy
+  - LoreLsrd
+  - LoreFreelancersGuild
+
+- type: guideEntry
+  id: LoreTsf
+  priority: 1
+  name: guide-entry-lore-tsf
+  text: "/ServerInfo/_LoneStar/Guidebook/Lore/Tsf.xml"
+
+- type: guideEntry
+  id: LoreNanotrasen
+  priority: 2
+  name: guide-entry-lore-nanotrasen
+  text: "/ServerInfo/_LoneStar/Guidebook/Lore/Nanotrasen.xml"
+
+- type: guideEntry
+  id: LoreSolarianNavy
+  priority: 3
+  name: guide-entry-lore-solarian-navy
+  text: "/ServerInfo/_LoneStar/Guidebook/Lore/SolarianNavy.xml"
+
+- type: guideEntry
+  id: LoreLsrd
+  priority: 4
+  name: guide-entry-lore-lsrd
+  text: "/ServerInfo/_LoneStar/Guidebook/Lore/Lsrd.xml"
+
+- type: guideEntry
+  id: LoreFreelancersGuild
+  priority: 5
+  name: guide-entry-lore-freelancers-guild
+  text: "/ServerInfo/_LoneStar/Guidebook/Lore/FreelancersGuild.xml"

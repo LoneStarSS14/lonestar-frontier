@@ -19,4 +19,10 @@ Color supports either hexadecimal or most HTML color names. For example:
 - [color=#ff0000]\[color=#ff0000\]\[\/color\][/color]
 - [color=red]\[color=red\]\[\/color\][/color]
 
+You can declare [color=tan]\[form\][/color] and [color=tan]\[check\][/color] which can be easily modified when interacting with a document without a pen.
+
+[color=tan]\[check\][/color] - Can be set as any of these: [color=tan]☐ ✔ ✖[/color]
+
+[color=tan]\[form\][/color] - Enter custom text, such as names, dates, or items.
+
 </Document>

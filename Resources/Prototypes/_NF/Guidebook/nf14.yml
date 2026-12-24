@@ -8,12 +8,13 @@
   - ShiftsAndPersistence
   - Hiring
   - Piloting
-  - Survival # Moved out from Station and Shifts section (upstream file)
+  # - Survival # Moved out from Station and Shifts section (upstream file) # LoneStar
   - SectorTopology
   - Expeditions
   - CargoHauling # TODO: separate this out along with salvage and mining into some NF_Cargo section
   - Shipyard
   - PreflightChecklist
+  - NF14Misc
 
 - type: guideEntry
   id: Bank

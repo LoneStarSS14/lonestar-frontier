@@ -9,7 +9,7 @@
   - FoodRecipes
   - Writing
   - MedicalRecipes # Frontier
-  - ArchetypesRangedWeapons # Frontier
+  # - ArchetypesRangedWeapons # Frontier # LoneStar
   - ColorCodesAmmo # Frontier
 
 - type: guideEntry

@@ -1,39 +1,25 @@
 <Document>
   # Onis
 
-  ### Homeworld
-  Unknown
-
-  ### Temperment
-  Boisterous, brash, brave - and sometimes buxom.
-
-  ### Secondary Species of Interest
-  Goblins - Oni and Goblins. Cheech and Chong. Bonnie and Clyde. We know how this ends.
-
-  Dwarves - Dwarves equally full of bravado mixing with Oni in a bar tend to be a quick recipe to find a new place to drink, before you have no place to drink at all.
-
-  Resomi - Oni are deeply terrified of Resomi generally. The very act of one crossing a room can make a grown Oni warrior near buckle - the fear such a small creature engenders into them being one of almost universally flight.
-
   <Box>
     <GuideEntityEmbed Entity="MobOniDummy" Caption=""/>
   </Box>
 
-  Large, horned people that come in a variety of colors. Their accuracy with guns is terrible, but their physical strength brings them a lot of boons both in and out of combat.
+  ## Racial Features
 
-  ## Diet
-  - Nothing special.
+  ### Damage Modifiers
+  - Receive 15% less Brute damage.
 
-  ## Benefits
-  - Takes 15% less Blunt, Slash and Piercing damage.
-  - Does more damage in melee; 35% more Blunt and Asphyxiation, 20% more Slash and Piercing.
-  - Due to their big size, they can easily carry, shove and pull any other morphotypes.
-  - They are harder to shove.
-  - Slightly more stamina than Humans.
-  - They have an easier time prying open doors, taking around 50% less time than other species.
+  ### Diet
+  - No notable dietary differences from Humans.
 
-  ## Drawbacks
-  - Their accuracy with guns is terrible.
-  - They are harder to carry and pull.
-  - They are bigger than Humans, making them easier to hit.
+  ### Neutral
+  - Weighs 25% more than an equally sized Human.
+
+  ### Benefits
+  - Blunt weapons used by them deal 20% more brute, asphyxiation, and stamina damage.
+
+  ### Drawbacks
+  - They are wildly inaccurate with non pellet-based ammunition such as buckshot.
 
 </Document>

@@ -15,16 +15,68 @@
   #   baseDecayRate: 0.0467 #needs to eat more to survive
   # - type: Thirst
 
-  - type: UnpoweredFlashlight # Frontier: https://github.com/DeltaV-Station/Delta-v/pull/2796 this was added back and need to be removed if we ever take DeltaV medical
-  - type: PointLight # Frontier
-    enabled: false # Frontier
-    radius: 3 # Frontier
-    softness: 5 # Frontier
-    color: "#2CFA1F" # Frontier
-    autoRot: true # Frontier
+  # - type: UnpoweredFlashlight # LoneStar, poorly implemented.
+  # - type: PointLight # Frontier
+  #   enabled: false # Frontier
+  #   radius: 3 # Frontier
+  #   softness: 5 # Frontier
+  #   color: "#2CFA1F" # Frontier
+  #   autoRot: true # Frontier
 
-  - type: Inventory # Allows vulps to wear properly shaped helmets
-    speciesId: vulpkanin
+  - type: Inventory # LoneStar, just use moths, DV might use one now but someone can import that later.
+    speciesId: moth
+    femaleDisplacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: jumpsuit-female
+      back:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: back
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: outerclothing
+      gloves:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: hand
+      shoes:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: shoes
+    displacements:
+      jumpsuit:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: jumpsuit-male
+      back:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: back
+      outerClothing:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: outerclothing
+      gloves:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: hand
+      shoes:
+        sizeMaps:
+          32:
+            sprite: Mobs/Species/Moth/displacement.rsi
+            state: shoes
 
   - type: Carriable
 

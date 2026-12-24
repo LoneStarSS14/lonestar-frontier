@@ -1,46 +1,32 @@
 <Document>
   # Rodentia
 
-  ### Homeworld
-  Unknown, assumed Sol
-
-  ### Temperment
-  Rodentia tend to trend towards the shy, the quiet, and the unassuming.  Many are seen as anxious, nervous, or just generally flighty.  Despite that they are - when comfortable - close kept friends who seem
-  to lack a real understanding of personal space or have tendencies to horde materials.
-
-  ### Secondary Species of Interest
-  Felinids - Most rodentia are scared of Felinids to a degree.  Feeling easily flustered by the larger - seemingly predatory - humanoids.  The rare exception occurs at times though where a Rodentia will be overly attentive to a Felinid - often causing confusion.
-
-  Resomi - A sort of kinship exists between the Resomi and Rodentia.  The two small and quiet species finding peace in each others presence - including a desire to hold onto everything they can.
-
-  Feroxi - Many Rodentia look up to the Feroxi they know, fascinated by the Feroxi's pride and attitudes.  Quietly they attempt to emulate them, hoping that they aren't noticed.
-
   <Box>
     <GuideEntityEmbed Entity="MobRodentiaDummy" Caption=""/>
   </Box>
 
-  Rodentia are a race of humanoid beings resembling rodents. Resourceful, evasive, sneaky, but fragile.
+  ## Racial Features
 
-  ## Diet
+  ### Damage Modifiers
+  - Takes 30% more Blunt damage.
+  - Takes 15% more Slash damage.
+  - Takes 15% more Pierce damage.
 
+  ### Diet
   - Can eat raw meat.
+  - Requires more food and water to feel full, but stays satisfied for longer.
 
-  ## Benefits
+  ### Neutral
+  - Unarmed melee deals [color=red]2[/color] blunt damage and [color=red]3[/color] slashing damage.
+  - Weighs 25% less than an equally sized Human.
 
-  - Uses their claws to do some Slashing and Blunt damage.
-  - Smaller than humans.
+  ### Benefits
   - Can fit in duffelbags.
+  - Can rummage in disposal chutes to dig up trash.
+  - Can store small items in a 2x2 storage (their mouth), using this space muffles their speech (items are dropped if attacked, stunned, or shoved.)
+  - Can sneak underneath table-like objects.
 
-  ## Special
-
-  - Can Rummage in disposal chutes, which can dig up trash.
-  - Can store small items in their cheeks. Having items in their mouth makes their speech unintelligible, and they will drop all items in their mouth if attacked, stunned, or shoved.
-  - Can "sneak" underneath tables, but not doors.
-
-  ## Drawbacks
-
-  - Takes 30% more Blunt damage, and 15% more Slash and Piercing damage.
-  - Always triggers mousetraps, regardless of whether or not they are wearing shoes.
-  - Gets hungry 33% faster.
+  ### Drawbacks
+  - Always triggers mousetraps when stepped over.
 
 </Document>

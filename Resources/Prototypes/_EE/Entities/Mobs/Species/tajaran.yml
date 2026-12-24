@@ -119,8 +119,6 @@
       types:
         Blunt: 1
   - type: Stamina
-    critThreshold: 100 # Coyote: in line with humans
-    decay: 3 # Coyote: in line with humans
   - type: TypingIndicator
     proto: felinid
   - type: PseudoItem
@@ -145,7 +143,7 @@
   - type: Temperature
     coldDamageThreshold: 230 # -25 degrees centigrade, like 12 degrees below normal
     currentTemperature: 312  # Body temperature of cat
-    heatDamage:
+    coldDamage:
       types:
         Cold: 0.65 # in line with cold resist
   - type: ThermalRegulator
@@ -156,9 +154,6 @@
     action: ActionHairball
     coughPopup: hairball-cough
   - type: Needs
-    needs:
-    - NeedHungerVulpkanin
-    - NeedThirstVulpkanin
   - type: InteractionPopup
     successChance: 1
     interactSuccessString: pat-success-generic

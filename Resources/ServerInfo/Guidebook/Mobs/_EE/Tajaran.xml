@@ -1,0 +1,31 @@
+<Document>
+  # Tajaran
+
+  <Box>
+    <GuideEntityEmbed Entity="MobTajaran" Caption=""/>
+  </Box>
+
+  ## Racial Features
+
+  ### Damage Modifiers
+  - Receives 35% more Heat damage.
+  - Receives 35% less Cold damage.
+
+  ### Diet
+  - Can eat raw meat.
+
+  ### Neutral
+  - Unarmed melee deals [color=red]4[/color] slashing damage and [color=red]1[/color] piercing damage.
+
+  ### Benefits
+  - They are slowed down less by injuries.
+  - Can climb inside duffelbags.
+  - Can vomit up hairballs to get rid of some of the chemicals from their bloodstream.
+  - Are immune to vomiting from touching hairballs.
+  - Walk completely silently while barefooted.
+  - Can tolerate lower temperatures, and take cold damage 35% slower from low body temperature.
+
+  ### Drawbacks
+  - None.
+
+</Document>

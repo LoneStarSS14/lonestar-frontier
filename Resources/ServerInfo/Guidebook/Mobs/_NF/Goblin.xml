@@ -1,0 +1,36 @@
+<Document>
+  # Goblins
+
+  <Box>
+    <GuideEntityEmbed Entity="NFGoblinMadeMultitool" Caption=""/>
+    <GuideEntityEmbed Entity="NFGoblinMadeCrowbar" Caption=""/>
+    <GuideEntityEmbed Entity="MobGoblin" Caption=""/>
+    <GuideEntityEmbed Entity="NFGoblinMadeMiningDrill" Caption=""/>
+    <GuideEntityEmbed Entity="NFGoblinMadeRemoteSignaller" Caption=""/>
+  </Box>
+
+  ## Racial Features
+
+  ### Damage Modifiers
+  - Takes 20% more Brute damage.
+  - Takes 25% less Poison damage.
+  - Takes 10% less Caustic damage.
+
+  ### Diet
+  - No notable dietary differences from Humans.
+
+  ### Neutral
+  - Unarmed melee deals [color=red]3[/color] slashing damage and [color=red]1[/color] poison damage.
+  - Implicit accent 'goblin cant'
+
+  ### Benefits
+  - Can fit in duffelbags.
+  - Can hide inside toilets and mailing units.
+  - Can rummage in disposal chutes to dig up trash.
+  - Able to craft devices from trash.
+
+  ### Drawbacks
+  - Always triggers mousetraps when stepped over.
+  - Inherently screams when sprayed with water.
+
+</Document>

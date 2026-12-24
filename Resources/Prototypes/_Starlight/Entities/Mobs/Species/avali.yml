@@ -63,8 +63,8 @@
     - type: MobThresholds
       thresholds:
         0: Alive
-        90: Critical
-        180: Dead
+        95: Critical
+        200: Dead
     - type: Fixtures
       fixtures:
         fix1:
@@ -95,7 +95,6 @@
           sprite: Mobs/Effects/brute_damage.rsi
           color: "#6C3BAA"
     - type: Bloodstream
-      # Coyote: Wait for upstream to use bloodReferenceSolution
       bloodReagent: AvaliBlood
     - type: MeleeWeapon
       soundHit:
@@ -110,16 +109,10 @@
       exitStasisAction: ActionStasisExit
       updateInterval: 1s
       healingPerUpdate:
-        types:
-      # Coyote: Cosmetic for balancing reason
-          Heat: 0
-          Cold: 0
-        groups:
-          Brute: 0
+        types: # LoneStar
+          Poison: 0.2
+          Cold: 0.2
+          Blunt: 0.1
       bleedHealPerUpdate: 0
       critHealingModifier: 0
       stasisDamageReduction: 0
-      # End Coyote
-
-# Chirp!
-# Chirp!

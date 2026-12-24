@@ -27,3 +27,19 @@ guide-entry-sop-sector-command-secretary = Secretary
 
 # Nash Staff
 guide-entry-sop-nash-staff-station-guard = Station Guard
+
+# Species
+guide-entry-basic-species = Basic Species
+guide-entry-advanced-species = Advanced Species
+guide-entry-challenging-species = Challenging Species
+
+# Lore
+guide-entry-lore-master = Lore
+guide-entry-lore-nanotrasen = Nanotrasen
+guide-entry-lore-tsf = Trans Solar Federation
+guide-entry-lore-solarian-navy = Solarian Navy
+guide-entry-lore-lsrd = Lone Star Rangers Division
+guide-entry-lore-freelancers-guild = Freelancers Guild
+
+# NF14
+guide-entry-nf14-misc = Misc.

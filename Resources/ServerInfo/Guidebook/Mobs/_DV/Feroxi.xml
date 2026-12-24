@@ -1,45 +1,28 @@
 <Document>
   # Feroxi
 
-  ### Homeworld
-  Jorhul
-
-  ### Temperment
-  Feroxi tend to be viewed as stern, strong willed and optimistic - with a strong view on duty and 'doing what's right' in any given scenario.
-
-  ### Secondary Species of Interest
-
-  Goblins - Feroxi tend to be aware of how Goblins tend to be made uncomfortable by them, and many will do everything they can to try and soothe the situation out. Often not making it better.
-
-  Oni - Feroxi often quietly hold themselves to the standards of other species, beleiving themselves capable of tasks they may not be able to achieve, but Oni.  Oni are the one species they truly wish to be peer with in combat.
-
-  Diona - The long living, well thought out Diona often fascinate many Feroxi - who find themselves gravitating to them to ask about deeper questions than may often times be reasonable.
-
-
-
   <Box>
     <GuideEntityEmbed Entity="MobFeroxiDummy" Caption=""/>
   </Box>
 
-  The Feroxi (fer-ox-i) are a race of humanoid shark-like beings. Carnivourous in nature with a strong bite force.
+  ## Racial Features
 
-  ## Diet
+  ### Damage Modifiers
+  - Takes 10% more Slash damage.
+  - Takes 10% less Cold damage.
+  - Takes 10% less Blunt damage.
 
-  - Can ONLY eat meat.
+  ### Diet
+  - Can only eat meat.
 
-  ## Benefits
+  ### Neutral
+  - Unarmed melee deals [color=red]7[/color] piercing damage.
 
-  - Uses their jaws to do piercing damage, and harder than other species, rivaling Oni.
-  - Their cartilaginous skeleton allows them to resist blunt force trauma 10% more easily.
-  - Their adaptation to native environments allows them to resist the cold 10% more easily.
-  - Their biology allow them to breathe water vapour.
+  ### Benefits
+  - None.
 
-  ## Drawbacks
-
-  - They take 10% more Slash damage.
-  - Gets thirsty 100% faster. That's faster than a Diona!
-  - When thirst falls to "Parched" they begin to suffocate. Have water handy!
-  - Saline is too salty! It hydrates you much less!
-  - Your lungs are unremovable as theyre intergrated with your gills.
+  ### Drawbacks
+  - Get dehydrated faster.
+  - Saline only restores hydration at 1/3rd the standard rate.
 
 </Document>

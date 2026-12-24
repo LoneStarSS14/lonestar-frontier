@@ -1,0 +1,42 @@
+<Document>
+  # Shelegs
+
+  <Box>
+    <GuideEntityEmbed Entity="MobSheleg" Caption=""/>
+  </Box>
+
+  [color=#ffa500]Warning! This species is not recommended for new players due to punishing gameplay changes![/color]
+
+  ## Racial Features
+
+  ### Damage Modifiers
+  - Immunity to Cold damage.
+  - Receive 20% less Brute damage.
+  - Receive 65% more Heat damage.
+  - Receive 25% more Shock damage.
+
+  ### Diet
+  - No notable dietary differences from Humans.
+
+  ### Neutral
+  - Unarmed melee deals [color=red]3[/color] blunt damage and [color=red]2[/color] cold damage.
+  - Implicit accent 'Scandinavian'.
+  - Has a resting body temperature of -172 °C.
+  - Exhales water vapor.
+  - Barefooted they have no friction.
+  - Metabolizes 1 chemical at a time.
+
+  ### Benefits
+  - They are slowed down less by injuries.
+  - Extinguishes from fires faster.
+  - Passively heals heat damage while alive.
+  - Are not slowed down by temperature.
+  - Their blood is the medicine Cryoxadone.
+
+  ### Drawbacks
+  - Requires a sub-zero temperature at all times, otherwise they take immense heat damage.
+  - Cannot metabolize standard medicines, toxins, or other forms of fluids.
+  - Can only metabolize cryogenics medicines, drinks, or food.
+  - All syringes and hyposprays cannot be used on them.
+
+</Document>

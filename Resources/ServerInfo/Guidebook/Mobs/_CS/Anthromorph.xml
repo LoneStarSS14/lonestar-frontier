@@ -1,11 +1,13 @@
 <Document>
   # Anthromorph
 
-  Anthromorphs are a blank slate for you to create your own species. Go wild!
-
   <Box>
     <GuideEntityEmbed Entity="MobAnthromorph" Caption=""/>
   </Box>
 
-  Anthromorphs have identical stats to humans in most regards.
+  ## Racial Features
+  Anthromorphs are genetically modified Humans; there is not much unique about them outside of having less upset stomachs.
+  They have the same benefits and drawbacks as Humans.
+
+  This species should have all markings available to create a custom species without broad downsides or visual restrictions.
 </Document>

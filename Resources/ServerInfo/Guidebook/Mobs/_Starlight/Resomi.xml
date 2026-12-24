@@ -1,0 +1,32 @@
+<Document>
+  # Resomi
+
+  <Box>
+    <GuideEntityEmbed Entity="MobResomi" Caption=""/>
+  </Box>
+
+  [color=#ffa500]Warning! This species is not recommended for new players due to punishing gameplay changes![/color]
+
+  ## Racial Features
+
+  ### Damage Modifiers
+  - Receives standard damage.
+
+  ### Diet
+  - Can eat raw meat.
+  - Has 2/3rds max hunger satiation.
+
+  ### Neutral
+  - Unarmed melee deals [color=red]5[/color] slashing damage.
+  - Has a resting body temperature of -10 °C.
+
+  ### Benefits
+  - Better mobility in Zero-G (but not in empty space).
+  - Can withstand tempatures of [color=#1e90ff]-50 °C before taking cold damage[/color].
+
+  ### Drawbacks
+  - Saline will burn you. Iron, Dexalin, and Dexalin+ are poisonous to you.
+  - Ammonia and Amoxla take the place of the traditional medicines for treating bloodloss.
+  - Falls into a critical state at 90 damage.
+
+</Document>
