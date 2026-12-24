@@ -22,6 +22,7 @@ using Content.Shared.DeviceNetwork.Components;
 using Content.Shared.Station.Components;
 using Timer = Robust.Shared.Timing.Timer;
 using Content.Server._NF.SectorServices; // Frontier
+using Content.Server._LoneStar.ShiftScheduling; // LoneStar
 
 namespace Content.Server.RoundEnd
 {
@@ -43,6 +44,7 @@ namespace Content.Server.RoundEnd
         [Dependency] private SharedAudioSystem _audio = default!;
         [Dependency] private StationSystem _stationSystem = default!;
         [Dependency] private SectorServiceSystem _sectorService = default!; // Frontier: sector-wide alerts
+        [Dependency] private ShiftScheduleSystem _shiftSchedule = default!; // LoneStar
 
         public TimeSpan DefaultCooldownDuration { get; set; } = TimeSpan.FromSeconds(30);
 
@@ -364,7 +366,8 @@ namespace Content.Server.RoundEnd
                 ExpectedCountdownEnd is null)
             {
                 var timeRemaining = _gameTicker.ShiftEndTime.Value - _gameTiming.RealTime;
-                if (timeRemaining <= TimeSpan.FromMinutes(30) && timeRemaining > TimeSpan.Zero)
+                if (timeRemaining <= TimeSpan.FromMinutes(30) &&
+                    (timeRemaining > TimeSpan.Zero || _shiftSchedule.IsScheduledShiftEnd)) // LoneStar
                 {
                     // Send announcement about shift ending
                     _chatSystem.DispatchGlobalAnnouncement(
@@ -373,8 +376,11 @@ namespace Content.Server.RoundEnd
                         false,
                         colorOverride: Color.Orange);
 
-                    // Call shuttle with 30 minute ETA to align with shift end time
-                    RequestRoundEnd(TimeSpan.FromMinutes(30), null, false, "round-end-system-shuttle-auto-called-announcement");
+                    // LoneStar: scheduled shifts may have less than 30 minutes remaining.
+                    var eta = _shiftSchedule.IsScheduledShiftEnd
+                        ? TimeSpan.FromTicks(Math.Max(0, timeRemaining.Ticks))
+                        : TimeSpan.FromMinutes(30);
+                    RequestRoundEnd(eta, null, false, "round-end-system-shuttle-auto-called-announcement");
                     _shiftEndAutoCalledBefore = true;
                 }
             }
