@@ -1,0 +1,7 @@
+- type: construction
+  id: SolarAssemblyFlatpack
+  graph: SolarAssemblyFlatpack
+  startNode: start
+  targetNode: flatpack
+  category: construction-category-utilities
+  objectType: Item

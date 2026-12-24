@@ -41,17 +41,26 @@
 - type: entity
   parent: BaseFlatpack
   id: SolarAssemblyFlatpack
-  name: solar assembly flatpack
-  description: A flatpack used for constructing a solar assembly.
+  # Lonestar Start
+  name: solar assembly frame
+  description: A frame used for constructing a solar assembly.
   components:
   - type: Flatpack
     entity: SolarAssembly
+  - type: Construction # LoneStar
+    graph: SolarAssemblyFlatpack
+    node: flatpack
   - type: Sprite
     layers:
     - state: solar-assembly-part
   - type: StaticPrice
     price: 25 # Frontier: 75<25
     vendPrice: 125 # Coyote, just under one tenth the cost of a crate of 10 plus glass sheets
+  - type: Item
+    size: Large
+    shape:
+    - 0,0,0,1
+  # Lonestar End
 
 - type: entity
   parent: BaseFlatpack
