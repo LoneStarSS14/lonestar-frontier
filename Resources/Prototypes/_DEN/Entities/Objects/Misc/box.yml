@@ -208,6 +208,4 @@
     - id: ClothingNeckMantisShackles # Just a cosmetic neck item to complete the set
     - id: WrenchMantis # A pretty but otherwise normal wrench for anchoring chains
     #- id: LeashMantis # Matching chain leashes with sprites made to look like anchor points rather than handles
-      amount: 4
-
 # Mantis cases end
