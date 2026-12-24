@@ -36,7 +36,7 @@ public sealed class SmartFridgeInteractionTest : InteractionTest
 
     // LoneStar start
     [TestCase("LSSmartFridge", "LSSmartFridgeCircuitboard")]
-    [TestCase("BangWiz", "BangWizCircuitboard")]
+    [TestCase("GunFridgeBangWiz", "GunFridgeBangWizCircuitboard")]
     // LoneStar end
     public async Task LoneStarFridgesRemainConstructible(string fridgePrototype, string boardPrototype)
     {

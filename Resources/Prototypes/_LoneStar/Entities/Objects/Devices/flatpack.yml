@@ -77,12 +77,33 @@
 #region Generic
 - type: entity
   parent: BaseFlatpack
-  id: BangWizFlatpack
-  name: Bang Wiz vendomat flatpack
-  description: A flatpack used for constructing a Bang Wiz gun fridge.
+  id: GunFridgeBangWizFlatpack
+  name: bang-wiz flatpack
+  description: A flatpack used for constructing a bang-wiz gun fridge.
   components:
   - type: Flatpack
-    entity: BangWiz
+    entity: GunFridgeBangWiz
+  - type: StaticPrice
+    price: 2500
+    vendPrice: 10000
+
+- type: entity
+  parent: GunFridgeBangWizFlatpack
+  id: GunFridgeMercWizFlatpack
+  name: merc-wiz flatpack
+  description: A flatpack used for constructing a merc-wiz gun fridge.
+  components:
+  - type: Flatpack
+    entity: GunFridgeMercWiz
+
+- type: entity
+  parent: GunFridgeBangWizFlatpack
+  id: GunFridgeSecWizFlatpack
+  name: sec-wiz flatpack
+  description: A flatpack used for constructing a sec-wiz gun fridge.
+  components:
+  - type: Flatpack
+    entity: GunFridgeSecWiz
 
 - type: entity
   parent: BaseNFFlatpack

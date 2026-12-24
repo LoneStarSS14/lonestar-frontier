@@ -104,36 +104,40 @@
   - type: AntiRottingContainer
 
 - type: entity
-  parent: [ LSSmartFridge, PunkHoloGraffitiOverlay ]
-  id: BangWiz
-  name: Bang Wiz
+  parent: LSSmartFridge
+  id: GunFridgeBangWiz
+  name: bang-wiz
   description: Keeps ya iron cold and fresh, choom!
   components:
   - type: DatasetVocalizer
     dataset: SmartFridgeAds
   - type: Sprite
-    sprite: Structures/Machines/smartfridge.rsi
+    sprite: _LoneStar/Structures/Machines/GunFridges/bangwiz.rsi
     snapCardinals: true
     layers:
-    - state: smartfridge
-      map: ["enum.StorageVisualLayers.Base"]
-    - state: smartfridge_door
-      map: ["enum.StorageVisualLayers.Door"]
+    - state: off
+    - state: off-static
+      map: ["random-static"]
+    - state: off-decal-01
+      map: ["random-decal"]
+    - state: normal-unshaded
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
       shader: unshaded
+      visible: false
     - state: panel
       map: ["enum.WiresVisualLayers.MaintenancePanel"]
       visible: false
-    - sprite: _NF/Structures/Holo/graffiti/simple.rsi
-      state: holograffiti01
-      map: [ "graffiti" ]
-      shader: unshaded
-      scale: 0.7, 0.7
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        enum.PowerDeviceVisualLayers.Powered:
+          True: { visible: true }
+          False: { visible: false }
   - type: PointLight
     radius: 1.5
     energy: 2
-    color: "#85daeb"
-  - type: RgbLightController
-    layers: [ 0 ]
+    color: "#df8c44"
   - type: SmartFridge
     whitelist:
       components:
@@ -159,4 +163,58 @@
   - type: ExplosionResistance
     damageCoefficient: 0.1
   - type: Machine
-    board: BangWizCircuitboard
+    board: GunFridgeBangWizCircuitboard
+  - type: RandomSprite
+    mappedColors:
+      Static: NTInteriorDesign
+      Decal: NTInteriorDesign
+    available:
+      - random-static:
+          off-static: Static
+        random-decal:
+          off-decal-01: Decal
+          off-decal-02: Decal
+          off-decal-03: Decal
+          off-decal-04: Decal
+
+- type: entity
+  parent: GunFridgeBangWiz
+  id: GunFridgeMercWiz
+  name: merc-wiz
+  description: Keeps your guns cold and fresh, friend!
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Structures/Machines/GunFridges/mercwiz.rsi
+    snapCardinals: true
+    layers:
+    - state: off
+    - state: normal-unshaded
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
+      shader: unshaded
+      visible: false
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+      visible: false
+  - type: Machine
+    board: GunFridgeMercWizCircuitboard
+
+- type: entity
+  parent: GunFridgeBangWiz
+  id: GunFridgeSecWiz
+  name: sec-wiz
+  description: Keeps your guns cold and fresh, friend!
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Structures/Machines/GunFridges/secwiz.rsi
+    snapCardinals: true
+    layers:
+    - state: off
+    - state: normal-unshaded
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
+      shader: unshaded
+      visible: false
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+      visible: false
+  - type: Machine
+    board: GunFridgeSecWizCircuitboard
