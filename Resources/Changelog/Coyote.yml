@@ -5411,3 +5411,20 @@ Entries:
   id: 565
   time: '2026-12-24T11:27:58.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/394
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        2 new gunfridge variants, sec-wiz (unused) and merc-wiz, replacing
+        default mapped punk-vends on shuttles.
+    - type: Tweak
+      message: >-
+        You can now purchase gunfridges from the bounty vend and exped flatpack
+        vend.
+    - type: Tweak
+      message: Ships that came with a bang-wiz now come with a merc-wiz.
+    - type: Tweak
+      message: bang-wiz now uses randomized visuals instead of punk graffiti.
+  id: 566
+  time: '2026-12-24T12:23:23.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/381
