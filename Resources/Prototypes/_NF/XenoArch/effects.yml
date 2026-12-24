@@ -1,8 +1,8 @@
 - type: entity
   id: NFXenoArtifactEffectSpawnGrimforgedConstruct
-  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # LoneStar
+  parent: BaseXenoArtifactEffect # LoneStar
   description: Create grimforged construct
-  categories: [ HideSpawnMenu ] # Frontier
+  categories: [ HideSpawnMenu ]
   components:
   - type: XenoArtifactNode
     maxDurability: 1
@@ -22,9 +22,9 @@
 
 - type: entity
   id: NFXenoArtifactEffectAnomaliteSpawn
-  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # LoneStar
+  parent: BaseXenoArtifactEffect # LoneStar
   description: Create anomalite
-  categories: [ HideSpawnMenu ] # Frontier
+  categories: [ HideSpawnMenu ]
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
