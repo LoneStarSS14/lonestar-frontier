@@ -27,6 +27,7 @@
     NFBaseClothingNeckHolsterThigh: 3
     NFBaseClothingNeckSheathThigh: 3
     HandheldTelevision: 3 # LoneStar
+    GunFridgeMercWizFlatpack: 3 # LoneStar
 # Mercenary
     ClothingHeadBandMercenary: 3
     ClothingHeadHatBeretMercenary: 3
@@ -121,6 +122,7 @@
     NFBaseClothingNeckHolsterThigh: 4294967295
     NFBaseClothingNeckSheathThigh: 4294967295
     HandheldTelevision: 4294967295
+    GunFridgeMercWizFlatpack: 4294967295 # LoneStar
 # Mercenary
     ClothingHeadBandMercenary: 4294967295
     ClothingHeadHatBeretMercenary: 4294967295
