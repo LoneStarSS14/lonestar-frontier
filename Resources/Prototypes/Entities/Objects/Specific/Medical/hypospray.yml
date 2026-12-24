@@ -273,7 +273,7 @@
     emptySpriteName: bicpen_empty
   - type: Hypospray
     solutionName: pen
-    transferAmount: 20
+    transferAmount: 25 # LoneStar
     onlyAffectsMobs: false
     injectOnly: true
   - type: SolutionContainerManager
@@ -321,7 +321,7 @@
     emptySpriteName: dermpen_empty
   - type: Hypospray
     solutionName: pen
-    transferAmount: 20
+    transferAmount: 25 # LoneStar
     onlyAffectsMobs: false
     injectOnly: true
   - type: SolutionContainerManager
