@@ -112,7 +112,7 @@
   - type: DatasetVocalizer
     dataset: SmartFridgeAds
   - type: Sprite
-    sprite: _LoneStar/Structures/Machines/bangwiz.rsi
+    sprite: _LoneStar/Structures/Machines/GunFridges/bangwiz.rsi
     snapCardinals: true
     layers:
     - state: off
@@ -160,3 +160,12 @@
     damageCoefficient: 0.1
   - type: Machine
     board: BangWizCircuitboard
+  - type: RandomSprite
+    mappedColors:
+      Decal: NTInteriorDesign
+    available:
+      - decal:
+          off-decal-01: Decal
+          off-decal-02: Decal
+          off-decal-03: Decal
+          off-decal-04: Decal

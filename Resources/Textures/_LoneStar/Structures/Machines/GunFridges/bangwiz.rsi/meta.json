@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Made by Archee",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "off"
+        },
+        {
+            "name": "off-static"
+        },
+        {
+            "name": "off-decal-1"
+        },
+        {
+            "name": "off-decal-2"
+        },
+        {
+            "name": "off-decal-3"
+        },
+        {
+            "name": "off-decal-4"
+        },
+        {
+            "name": "normal-unshaded"
+        },
+        {
+            "name": "panel"
+        }
+    ]
+}
