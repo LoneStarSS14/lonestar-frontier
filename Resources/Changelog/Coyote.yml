@@ -5299,3 +5299,10 @@ Entries:
   id: 559
   time: '2026-12-23T22:31:46.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/391
+- author: archee1
+  changes:
+    - type: Fix
+      message: Artifacts say what they're going to do again.
+  id: 560
+  time: '2026-12-24T02:25:00.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/392
