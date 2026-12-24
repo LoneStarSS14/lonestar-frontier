@@ -5381,3 +5381,16 @@ Entries:
   id: 562
   time: '2026-12-24T03:45:23.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/385
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        More mantis clothes are in circulation, as well as mantis furniture and
+        mnemolith ore.
+    - type: Add
+      message: Mnemolith ore and ediolite can be mined on chromite asteroids.
+    - type: Tweak
+      message: Some mantis clothes may be selected through loadouts.
+  id: 563
+  time: '2026-12-24T08:29:38.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/387
