@@ -13,8 +13,11 @@
     solutions:
       jar:
         maxVol: 120
-  - type: Drink
+  - type: Edible
+    edible: jar
     solution: jar
+    destroyOnEmpty: false
+    utensil: None
   - type: Spillable
     solution: jar
   - type: RefillableSolution
