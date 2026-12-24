@@ -5306,3 +5306,67 @@ Entries:
   id: 560
   time: '2026-12-24T02:25:00.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/392
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        Support has been added to guidebook entity embeds to be clickable links,
+        which is used on the species page to navigate to a given species entry.
+    - type: Tweak
+      message: >-
+        Species are now grouped in the guidebook by recommendation for newer
+        players.
+    - type: Remove
+      message: >-
+        Species pages no longer have the 'temperments and lore' that held no
+        grounds from coyote.
+    - type: Add
+      message: >-
+        Added a range of new lore articles to better reflect the sector, these
+        are a combination of an abridged tale of the history of frontier ->
+        coyote -> lonestar, and are not fully comprehensive.
+    - type: Remove
+      message: The 'Ranged Weapon Archetypes' guidebook page.
+    - type: Tweak
+      message: Many guidebook pages have been overhauled for newplayers.
+    - type: Fix
+      message: Wizard and Cult staff guides are no longer root-level guidebook entries.
+    - type: Fix
+      message: >-
+        All species guidebook entries are now formatted uniformly aside IPCs
+        continues to feature its medical information.
+    - type: Tweak
+      message: >-
+        Some species have had minor un noteworthy tweaks to match their
+        guidebooks intent.
+    - type: Tweak
+      message: Most species no longer have unique rampant hunger compared to humans.
+    - type: Fix
+      message: Rodentia no longer use the vulpkanin damage modifier.
+    - type: Tweak
+      message: Harpy now have weightless flight like moths and other avian species.
+    - type: Tweak
+      message: Chitinid have lost their self-flashlight ability.
+    - type: Fix
+      message: Chitinid now use the moth displacement map instead of vulpkanin.
+    - type: Fix
+      message: Tajaran no longer gain cold damage from overheating.
+    - type: Add
+      message: Goblin melee attacks now deal 1 poison.
+    - type: Tweak
+      message: Avali's nanite cacoon ability now heals them alike a medical bed would.
+    - type: Fix
+      message: Avali can eat whatever they want again, including cheesecake.
+    - type: Tweak
+      message: >-
+        Resomi now share avali stomachs meaning they are affected by iron
+        dexalin amoxa etcetera correctly.
+    - type: Tweak
+      message: Avali are less biomodal in their heat/cold damage modifier.
+    - type: Tweak
+      message: >-
+        Avali and resomi fall critical 5 damage higher than before, and all
+        player species die at 200hp.
+  id: 561
+  time: '2026-12-24T02:41:01.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/389
