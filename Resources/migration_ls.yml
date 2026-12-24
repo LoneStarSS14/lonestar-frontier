@@ -78,9 +78,6 @@ SpawnPointBrigmedic: SpawnPointLSCorpsman
 SpawnPointPublicAffairsLiaison: SpawnPointLSClerk
 ShriffIDCard: LSLSRDChiefRangerIDCard
 
-## BangWiz migration
-LSPunkSmartFridge: BangWiz
-
 ## Records
 WesternRecord: LSRecordWestern
 JazzRecord: LSRecordJazz
