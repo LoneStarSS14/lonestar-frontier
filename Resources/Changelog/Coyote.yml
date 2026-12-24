@@ -5401,3 +5401,13 @@ Entries:
   id: 564
   time: '2026-12-24T08:34:02.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/393
+- author: archee1
+  changes:
+    - type: Fix
+      message: >-
+        Medical assemblers only accept reagents from containers it can remove
+        from for its recipes such as beakers or jugs, and not from syringes or
+        other medipens. (Prevents reagent dupe).
+  id: 565
+  time: '2026-12-24T11:27:58.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/394
