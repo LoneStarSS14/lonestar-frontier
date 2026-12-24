@@ -50,7 +50,6 @@
     ClothingShoesSandalsMantisDark: 1
     ClothingShoesSandalsMantisOrnate: 1
     ClothingUniformJumpsuitMantisLoincloth: 1 # It stays.
-    ClothingBackpackCoffinMantis: 1 # Aurora: Hard to get otherwise, primarily an RP tool
   contrabandInventory:
     # Hack the conduit to summon some toys from the Reliquary
     MantisTailorsKnife: 1
