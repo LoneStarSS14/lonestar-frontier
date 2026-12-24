@@ -39,8 +39,8 @@
       - !type:SpawnEntitiesBehavior
         spawn:
           MaterialCloth:
-            min: 3
-            max: 5
+            min: 2
+            max: 3
           ScrapElectrum:
             min: 1
             max: 1
