@@ -60,7 +60,7 @@
     prototype: GunFridgeMercWiz
 
 - type: entity
-  parent: GunFridgeSecWizCircuitboard
+  parent: GunFridgeBangWizCircuitboard
   id: GunFridgeSecWizCircuitboard
   name: sec-wiz machine board
   description: A machine printed circuit board for a sec-wiz storage unit.
