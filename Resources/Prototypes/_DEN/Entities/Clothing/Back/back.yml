@@ -217,7 +217,6 @@
 #     whitelist:
 #       tags:
 #         - CanPilot # ONLY player characters have this
-#         - MantisBoxRestraintsStorable # Only mantis restraints fit, besides player characters
 
 # - type: entity
 #   parent: ClothingBackpackCoffinMantis

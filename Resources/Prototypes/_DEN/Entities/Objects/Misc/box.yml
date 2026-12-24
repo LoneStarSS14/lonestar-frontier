@@ -199,11 +199,8 @@
     - state: 3-open
       map: ["openLayer"]
   - type: Storage
-    grid: # The box itself is 3x2, because only three of these items have real mechanics (the rest are just roleplay toys)
-    - 0,0,5,1 # 6x2, bigger on the inside, but it can only store what already comes inside it
-    whitelist:
-      tags:
-        - MantisBoxRestraintsStorable # Only the items below should have this
+    grid:
+    - 0,0,2,2
   - type: StorageFill
     contents:
     #- id: ClothingHeadCageMantis # This version has a chain on the front to match the other restraints case items (the locker version does not)

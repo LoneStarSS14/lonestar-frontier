@@ -13,9 +13,6 @@
   id: MantisBoxChemicalsStorable
 
 - type: Tag
-  id: MantisBoxRestraintsStorable
-
-- type: Tag
   id: MantisCane
 
 - type: Tag
