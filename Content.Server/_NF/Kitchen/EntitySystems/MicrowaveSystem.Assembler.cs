@@ -25,6 +25,7 @@ public sealed partial class MicrowaveSystem : EntitySystem
 
         var solidsDict = new Dictionary<string, int>();
         var reagentDict = new Dictionary<string, FixedPoint2>();
+        var drainableReagentDict = new Dictionary<string, FixedPoint2>(); // LoneStar: what SubtractContents can remove
         var malfunctioning = false;
         // TODO use lists of Reagent quantities instead of reagent prototype ids.
         foreach (var item in component.Storage.ContainedEntities.ToArray())
@@ -60,6 +61,17 @@ public sealed partial class MicrowaveSystem : EntitySystem
                 solidsDict.Add(solidID, amountToAdd);
             }
 
+            // LoneStar start: medical recipes may only use drainable reagents
+            if (_solutionContainer.TryGetDrainableSolution(item, out _, out var drainable))
+            {
+                foreach (var (reagent, quantity) in drainable.Contents)
+                {
+                    if (!drainableReagentDict.TryAdd(reagent.Prototype, quantity))
+                        drainableReagentDict[reagent.Prototype] += quantity;
+                }
+            }
+            // LoneStar end
+
             if (!TryComp<SolutionContainerManagerComponent>(item, out var solMan))
                 continue;
 
@@ -83,7 +95,9 @@ public sealed partial class MicrowaveSystem : EntitySystem
         List<FoodRecipePrototype> recipes = getRecipesEv.Recipes;
         recipes.AddRange(_recipeManager.Recipes);
         var portionedRecipe = recipes.Select(r =>
-            GetPortionsForRecipe(component, r, solidsDict, reagentDict)).FirstOrDefault(r => r.Item2 > 0);
+            GetPortionsForRecipe(component, r, solidsDict,
+                (r.RecipeType & (int)MicrowaveRecipeType.MedicalAssembler) != 0 ? drainableReagentDict : reagentDict)) // LoneStar
+            .FirstOrDefault(r => r.Item2 > 0);
 
         if (portionedRecipe.Item2 <= 0)
         {
