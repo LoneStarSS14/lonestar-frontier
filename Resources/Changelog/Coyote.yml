@@ -5394,3 +5394,10 @@ Entries:
   id: 563
   time: '2026-12-24T08:29:38.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/387
+- author: archee1
+  changes:
+    - type: Fix
+      message: burn and brute injectors now inject fully again.
+  id: 564
+  time: '2026-12-24T08:34:02.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/393
