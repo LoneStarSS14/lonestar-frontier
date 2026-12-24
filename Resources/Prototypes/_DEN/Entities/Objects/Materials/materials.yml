@@ -87,7 +87,7 @@
   - type: Sprite
     sprite: _DEN/Objects/Materials/materials.rsi
     state: mnemolithpowder
-  - type: Food
+  - type: Edible
     solution: food
     transferAmount: 15
   - type: BadFood
