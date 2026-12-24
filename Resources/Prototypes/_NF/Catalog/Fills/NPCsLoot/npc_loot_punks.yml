@@ -193,7 +193,7 @@
         children:
         - id: VendingMachineClothingPunkFlatpack
         - id: VendingMachineBountyVendPunkFlatpack
-        - id: BangWizFlatpack # LoneStar
+        - id: GunFridgeBangWizFlatpack # LoneStar
 
 # region blueprints
 - type: entity

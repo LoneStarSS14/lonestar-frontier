@@ -36,13 +36,37 @@
         defaultPrototype: Beaker
 
 - type: entity
-  id: BangWizCircuitboard
   parent: LSSmartFridgeCircuitboard
-  name: Bang Wiz machine board
+  id: GunFridgeBangWizCircuitboard
+  name: bang-wiz machine board
   description: A totally nova circuit board for a Bang Wiz. Big boomba for choombas.
   components:
   - type: Sprite
     sprite: _NF/Objects/Misc/module.rsi
     state: hacked-merc-fab-board
   - type: MachineBoard
-    prototype: BangWiz
+    prototype: GunFridgeBangWiz
+
+- type: entity
+  parent: GunFridgeBangWizCircuitboard
+  id: GunFridgeMercWizCircuitboard
+  name: merc-wiz machine board
+  description: A machine printed circuit board for a merc-wiz storage unit.
+  components:
+  - type: Sprite
+    sprite: _NF/Objects/Misc/module.rsi
+    state: nfsd
+  - type: MachineBoard
+    prototype: GunFridgeMercWiz
+
+- type: entity
+  parent: GunFridgeSecWizCircuitboard
+  id: GunFridgeSecWizCircuitboard
+  name: sec-wiz machine board
+  description: A machine printed circuit board for a sec-wiz storage unit.
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/module.rsi
+    state: security
+  - type: MachineBoard
+    prototype: GunFridgeSecWiz

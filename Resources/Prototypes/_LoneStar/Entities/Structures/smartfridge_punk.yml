@@ -104,8 +104,8 @@
   - type: AntiRottingContainer
 
 - type: entity
-  parent: [ LSSmartFridge, PunkHoloGraffitiOverlay ]
-  id: BangWiz
+  parent: LSSmartFridge
+  id: GunFridgeBangWiz
   name: bang-wiz
   description: Keeps ya iron cold and fresh, choom!
   components:
@@ -116,6 +116,10 @@
     snapCardinals: true
     layers:
     - state: off
+    - state: off-static
+      map: ["random-static"]
+    - state: off-decal-01
+      map: ["random-decal"]
     - state: normal-unshaded
       map: ["enum.PowerDeviceVisualLayers.Powered"]
       shader: unshaded
@@ -159,13 +163,58 @@
   - type: ExplosionResistance
     damageCoefficient: 0.1
   - type: Machine
-    board: BangWizCircuitboard
+    board: GunFridgeBangWizCircuitboard
   - type: RandomSprite
     mappedColors:
+      Static: NTInteriorDesign
       Decal: NTInteriorDesign
     available:
-      - decal:
+      - random-static:
+          off-static: Static
+        random-decal:
           off-decal-01: Decal
           off-decal-02: Decal
           off-decal-03: Decal
           off-decal-04: Decal
+
+- type: entity
+  parent: GunFridgeBangWiz
+  id: GunFridgeMercWiz
+  name: merc-wiz
+  description: Keeps your guns cold and fresh, friend!
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Structures/Machines/GunFridges/mercwiz.rsi
+    snapCardinals: true
+    layers:
+    - state: off
+    - state: normal-unshaded
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
+      shader: unshaded
+      visible: false
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+      visible: false
+  - type: Machine
+    board: GunFridgeMercWizCircuitboard
+
+- type: entity
+  parent: GunFridgeBangWiz
+  id: GunFridgeSecWiz
+  name: sec-wiz
+  description: Keeps your guns cold and fresh, friend!
+  components:
+  - type: Sprite
+    sprite: _LoneStar/Structures/Machines/GunFridges/secwiz.rsi
+    snapCardinals: true
+    layers:
+    - state: off
+    - state: normal-unshaded
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
+      shader: unshaded
+      visible: false
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+      visible: false
+  - type: Machine
+    board: GunFridgeSecWizCircuitboard
