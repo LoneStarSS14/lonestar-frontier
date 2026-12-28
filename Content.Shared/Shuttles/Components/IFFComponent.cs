@@ -10,9 +10,7 @@ namespace Content.Shared.Shuttles.Components;
 [Access(typeof(SharedShuttleSystem))]
 public sealed partial class IFFComponent : Component
 {
-    // LoneStar change, previously SelfColor = Color.MediumSpringGreen
-    public static readonly Color SelfColor = Color.FromHex("#FF7E70");
-    // LoneStar end
+    public static readonly Color SelfColor = Color.FromHex("#FF7E70");// LoneStar
 
     /// <summary>
     /// Default color to use for IFF if no component is found.

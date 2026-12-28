@@ -90,9 +90,7 @@ public partial class BaseShuttleControl : MapGridControl
     protected void DrawCircles(DrawingHandleScreen handle)
     {
         // Equatorial lines
-        // LoneStar start, change from Color.LightGray to Color.MediumSpringGreen
-        var gridLines = Color.MediumSpringGreen.WithAlpha(0.01f);
-        // LoneStar end
+        var gridLines = Color.MediumSpringGreen.WithAlpha(0.01f);// LoneStar
         // Each circle is this x distance of the last one.
         const float EquatorialMultiplier = 2f;
 
@@ -143,9 +141,9 @@ public partial class BaseShuttleControl : MapGridControl
         handle.DrawLine(origin, origin + aExtent, lineColor);
     }
     // End Frontier Corvax
-    // LoneStar start, darkened, previously float alpha = 0.01f
-    protected void DrawGrid(DrawingHandleScreen handle, Matrix3x2 gridToView, Entity<MapGridComponent> grid, Color color, float alpha = 0.25f)
-    {// LoneStar end
+    
+    protected void DrawGrid(DrawingHandleScreen handle, Matrix3x2 gridToView, Entity<MapGridComponent> grid, Color color, float alpha = 0.06f) // LoneStar, darkened, previously float alpha = 0.01f
+    {
         var rator = Maps.GetAllTilesEnumerator(grid.Owner, grid.Comp);
         var tileSize = grid.Comp.TileSize;
 
