@@ -256,7 +256,7 @@ public sealed partial class ShuttleSystem
         if (flags.HasFlag(ServiceFlags.InterdictionsEnabled))
         {
             var value = hasActiveCrew ? 1.0f : 0.75f;
-            return Color.FromHsv(new Vector4(0.08333f, 1f, value, 1f));
+            return Color.FromHsv(new Vector4(0.8333f, 1f, value, 1f));
             // vaguely #FF00FF
         }
 
