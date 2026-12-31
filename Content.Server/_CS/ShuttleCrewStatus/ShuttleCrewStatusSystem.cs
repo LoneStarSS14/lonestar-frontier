@@ -118,14 +118,16 @@ public sealed class ShuttleCrewStatusSystem : EntitySystem
     {
         if (flags.HasFlag(ServiceFlags.InterdictionsEnabled))
         {
-            var value = hasActiveCrew ? 1.0f : 0.5f;
-            return Color.FromHsv(new Vector4(0.90f, 0.75f, value, 1f));
+            var value = hasActiveCrew ? 1.0f : 0.75f;
+            return Color.FromHsv(new Vector4(0.8333f, 1f, value, 1f));//LoneStar
+            // vaguely #FF00FF
         }
 
         if (flags.HasFlag(ServiceFlags.InterdictionsDisabled))
         {
-            var value = hasActiveCrew ? 0.70f : 0.40f;
-            return Color.FromHsv(new Vector4(0.78f, 0.70f, value, 1f));
+            var value = hasActiveCrew ? 1.0f : 0.75f;
+            return Color.FromHsv(new Vector4(0.3333f, 1f, value, 1f));//LoneStar
+            // vaguely #00FF00
         }
 
         return hasActiveCrew ? fallback : _inactiveCrewColor;

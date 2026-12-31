@@ -252,18 +252,21 @@ public sealed partial class ShuttleSystem
 
     private static Color GetInterdictionDisplayColor(ServiceFlags flags, bool hasActiveCrew, Color fallback)
     {
+        //LoneStar start - modify beacon colours
         if (flags.HasFlag(ServiceFlags.InterdictionsEnabled))
         {
-            var value = hasActiveCrew ? 1.0f : 0.5f;
-            return Color.FromHsv(new Vector4(0.90f, 0.75f, value, 1f));
+            var value = hasActiveCrew ? 1.0f : 0.75f;
+            return Color.FromHsv(new Vector4(0.8333f, 1f, value, 1f));
+            // vaguely #FF00FF
         }
 
         if (flags.HasFlag(ServiceFlags.InterdictionsDisabled))
         {
-            var value = hasActiveCrew ? 0.70f : 0.40f;
-            return Color.FromHsv(new Vector4(0.78f, 0.70f, value, 1f));
+            var value = hasActiveCrew ? 1.0f : 0.75f;
+            return Color.FromHsv(new Vector4(0.3333f, 1f, value, 1f));
+            // vaguely #00FF00
         }
-
+        //LoneStar end
         return hasActiveCrew ? fallback : Color.Gray;
     }
 
