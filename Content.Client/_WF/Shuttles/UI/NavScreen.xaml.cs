@@ -10,29 +10,24 @@ public sealed partial class NavScreen
 
     private void WfInitialize()
     {
-        // Autopilot button only enables - clicking it when already enabled does nothing
-        AutopilotButton.OnPressed += _ => EnableAutopilot();
+        AutopilotButton.OnPressed += _ => ToggleAutopilot();
     }
-
-    private void EnableAutopilot()
+    
+    private void ToggleAutopilot()
     {
-        // Only send enable request if not already enabled
-        if (_autopilotEnabled)
-        {
-            // Keep the button visually pressed since autopilot is still active
-            AutopilotButton.Pressed = true;
-            return;
-        }
+    AutopilotButton.Pressed = _autopilotEnabled; // wait for server
 
-        _autopilotEnabled = true;
-        AutopilotButton.Pressed = true;
-        _entManager.TryGetNetEntity(_shuttleEntity, out var shuttle);
-        OnAutopilotToggled?.Invoke(shuttle);
+    _entManager.TryGetNetEntity(_shuttleEntity, out var shuttle);
+    OnAutopilotToggled?.Invoke(shuttle);
     }
 
     private void WfUpdateState(NavInterfaceState state)
     {
-        // The current navigation state no longer carries autopilot status.
+        Logger.GetSawmill("autopilot").Info($"Client got server={state.HasAutopilotServer}");
+        _autopilotEnabled = state.AutopilotEnabled;
         AutopilotButton.Visible = true;
+        AutopilotButton.Pressed = state.AutopilotEnabled;
+        AutopilotButton.Disabled = !state.HasAutopilotServer;
+    
     }
 }

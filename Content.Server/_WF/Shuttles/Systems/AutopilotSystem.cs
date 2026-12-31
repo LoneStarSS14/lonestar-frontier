@@ -741,6 +741,7 @@ public sealed class AutopilotSystem : EntitySystem
 
         autopilot.Enabled = false;
         autopilot.TargetCoordinates = null;
+        _console.RefreshShuttleConsoles(shuttleUid); //LoneStar, refresh shuttleconsole so the button turns gray again
         SendShuttleMessage(shuttleUid, "Autopilot: Disabled");
     }
 
