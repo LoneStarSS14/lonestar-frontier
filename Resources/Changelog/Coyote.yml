@@ -5428,3 +5428,12 @@ Entries:
   id: 566
   time: '2026-12-24T12:23:23.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/381
+- author: selvamoonbell
+  changes:
+    - type: Tweak
+      message: >-
+        Confrontation beacons are now magenta if enabled, or green if disabled.
+        Better visual clarity to the shuttle and mass scanner consoles.
+  id: 567
+  time: '2026-12-31T13:33:22.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/395
