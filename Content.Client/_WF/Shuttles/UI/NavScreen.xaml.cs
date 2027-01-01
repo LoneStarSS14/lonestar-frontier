@@ -7,7 +7,7 @@ public sealed partial class NavScreen
     public event Action<NetEntity?>? OnAutopilotToggled;
 
     private bool _autopilotEnabled;
-    
+
     //LoneStar start
     private void WfInitialize()
     {
@@ -30,7 +30,6 @@ public sealed partial class NavScreen
         AutopilotButton.Visible = true;
         AutopilotButton.Pressed = state.AutopilotEnabled;
         AutopilotButton.Disabled = !state.HasAutopilotServer;
-    
     }
     //LoneStar end
 }
