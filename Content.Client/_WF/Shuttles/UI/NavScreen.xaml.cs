@@ -8,31 +8,28 @@ public sealed partial class NavScreen
 
     private bool _autopilotEnabled;
 
+    //LoneStar start
     private void WfInitialize()
     {
-        // Autopilot button only enables - clicking it when already enabled does nothing
-        AutopilotButton.OnPressed += _ => EnableAutopilot();
+        AutopilotButton.OnPressed += _ => ToggleAutopilot();
     }
-
-    private void EnableAutopilot()
+    
+    private void ToggleAutopilot()
     {
-        // Only send enable request if not already enabled
-        if (_autopilotEnabled)
-        {
-            // Keep the button visually pressed since autopilot is still active
-            AutopilotButton.Pressed = true;
-            return;
-        }
-
-        _autopilotEnabled = true;
-        AutopilotButton.Pressed = true;
+        AutopilotButton.Pressed = _autopilotEnabled;
+        // WfUpdateState does not change the button on a failed request (e.g no target or something)
+        // In the event that the request fails, this puts the button back to gray
+        // WfUpdateState will make the button green on a successful request anyway
         _entManager.TryGetNetEntity(_shuttleEntity, out var shuttle);
         OnAutopilotToggled?.Invoke(shuttle);
     }
 
     private void WfUpdateState(NavInterfaceState state)
     {
-        // The current navigation state no longer carries autopilot status.
+        _autopilotEnabled = state.AutopilotEnabled;
         AutopilotButton.Visible = true;
+        AutopilotButton.Pressed = state.AutopilotEnabled;
+        AutopilotButton.Disabled = !state.HasAutopilotServer;
     }
+    //LoneStar end
 }
