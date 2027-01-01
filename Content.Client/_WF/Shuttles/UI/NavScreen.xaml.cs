@@ -7,7 +7,8 @@ public sealed partial class NavScreen
     public event Action<NetEntity?>? OnAutopilotToggled;
 
     private bool _autopilotEnabled;
-
+    
+    //LoneStar start
     private void WfInitialize()
     {
         AutopilotButton.OnPressed += _ => ToggleAutopilot();
@@ -15,19 +16,21 @@ public sealed partial class NavScreen
     
     private void ToggleAutopilot()
     {
-    AutopilotButton.Pressed = _autopilotEnabled; // wait for server
-
-    _entManager.TryGetNetEntity(_shuttleEntity, out var shuttle);
-    OnAutopilotToggled?.Invoke(shuttle);
+        AutopilotButton.Pressed = _autopilotEnabled;
+        // WfUpdateState does not change the button on a failed request (e.g no target or something)
+        // In the event that the request fails, this puts the button back to gray
+        // WfUpdateState will make the button green on a successful request anyway
+        _entManager.TryGetNetEntity(_shuttleEntity, out var shuttle);
+        OnAutopilotToggled?.Invoke(shuttle);
     }
 
     private void WfUpdateState(NavInterfaceState state)
     {
-        Logger.GetSawmill("autopilot").Info($"Client got server={state.HasAutopilotServer}");
         _autopilotEnabled = state.AutopilotEnabled;
         AutopilotButton.Visible = true;
         AutopilotButton.Pressed = state.AutopilotEnabled;
         AutopilotButton.Disabled = !state.HasAutopilotServer;
     
     }
+    //LoneStar end
 }
