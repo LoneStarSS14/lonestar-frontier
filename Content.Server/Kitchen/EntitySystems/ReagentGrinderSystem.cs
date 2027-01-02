@@ -111,7 +111,6 @@ namespace Content.Server.Kitchen.EntitySystems
                             continue;
 
                         // Maximum number of items we can process in the stack without going over AvailableVolume
-                        // We add a small tolerance, because floats are inaccurate.
                         var fitsCount = Math.Min(stack.Count, (int) (containerSolution.AvailableVolume / solution.Volume)); //LoneStar
                         if (fitsCount <= 0)
                             continue;
